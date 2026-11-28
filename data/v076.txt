@@ -1,62 +1,146 @@
-V	bg	14.20		When the dweller in the body hath crossed over these three qualities, whence all bodies have been produced, liberated from birth, death, old age and sorrow, he drinketh the nectar of immortality.	Gunas.The Amrita.	गुणानेतानतीत्यत्रीन्देहीदेहसमुद्भवान्~।जन्ममृत्युजरादुःखैर्विमुक्तोऽमृतमश्नुते~॥ २० ॥	4
-T	गुणानेतानतीत्य	गुणान्qualitiesएतान्theseअतीत्यhaving transcended	गुणान्  (गुण)noun, masculine accusative plurala single thread or strand of a cord or twine; string or thread; rope; a garlandएतान्  (एतद्)pronoun, masculine accusative pluralthisअतीत्य  (अती)absolutive (having ...)to pass by; to elapse; to pass over; to overflow
-T	त्रीन्देही	त्रीन्threeदेहीembodied one	त्रीन्  (त्रि)number, masculine accusative pluralthreeदेही  (देहिन्)noun, masculine nominative singulara living creature; man; the spirit; soul (enveloped in the body)
-T	देहसमुद्भवान्	देह-समुद्भवान्body-arisings	देहfirst part of a compoundform; shape; mass; bulk (as of a cloud)समुद्भवान्  (समुद्भव)noun, masculine accusative pluralexistence; production; origin; coming to life again
-T	जन्ममृत्युजरादुःखैर्विमुक्तोऽमृतमश्नुते	जन्म-मृत्यु-जरा-दुःखैःwith birth-death-old age-painsविमुक्तःliberatedअमृतम्immortalअश्नुतेattains	जन्म  (जन्मन्)first part of a compoundbirth; origin; existence; lifeमृत्युfirst part of a compounddeath; dying; Death personified; the god of disease (sometimes identified with Yama or with Vishnu)जराfirst part of a compoundthe act of becoming old; old age; digestion; decrepitudeदुःखैः  (दुःख)noun, neuter instrumental pluraluneasiness; pain; sorrow; troubleविमुक्तः  (विमुच्)participle, masculine nominative singularto unloose; to unharness; to unyoke; to take off (clothes)अमृतम्  (अमृत)noun, neuter accusative singularcollective body of immortals; world of immortality; heaven; eternityअश्नुते  (अश्)verb: present 3rd person singularto come to; to reach; to arrive at; to get
-V	bg	14.21	Arjuna said:	What are the marks of him who hath crossed over the three qualities, O Lord? How acteth he, and how doth he go beyond these three qualities?	Gunas.Gunas.	अर्जुनउवाच~।कैर्लिङ्गैस्त्रीन्गुणानेतानतीतोभवतिप्रभो~।किमाचारःकथंचैतांस्त्रीन्गुणानतिवर्तते~॥ २१ ॥	8
-T	अर्जुन	अर्जुनःArjuna	अर्जुनः  (अर्जुन)noun, masculine nominative singulara peacock; cutaneous disease; Terminalia arjuna Bedd.; name of a man
-T	उवाच	उवाचsaid	उवाच  (वच्)verb: perfect 3rd person singularto speak; to say; to tell; to declare
-T	कैर्लिङ्गैस्त्रीन्गुणानेतानतीतो	कैःby whatलिङ्गैःwith marksत्रीन्threeगुणान्qualitiesएतान्theseअतीतःtranscended	कैः  (क)pronoun, neuter instrumental pluralwho?; what?लिङ्गैः  (लिङ्ग)noun, neuter instrumental plurala mark; spot; sign; tokenत्रीन्  (त्रि)number, masculine accusative pluralthreeगुणान्  (गुण)noun, masculine accusative plurala single thread or strand of a cord or twine; string or thread; rope; a garlandएतान्  (एतद्)pronoun, masculine accusative pluralthisअतीतः  (अती)participle, masculine nominative singularto pass by; to elapse; to pass over; to overflow
-T	भवति	भवतिis	भवति  (भू)verb: present 3rd person singularto be; to become; to come into being; to happen
-T	प्रभो	प्रभोO lord	प्रभो  (प्रभु)noun, masculine vocative singulara master; lord; king; the chief or leader of a sect
-T	किमाचारः	किमाचारःbeing of what conduct	किमाचारः  (किमाचार)adjective, masculine nominative singularbeing of what conduct or behaviour?
-T	कथं	कथम्how	कथम्adverbhow?
-T	चैतांस्त्रीन्गुणानतिवर्तते	चandएतान्theseत्रीन्threeगुणान्qualitiesअतिवर्ततेpasses beyond	चconjunctionand; both; also; moreoverएतान्  (एतद्)pronoun, masculine accusative pluralthisत्रीन्  (त्रि)number, masculine accusative pluralthreeगुणान्  (गुण)noun, masculine accusative plurala single thread or strand of a cord or twine; string or thread; rope; a garlandअतिवर्तते  (अतिवृत्)verb: present 3rd person singularto pass beyond; to surpass; to cross; to get over
-V	bg	14.22	The Blessed Lord said:	He, O Pândava, who hateth not radiance, nor outgoing energy, nor even delusion, when present, nor longeth after them, absent;		श्रीभगवानुवाच~।प्रकाशंचप्रवृत्तिंचमोहमेवचपाण्डव~।नद्वेष्टिसंप्रवृत्तानिननिवृत्तानिकाङ्क्षति~॥ २२ ॥	14
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्रीfirst part of a compoundlight; lustre; radiance; splendourभगवान्  (भगवन्त्)noun, masculine nominative singularname of Krishna; name of Shiva; name of a Buddha or a Bodhisattva or a Jina; name of Vishnuउवाच  (वच्)verb: perfect 3rd person singularto speak; to say; to tell; to declare
-T	प्रकाशं	प्रकाशम्light	प्रकाशम्  (प्रकाश)noun, masculine accusative singularclearness; brightness; splendour; lustre
-T	च	चand	चconjunctionand; both; also; moreover
-T	प्रवृत्तिं	प्रवृत्तिम्activity	प्रवृत्तिम्  (प्रवृत्ति)noun, feminine accusative singularmoving onwards; advance; progress; coming forth
-T	च	चand	चconjunctionand; both; also; moreover
-T	मोहमेव	मोहम्delusionएवindeed	मोहम्  (मोह)noun, masculine accusative singularloss of consciousness; bewilderment; perplexity; distractionएवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	च	चand	चconjunctionand; both; also; moreover
-T	पाण्डव	पाण्डवO son of Pandu	पाण्डवnoun, masculine vocative singulara son or descendant of Pându; the 5 reputed sons of Pându (pl.); name of a mountain; name of a country
-T	न	नnot	नparticlenot; no; nor; neither
-T	द्वेष्टि	द्वेष्टिhates	द्वेष्टि  (द्विष्)verb: present 3rd person singularto hate; to show hatred against; to be hostile or unfriendly; to be a rival or a match for
-T	संप्रवृत्तानि	सम्प्रवृत्तानिcome forth	सम्प्रवृत्तानि  (सम्प्रवृत्)participle, neuter accusative pluralto come forth; to arise; to be produced from (abl.); to turn or think over in the mind
-T	न	नnot	नparticlenot; no; nor; neither
-T	निवृत्तानि	निवृत्तानिturned back	निवृत्तानि  (निवृत्)participle, neuter accusative pluralto turn back; to stop (trans. and intrans.); to return from (abl.) to; to return into life
-T	काङ्क्षति	काङ्क्षतिdesires	काङ्क्षति  (काङ्क्ष्)verb: present 3rd person singularto wish; to desire; to long for; to hope for (with acc.)
-V	bg	14.23		He who, seated as a neutral, is unshaken by the qualities; who, saying, "The qualities revolve," standeth apart immovable.	Gunas.Gunas.	उदासीनवदासीनोगुणैर्योनविचाल्यते~।गुणावर्तन्तइत्येवयोऽवतिष्ठतिनेङ्गते~॥ २३ ॥	9
-T	उदासीनवदासीनो	उदासीन-वत्neutral-likeआसीनःsat	उदासीनfirst part of a compounda stranger; neutral; one who is neither friend nor foe; a stoicवत्adverb(Vergleichspartikel)आसीनः  (आस्)participle, masculine nominative singularto sit; to sit down; to rest; to lie
-T	गुणैर्यो	गुणैःwith qualitiesयःwho	गुणैः  (गुण)noun, masculine instrumental plurala single thread or strand of a cord or twine; string or thread; rope; a garlandयः  (यद्)pronoun, masculine nominative singularwhat; which; who
-T	न	नnot	नparticlenot; no; nor; neither
-T	विचाल्यते	विचाल्यतेis unsettled	विचाल्यते  (विचालय्)verb: passive present 3rd person singularto agitate; to excite; to stir up; to trouble
-T	गुणा	गुणाःqualities	गुणाः  (गुण)noun, masculine nominative plurala single thread or strand of a cord or twine; string or thread; rope; a garland
-T	वर्तन्त	वर्तन्तेabide	वर्तन्ते  (वृत्)verb: present 3rd person pluralto turn; to turn round; to revolve; to roll
-T	इत्येव	इतिthusएवindeed	इतिparticlein this manner; thus (in its original signification iti refers to something that has been said or thought); soएवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	योऽवतिष्ठति	यःwhoअवतिष्ठतिis situated	यः  (यद्)pronoun, masculine nominative singularwhat; which; whoअवतिष्ठति  (अवस्था)verb: present 3rd person singularto reach down to; to remain standing; to be separated from; to abide
-T	नेङ्गते	नnotइङ्गतेtravels	नparticlenot; no; nor; neitherइङ्गते  (इङ्ग्)verb: present 3rd person singulartravelto go; to go to or towards; to move or agitate; (in Gr.) to divide or separate the members of a compound word
-V	bg	14.24		Balanced in pleasure and pain, self-reliant, to whom a lump of earth, a rock and gold are alike, the same to loved and unloved, firm, the same in censure and in praise,		समदुःखसुखःस्वस्थःसमलोष्टाश्मकाञ्चनः~।तुल्यप्रियाप्रियोधीरस्तुल्यनिन्दात्मसंस्तुतिः~॥ २४ ॥	5
-T	समदुःखसुखः	सम-दुःख-सुखःequal-pain-happiness	समfirst part of a compound (pronoun)even; flat; level; parallelदुःखfirst part of a compounduneasiness; pain; sorrow; troubleसुखः  (सुख)noun, masculine nominative singularease; easiness; comfort; prosperity
-T	स्वस्थः	स्वस्थःself-abiding	स्वस्थः  (स्वस्थ)adjective, masculine nominative singularself-abiding; being in one's natural state; unmolested; sound well
-T	समलोष्टाश्मकाञ्चनः	सम-लोष्ट-अश्म-काञ्चनःequal-lump of earth-stone-gold	समfirst part of a compound (pronoun)even; flat; level; parallelलोष्टfirst part of a compounda lump of earth or clay; clod; a particular object serving as a mark; Erdscholleअश्म  (अश्मन्)first part of a compounda stone; rock; a precious stone; any instrument made of stone (as a hammer etc.)काञ्चनः  (काञ्चन)noun, masculine nominative singulargold; money; wealth; property
-T	तुल्यप्रियाप्रियो	तुल्य-प्रिय-अप्रियःequal-dear-disagreeable	तुल्यfirst part of a compound (adjective)equal to; of the same kind or class or number or value; similar; comparableप्रियfirst part of a compound (adjective)beloved; dear to; liked; favouriteअप्रियः  (अप्रिय)adjective, masculine nominative singulardisagreeable; disliked; unkind; unfriendly
-T	धीरस्तुल्यनिन्दात्मसंस्तुतिः	धीरःwiseतुल्य-निन्दा-आत्म-संस्तुतिःequal-blame-self-praise	धीरः  (धीर)adjective, masculine nominative singularsteady; firm; resolute; courageousतुल्यfirst part of a compound (adjective)equal to; of the same kind or class or number or value; similar; comparableनिन्दाfirst part of a compoundblame; censure; reproach; revilingआत्म  (आत्मन्)first part of a compoundthe breath; the soul; principle of life and sensation; the individual soulसंस्तुतिः  (संस्तुति)noun, masculine nominative singularpraise; eulogy; figuritive mode of expression
-V	bg	14.25		The same in honour and ignominy, the same to friend and foe, abandoning all undertakings - he is said to have crossed over the qualities.	Gunas.	मानापमानयोस्तुल्यस्तुल्योमित्रारिपक्षयोः~।सर्वारंभपरित्यागीगुणातीतःसउच्यते~॥ २५ ॥	6
-T	मानापमानयोस्तुल्यस्तुल्यो	मान-अवमानयोःin honour-dishonoursतुल्यःequalतुल्यःequal	मानfirst part of a compoundopinion; notion; conception; ideaअवमानयोः  (अवमान)noun, masculine locative dualdisrespect; dishonour; ignominy; contemptतुल्यः  (तुल्य)adjective, masculine nominative singularequal to; of the same kind or class or number or value; similar; comparableतुल्यः  (तुल्य)adjective, masculine nominative singularequal to; of the same kind or class or number or value; similar; comparable
-T	मित्रारिपक्षयोः	मित्र-अरि-पक्षयोःin friend-foe-wings	मित्रfirst part of a compounda friend; companion; name of an Âditya (generally invoked together with Varuna); the sunअरिfirst part of a compoundan enemy; (in astron.) a hostile planet; name of the sixth astrological mansion; a species of Khadira or Mimosaपक्षयोः  (पक्ष)noun, masculine locative duala wing; pinion; a symbol; a feather
-T	सर्वारंभपरित्यागी	सर्व-आरम्भ-परित्यागीall-undertaking-relinquisher	सर्वfirst part of a compound (pronoun)whole; entire; all; everyआरम्भfirst part of a compoundundertaking; beginning; a thing begun; originपरित्यागी  (परित्यागिन्)adjective, masculine nominative singularleaving; quitting; forsaking; renouncing (mostly ifc.)
-T	गुणातीतः	गुण-अतीतःquality-transcended	गुणfirst part of a compounda single thread or strand of a cord or twine; string or thread; rope; a garlandअतीतः  (अती)participle, masculine nominative singularto pass by; to elapse; to pass over; to overflow
-T	स	सःhe	सः  (तद्)pronoun, masculine nominative singularthis; gleicher
-T	उच्यते	उच्यतेis said	उच्यते  (वच्)verb: passive present 3rd person singularto speak; to say; to tell; to declare
-V	bg	14.26		And he who serveth Me exclusively by the Yoga of devotion, he, crossing beyond the qualities, he is fit to become the Eternal.	Gunas.	मांचयोऽव्यभिचारेणभक्तियोगेनसेवते~।सगुणान्समतीत्यैतान्ब्रह्मभूयायकल्पते~॥ २६ ॥	9
-T	मां	माम्me	माम्  (मद्)pronoun, accusative singularI; we
-T	च	चand	चconjunctionand; both; also; moreover
-T	योऽव्यभिचारेण	यःwhoअव्यभिचारेणwith non-failure	यः  (यद्)pronoun, masculine nominative singularwhat; which; whoअव्यभिचारेण  (अव्यभिचार)noun, masculine instrumental singularnon-failure; absolute necessity; conjugal fidelity; non-transgression
-T	भक्तियोगेन	भक्ति-योगेनwith devotion-yoga	भक्तिfirst part of a compounddistribution; partition; separation; a divisionयोगेन  (योग)noun, masculine instrumental singularthe act of yoking; joining; attaching; harnessing
-T	सेवते	सेवतेserves	सेवते  (सेव्)verb: present 3rd person singularto dwell or stay near or in; to remain or stay at; to live in; to frequent
-T	स	सhe	स  (तद्)pronoun, masculine nominative singularthis; gleicher
-T	गुणान्समतीत्यैतान्	गुणान्qualitiesसमतीत्यhaving goneएतान्theseब्रह्म-भूयायfor Brahman-more	गुणान्  (गुण)noun, masculine accusative plurala single thread or strand of a cord or twine; string or thread; rope; a garlandसमतीत्य  (समती)absolutive (having ...)to go or pass by entirely; to go through or beyond; to cross over; to surpassएतान्  (एतद्)pronoun, masculine accusative pluralthisब्रह्म  (ब्रह्मन्)first part of a compoundpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)भूयाय  (भूय)noun, neuter dative singularbecoming; being; the state of ...; Status
-T	ब्रह्मभूयाय	ब्रह्म-भूयायfor Brahman-more	ब्रह्म  (ब्रह्मन्)first part of a compoundpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)भूयाय  (भूय)noun, neuter dative singularbecoming; being; the state of ...; Status
-T	कल्पते	कल्पतेis fitting	कल्पते  (क्ﾱप्)verb: present 3rd person singularto be well ordered or regulated; to be well managed; to succeed; to bear suitable relation to anything
+V	av	1.16		All of this is really filled by you and strung out in you, for what you consist of is pure awareness - so don't be small minded.		त्वयाव्याप्तमिदंविश्वंत्वयिप्रोतंयथार्थतः~।शुद्धबुद्धस्वरूपस्त्वंमागमःक्षुद्रचित्तताम्~॥ १६ ॥	11
+T	त्वया	त्वयाby you	त्वया719
+T	व्याप्तमिदं	व्याप्तम्pervadedइदम्this	व्याप्तम्29466इदम्1728
+T	विश्वं	विश्वम्universe	विश्वम्1863
+T	त्वयि	त्वयिin you	त्वयि619
+T	प्रोतं	प्रोतम्woven on	प्रोतम्291447
+T	यथार्थतः	यथार्थात्true	यथार्थात्1341484
+T	शुद्धबुद्धस्वरूपस्	शुद्ध-बुद्ध-स्व-रूपःpure, awake by nature	शुद्ध19195बुद्ध19333स्व843रूपः258
+T	त्वं	त्वम्you	त्वम्219
+T	मा	माnot	मा1163
+T	गमः	गमःgo	गमः14841
+T	क्षुद्रचित्तताम्	क्षुद्र-चित्त-ताम्small-mindedness	क्षुद्र81895चित्त0111ताम्36911
+V	av	1.17		You are unconditioned and changeless, formless and immovable, unfathomable awareness and unperturbable, so hold to nothing but consciousness.		निरपेक्षोनिर्विकारोनिर्भरःशीतलाशयः~।अगाधबुद्धिरक्षुब्धोभवचिन्मात्रवासनः~॥ १७ ॥	7
+T	निरपेक्षो	निरपेक्षःindependent	निरपेक्षः6936
+T	निर्विकारो	निर्विकारःchangeless	निर्विकारः6375
+T	निर्भरः	निर्भरःfull	निर्भरः62791
+T	शीतलाशयः	शीतल-आशयःcool-minded	शीतल8800आशयः2219
+T	अगाधबुद्धिरक्षुब्धो	अगाध-बुद्धिःof fathomless intellectअक्षुब्धःnot agitated	अगाध81934बुद्धिः242अ34not15क्षुब्धः15900
+T	भव	भवbe!	भव2620
+T	चिन्मात्रवासनः	चित्-मात्र-वासनःdwelling on pure consciousness	चित्0166मात्र0260वासनः2733
+V	av	1.18		Recognise that the apparent is unreal, while the unmanifest is abiding. Through this initiation into truth you will escape falling into unreality again.		साकारमनृतंविद्धिनिराकारंतुनिश्चलम्~।एतत्तत्त्वोपदेशेननपुनर्भवसम्भवः~॥ १८ ॥	8
+T	साकारमनृतं	सwithआकारम्formअनृतम्not true	स3114आकारम्111270अनृतम्302247
+T	विद्धि	विद्धिknow!	विद्धि2626
+T	निराकारं	निराकारम्formless	निराकारम्30687
+T	तु	तुbut	तु123
+T	निश्चलम्	निश्चलम्unmoving	निश्चलम्301412
+T	एतत्तत्त्वोपदेशेन	एतद्-तत्त्व-उपदेशेनwith this teaching of truth	एतत्1322तत्त्व0183उपदेशेन44655
+T	न	नnot	न10
+T	पुनर्भवसम्भवः	पुनर्भव-सम्भवःrebirth	पुनर्भव02103सम्भवः2474
+V	av	1.19		Just as a mirror exists everywhere both within and apart from its reflected images, so the Supreme Lord exists everywhere within and apart from this body.		यथैवादर्शमध्यस्थेरूपेऽन्तःपरितस्तुसः~।तथैवास्मिन्शरीरेऽन्तःपरितःपरमेश्वरः~॥ १९ ॥	9
+T	यथैवादर्शमध्यस्थे	यथाasएवindeedआदर्श-मध्य-स्थेinside a mirror	यथा149एव14आदर्श01183मध्य01190स्थे112104
+T	रूपेऽन्तः	रूपेin formअन्तःwithin	रूपे2758अन्तः3152
+T	परितस्	परितःround about	परितः31424
+T	तु	तुbut	तु123
+T	सः	सःhe	सः103
+T	तथैवास्मिन्	तथाlikewiseएवindeedअस्मिन्in this	तथा325एव14अस्मिन्13616
+T	शरीरेऽन्तः	शरीरेin bodyअन्तःwithin	शरीरे27177अन्तः3152
+T	परितः	परितःround about	परितः31424
+T	परमेश्वरः	परमेश्वरःsupreme lord	परमेश्वरः21420
+V	av	1.20		Just as one and the same all-pervading space exists within and without a jar, so the eternal, everlasting God exists in the totality of things.		एकंसर्वगतंव्योमबहिरन्तर्यथाघटे~।नित्यंनिरन्तरंब्रह्मसर्वभूतगणेतथा~॥ २० ॥	10
+T	एकं	एकम्one	एकम्13159
+T	सर्वगतं	सर्व-गतम्all-pervading	सर्व1319गतम्2941
+T	व्योम	व्योम्sky	व्योम्53227
+T	बहिरन्तर्यथा	बहिःoutsideअन्तःwithinयथाas	बहिः3454अन्तः3152यथा149
+T	घटे	घटेin jar	घटे222606
+T	नित्यं	नित्यम्eternal	नित्यम्18326
+T	निरन्तरं	निरन्तरम्unbroken	निरन्तरम्182771
+T	ब्रह्म	ब्रह्मBrahman	ब्रह्म533
+T	सर्वभूतगणे	सर्व-भूत-गणेin all beings	सर्व1319भूत076गणे22673
+T	तथा	तथाlikewise	तथा325
+V	av	2.1	Janaka:	Truly I am spotless and at peace, the awareness beyond natural causality. All this time I have been afflicted by delusion.		जनकउवाच~।अहोनिरञ्जनःशान्तोबोधोऽहंप्रकृतेःपरः~।एतावन्तमहंकालंमोहेनैवविडम्बितः~॥ १ ॥	12
+T	जनक	जनकःJanaka	जनकः2319
+T	उवाच	उवाचsaid	उवाच4111
+T	अहो	अहोoh	अहो76141
+T	निरञ्जनः	निरञ्जनःspotless	निरञ्जनः6443
+T	शान्तो	शान्तःcalm	शान्तः1589
+T	बोधोऽहं	बोधःawarenessअहम्I	बोधः2334अहम्212
+T	प्रकृतेः	प्रकृत्याःfrom nature	प्रकृत्याः12978
+T	परः	परःsupreme	परः1030
+T	एतावन्तमहं	एतावन्तम्so greatअहम्I	एतावन्तम्332500अहम्212
+T	कालं	कालम्time	कालम्9106
+T	मोहेनैव	मोहेनwith delusionएवindeed	मोहेन44156एव14
+T	विडम्बितः	विडम्बितःmocked	विडम्बितः153137
+V	av	2.2		As I alone give light to this body, so I do to the world, As a result the whole world is mine, or alternatively nothing is.		यथाप्रकाशयाम्येकोदेहमेनंतथाजगत्~।अतोममजगत्सर्वमथवानचकिंचन~॥ २ ॥	12
+T	यथा	यथाas	यथा149
+T	प्रकाशयाम्येको	प्रकाशयामिI illumineएकःone	प्रकाशयामि39699एकः10659
+T	देहमेनं	देहम्bodyएनम्him	देहम्965एनम्4691
+T	तथा	तथाlikewise	तथा325
+T	जगत्	जगन्त्world	जगन्त्11264
+T	अतो	अतःhence	अतः3268
+T	मम	ममmy	मम232
+T	जगत्	जगन्त्world	जगन्त्5264
+T	सर्वमथवा	सर्वम्allअथnowवाor	सर्वम्1724अथ3131वा414
+T	न	नnot	न10
+T	च	चand	च41
+T	किंचन	किंचनanyone	किंचन17314
+V	av	2.3		So now abandoning the body and everything else, by some good fortune or other my true self becomes apparent.		सशरीरमहोविश्वंपरित्यज्यमयाधुना~।कुतश्चित्कौशलादेवपरमात्माविलोक्यते~॥ ३ ॥	8
+T	सशरीरमहो	सwithशरीरम्bodyअहोoh	स3114शरीरम्11177अहो76141
+T	विश्वं	विश्वम्universe	विश्वम्3063
+T	परित्यज्य	परित्यज्यhaving abandoned	परित्यज्य141425
+T	मयाधुना	मयाby meअधुनाnow	मया712अधुना3794
+T	कुतश्चित्	कुतश्चित्from anywhere	कुतश्चित्32541
+T	कौशलादेव	कौशलात्from skillएवindeed	कौशलात्431319एव14
+T	परमात्मा	परमात्माSupreme Self	परमात्मा2446
+T	विलोक्यते	विलोक्यतेis looked at	विलोक्यते371526
+V	av	2.4		Just as waves, foam and bubbles are not different from water, so all this which has emanated from oneself, is no other than oneself.		यथानतोयतोभिन्नास्तरङ्गाःफेनबुद्बुदाः~।आत्मनोनतथाभिन्नंविश्वमात्मविनिर्गतम्~॥ ४ ॥	11
+T	यथा	यथाas	यथा149
+T	न	नnot	न10
+T	तोयतो	तोयात्from water	तोयात्431361
+T	भिन्नास्	भिन्नाःsplited	भिन्नाः48551
+T	तरङ्गाः	तरंगाःwaves	तरंगाः20910
+T	फेनबुद्बुदाः	फेन-बुद्बुदाःfoam and bubbleses	फेन01817बुद्बुदाः201459
+T	आत्मनो	आत्मनःfrom self	आत्मनः357
+T	न	नnot	न10
+T	तथा	तथाlikewise	तथा325
+T	भिन्नं	भिन्नम्splited	भिन्नम्29551
+T	विश्वमात्मविनिर्गतम्	विश्वम्universeआत्म-विनिर्गतम्come out of the self	विश्वम्1863आत्म07विनिर्गतम्291512
+V	av	2.5		In the same way that cloth is found to be just thread when analysed, so when all this is analysed it is found to be no other than oneself.		तन्तुमात्रोभवेदेवपटोयद्वद्विचारितः~।आत्मतन्मात्रमेवेदंतद्वद्विश्वंविचारितम्~॥ ५ ॥	9
+T	तन्तुमात्रो	तन्तु-मात्रःthread-only	तन्तु01680मात्रः2103
+T	भवेदेव	भवेत्should beएवindeed	भवेत्5320एव14
+T	पटो	पटःwoven cloth	पटः22827
+T	यद्वद्	यद्वत्in which way	यद्वत्31117
+T	विचारितः	विचारितःexamined	विचारितः1421505
+T	आत्मतन्मात्रमेवेदं	आत्म-तन्मात्रम्only the selfएवindeedइदम्this	आत्म07तन्मात्रम्52659एव14इदम्1728
+T	तद्वद्	तद्वत्like that	तद्वत्31125
+T	विश्वं	विश्वम्universe	विश्वम्1863
+T	विचारितम्	विचारितम्examined	विचारितम्1431505
+V	av	2.6		Just as the sugar produced from the juice of the sugarcane is permeated with the same taste, so all this, produced out of me, is completely permeated with me.		यथैवेक्षुरसेकॢप्तातेनव्याप्तैवशर्करा~।तथाविश्वंमयिकॢप्तंमयाव्याप्तंनिरन्तरम्~॥ ६ ॥	12
+T	यथैवेक्षुरसे	यथाasएवindeedइक्षु-रसेin sugar-cane juice	यथा149एव14इक्षु02079रसे22460
+T	कॢप्ता	कॢप्ताimagined	कॢप्ता85430
+T	तेन	तेनby him	तेन783
+T	व्याप्तैव	व्याप्ताpervadedएवindeed	व्याप्ता85466एव14
+T	शर्करा	शर्कराsugar	शर्करा121834
+T	तथा	तथाlikewise	तथा325
+T	विश्वं	विश्वम्universe	विश्वम्1863
+T	मयि	मयिin me	मयि612
+T	कॢप्तं	कॢप्तम्imagined	कॢप्तम्29430
+T	मया	मयाby me	मया712
+T	व्याप्तं	व्याप्तम्pervaded	व्याप्तम्29466
+T	निरन्तरम्	निरन्तरम्always	निरन्तरम्31848
+V	av	2.7		From ignorance of oneself, the world appears, and by knowledge of oneself it appears no longer. From ignorance of the rope a snake appears, and by knowledge of it, it appears no longer.		आत्माज्ञानाज्जगद्भातिआत्मज्ञानान्नभासते~।रज्ज्वज्ञानादहिर्भातितज्ज्ञानाद्भासतेनहि~॥ ७ ॥	11
+T	आत्माज्ञानाज्	आत्म-अज्ञानात्from ignorance of the self	आत्म07अज्ञानात्43167
+T	जगद्	जगन्त्world	जगन्त्5264
+T	भाति	भातिshines	भाति7716
+T	आत्मज्ञानान्	आत्म-ज्ञानात्from knowledge of the self	आत्म07ज्ञानात्4329
+T	न	नnot	न10
+T	भासते	भासतेlights	भासते7717
+T	रज्ज्वज्ञानादहिर्भाति	रज्जु-अज्ञानात्from not knowing the ropeअहिःsnakeभातिshines	रज्जु0778अज्ञानात्43167अहिः22376भाति7716
+T	तज्ज्ञानाद्	तद्-ज्ञानात्from knowing it	तत्133ज्ञानात्4329
+T	भासते	भासतेlights	भासते7717
+T	न	नnot	न10
+T	हि	हिfor	हि121
+V	av	2.8		Shining is my essential nature, and I am nothing over and beyond that. When the world shines forth, it is simply me that is shining forth.		प्रकाशोमेनिजंरूपंनातिरिक्तोऽस्म्यहंततः~।यदाप्रकाशतेविश्वंतदाहम्भासएवहि~॥ ८ ॥	13
+T	प्रकाशो	प्रकाशःlight	प्रकाशः2546
+T	मे	ममmy	मम232
+T	निजं	निजम्innate	निजम्182760
+T	रूपं	रूपम्form	रूपम्558
+T	नातिरिक्तोऽस्म्यहं	नnotअतिरिक्तःleft with a surplusअस्मिI amअहम्I	न10अतिरिक्तः151215अस्मि3912अहम्212
+T	ततः	ततःthen	ततः346
+T	यदा	यदाwhen	यदा486
+T	प्रकाशते	प्रकाशतेshines	प्रकाशते72892
+T	विश्वं	विश्वम्universe	विश्वम्1863
+T	तदाहम्	तदाthenअहम्I	तदा385अहम्212
+T	भास	भासःlight	भासः22979
+T	एव	एवindeed	एव14
+T	हि	हिfor	हि121

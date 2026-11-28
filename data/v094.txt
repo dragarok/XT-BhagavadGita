@@ -1,80 +1,148 @@
-V	bg	18.52		Dwelling in solitude, abstemious, speech, body and mind subdued, constantly fixed in meditation and yoga, taking refuge in dispassion,	Manah.Some read "dhyânayoga", Yoga of "meditation."	विविक्तसेवीलघ्वाशीयतवाक्कायमानसः~।ध्यानयोगपरोनित्यंवैराग्यंसमुपाश्रितः~॥ ५२ ॥	7
-T	विविक्तसेवी	विविक्त-सेवीseparation-going	विविक्तfirst part of a compoundseparation; solitude; a lonely place; clearnessसेवी  (सेविन्)adjective, masculine nominative singular(only ifc.) going or resorting to; frequenting; inhabiting; attending on
-T	लघ्वाशी	लघु-आशीlight-ifc. eating	लघुfirst part of a compound (adjective)light; swift; active; nimbleआशी  (आशिन्)adjective, masculine nominative singularifc. eating; consuming
-T	यतवाक्कायमानसः	यत-वाच्-काय-मानसःcontrolled-speech-body-mind	यत  (यम्)first part of a compound (verb)concentrateto sustain; to hold; to support; to raiseवाच्first part of a compoundspeechspeech; voice; talk; languageकायfirst part of a compoundbodythe body; the trunk of a tree; the body of a lute (the whole except the wires); assemblageमानसः  (मानस)noun, masculine nominative singularmindthe mental powers; mind; spirit; heart
-T	ध्यानयोगपरो	ध्यान-योग-परःmeditation-yoga-supreme	ध्यानfirst part of a compoundcontemplationmeditation; thought; reflection; profound and abstract religious meditationयोगfirst part of a compoundyogathe act of yoking; joining; attaching; harnessingपरः  (पर)pronoun, masculine nominative singulardevoted(p)far; remote; opposite; previous
-T	नित्यं	नित्यम्always	नित्यम्adverbalwaysalways
-T	वैराग्यं	वैराग्यम्dispassion	वैराग्यम्  (वैराग्य)noun, neuter accusative singularemotionlessnesschange or loss of colour; growing pale; disgust; aversion
-T	समुपाश्रितः	समुपाश्रितःleaned against	समुपाश्रितः  (समुपाश्रि)participle, masculine nominative singularto lean against; to resort to; to occupy one's self with
-V	bg	18.53		Having cast aside egoism, violence, arrogance, desire, wrath, covetousness, selfless and peaceful - he is fit to become the Eternal.		अहङ्कारंबलंदर्पंकामंक्रोधंपरिग्रहम्~।विमुच्यनिर्ममःशान्तोब्रह्मभूयायकल्पते~॥ ५३ ॥	11
-T	अहङ्कारं	अहंकारम्egoism	अहंकारम्  (अहंकार)noun, masculine accusative singularself-consciousnessconception of one's individuality; self-consciousness; the making of self; thinking of self
-T	बलं	बलम्strength	बलम्  (बल)noun, neuter accusative singularviolencepower; strength; might; vigour
-T	दर्पं	दर्पम्pride	दर्पम्  (दर्प)noun, masculine accusative singulararrogancepride; arrogance; haughtiness; insolence
-T	कामं	कामम्desire	कामम्  (काम)noun, masculine accusative singularsexual desirewish; desire; longing; desire for
-T	क्रोधं	क्रोधम्anger	क्रोधम्  (क्रोध)noun, masculine accusative singularangeranger; wrath; passion; Anger (personified as a child of Lobha and Nikriti)
-T	परिग्रहम्	परिग्रहम्possession	परिग्रहम्  (परिग्रह)noun, masculine accusative singularpossessionlaying hold of on all sides; surrounding; enclosing; fencing round (esp. the Vedi or sacrificial altar by means of three lines or furrows)
-T	विमुच्य	विमुच्यhaving liberated	विमुच्य  (विमुच्)absolutive (having ...)to unloose; to unharness; to unyoke; to take off (clothes)
-T	निर्ममः	निर्ममःunpossessive	निर्ममः  (निर्मम)adjective, masculine nominative singularunselfish; free from all wordly connections; indifferent to
-T	शान्तो	शान्तःcalm	शान्तः  (शम्)participle, masculine nominative singularto toil at; to fatigue one's self; to arrange; to be quiet
-T	ब्रह्मभूयाय	ब्रह्म-भूयायfor Brahman-more	ब्रह्म  (ब्रह्मन्)first part of a compoundpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)भूयाय  (भूय)noun, neuter dative singularbecoming; being; the state of ...; Status
-T	कल्पते	कल्पतेis fitting	कल्पते  (क्ﾱप्)verb: present 3rd person singularsuitto be well ordered or regulated; to be well managed; to succeed; to bear suitable relation to anything
-V	bg	18.54		Becoming the Eternal, serene in the Self, he neither grieveth nor desireth; the same to all beings, he obtaineth supreme devotion unto Me.		ब्रह्मभूतःप्रसन्नात्मानशोचतिनकाङ्क्षति~।समःसर्वेषुभूतेषुमद्भक्तिंलभतेपराम्~॥ ५४ ॥	12
-T	ब्रह्मभूतः	ब्रह्म-भूतःBrahman-been	ब्रह्म  (ब्रह्मन्)first part of a compoundpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)भूतः  (भू)participle, masculine nominative singularto be; to become; to come into being; to happen
-T	प्रसन्नात्मा	प्रसन्न-आत्माgracious-self	प्रसन्न  (प्रसद्)first part of a compound (verb)to fall into the power of (acc.); to settle down; to grow clear and bright; to become placid or tranquil (as the sea or sky)आत्मा  (आत्मन्)noun, masculine nominative singularthe breath; the soul; principle of life and sensation; the individual soul
-T	न	नnot	नparticlenot; no; nor; neither
-T	शोचति	शोचतिgrieves	शोचति  (शुच्)verb: present 3rd person singularto shine; to gleam; to glow; to burn
-T	न	नnot	नparticlenot; no; nor; neither
-T	काङ्क्षति	काङ्क्षतिdesires	काङ्क्षति  (काङ्क्ष्)verb: present 3rd person singularto wish; to desire; to long for; to hope for (with acc.)
-T	समः	समःequal	समः  (सम)pronoun, masculine nominative singulareven; flat; level; parallel
-T	सर्वेषु	सर्वेषुall	सर्वेषु  (सर्व)pronoun, neuter locative pluralwhole; entire; all; every
-T	भूतेषु	भूतेषुin beings	भूतेषु  (भूत)noun, neuter locative pluralthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased person
-T	मद्भक्तिं	मद्-भक्तिम्my-devotion	मद्first part of a compound (pronoun)I; weभक्तिम्  (भक्ति)noun, feminine accusative singulardistribution; partition; separation; a division
-T	लभते	लभतेobtains	लभते  (लभ्)verb: present 3rd person singularto take; to seize; to catch; to meet with
-T	पराम्	पराम्supreme	पराम्  (पर)pronoun, feminine accusative singularfar; remote; opposite; previous
-V	bg	18.55		By devotion he knoweth Me in essence, who and what I am; having thus known Me in essence he forthwith entereth into the Supreme.	That.	भक्त्यामामभिजानातियावान्यश्चास्मितत्त्वतः~।ततोमांतत्त्वतोज्ञात्वाविशतेतदनन्तरम्~॥ ५५ ॥	10
-T	भक्त्या	भक्त्याwith devotion	भक्त्या  (भक्ति)noun, feminine instrumental singulardistribution; partition; separation; a division
-T	मामभिजानाति	माम्meअभिजानातिknows	माम्  (मद्)pronoun, accusative singularI; weअभिजानाति  (अभिज्ञा)verb: present 3rd person singularto recognize; to perceive; to know; to be or become aware of
-T	यावान्यश्चास्मि	यावान्as long asयःwhoचandअस्मिI am	यावान्  (यावत्)adjective, masculine nominative singularas great; as many; as frequent; as longयः  (यद्)pronoun, masculine nominative singularwhat; which; whoचconjunctionand; both; also; moreoverअस्मि  (अस्)verb: present 1st person singularto be; to live; to exist; to be present
-T	तत्त्वतः	तत्त्वतःfrom truth	तत्त्वतः  (तत्त्व)noun, neuter ablative singulartrue or real state; truth; reality; (in phil.) a true principle
-T	ततो	ततःthen	ततः  (ततस्)adverbfrom that; in consequence of that; for that reason; consequently
-T	मां	माम्me	माम्  (मद्)pronoun, accusative singularI; we
-T	तत्त्वतो	तत्त्वतःfrom truth	तत्त्वतः  (तत्त्व)noun, neuter ablative singulartrue or real state; truth; reality; (in phil.) a true principle
-T	ज्ञात्वा	ज्ञात्वाhaving known	ज्ञात्वा  (ज्ञा)absolutive (having ...)to know; to have knowledge; to become acquainted with; to perceive
-T	विशते	विशतेenters	विशते  (विश्)verb: present 3rd person singularto enter; to enter in or settle down on; to go into; to pervade
-T	तदनन्तरम्	तत्thatअनन्तरम्subsequently	तत्  (तद्)pronoun, neuter accusative singularthisthis; gleicherअनन्तरम्adverbsubsequentlyright after ...
-V	bg	18.56		Though ever performing all actions, taking refuge in Me, by My grace he obtaineth the eternal indestructible abode.		सर्वकर्माण्यपिसदाकुर्वाणोमद्व्यपाश्रयः~।मत्प्रसादादवाप्नोतिशाश्वतंपदमव्ययम्~॥ ५६ ॥	7
-T	सर्वकर्माण्यपि	सर्व-कर्माणिall-actionsअपिalso	सर्वfirst part of a compound (pronoun)whole; entire; all; everyकर्माणि  (कर्मन्)noun, neuter accusative pluralact; action; performance; businessअपिparticlealso; moreover; besides; assuredly
-T	सदा	सदाalways	सदाadverbalways; ever; every time; continually
-T	कुर्वाणो	कुर्वाणःdoing	कुर्वाणः  (कृ)present participle, masculine nominative singularto make like or similar; to consider equivalent; to reduce anything to; to cause to become
-T	मद्व्यपाश्रयः	मद्-व्यपाश्रयःmy-going away	मद्first part of a compound (pronoun)I; weव्यपाश्रयः  (व्यपाश्रय)noun, masculine nominative singulargoing away; secession; seat; place
-T	मत्प्रसादादवाप्नोति	मद्-प्रसादात्from my-serenityअवाप्नोतिattains	मद्first part of a compound (pronoun)I; weप्रसादात्  (प्रसाद)noun, masculine ablative singularclearness; brightness; pellucidnees; purityअवाप्नोति  (अवाप्)verb: present 3rd person singularto reach; to attain; to obtain; to gain
-T	शाश्वतं	शाश्वतम्everlasting	शाश्वतम्  (शाश्वत)adjective, neuter accusative singulareternal; constant; perpetual; all
-T	पदमव्ययम्	पदम्abodeअव्ययम्imperishable	पदम्  (पद)noun, neuter accusative singulara step; pace; stride; a footstepअव्ययम्  (अव्यय)adjective, neuter accusative singularnot liable to change; imperishable; undecaying; parsimonious
-V	bg	18.57		Renouncing mentally all works in Me, intent on Me, resorting to the yoga of discrimination, have thy thought ever on Me.	Buddhi-yoga.	चेतसासर्वकर्माणिमयिसंन्यस्यमत्परः~।बुद्धियोगमुपाश्रित्यमच्चित्तःसततंभव~॥ ५७ ॥	9
-T	चेतसा	चेतसाwith mind	चेतसा  (चेतस्)noun, neuter instrumental singularsplendour; consciousness; intelligence; thinking soul
-T	सर्वकर्माणि	सर्व-कर्माणिall-actions	सर्वfirst part of a compound (pronoun)whole; entire; all; everyकर्माणि  (कर्मन्)noun, neuter accusative pluralact; action; performance; business
-T	मयि	मयिin me	मयि  (मद्)pronoun, locative singularI; we
-T	संन्यस्य	संन्यस्यhaving renounced	संन्यस्य  (संन्यस्)absolutive (having ...)to throw down together; to place or put or lay together; to impose; to put or lay upon
-T	मत्परः	मद्-परःmy-supreme	मद्first part of a compound (pronoun)I; weपरः  (पर)pronoun, masculine nominative singularfar; remote; opposite; previous
-T	बुद्धियोगमुपाश्रित्य	बुद्धि-योगम्intellect-yogaउपाश्रित्यhaving resorted to	बुद्धिfirst part of a compoundthe power of forming and retaining conceptions and general notions; intelligence; reason; intellectयोगम्  (योग)noun, masculine accusative singularthe act of yoking; joining; attaching; harnessingउपाश्रित्य  (उपाश्रि)absolutive (having ...)to lean against; to rest on; to go or betake one's self towards; to take refuge or have recourse to
-T	मच्चित्तः	मद्-चित्तःmy-mind	मद्first part of a compound (pronoun)I; weचित्तः  (चित्त)noun, masculine nominative singularthinkingattending; observing; thinking; reflecting
-T	सततं	सततम्always	सततम्adverbalways
-T	भव	भवbe!	भव  (भू)verb: present imperative 2nd person singularto be; to become; to come into being; to happen
-V	bg	18.58		Thinking on Me, thou shalt overcome all obstacles by My grace: but if from egoism thou wilt not listen, thou shalt be destroyed utterly.		मच्चित्तःसर्वदुर्गाणिमत्प्रसादात्तरिष्यसि~।अथचेत्त्वमहङ्कारान्नश्रोष्यसिविनङ्क्ष्यसि~॥ ५८ ॥	7
-T	मच्चित्तः	मद्-चित्तःmy-mind	मद्first part of a compound (pronoun)I; weचित्तः  (चित्त)noun, masculine nominative singularattending; observing; thinking; reflecting
-T	सर्वदुर्गाणि	सर्व-दुर्गाणिall-difficults	सर्वfirst part of a compound (pronoun)whole; entire; all; everyदुर्गाणि  (दुर्ग)noun, neuter accusative plurala difficult or narrow passage; a place difficult of access; citadel; rough ground
-T	मत्प्रसादात्तरिष्यसि	मद्-प्रसादात्from my-serenityतरिष्यसिyou will overcome	मद्first part of a compound (pronoun)I; weप्रसादात्  (प्रसाद)noun, masculine ablative singularclearness; brightness; pellucidnees; purityतरिष्यसि  (तृ)verb: future 2nd person singularovercometo pass across or over; to cross over (a river); to sail across; to float
-T	अथ	अथnow	अथadverban auspicious and inceptive particle (not easily expressed in English); now; then; moreover
-T	चेत्त्वमहङ्कारान्न	चेद्ifत्वम्youअहंकारात्from egoismनnot	चेद्conjunction(never found at the beginning of a sentence or verse) = ca; whenत्वम्  (त्वद्)pronoun, nominative singularyouअहंकारात्  (अहंकार)noun, masculine ablative singularconception of one's individuality; self-consciousness; the making of self; thinking of selfनparticlenot; no; nor; neither
-T	श्रोष्यसि	श्रोष्यसिyou will hear	श्रोष्यसि  (श्रु)verb: future 2nd person singularto hear; to listen to; to study
-T	विनङ्क्ष्यसि	विनङ्क्ष्यसिyou will be destroyed	विनङ्क्ष्यसि  (विनश्)verb: future 2nd person singularto be utterly lost; to perish; to disappear; to vanish
-V	bg	18.59		Entrenched in egoism, thou thinkest, "I willnot fight;" to no purpose thy determination; nature will constrain thee.		यदहङ्कारमाश्रित्यनयोत्स्यइतिमन्यसे~।मिथ्यैषव्यवसायस्तेप्रकृतिस्त्वांनियोक्ष्यति~॥ ५९ ॥	9
-T	यदहङ्कारमाश्रित्य	यत्striveअहंकारम्egoismआश्रित्यhaving resorted to	यत्conjunctionas often; how many or often; as many as (= Lat. quot); becauseअहंकारम्  (अहंकार)noun, masculine accusative singularconception of one's individuality; self-consciousness; the making of self; thinking of selfआश्रित्य  (आश्रि)absolutive (having ...)to affix; to apply anything; to join; to adhere
-T	न	नnot	नparticlenot; no; nor; neither
-T	योत्स्य	योत्स्येI will fight	योत्स्ये  (युध्)verb: future 1st person singularto fight; to wage war; to fight with
-T	इति	इतिthus	इतिparticlein this manner; thus (in its original signification iti refers to something that has been said or thought); so
-T	मन्यसे	मन्यसेyou think	मन्यसे  (मन्)verb: present 2nd person singularto think; to believe; to imagine; to suppose
-T	मिथ्यैष	मिथ्याinvertedlyएषthis	मिथ्याadverbinvertedly; contrarily; incorrectly; wronglyएष  (एतद्)pronoun, masculine nominative singularthis
-T	व्यवसायस्ते	व्यवसायःresolveतेyour	व्यवसायः  (व्यवसाय)noun, masculine nominative singularstrenuous effort or exertion; settled determination; resolve; purposeते  (त्वद्)pronoun, genitive singularyou
-T	प्रकृतिस्त्वां	प्रकृतिःnatureत्वाम्you	प्रकृतिः  (प्रकृति)noun, feminine nominative singularthe original or natural form or condition of anything; original or primary substance (opp. to vi-kriti); cause; originत्वाम्  (त्वद्)pronoun, accusative singularyou
-T	नियोक्ष्यति	नियोक्ष्यतिwill bind on	नियोक्ष्यति  (नियुज्)verb: future 3rd person singularto bind on; to tie or fasten to; to tie to the pole of a carriage i.e. yoke; to harness
+V	av	18.73		Pure illusion reigns in samsara which will continue until self realisation, but the enlightened man lives in the beauty of freedom from me and mine, from the sense of responsibility and from any attachment.		बुद्धिपर्यन्तसंसारेमायामात्रंविवर्तते~।निर्ममोनिरहङ्कारोनिष्कामःशोभतेबुधः~॥ ७३ ॥	8
+T	बुद्धिपर्यन्तसंसारे	बुद्धि-पर्यन्त-संसारेin samsara up to the intellect	बुद्धि0165पर्यन्त01744संसारे22256
+T	मायामात्रं	माया-मात्रम्mere illusion	माया0479मात्रम्5103
+T	विवर्तते	विवर्ततेturns round	विवर्तते73179
+T	निर्ममो	निर्ममःunpossessive	निर्ममः6327
+T	निरहङ्कारो	निरहंकारःfree of ego	निरहंकारः6538
+T	निष्कामः	निष्कामःdesireless	निष्कामः6376
+T	शोभते	शोभतेshines	शोभते7468
+T	बुधः	बुधःwise one	बुधः6332
+V	av	18.74		For the seer who knows himself as imperishable and beyond pain there is neither knowledge, a world nor the sense that I am the body or the body mine.		अक्षयंगतसन्तापमात्मानंपश्यतोमुनेः~।क्वविद्याचक्ववाविश्वंक्वदेहोऽहंममेतिवा~॥ ७४ ॥	14
+T	अक्षयं	अक्षयम्undecaying	अक्षयम्33849
+T	गतसन्तापमात्मानं	गत-संतापम्free of tormentआत्मानम्self	गत1941संतापम्93281आत्मानम्97
+T	पश्यतो	पश्यतःseeing	पश्यतः8618
+T	मुनेः	मुनेःof sage	मुनेः32228
+T	क्व	क्वwhere	क्व310
+T	विद्या	विद्याlearning	विद्या12488
+T	च	चand	च41
+T	क्व	क्वwhere	क्व310
+T	वा	वाor	वा414
+T	विश्वं	विश्वम्universe	विश्वम्1863
+T	क्व	क्वwhere	क्व310
+T	देहोऽहं	देहःbodyअहम्I	देहः265अहम्212
+T	ममेति	ममmyइतिthus	मम232इति117
+T	वा	वाor	वा414
+V	av	18.75		No sooner does a man of low intelligence give up activities like the elimination of thought than he falls into mental chariot racing and babble.		निरोधादीनिकर्माणिजहातिजडधीर्यदि~।मनोरथान्प्रलापांश्चकर्तुमाप्नोत्यतत्क्षणात्~॥ ७५ ॥	8
+T	निरोधादीनि	निरोध-आदीनिrestraint and the rests	निरोध0483आदीनि55116
+T	कर्माणि	कर्माणिactions	कर्माणि558
+T	जहाति	जहातिcasts off	जहाति7129
+T	जडधीर्यदि	जड-धीःthe dull-wittedयदिif	जड81084धीः2279यदि4236
+T	मनोरथान्	मनोरथान्wishes	मनोरथान्421474
+T	प्रलापांश्	प्रलापान्babbles	प्रलापान्422933
+T	च	चand	च41
+T	कर्तुमाप्नोत्यतत्क्षणात्	कर्तुम्to doआप्नोतिobtainsअतद्-क्षणात्from at once	कर्तुम्5713आप्नोति7134अ34not15तत्133क्षणात्35899
+V	av	18.76		A fool does not get rid of his stupidity even on hearing the truth. He may appear outwardly free from imaginations, but inside he is hankering after the senses still.		मन्दःश्रुत्वापितद्वस्तुनजहातिविमूढताम्~।निर्विकल्पोबहिर्यत्नादन्तर्विषयलालसः~॥ ७६ ॥	8
+T	मन्दः	मन्दःdull	मन्दः6976
+T	श्रुत्वापि	श्रुत्वाhaving heardअपिalso	श्रुत्वा1455अपि16
+T	तद्वस्तु	तत्thatवस्तुthing	तत्243वस्तु11416
+T	न	नnot	न10
+T	जहाति	जहातिcasts off	जहाति7129
+T	विमूढताम्	विमूढ-ताम्bewilderment	विमूढ19230ताम्36911
+T	निर्विकल्पो	निर्विकल्पःfree of distinctions	निर्विकल्पः6445
+T	बहिर्यत्नादन्तर्विषयलालसः	बहिःoutsideयत्नात्from activity of willअन्तःwithinविषय-लालसःlonging for sense-objects	बहिः3454यत्नात्351483अन्तः3152विषय0142लालसः63081
+V	av	18.77		Though in the eyes of the world he is active, the man who has shed action through knowledge finds no means of doing or speaking anything.		ज्ञानाद्गलितकर्मायोलोकदृष्ट्यापिकर्मकृत्~।नाप्नोत्यवसरंकर्तुंवक्तुमेवनकिंचन~॥ ७७ ॥	10
+T	ज्ञानाद्	ज्ञानात्from knowledge	ज्ञानात्4329
+T	गलितकर्मा	गलित-कर्माwhose actions have fallen away	गलित19317कर्मा28
+T	यो	यःwho	यः105
+T	लोकदृष्ट्यापि	लोक-दृष्ट्याwith world-viewअपिalso	लोक0197दृष्ट्या54277अपि16
+T	कर्मकृत्	कर्म-कृत्doer of actions	कर्म08कृत्6354
+T	नाप्नोत्यवसरं	नnotआप्नोतिobtainsअवसरम्occasion	न10आप्नोति7134अवसरम्92328
+T	कर्तुं	कर्तुम्to do	कर्तुम्5713
+T	वक्तुमेव	वक्तुम्to sayएवindeed	वक्तुम्5711एव14
+T	न	नnot	न10
+T	किंचन	किंचनanyone	किंचन24314
+V	av	18.78		For the wise man who is always unchanging and fearless there is neither darkness nor light nor destruction, nor anything.		क्वतमःक्वप्रकाशोवाहानंक्वचनकिंचन~।निर्विकारस्यधीरस्यनिरातङ्कस्यसर्वदा~॥ ७८ ॥	14
+T	क्व	क्वwhere	क्व310
+T	तमः	तमःdarkness	तमः5138
+T	क्व	क्वwhere	क्व310
+T	प्रकाशो	प्रकाशःlight	प्रकाशः2546
+T	वा	वाor	वा414
+T	हानं	हानम्giving up	हानम्51044
+T	क्व	क्वwhere	क्व310
+T	च	चand	च41
+T	न	नnot	न10
+T	किंचन	किंचनanyone	किंचन17314
+T	निर्विकारस्य	निर्विकारस्यchangeless	निर्विकारस्य49375
+T	धीरस्य	धीरस्यwise	धीरस्य4966
+T	निरातङ्कस्य	निरातङ्कस्यfearless	निरातङ्कस्य492773
+T	सर्वदा	सर्वदाalways	सर्वदा3159
+V	av	18.79		There is neither fortitude, prudence nor courage for the yogi whose nature is beyond description and free of individuality.		क्वधैर्यंक्वविवेकित्वंक्वनिरातङ्कतापिवा~।अनिर्वाच्यस्वभावस्यनिःस्वभावस्ययोगिनः~॥ ७९ ॥	10
+T	क्व	क्वwhere	क्व310
+T	धैर्यं	धैर्यम्steadiness	धैर्यम्52743
+T	क्व	क्वwhere	क्व310
+T	विवेकित्वं	विवेकि-त्वम्discernment	विवेकि8560त्वम्538
+T	क्व	क्वwhere	क्व310
+T	निरातङ्कतापि	निरातङ्क-ताfearlessnessअपिalso	निरातङ्क81824ता1275अपि16
+T	वा	वाor	वा414
+T	अनिर्वाच्यस्वभावस्य	अनिर्वाच्य-स्वभावस्यof of indescribable nature	अ34not15निर्वाच्य192795स्वभावस्य32180
+T	निःस्वभावस्य	निःस्वभावस्यwithout substance	निःस्वभावस्य491393
+T	योगिनः	योगिनःof yogi	योगिनः3248
+V	av	18.80		There is neither heaven nor hell nor even liberation during life. In a nutshell, in the sight of the seer nothing exists at all.		नस्वर्गोनैवनरकोजीवन्मुक्तिर्नचैवहि~।बहुनात्रकिमुक्तेनयोगदृष्ट्यानकिंचन~॥ ८० ॥	12
+T	न	नnot	न10
+T	स्वर्गो	स्वर्गःheaven	स्वर्गः21600
+T	नैव	नnotएवindeed	न10एव14
+T	नरको	नरकःhell	नरकः2442
+T	जीवन्मुक्तिर्न	जीवन्मुक्तिःliberation while livingनnot	जीवन्मुक्तिः121353न10
+T	चैव	चandएवindeed	च41एव14
+T	हि	हिfor	हि121
+T	बहुनात्र	बहुनाmanyअत्रhere	बहुना96225अत्र3198
+T	किमुक्तेन	किम्whatउक्तेनsaid	किम्1727उक्तेन14111
+T	योगदृष्ट्या	योग-दृष्ट्याःof yogic vision	योग070दृष्ट्याः93277
+T	न	नnot	न10
+T	किंचन	किंचनanyone	किंचन17314
+V	av	18.81		He neither longs for possessions nor grieves at their absence. The calm mind of the sage is full of the nectar of immortality.		नैवप्रार्थयतेलाभंनालाभेनानुशोचति~।धीरस्यशीतलंचित्तममृतेनैवपूरितम्~॥ ८१ ॥	8
+T	नैव	नnotएवindeed	न10एव14
+T	प्रार्थयते	प्रार्थयतेwishes	प्रार्थयते71456
+T	लाभं	लाभम्gain	लाभम्9727
+T	नालाभेनानुशोचति	नnotअलाभेनwith not gettingअनुशोचतिgrieves	न10अलाभेन44863अनुशोचति7501
+T	धीरस्य	धीरस्यwise	धीरस्य4966
+T	शीतलं	शीतलम्cool	शीतलम्183246
+T	चित्तममृतेनैव	चित्तम्mindअमृतेनwith nectarएवindeed	चित्तम्560अमृतेन52365एव14
+T	पूरितम्	पूरितम्filled	पूरितम्292881
+V	av	18.82		The dispassionate does not praise the good or blame the wicked. Content and equal in pain and pleasure, he sees nothing that needs doing.		नशान्तंस्तौतिनिष्कामोनदुष्टमपिनिन्दति~।समदुःखसुखस्तृप्तःकिंचित्कृत्यंनपश्यति~॥ ८२ ॥	13
+T	न	नnot	न10
+T	शान्तं	शान्तम्calm	शान्तम्7289
+T	स्तौति	स्तौतिpraises	स्तौति71038
+T	निष्कामो	निष्कामःdesireless	निष्कामः6376
+T	न	नnot	न10
+T	दुष्टमपि	दुष्टम्spoiledअपिalso	दुष्टम्721367अपि16
+T	निन्दति	निन्दतिblames	निन्दति7537
+T	समदुःखसुखस्	सम-दुःख-सुखःsame in pain and pleasure	सम13123दुःख0101सुखः253
+T	तृप्तः	तृप्तःsatisfied	तृप्तः15244
+T	किंचित्	किंचित्someone	किंचित्2457
+T	कृत्यं	कृत्यम्duty	कृत्यम्11667
+T	न	नnot	न10
+T	पश्यति	पश्यतिsees	पश्यति718
+V	av	18.83		The wise man does not dislike samsara or seek to know himself. Free from pleasure and impatience, he is not dead and he is not alive.		धीरोनद्वेष्टिसंसारमात्मानंनदिदृक्षति~।हर्षामर्षविनिर्मुक्तोनमृतोनचजीवति~॥ ८३ ॥	12
+T	धीरो	धीरःwise	धीरः666
+T	न	नnot	न10
+T	द्वेष्टि	द्वेष्टिhates	द्वेष्टि7278
+T	संसारमात्मानं	संसारम्worldly existenceआत्मानम्self	संसारम्9256आत्मानम्97
+T	न	नnot	न10
+T	दिदृक्षति	दिदृक्षतिwishes to see	दिदृक्षति72685
+T	हर्षामर्षविनिर्मुक्तो	हर्ष-आमर्ष-विनिर्मुक्तःfree of joy and anger	हर्ष0599आमर्ष01849विनिर्मुक्तः151513
+T	न	नnot	न10
+T	मृतो	मृतःdied	मृतः15723
+T	न	नnot	न10
+T	च	चand	च41
+T	जीवति	जीवतिlives	जीवति7909
+V	av	18.84		The wise man stands out by being free from anticipation, without attachment to such things as children or wives, free from desire for the senses, and not even concerned about his own body.		निःस्नेहःपुत्रदारादौनिष्कामोविषयेषुच~।निश्चिन्तःस्वशरीरेऽपिनिराशःशोभतेबुधः~॥ ८४ ॥	10
+T	निःस्नेहः	निःस्नेहःwithout attachment	निःस्नेहः62759
+T	पुत्रदारादौ	पुत्र-दार-आदौin son, wife and the rest	पुत्र01060दार0782आदौ22116
+T	निष्कामो	निष्कामःdesireless	निष्कामः6376
+T	विषयेषु	विषयेषुin sense-objects	विषयेषु58146
+T	च	चand	च41
+T	निश्चिन्तः	निश्चिन्तःcarefree	निश्चिन्तः6944
+T	स्वशरीरेऽपि	स्व-शरीरेin own-bodyअपिalso	स्व843शरीरे27177अपि16
+T	निराशः	निराशःwithout expectation	निराशः6939
+T	शोभते	शोभतेshines	शोभते7468
+T	बुधः	बुधःwise one	बुधः6332
+V	av	18.85		Peace is everywhere for the wise man who lives on whatever happens to come to him, going to wherever he feels like, and sleeping wherever the sun happens to set.		तुष्टिःसर्वत्रधीरस्ययथापतितवर्तिनः~।स्वच्छन्दंचरतोदेशान्यत्रास्तमितशायिनः~॥ ८५ ॥	8
+T	तुष्टिः	तुष्टिःsatisfaction	तुष्टिः12679
+T	सर्वत्र	सर्वत्रeverywhere	सर्वत्र3105
+T	धीरस्य	धीरस्यwise	धीरस्य4966
+T	यथापतितवर्तिनः	यथाasपतित-वर्तिनःfallen-abiding	यथा149पतित19692वर्तिनः491498
+T	स्वच्छन्दं	स्वच्छन्दम्free	स्वच्छन्दम्301599
+T	चरतो	चरतःmoving	चरतः86204
+T	देशान्	देशान्places	देशान्42437
+T	यत्रास्तमितशायिनः	यत्रास्तमितशायिनःsleeping where night falls	यत्रास्तमितशायिनः493049

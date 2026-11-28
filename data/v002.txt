@@ -1,77 +1,109 @@
-V	bg	1.8		Thou, Lord, and Bhîshma, and Karna and Kripa, conquering in battle; Ashvatthâmâ, Vikarna, and Saumadatti also;	The son of Somadatta.	भवान्भीष्मश्चकर्णश्चकृपश्चसमितिञ्जयः~।अश्वत्थामाविकर्णश्चसौमदत्तिस्तथैवच~॥ ८ ॥	8
-T	भवान्भीष्मश्च	भवान्you, sirभीष्मःBhishmaचand	भवान्  (भवत्)adjective, masculine nominative singularhonorableyour honour; your worship; your lordship or ladyship; you (lit. "the gentleman or lady present")भीष्मः  (भीष्म)noun, masculine nominative singularBhîshma= bhîshana; death; name of Shiva; a Râkshasaचconjunctionandand; both; also; moreover
-T	कर्णश्च	कर्णःKarnaचand	कर्णः  (कर्ण)noun, masculine nominative singularKarnaear; handle or ear of a vessel; helm or rudder of a ship; diameter of a circleचconjunctionandand; both; also; moreover
-T	कृपश्च	कृपःKripaचand	कृपः  (कृप)noun, masculine nominative singularKripaname of the son of the sage Sharadvat; a Brahmin; brother of Kripî; [alchemy]चconjunctionandand; both; also; moreover
-T	समितिञ्जयः	समितिंजयःvictorious	समितिंजयः  (समितिंजय)adjective, masculine nominative singularvictoriousvictorious in battle
-T	अश्वत्थामा	अश्वत्थामाAshvatthâman	अश्वत्थामा  (अश्वत्थामन्)noun, masculine nominative singularAshvatthâmanname of a son of Drona; name of one of the seven Rishis of the period of Manu Savarni; name of an elephant
-T	विकर्णश्च	विकर्णःVikarnaचand	विकर्णः  (विकर्ण)noun, masculine nominative singularVikarnaa kind of arrow; name of a son of Karna; name of a son of Dhritarâshtra; name of a peopleचconjunctionandand; both; also; moreover
-T	सौमदत्तिस्तथैव	सौमदत्तिःpatr. from soma-dattaतथाlikewiseएवindeed	सौमदत्तिः  (सौमदत्ति)noun, masculine nominative singularpatr. from soma-datta; = Bhûrishravasतथाadverbandin that manner; so; thus; yesएवparticleindeedso; just so; exactly so (in the sense of the later evam); indeed
-T	च	चand	चconjunctionandand; both; also; moreover
-V	bg	1.9		And many others, heroes, for my sake renouncing their lives, with divers weapons and missiles, and all well-skilled in war.		अन्येचबहवःशूरामदर्थेत्यक्तजीविताः~।नानाशस्त्रप्रहरणाःसर्वेयुद्धविशारदाः~॥ ९ ॥	9
-T	अन्ये	अन्येothers	अन्ये  (अन्य)pronoun, masculine nominative pluralotherother; another
-T	च	चand	चconjunctionandand; both; also; moreover
-T	बहवः	बहवःmany	बहवः  (बहु)adjective, masculine nominative pluralmanymuch; many; abundant; great in quantity
-T	शूरा	शूराःheros	शूराः  (शूर)noun, masculine nominative pluralheroa strong or mighty or valiant man; warrior; champion; hero
-T	मदर्थे	मद्-अर्थेin my-purpose	मद्first part of a compound (pronoun)II; weअर्थे  (अर्थ)noun, masculine locative singularforaim; purpose; cause; motive
-T	त्यक्तजीविताः	त्यक्त-जीविताःabandoned-lifes	त्यक्त  (त्यज्)first part of a compound (verb)abandonto leave; to abandon; to quit; to leave a placeजीविताः  (जीवित)noun, masculine nominative plurallifea living being; life; duration of life; livelihood
-T	नानाशस्त्रप्रहरणाः	नानाvariousशस्त्र-प्रहरणाःweapon-weapons	नानाadverbmanydifferently; variously; distinctly; separatelyशस्त्रfirst part of a compoundknifean instrument for cutting or wounding; knife; sword; daggerप्रहरणाः  (प्रहरण)noun, masculine nominative pluralweaponstriking; beating; pecking; throwing (of grass into the fire)
-T	सर्वे	सर्वेall	सर्वे  (सर्व)pronoun, masculine nominative pluralall(a)whole; entire; all; every
-T	युद्धविशारदाः	युद्ध-विशारदाःbattle-conversant	युद्धfirst part of a compoundfightfight; war; (in astron.) opposition; conflict of the planetsविशारदाः  (विशारद)adjective, masculine nominative pluralconversant(p)experienced; skilled or proficient in; conversant with; learned
-V	bg	1.10		Yet insufficient seems this army of ours, though marshalled by Bhîshma, while that army of theirs seems sufficient, though marshalled by Bhîma;	The commentators differ in their interpretation of this verse; Anandagiri takes it to mean just the reverse of Shridhara Svâmi, "aparyâptam" being taken by the one as "insufficient," by the other as "unlimited."	अपर्याप्तंतदस्माकंबलंभीष्माभिरक्षितम्~।पर्याप्तंत्विदमेतेषांबलंभीमाभिरक्षितम्~॥ १० ॥	8
-T	अपर्याप्तं	अपर्याप्तम्inadequate	अपर्याप्तम्  (अपर्याप्त)adjective, neuter nominative singularinadequateincomplete; unable; incompetent; insufficient
-T	तदस्माकं	तत्thatअस्माकम्our	तत्  (तद्)pronoun, neuter nominative singularthisthis; gleicherअस्माकम्  (मद्)pronoun, genitive pluralmineI; we
-T	बलं	बलम्strength	बलम्  (बल)noun, neuter nominative singulararmypower; strength; might; vigour
-T	भीष्माभिरक्षितम्	भीष्म-अभिरक्षितम्Bhishma-guarded	भीष्मfirst part of a compoundBhîshma= bhîshana; death; name of Shiva; a Râkshasaअभिरक्षितम्  (अभिरक्ष्)participle, neuter nominative singularguardto guard; to protect; to preserve
-T	पर्याप्तं	पर्याप्तम्completed	पर्याप्तम्  (पर्याप्)participle, neuter nominative singularcompleteto reach; to obtain; to attain; to gain
-T	त्विदमेतेषां	तुbutइदम्thisएतेषाम्of these	तुparticlebutdo; now; then; butइदम्pronoun, neuter nominative singularthisthis; (near deictic pronoun in Vedic)एतेषाम्  (एतद्)pronoun, masculine genitive pluralhe,she,it (pers. pron.)this
-T	बलं	बलम्strength	बलम्  (बल)noun, neuter nominative singulararmypower; strength; might; vigour
-T	भीमाभिरक्षितम्	भीम-अभिरक्षितम्Bhima-guarded	भीमfirst part of a compoundBhîmasenaRumex Vesicarius; name of Rudra-Shiva; name of one of the 8 forms of Shiva; name of one of the 11 Rudrasअभिरक्षितम्  (अभिरक्ष्)participle, neuter nominative singularguardto guard; to protect; to preserve
-V	bg	1.11		Therefore in the rank and file let all, standing firmly in their respective divisions, guard Bhîshma, even all ye generals.		अयनेषुचसर्वेषुयथाभागमवस्थिताः~।भीष्ममेवाभिरक्षन्तुभवन्तःसर्वएवहि~॥~॥ ११ ॥	9
-T	अयनेषु	अयनेषुin positions	अयनेषु  (अयन)noun, neuter locative pluralpositionwalking; (in astron.) advancing; precession; way
-T	च	चand	चconjunctionandand; both; also; moreover
-T	सर्वेषु	सर्वेषुall	सर्वेषु  (सर्व)pronoun, neuter locative pluralall(a)whole; entire; all; every
-T	यथाभागमवस्थिताः	यथाभागम्according to sharesअवस्थिताःsituated	यथाभागम्adverbaccording to shares or portions; each according to his share; each in his respective place or in the proper pleasureअवस्थिताः  (अवस्था)participle, masculine nominative pluralstayto reach down to; to remain standing; to be separated from; to abide
-T	भीष्ममेवाभिरक्षन्तु	भीष्मम्Bhishmaएवindeedअभिरक्षन्तुlet them guard	भीष्मम्  (भीष्म)noun, masculine accusative singularBhîshma= bhîshana; death; name of Shiva; a Râkshasaएवparticlethusso; just so; exactly so (in the sense of the later evam); indeedअभिरक्षन्तु  (अभिरक्ष्)verb: present imperative 3rd person pluralguardto guard; to protect; to preserve
-T	भवन्तः	भवन्तःyou, sir	भवन्तः  (भवत्)adjective, masculine nominative pluralhonorableyour honour; your worship; your lordship or ladyship; you (lit. "the gentleman or lady present")
-T	सर्व	सर्वेall	सर्वे  (सर्व)pronoun, masculine nominative pluralall(a)whole; entire; all; every
-T	एव	एवindeed	एवparticleindeedso; just so; exactly so (in the sense of the later evam); indeed
-T	हि	हिfor	हिparticlethereforefor; because; on account of
-V	bg	1.12		To enhearten him, the Ancient of the Kurus, the Grandsire, the glorious, blew his conch, sounding on high a lion's roar.	Bhishma.	तस्यसञ्जनयन्हर्षंकुरुवृद्धःपितामहः~।सिंहनादंविनद्योच्चैःशङ्खंदध्मौप्रतापवान्~॥ १२ ॥	9
-T	तस्य	तस्यhis	तस्य  (तद्)pronoun, masculine genitive singularhe,she,it (pers. pron.)this; gleicher
-T	सञ्जनयन्हर्षं	संजनयन्increasingहर्षम्joy	संजनयन्  (संजनय्)present participle, masculine nominative singularincreaseto bring forth; to create; to formहर्षम्  (हर्ष)noun, masculine accusative singularexcitementbristling; erection (esp. of the hair in a thrill of rapture or delight); joy; pleasure
-T	कुरुवृद्धः	कुरुवृद्धःBhîshma	कुरुवृद्धः  (कुरुवृद्ध)noun, masculine nominative singularBhîshmaname of Bhîshma; name of Dhritarâshtra
-T	पितामहः	पितामहःgrandfather	पितामहः  (पितामह)noun, masculine nominative singularBhîshmaa paternal grandfather; name of Brahmâ; name of several authors; the Pitris
-T	सिंहनादं	सिंहनादम्war cry	सिंहनादम्  (सिंहनाद)noun, masculine accusative singularwar crya war-cry; a confident assertion; recital of the Buddhist doctrine; a kind of bird
-T	विनद्योच्चैः	विनद्यhaving shoutedउच्चैःloudly	विनद्य  (विनद्)absolutive (having ...)shoutto sound forth; to cry out; to roar; to bellowउच्चैः  (उच्चैस्)adverbloudlyaloft; high; above; upwards
-T	शङ्खं	शङ्खम्conch	शङ्खम्  (शङ्ख)noun, masculine accusative singularconcha shell; the conch-shell (used for making libations of water or as an ornament for the arms or for the temples of an elephant)
-T	दध्मौ	दध्मौblew	दध्मौ  (धम्)verb: perfect 3rd person singularblowto blow; to blow into; to breathe out; to exhale
-T	प्रतापवान्	प्रतापवान्heroic	प्रतापवान्  (प्रतापवत्)adjective, masculine nominative singularheroichoheitsvoll; strong; majestic
 V	bg	1.13		Then conches and kettledrums, tabors and drums and cowhorns, suddenly blared forth, and the sound was tumultuous.		ततःशङ्खाश्चभेर्यश्चपणवानकगोमुखाः~।सहसैवाभ्यहन्यन्तसशब्दस्तुमुलोऽभवत्~॥ १३ ॥	7
-T	ततः	ततःthen	ततः  (ततस्)adverbthenfrom that; in consequence of that; for that reason; consequently
-T	शङ्खाश्च	शङ्खाःconchesचand	शङ्खाः  (शङ्ख)noun, masculine nominative pluralconcha shell; the conch-shell (used for making libations of water or as an ornament for the arms or for the temples of an elephant)चconjunctionandand; both; also; moreover
-T	भेर्यश्च	भेर्यःkettlesचand	भेर्यः  (भेरी)noun, feminine nominative pluralkettlea kettle-drumचconjunctionandand; both; also; moreover
-T	पणवानकगोमुखाः	पणव-आनक-गोमुखाःdrum-Ânaka-gomukhas	पणवfirst part of a compounddruma small drum; a kind of cymbalआनकfirst part of a compoundÂnakaa large military drum beaten at one end; a double drum; a small drum or tabor; a thunder-cloud or a cloud to which the thunder is ascribedगोमुखाः  (गोमुख)noun, masculine nominative pluralgomukhaa crocodile; a hole in a wall of a peculiar shape made by thieves; name of one of Shiva's attendants; name of a son of Mâtali
-T	सहसैवाभ्यहन्यन्त	सहसाforciblyएवindeedअभ्यहन्यन्तwere beated	सहसाadverbforciblyby force; forcibly; suddenlyएवparticleindeedso; just so; exactly so (in the sense of the later evam); indeedअभ्यहन्यन्त  (अभिहन्)verb: passive imperfect 3rd person pluralbeatto thump at; to strike; to kill; to beat (as a drum)
-T	स	सhe	स  (तद्)pronoun, masculine nominative singularhe,she,it (pers. pron.)this; gleicher
-T	शब्दस्तुमुलोऽभवत्	शब्दःsoundतुमुलःnoisyअभवत्was	शब्दः  (शब्द)noun, masculine nominative singularsoundnoise; voice; tone; noteतुमुलः  (तुमुल)adjective, masculine nominative singularnoisytumultuous; noisyअभवत्  (भू)verb: imperfect 3rd person singularbecometo be; to become; to come into being; to happen
+T	ततः	ततःthen	ततः3then46
+T	शङ्खाश्च	शङ्खाःconchesचand	शङ्खाः20conch562च4and1
+T	भेर्यश्च	भेर्यःkettlesचand	भेर्यः69kettle2993च4and1
+T	पणवानकगोमुखाः	पणव-आनक-गोमुखाःdrum-Ânaka-gomukhas	पणव0drum1673आनक0Ânaka1644गोमुखाः20gomukha2599
+T	सहसैवाभ्यहन्यन्त	सहसाforciblyएवindeedअभ्यहन्यन्तwere beated	सहसा3forcibly1736एव1indeed4अभ्यहन्यन्त297beat2295
+T	स	सhe	स10he,she,it (pers. pron.)3
+T	शब्दस्तुमुलोऽभवत्	शब्दःsoundतुमुलःnoisyअभवत्was	शब्दः2sound1022तुमुलः6noisy1357अभवत्110become20
 V	bg	1.14		Then, stationed in their great war-chariot, yoked to white horses, Mâdhava and the son of Pându blew their divine conches.	Shri Krishna.Arjuna.	ततःश्वेतैर्हयैर्युक्तेमहतिस्यन्दनेस्थितौ~।माधवःपाण्डवश्चैवदिव्यौशङ्खौप्रदध्मतुः~॥ १४ ॥	10
-T	ततः	ततःthen	ततः  (ततस्)adverbthenfrom that; in consequence of that; for that reason; consequently
-T	श्वेतैर्हयैर्युक्ते	श्वेतैःwhiteहयैःwith horsesयुक्तेharmonized	श्वेतैः  (श्वेत)adjective, masculine instrumental pluralwhitewhite; dressed in white; bright; gelblichwei￟हयैः  (हय)noun, masculine instrumental pluralhorsea horse; a symbolical expression for the number "seven" (on account of the 7 horses of the Sun); the zodiacal sign Sagittariusयुक्ते  (युज्)participle, masculine locative singularyoketo yoke or join or fasten or harness (horses or a chariot); to make ready; to prepare; to arrange
-T	महति	महतिgreat	महति  (महत्)adjective, masculine locative singularlargegreat; large; big; huge
-T	स्यन्दने	स्यन्दनेin chariot	स्यन्दने  (स्यन्दन)noun, masculine locative singularchariotmoving on swiftly; running (as a chariot); dripping; sprinkling
-T	स्थितौ	स्थितौstood	स्थितौ  (स्था)participle, masculine nominative dualstandto stand; to station one's self; to get upon; to stay
-T	माधवः	माधवःMadhava	माधवः  (माधव)noun, masculine nominative singularKrishnaspring; Bassia Latifolia; Phaseolus Mungo; a son or descendant of Madhu
-T	पाण्डवश्चैव	पाण्डवःson of Panduचandएवindeed	पाण्डवः  (पाण्डव)noun, masculine nominative singularPândavaa son or descendant of Pându; the 5 reputed sons of Pându (pl.); name of a mountain; name of a countryचconjunctionandand; both; also; moreoverएवparticleindeedso; just so; exactly so (in the sense of the later evam); indeed
-T	दिव्यौ	दिव्यौdivine	दिव्यौ  (दिव्य)adjective, masculine accusative dualdivinedivine; heavenly; celestial; supernatural
-T	शङ्खौ	शङ्खौconches	शङ्खौ  (शङ्ख)noun, masculine accusative dualconcha shell; the conch-shell (used for making libations of water or as an ornament for the arms or for the temples of an elephant)
-T	प्रदध्मतुः	प्रदध्मतुःblew	प्रदध्मतुः  (प्रधम्)verb: perfect 3rd person dualblowto blow before or in front; to blow away; to scare; to destroy
+T	ततः	ततःthen	ततः3then46
+T	श्वेतैर्हयैर्युक्ते	श्वेतैःwhiteहयैःwith horsesयुक्तेharmonized	श्वेतैः92white3262हयैः70horse3430युक्ते118yoke37
+T	महति	महतिgreat	महति109large31
+T	स्यन्दने	स्यन्दनेin chariot	स्यन्दने22chariot3415
+T	स्थितौ	स्थितौstood	स्थितौ155stand39
+T	माधवः	माधवःMadhava	माधवः2Krishna3022
+T	पाण्डवश्चैव	पाण्डवःson of Panduचandएवindeed	पाण्डवः2Pândava544च4and1एव1indeed4
+T	दिव्यौ	दिव्यौdivine	दिव्यौ164divine191
+T	शङ्खौ	शङ्खौconches	शङ्खौ121conch562
+T	प्रदध्मतुः	प्रदध्मतुःblew	प्रदध्मतुः301blow2923
 V	bg	1.15		Pânchajanya by Hrishîkesha, and Devadatta by Dhananjaya. Vrikodara of terrible deeds blew his mighty conch, Paundra;	Pânchajanya, Shri Krishna's conch, was made from the bones of the giant Panchajana, slain by him. The title Hrishîkesha is "Lord of the senses." Dhananjaya, the "conqueror of wealth," is a title often given to Arjuna, whose conch is the "God-given."Bhîma; the meaning of the name of his conch is doubtful.	पाञ्चजन्यंहृषीकेशोदेवदत्तंधनञ्जयः~।पौण्ड्रंदध्मौमहाशङ्खंभीमकर्मावृकोदरः~॥ १५ ॥	9
-T	पाञ्चजन्यं	पाञ्चजन्यम्Pâncajanya	पाञ्चजन्यम्  (पाञ्चजन्य)noun, masculine accusative singularPâncajanyaname of Krishna's conch taken from the demon Pancajana; fire; fish or a species of fire; name of one of the 8 Upadvîpas in Jambudvîpa
-T	हृषीकेशो	हृषीकेशःHrishikesha	हृषीकेशः  (हृषीकेश)noun, masculine nominative singularKrishnaname of the tenth month; name of a Tîrtha; name of a poet; lord of the senses (said of Manas)
-T	देवदत्तं	देवदत्तम्Devadatta	देवदत्तम्  (देवदत्त)noun, masculine accusative singularDevadattaname of Arjuna's conch-shell; name of one of the vital airs (which is exhaled in yawning); name of a cousin (or younger brother) and opponent of Gautama Buddha
-T	धनञ्जयः	धनंजयःDhananjaya	धनंजयः  (धनंजय)noun, masculine nominative singularArjunafire; a particular vital air supposed to nourish the body; Plumbago Zeylanica; name of Arjuna
-T	पौण्ड्रं	पौण्ड्रम्Paundra	पौण्ड्रम्  (पौण्ड्र)noun, masculine accusative singularPaundraa species of sugar-cane of a pale straw colour; (pl.) name of a people and of a country (said to include part of South Behar and Bengal)
-T	दध्मौ	दध्मौblew	दध्मौ  (धम्)verb: perfect 3rd person singularblowto blow; to blow into; to breathe out; to exhale
-T	महाशङ्खं	महा-शङ्खम्great-conch	महा  (महत्)first part of a compound (adjective)largegreat; large; big; hugeशङ्खम्  (शङ्ख)noun, masculine accusative singularconcha shell; the conch-shell (used for making libations of water or as an ornament for the arms or for the temples of an elephant)
-T	भीमकर्मा	भीम-कर्माBhima-action	भीमfirst part of a compound (adjective)terrificfearful; terrific; terrible; tremendousकर्मा  (कर्मन्)noun, masculine nominative singularactionact; action; performance; business
-T	वृकोदरः	वृकोदरःBhîmasena	वृकोदरः  (वृकोदर)noun, masculine nominative singularBhîmasenaname of Bhîma; name of Brahmâ; a class of demons attendant on Shiva
+T	पाञ्चजन्यं	पाञ्चजन्यम्Pâncajanya	पाञ्चजन्यम्9Pâncajanya2858
+T	हृषीकेशो	हृषीकेशःHrishikesha	हृषीकेशः2Krishna585
+T	देवदत्तं	देवदत्तम्Devadatta	देवदत्तम्9Devadatta2720
+T	धनञ्जयः	धनंजयःDhananjaya	धनंजयः2Arjuna928
+T	पौण्ड्रं	पौण्ड्रम्Paundra	पौण्ड्रम्9Paundra2888
+T	दध्मौ	दध्मौblew	दध्मौ41blow929
+T	महाशङ्खं	महा-शङ्खम्great-conch	महा8large31शङ्खम्9conch562
+T	भीमकर्मा	भीम-कर्माBhima-action	भीम8terrific1810कर्मा2action8
+T	वृकोदरः	वृकोदरःBhîmasena	वृकोदरः2Bhîmasena3200
+V	bg	1.16		The King Yudhishthira, the son of Kuntî, blew Anantavijaya; Nakula and Sahadeva, Sughosha and Manipushpaka.	The conches of the remaining three brothers were named respectively "endless victory," "honey-tone," and "jewel-blossom."	अनन्तविजयंराजाकुन्तीपुत्रोयुधिष्ठिरः~।नकुलःसहदेवश्चसुघोषमणिपुष्पकौ~॥ १६ ॥	7
+T	अनन्तविजयं	अनन्तविजयम्Anantavijaya	अनन्तविजयम्9Anantavijaya2196
+T	राजा	राजाking	राजा2king725
+T	कुन्तीपुत्रो	कुन्ती-पुत्रःPrithâ-son	कुन्ती0Prithâ1905पुत्रः2son329
+T	युधिष्ठिरः	युधिष्ठिरःYudhishthira	युधिष्ठिरः2Yudhishthira3055
+T	नकुलः	नकुलःNakula	नकुलः2Nakula2744
+T	सहदेवश्च	सहदेवःSahadevaचand	सहदेवः2Sahadeva3366च4and1
+T	सुघोषमणिपुष्पकौ	सुघोष-मणिपुष्पकौSughosha-Manipushpakas	सुघोष0Sughosha1662मणिपुष्पकौ121Manipushpaka3005
+V	bg	1.17		And Kâshya, of the great bow and Shikhandî, the mighty car-warrior, Drishtadyumna and Virâta and Sâtyaki, the unconquered.	The King of Kâshi, the modern Benares.	काश्यश्चपरमेष्वासःशिखण्डीचमहारथः~।धृष्टद्युम्नोविराटश्चसात्यकिश्चापराजितः~॥ १७ ॥	8
+T	काश्यश्च	काश्यःKâshyaचand	काश्यः2Kâshya2537च4and1
+T	परमेष्वासः	परम-इष्वासःsupreme-archer	परम8excellent409इष्वासः2archer1286
+T	शिखण्डी	शिखण्डीShikhandin	शिखण्डी2Shikhandin3243
+T	च	चand	च4and1
+T	महारथः	महा-रथःgreat-chariot	महा8mighty31रथः2warrior555
+T	धृष्टद्युम्नो	धृष्टद्युम्नःDhrishtadyumna	धृष्टद्युम्नः2Dhrishtadyumna2741
+T	विराटश्च	विराटःVirâtaचand	विराटः2Virâta1524च4and1
+T	सात्यकिश्चापराजितः	सात्यकिःYuyudhânaचandअपराजितःunbeaten	सात्यकिः2Yuyudhâna3373च4and1अपराजितः6unbeaten2257
+V	bg	1.18		Drupada and the Draupadeyas, O Lord of earth, and Saubhadra, the mighty-armed, on all sides their several conches blew.		द्रुपदोद्रौपदेयाश्चसर्वशःपृथिवीपते~।सौभद्रश्चमहाबाहुःशङ्खान्दध्मुःपृथक्पृथक्~॥ १८ ॥	8
+T	द्रुपदो	द्रुपदःDrupada	द्रुपदः2Drupada1374
+T	द्रौपदेयाश्च	द्रौपदेयाःDraupadeyasचand	द्रौपदेयाः20Draupadeya1375च4and1
+T	सर्वशः	सर्वशःwholly	सर्वशः3everywhere344
+T	पृथिवीपते	पृथिवीपतेO king	पृथिवीपते16king2884
+T	सौभद्रश्च	सौभद्रःAbhimanyuचand	सौभद्रः2Abhimanyu1594च4and1
+T	महाबाहुः	महा-बाहुःmighty-armed	महा8large31बाहुः2arm145
+T	शङ्खान्दध्मुः	शङ्खान्conchesदध्मुःblew	शङ्खान्42conch562दध्मुः87blow929
+T	पृथक्पृथक्	पृथक्separatelyपृथक्separately	पृथक्3each266पृथक्3each266
+V	bg	1.19		That tumultuous uproar rent the hearts of the sons of Dhritarâshtra, filling the earth and sky with sound.		सघोषोधार्तराष्ट्राणांहृदयानिव्यदारयत्~।नभश्चपृथिवींचैवतुमुलोव्यनुनादयन्~॥ १९ ॥	10
+T	स	सhe	स10this3
+T	घोषो	घोषःsound	घोषः2sound2608
+T	धार्तराष्ट्राणां	धार्तराष्ट्राणाम्of sons of Dhritarashtra	धार्तराष्ट्राणाम्47Dhârtarâshtra373
+T	हृदयानि	हृदयानिhearts	हृदयानि55heart1046
+T	व्यदारयत्	व्यदारयत्pierced	व्यदारयत्110pierce3144
+T	नभश्च	नभःskyचand	नभः11sky1385च4and1
+T	पृथिवीं	पृथिवीम्earth	पृथिवीम्36Earth954
+T	चैव	चandएवindeed	च4and1एव1indeed4
+T	तुमुलो	तुमुलःnoisy	तुमुलः6noisy1357
+T	व्यनुनादयन्	व्यनुनादयन्resounding	व्यनुनादयन्40resound3216
+V	bg	1.20		Then, beholding the sons of Dhritarâshtra standing arrayed, and flight of missiles about to begin, he whose crest is an ape, the son of Pându, took up his bow,		अथव्यवस्थितान्दृष्ट्वाधार्तराष्ट्रान्कपिध्वजः~।प्रवृत्तेशस्त्रसम्पातेधनुरुद्यम्यपाण्डवः~॥ २० ॥	7
+T	अथ	अथnow	अथ3then131
+T	व्यवस्थितान्दृष्ट्वा	व्यवस्थितान्stayedदृष्ट्वाhaving seen	व्यवस्थितान्107stay747दृष्ट्वा14see18
+T	धार्तराष्ट्रान्कपिध्वजः	धार्तराष्ट्रान्sons of Dhritarashtraकपिध्वजःArjuna	धार्तराष्ट्रान्42Dhârtarâshtra373कपिध्वजः2Arjuna2515
+T	प्रवृत्ते	प्रवृत्तेengaged	प्रवृत्ते118begin379
+T	शस्त्रसम्पाते	शस्त्र-सम्पातेin weapon-collision	शस्त्र0weapon788सम्पाते22collision3353
+T	धनुरुद्यम्य	धनुःbowउद्यम्यhaving raised	धनुः11bow1377उद्यम्य14raise888
+T	पाण्डवः	पाण्डवःson of Pandu	पाण्डवः2Pândava544
+V	bg	1.21	Arjuna said:	And spake this word to Hrishîkesha, O Lord of Earth: In the midst, between the two armies, stay my chariot, O Achyuta,	The changeless, the immovable.	हृषीकेशंतदावाक्यमिदमाहमहीपते~।अर्जुनउवाच~।सेनयोरुभयोर्मध्येरथंस्थापयमेऽच्युत~॥ २१ ॥	10
+T	हृषीकेशं	हृषीकेशम्Hrishikesha	हृषीकेशम्9Krishna585
+T	तदा	तदाthen	तदा3then85
+T	वाक्यमिदमाह	वाक्यम्wordइदम्thisआहsaid	वाक्यम्11statement731इदम्24this28आह41say271
+T	महीपते	महीपतेO king	महीपते16king3019
+T	अर्जुन	अर्जुनःArjuna	अर्जुनः2Arjuna87
+T	उवाच	उवाचsaid	उवाच41say11
+T	सेनयोरुभयोर्मध्ये	सेनयोःof armiesउभयोःbothमध्येin middle	सेनयोः120army765उभयोः167both(a)428मध्ये27midst288
+T	रथं	रथम्chariot	रथम्9chariot555
+T	स्थापय	स्थापयput!	स्थापय26put1597
+T	मेऽच्युत	मेmyअच्युतO Achyuta	मे23mine2अच्युत16Krishna825
+V	bg	1.22		That I may behold these standing, longing for battle, with whom I must strive in this outbreaking war,		यावदेतान्निरीक्षेऽहंयोद्‌धुकामानवस्थितान्~।कैर्मयासहयोद्धव्यमस्मिन्रणसमुद्यमे~॥ २२ ॥	5
+T	यावदेतान्निरीक्षेऽहं	यावत्as long asएतान्theseनिरीक्षेI watchअहम्I	यावत्4so792एतान्68he,she,it (pers. pron.)22निरीक्षे39watch2777अहम्21I2
+T	योद्‌धुकामानवस्थितान्	योद्धु-कामान्fighting-desiresअवस्थितान्situated	योद्धु01812कामान्4292अवस्थितान्107153
+T	कैर्मया	कैःby whomमयाby me	कैः108who27मया71I2
+T	सह	सहwith	सह3with418
+T	योद्धव्यमस्मिन्रणसमुद्यमे	योद्धव्यम्to be foughtअस्मिन्in thisरण-समुद्यमेin battle-battle	योद्धव्यम्59fight337अस्मिन्126this16रण0battle1766समुद्यमे22battle3349
+V	bg	1.23		And gaze on those here gathered together ready to fight, desirous of pleasing in battle the evil-minded son of Dhritarâshtra.		योत्स्यमानानवेक्षेऽहंयएतेऽत्रसमागताः~।धार्तराष्ट्रस्यदुर्बुद्धेर्युद्धेप्रियचिकीर्षवः~॥ २३ ॥	7
+T	योत्स्यमानानवेक्षेऽहं	योत्स्यमानान्about to fightअवेक्षेI seeअहम्I	योत्स्यमानान्231fight337अवेक्षे39see1263अहम्21I2
+T	य	येwho	ये31who5
+T	एतेऽत्र	एतेtheseअत्रhere	एते31he,she,it (pers. pron.)22अत्र3here198
+T	समागताः	समागताःmet	समागताः48meet3333
+T	धार्तराष्ट्रस्य	धार्तराष्ट्रस्यof son of Dhritarashtra	धार्तराष्ट्रस्य32Duryodhana373
+T	दुर्बुद्धेर्युद्धे	दुर्बुद्धेःstupidयुद्धेin battle	दुर्बुद्धेः49stupid2703युद्धे27battle382
+T	प्रियचिकीर्षवः	प्रिय-चिकीर्षवःdear-wanting	प्रिय8wanted598चिकीर्षवः28wanting1345
+V	bg	1.24	Sanjaya said:	Thus addressed by Gudâkesha, Hrishîkesha, O Bhârata, having stayed that best of chariots in the midst, between the two armies,	The lord of sleep, Arjuna.	सञ्जयउवाच~।एवमुक्तोहृषीकेशोगुडाकेशेनभारत~।सेनयोरुभयोर्मध्येस्थापयित्वारथोत्तमम्~॥ २४ ॥	9
+T	सञ्जय	संजयO Sanjaya	संजय16Samjaya804
+T	उवाच	उवाचsaid	उवाच41say11
+T	एवमुक्तो	एवम्thusउक्तःsaid	एवम्3so40उक्तः15address11
+T	हृषीकेशो	हृषीकेशःHrishikesha	हृषीकेशः2Krishna585
+T	गुडाकेशेन	गुडाकेशेनwith Gudakesha	गुडाकेशेन44Arjuna1333
+T	भारत	भारतO Bharata	भारत16Bhârata99
+T	सेनयोरुभयोर्मध्ये	सेनयोःof armiesउभयोःbothमध्येin middle	सेनयोः120army765उभयोः167both(a)428मध्ये27midst288
+T	स्थापयित्वा	स्थापयित्वाhaving put	स्थापयित्वा14put1597
+T	रथोत्तमम्	रथ-उत्तमम्chariot-highest	रथ0chariot1625उत्तमम्33best311

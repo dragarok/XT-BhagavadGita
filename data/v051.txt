@@ -1,84 +1,122 @@
-V	bg	9.30		Even if the most sinful worship Me, with undivided heart, he too must be accounted righteous, for he hath rightly resolved;		अपिचेत्सुदुराचारोभजतेमामनन्यभाक्~।साधुरेवसमन्तव्यःसम्यग्व्यवसितोहिसः~॥ ३० ॥	10
-T	अपि	अपिalso	अपिparticlealso; moreover; besides; assuredly
-T	चेत्सुदुराचारो	चेद्ifसुwellदुराचारःill-conducted	चेद्conjunction(never found at the beginning of a sentence or verse) = ca; whenसुadverb[ibc.] good-; [ibc.] very; quite; feinदुराचारः  (दुराचार)adjective, masculine nominative singularill-conducted; wicked
-T	भजते	भजतेworships	भजते  (भज्)verb: present 3rd person singularto divide; to distribute; to allot or apportion to (dat. or gen.); to share with (instr.)
-T	मामनन्यभाक्	माम्meअनन्य-भाज्not other-sharing	माम्  (मद्)pronoun, accusative singularI; weअन्negative prefixnotnot; un-; in-अन्यfirst part of a compound (pronoun)other; anotherभाज्adjective, masculine nominative singularsharing or participating in; entitled to; possessing; enjoying
-T	साधुरेव	साधुःrighteousएवindeed	साधुः  (साधु)adjective, masculine nominative singularstraight; right; leading to a goal; unerringएवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	स	सhe	स  (तद्)pronoun, masculine nominative singularthis; gleicher
-T	मन्तव्यः	मन्तव्यःto be thought	मन्तव्यः  (मन्)gerundive (to be ...), masculine nominative singularto think; to believe; to imagine; to suppose
-T	सम्यग्व्यवसितो	सम्यक्rightlyव्यवसितःsettled down	सम्यक्adverbrichtig; angemessenव्यवसितः  (व्यवसा)participle, masculine nominative singularto settle down or dwell separately; to differ (in opinion); to contest; to quarrel
-T	हि	हिfor	हिparticlefor; because; on account of
-T	सः	सःhe	सः  (तद्)pronoun, masculine nominative singularthis; gleicher
-V	bg	9.31		Speedily he becometh dutiful and goeth to eternal peace; O Kaunteya, know thou for certain that My devotee perisheth never.		क्षिप्रंभवतिधर्मात्माशश्वच्छान्तिंनिगच्छति~।कौन्तेयप्रतिजानीहिनमेभक्तःप्रणश्यति~॥ ३१ ॥	11
-T	क्षिप्रं	क्षिप्रम्quickly	क्षिप्रम्adverbquickly
-T	भवति	भवतिis	भवति  (भू)verb: present 3rd person singularto be; to become; to come into being; to happen
-T	धर्मात्मा	धर्म-आत्माdharma-self	धर्मfirst part of a compoundthat which is established or firm; steadfast decree; statute; ordinanceआत्मा  (आत्मन्)noun, masculine nominative singularthe breath; the soul; principle of life and sensation; the individual soul
-T	शश्वच्छान्तिं	शश्वत्perpetuallyशान्तिम्peace	शश्वत्adverbperpetually; continually; repeatedly; alwaysशान्तिम्  (शान्ति)noun, feminine accusative singulartranquillity; peace; quiet; peace or calmness of mind
-T	निगच्छति	निगच्छतिsettles down upon	निगच्छति  (निगम्)verb: present 3rd person singularto settle down upon or near (acc. or loc.); inire feminam; to enter; to resort to
-T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेयnoun, masculine vocative singularmetron. from Kuntî; name of Yudhishthira; Bhîmasena; Arjuna
-T	प्रतिजानीहि	प्रतिजानीहिadmit!	प्रतिजानीहि  (प्रतिज्ञा)verb: present imperative 2nd person singularto admit; to acknowledge; to consent to; to promise
-T	न	नnot	नparticlenot; no; nor; neither
-T	मे	मेmy	मे  (मद्)pronoun, genitive singularI; we
-T	भक्तः	भक्तःdevotee	भक्तः  (भक्त)noun, masculine nominative singulara worshipper; votary (esp. as name of a division of the Shâktas)
-T	प्रणश्यति	प्रणश्यतिperishes	प्रणश्यति  (प्रणश्)verb: present 3rd person singularto be lost; to disappear; to vanish; to flee
-V	bg	9.32		They who take refuge with Me, O Partha, though of the womb of sin, women, Vaishyas, even Shûdras, they also tread the highest path.	The third, the merchant caste.The fourth, the manual labouring class.	मांहिपार्थव्यपाश्रित्ययेऽपिस्युःपापयोनयः~।स्त्रियोवैश्यास्तथाशूद्रास्तेऽपियान्तिपरांगतिम्~॥ ३२ ॥	13
-T	मां	माम्me	माम्  (मद्)pronoun, accusative singularI; we
-T	हि	हिfor	हिparticlefor; because; on account of
-T	पार्थ	पार्थO son of Pritha	पार्थnoun, masculine vocative singularpatr. of Tânva; metron. of Yudhishthira; name of a king of Kashmîra (son of Pangu) and of another man; the tree Terminalia Arjuna
-T	व्यपाश्रित्य	व्यपाश्रित्यhaving gone to for refuge	व्यपाश्रित्य  (व्यपाश्रि)absolutive (having ...)to go to for refuge; to have recourse to (acc.); to adhere to any doctrine; to confess (acc.)
-T	येऽपि	येwhoअपिalso	ये  (यद्)pronoun, masculine nominative pluralwhat; which; whoअपिparticlealso; moreover; besides; assuredly
-T	स्युः	स्युःshould be	स्युः  (अस्)verb: present optative 3rd person pluralto be; to live; to exist; to be present
-T	पापयोनयः	पाप-योनयःsin-wombs	पापfirst part of a compound (adjective)bad; wicked; evil; vileयोनयः  (योनि)noun, masculine nominative pluralthe womb; uterus; vulva; vagina
-T	स्त्रियो	स्त्रियःwomen	स्त्रियः  (स्त्री)noun, feminine nominative plurala woman; female; wife; the female of any animal
-T	वैश्यास्तथा	वैश्याःwomen of the Vaishya casteतथाlikewise	वैश्याः  (वैश्या)noun, feminine nominative plurala woman of the Vaishya caste; name of a deityतथाadverbin that manner; so; thus; yes
-T	शूद्रास्तेऽपि	शूद्राःlabourersतेtheyअपिalso	शूद्राः  (शूद्र)noun, masculine nominative plurala Shûdra; a man of the fourth or lowest of the four original classes or castes; a man of mixed origin; name of a Brâhmanते  (तद्)pronoun, masculine nominative pluralthis; gleicherअपिparticlealso; moreover; besides; assuredly
-T	यान्ति	यान्तिgo	यान्ति  (या)verb: present 3rd person pluralto go; to move; to set out; to travel
-T	परां	पराम्supreme	पराम्  (पर)pronoun, feminine accusative singularfar; remote; opposite; previous
-T	गतिम्	गतिम्goal	गतिम्  (गति)noun, feminine accusative singulargoing; moving; gait; deportment
-V	bg	9.33		How much rather then holy Brâhmanas anddevoted royal saints; having obtained this transient joyless world, worship thou Me.		किंपुनर्ब्राह्मणाःपुण्याभक्ताराजर्षयस्तथा~।अनित्यमसुखंलोकमिमंप्राप्यभजस्वमाम्~॥ ३३ ॥	10
-T	किं	किम्what	किम्adverbwhy?; what for?
-T	पुनर्ब्राह्मणाः	पुनःagainब्राह्मणाःbrahmins	पुनः  (पुनर्)adverbback; home; in an opposite direction; again and againब्राह्मणाः  (ब्राह्मण)noun, masculine nominative pluralone who has divine knowledge (sometimes applied to Agni); a Brâhman
-T	पुण्या	पुण्याःholy	पुण्याः  (पुण्य)adjective, masculine nominative pluralauspicious; propitious; fair; pleasant
-T	भक्ता	भक्ताःdevotees	भक्ताः  (भक्त)noun, masculine nominative plurala worshipper; votary (esp. as name of a division of the Shâktas)
-T	राजर्षयस्तथा	राजर्षयःroyal Rishisतथाlikewise	राजर्षयः  (राजर्षि)noun, masculine nominative plurala royal Rishi or saint; a Rishi of royal descentतथाadverbin that manner; so; thus; yes
-T	अनित्यमसुखं	अनित्यम्not everlastingअसुखम्unhappy	अनित्यम्  (अनित्य)adjective, masculine accusative singularnot everlasting; transient; occasional; incidentalअसुखम्  (असुख)adjective, masculine accusative singularunhappy; sorrowful; painful; not easy to
-T	लोकमिमं	लोकम्worldइमम्this	लोकम्  (लोक)noun, masculine accusative singularfree or open space; room; place; scopeइमम्  (इदम्)pronoun, masculine accusative singularthis; (near deictic pronoun in Vedic)
-T	प्राप्य	प्राप्यhaving attained	प्राप्य  (प्राप्)absolutive (having ...)to attain to; to reach; to arrive at; to meet with
-T	भजस्व	भजस्वworship!	भजस्व  (भज्)verb: present imperative 2nd person singularto divide; to distribute; to allot or apportion to (dat. or gen.); to share with (instr.)
-T	माम्	माम्me	माम्  (मद्)pronoun, accusative singularI; we
-V	bg	9.34		On Me fix thy mind, be devoted to Me; sacrifice to Me; prostrate thyself before Me; harmonised thus in the Self, thou shalt come unto Me, having Me as thy supreme goal.	Manah.	मन्मनाभवमद्भक्तोमद्याजीमांनमस्कुरु~।मामेवैष्यसियुक्त्वैवमात्मानंमत्परायणः~॥ ३४ ॥	9
-T	मन्मना	मद्-मनाःmy-mind	मद्first part of a compound (pronoun)I; weमनाः  (मनस्)noun, masculine nominative singularmind (in its widest sense as applied to all the mental powers); intellect; intelligence; understanding
-T	भव	भवbe!	भव  (भू)verb: present imperative 2nd person singularto be; to become; to come into being; to happen
-T	मद्भक्तो	मद्-भक्तःmy-devotee	मद्first part of a compound (pronoun)I; weभक्तः  (भक्त)noun, masculine nominative singulara worshipper; votary (esp. as name of a division of the Shâktas)
-T	मद्याजी	मद्-याजीmy-worshipper	मद्first part of a compound (pronoun)I; weयाजी  (याजिन्)adjective, masculine nominative singular(mostly ifc.) worshipping; sacrificing; a sacrificer
-T	मां	माम्me	माम्  (मद्)pronoun, accusative singularI; we
-T	नमस्कुरु	नमस्कुरुbow to!	नमस्कुरु  (नमस्कृ)verb: present imperative 2nd person singularto worship; to salute; verehren; huldigen
-T	मामेवैष्यसि	माम्meएवindeedएष्यसिyou will go	माम्  (मद्)pronoun, accusative singularI; weएवparticleso; just so; exactly so (in the sense of the later evam); indeedएष्यसि  (इ)verb: future 2nd person singularto go; to walk; to flow; to blow
-T	युक्त्वैवमात्मानं	युक्त्वाhaving harmonizedएवम्thusआत्मानम्self	युक्त्वा  (युज्)absolutive (having ...)to yoke or join or fasten or harness (horses or a chariot); to make ready; to prepare; to arrangeएवम्adverbthus; in this way; in such a manner; suchआत्मानम्  (आत्मन्)noun, masculine accusative singularthe breath; the soul; principle of life and sensation; the individual soul
-T	मत्परायणः	मद्-परायणःmy-devoted to	मद्first part of a compound (pronoun)I; weपरायणः  (परायण)noun, masculine nominative singularfinal end or aim; last resort or refuge; principal object; chief matter
-V	bg	10.1	The Blessed Lord said:	Again, O mighty-armed, hear thou My supreme word, that, desiring thy welfare, I will declare to thee who art beloved.		श्रीभगवानुवाच~।भूयएवमहाबाहोशृणुमेपरमंवचः~।यत्तेऽहंप्रीयमाणायवक्ष्यामिहितकाम्यया~॥ १ ॥	12
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्रीfirst part of a compoundlight; lustre; radiance; splendourभगवान्  (भगवन्त्)noun, masculine nominative singularname of Krishna; name of Shiva; name of a Buddha or a Bodhisattva or a Jina; name of Vishnuउवाच  (वच्)verb: perfect 3rd person singularto speak; to say; to tell; to declare
-T	भूय	भूयःagain	भूयः  (भूयस्)adverbagain; further; furthermore; in addition
-T	एव	एवindeed	एवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	महाबाहो	महा-बाहोO mighty-armed	महा  (महत्)first part of a compound (adjective)great; large; big; hugeबाहो  (बाहु)noun, masculine vocative singularthe arm; the fore-arm; the arm between the elbow and the wrist (opp. to pra-ganda); the whole upper extremity of the body
-T	शृणु	शृणुhear!	शृणु  (श्रु)verb: present imperative 2nd person singularto hear; to listen to; to study
-T	मे	मेmy	मे  (मद्)pronoun, genitive singularI; we
-T	परमं	परमम्supreme	परमम्  (परम)adjective, neuter accusative singularremotest; extreme; last; chief
-T	वचः	वचःword	वचः  (वचस्)noun, neuter accusative singularspeech; voice; word; singing
-T	यत्तेऽहं	यत्whichतेfor youअहम्I	यत्  (यद्)pronoun, neuter accusative singularwhat; which; whoते  (त्वद्)pronoun, dative singularyouअहम्  (मद्)pronoun, nominative singularI; we
-T	प्रीयमाणाय	प्रीयमाणायbeing liked	प्रीयमाणाय  (प्री)present participle, masculine dative singularto like; to love; to be kind to (acc.); to please
-T	वक्ष्यामि	वक्ष्यामिI will say	वक्ष्यामि  (वच्)verb: future 1st person singularto speak; to say; to tell; to declare
-T	हितकाम्यया	हित-काम्ययाwith welfare-wish	हितfirst part of a compoundanything useful or salutary or suitable or proper; benefit; advantage; profitकाम्यया  (काम्या)noun, feminine instrumental singularwish; desire; longing for or striving after (gen. or in comp); will
-V	bg	10.2		The multitude of the Shining Ones, or the great Rishis, know not my forthcoming, for I am the beginning of all the Shining Ones and the great Rishis.	A Rishi is a man who has completed his human evolution, but who remains in the super-physical regions in touch with the earth, in order to help humanity.	नमेविदुःसुरगणाःप्रभवंनमहर्षयः~।अहमादिर्हिदेवानांमहर्षीणांचसर्वशः~॥ २ ॥	12
-T	न	नnot	नparticlenot; no; nor; neither
-T	मे	मेmy	मे  (मद्)pronoun, genitive singularI; we
-T	विदुः	विदुःknew	विदुः  (विद्)verb: perfect 3rd person pluralto know; to understand; to learn; to be conscious of
-T	सुरगणाः	सुर-गणाःgod-hosts	सुरfirst part of a compounda god; divinity; the image of a god; an idolगणाः  (गण)noun, masculine nominative plurala flock; troop; multitude; number
-T	प्रभवं	प्रभवम्origin	प्रभवम्  (प्रभव)noun, masculine accusative singularproduction; source; origin; cause of existence (as father or mother)
-T	न	नnot	नparticlenot; no; nor; neither
-T	महर्षयः	महा-ऋषयःgreat-sages	महा  (महत्)first part of a compound (adjective)great; large; big; hugeऋषयः  (ऋषि)noun, masculine nominative plurala singer of sacred hymns; an inspired poet or sage; any person who alone or with others invokes the deities in rhythmical speech or song of a sacred character
-T	अहमादिर्हि	अहम्Iआदिःbeginningहिfor	अहम्  (मद्)pronoun, nominative singularI; weआदिः  (आदि)noun, masculine nominative singularbeginning; commencement; a firstling; first-fruitsहिparticlefor; because; on account of
-T	देवानां	देवानाम्of gods	देवानाम्  (देव)noun, masculine genitive plurala deity; god; (rarely applied to) evil demons; the gods as the heavenly or shining ones
-T	महर्षीणां	महा-ऋषीणाम्of great-sages	महा  (महत्)first part of a compound (adjective)great; large; big; hugeऋषीणाम्  (ऋषि)noun, masculine genitive plurala singer of sacred hymns; an inspired poet or sage; any person who alone or with others invokes the deities in rhythmical speech or song of a sacred character
-T	च	चand	चconjunctionand; both; also; moreover
-T	सर्वशः	सर्वशःwholly	सर्वशः  (सर्वशस्)adverbwholly; completely; entirely; thoroughly
+V	bg	17.12		The sacrifice offered with a view verily to fruit, and also indeed for self-glorification, O best of the Bhâratas; know thou that to be of passion.		अभिसन्धायतुफलंदम्भार्थमपिचैवयत्~।इज्यतेभरतश्रेष्ठतंयज्ञंविद्धिराजसम्~॥ १२ ॥	12
+T	अभिसन्धाय	अभिसंधायhaving snaped at for devouring	अभिसंधाय141248
+T	तु	तुbut	तु123
+T	फलं	फलम्fruit	फलम्1182
+T	दम्भार्थमपि	दम्भ-अर्थम्hypocrisy-purposeअपिalso	दम्भ0805अर्थम्944अपि16
+T	चैव	चandएवindeed	च41एव14
+T	यत्	यत्which	यत्175
+T	इज्यते	इज्यतेis sacrificed	इज्यते37174
+T	भरतश्रेष्ठ	भरत-श्रेष्ठO best of the Bharatas	भरत0262श्रेष्ठ841897
+T	तं	तम्him	तम्463
+T	यज्ञं	यज्ञम्sacrifice	यज्ञम्962
+T	विद्धि	विद्धिknow!	विद्धि2626
+T	राजसम्	राजसम्passionate	राजसम्33157
+V	bg	17.13		The sacrifice contrary to the ordinances, without distributing food, devoid of words of power and without gifts, empty of faith, is said to be of darkness.	Mantras.To the officiating priests.	विधिहीनमसृष्टान्नंमन्त्रहीनमदक्षिणम्~।श्रद्धाविरहितंयज्ञंतामसंपरिचक्षते~॥ १३ ॥	6
+T	विधिहीनमसृष्टान्नं	विधि-हीनम्ordinance-cast offअसृष्ट-अन्नम्not created-food	विधि0779हीनम्72129अ34not15सृष्ट19577अन्नम्9858
+T	मन्त्रहीनमदक्षिणम्	मन्त्र-हीनम्speech-cast offअदक्षिणम्not dexterous	मन्त्र01170हीनम्72129अदक्षिणम्332180
+T	श्रद्धाविरहितं	श्रद्धा-विरहितम्faith-abandoned	श्रद्धा0486विरहितम्333172
+T	यज्ञं	यज्ञम्sacrifice	यज्ञम्962
+T	तामसं	तामसम्dull	तामसम्33170
+T	परिचक्षते	परिचक्षतेoverlook	परिचक्षते251423
+V	bg	17.14		Worship given to the Gods, to the twice-born, to the teachers and to the wise, purity, straightforwardness, continence and harmlessness, are called the austerity of the body.	Gurus.	देवद्विजगुरुप्राज्ञपूजनंशौचमार्जवम्~।ब्रह्मचर्यमहिंसाचशारीरंतपउच्यते~॥ १४ ॥	7
+T	देवद्विजगुरुप्राज्ञपूजनं	देव-द्विज-गुरु-प्राज्ञ-पूजनम्god-man of any one of the-elder-intellectual-reverencing	देव0233द्विज01650गुरु01709प्राज्ञ81120पूजनम्52879
+T	शौचमार्जवम्	शौचम्purityआर्जवम्uprightness	शौचम्5469आर्जवम्5653
+T	ब्रह्मचर्यमहिंसा	ब्रह्मचर्यम्study of the Vedaअहिंसाnon-violence	ब्रह्मचर्यम्51462अहिंसा12403
+T	च	चand	च41
+T	शारीरं	शारीरम्bodily	शारीरम्181547
+T	तप	तपःausterity	तपः571
+T	उच्यते	उच्यतेis said	उच्यते3711
+V	bg	17.15		Speech causing no annoyance, truthful, pleasant and beneficial, the practice of the study of the Scriptures, are called the austerity of speech.		अनुद्वेगकरंवाक्यंसत्यंप्रियहितंचयत्~।स्वाध्यायाभ्यसनंचैववाङ्मयंतपउच्यते~॥ १५ ॥	11
+T	अनुद्वेगकरं	अनुद्वेग-करम्not trembling-making	अन्34not15उद्वेग02105करम्18661
+T	वाक्यं	वाक्यम्word	वाक्यम्5731
+T	सत्यं	सत्यम्truth	सत्यम्181569
+T	प्रियहितं	प्रिय-हितम्dear-welfare	प्रिय8598हितम्181605
+T	च	चand	च41
+T	यत्	यत्which	यत्175
+T	स्वाध्यायाभ्यसनं	स्वाध्याय-अभ्यसनम्scripture study-practice	स्वाध्याय0627अभ्यसनम्52300
+T	चैव	चandएवindeed	च41एव14
+T	वाङ्मयं	वाच्-मयम्speech-made of	वाच्0412मयम्18289
+T	तप	तपःausterity	तपः571
+T	उच्यते	उच्यतेis said	उच्यते3711
+V	bg	17.16		Mental happiness, equilibrium, silence, self-control, purity of nature - these are called the austerity of the mind.	Manah.	मनःप्रसादःसौम्यत्वंमौनमात्मविनिग्रहः~।भावसंशुद्धिरित्येतत्तपोमानसमुच्यते~॥ १६ ॥	5
+T	मनःप्रसादः	मनः-प्रसादःmind-serenity	मनः032प्रसादः2283
+T	सौम्यत्वं	सौम्य-त्वम्gentleness	सौम्य81157त्वम्538
+T	मौनमात्मविनिग्रहः	मौनम्officeआत्म-विनिग्रहःself-separation	मौनम्51482आत्म07विनिग्रहः21510
+T	भावसंशुद्धिरित्येतत्तपो	भाव-संशुद्धिःstate-perfect purificationइतिthusएतत्thisतपःausterity	भाव0181संशुद्धिः121562इति117एतत्1722तपः571
+T	मानसमुच्यते	मानसम्mindउच्यतेis said	मानसम्181477उच्यते3711
+V	bg	17.17		This threefold austerity, performed by men with the utmost faith, without desire for fruit, harmonised, is said to be pure.		श्रद्धयापरयातप्तंतपस्तत्त्रिविधंनरैः~।अफलाकाङ्क्षिभिर्युक्तैःसात्त्विकंपरिचक्षते~॥ १७ ॥	8
+T	श्रद्धया	श्रद्धयाwith faith	श्रद्धया54295
+T	परया	परयाsupreme	परया9730
+T	तप्तं	तप्तम्heated	तप्तम्81531
+T	तपस्तत्त्रिविधं	तपःausterityतत्thatत्रिविधम्threefold	तपः1171तत्243त्रिविधम्30206
+T	नरैः	नरैःwith men	नरैः70224
+T	अफलाकाङ्क्षिभिर्युक्तैः	अफल-आकाङ्क्षिभिःnot fruit-desiringयुक्तैःharmonized	अ34not15फल0132आकाङ्क्षिभिः92871युक्तैः21037
+T	सात्त्विकं	सात्त्विकम्pure	सात्त्विकम्30179
+T	परिचक्षते	परिचक्षतेoverlook	परिचक्षते251423
+V	bg	17.18		The austerity which is practised with the object of gaining respect, honour and worship, and for ostentation, is said to be of passion, unstable and fleeting.		सत्कारमानपूजार्थंतपोदम्भेनचैवयत्~।क्रियतेतदिहप्रोक्तंराजसंचलमध्रुवम्~॥ १८ ॥	10
+T	सत्कारमानपूजार्थं	सत्कार-मान-पूजा-अर्थम्kind treatment-honour-honour-purpose	सत्कार01123मान0404पूजा01112अर्थम्944
+T	तपो	तपःausterity	तपः571
+T	दम्भेन	दम्भेनwith hypocrisy	दम्भेन44918
+T	चैव	चandएवindeed	च41एव14
+T	यत्	यत्which	यत्175
+T	क्रियते	क्रियतेis done	क्रियते3713
+T	तदिह	तत्thatइहhere	तत्173इह369
+T	प्रोक्तं	प्रोक्तम्declared	प्रोक्तम्29126
+T	राजसं	राजसम्passionate	राजसम्18157
+T	चलमध्रुवम्	चलम्movingअध्रुवम्not firm	चलम्181342अध्रुवम्182193
+V	bg	17.19		That austerity done under a deluded understanding, with self-torture, or with the object of destroying another, that is declared of darkness.		मूढग्राहेणात्मनोयत्पीडयाक्रियतेतपः~।परस्योत्सादनार्थंवातत्तामसमुदाहृतम्~॥ १९ ॥	7
+T	मूढग्राहेणात्मनो	मूढ-ग्राहेणwith deluded-rapacious animal livingआत्मनःof self	मूढ1983ग्राहेण441336आत्मनः327
+T	यत्पीडया	यत्whichपीडयाwith pain	यत्175पीडया542869
+T	क्रियते	क्रियतेis done	क्रियते3713
+T	तपः	तपःausterity	तपः571
+T	परस्योत्सादनार्थं	परस्यsupremeउत्सादन-अर्थम्putting away-purpose	परस्य4530उत्सादन01977अर्थम्944
+T	वा	वाor	वा414
+T	तत्तामसमुदाहृतम्	तत्thatतामसम्dullउदाहृतम्declared	तत्173तामसम्18170उदाहृतम्29312
+V	bg	17.20		That alms given to one who does nothing in return, believing that a gift ought to be made in a fit place and time to a worthy person, that alms is accounted pure.		दातव्यमितियद्दानंदीयतेऽनुपकारिणे~।देशेकालेचपात्रेचतद्दानंसात्त्विकंस्मृतम्~॥ २० ॥	11
+T	दातव्यमिति	दातव्यम्to be givenइतिthus	दातव्यम्59207इति117
+T	यद्दानं	यत्whichदानम्giving	यत्175दानम्5190
+T	दीयतेऽनुपकारिणे	दीयतेis givenअनुपकारिणेnot assisting	दीयते37207अनुपकारिणे1332229
+T	देशे	देशेin place	देशे22437
+T	काले	कालेin time	काले22106
+T	च	चand	च41
+T	पात्रे	पात्रेin drinking-vessel	पात्रे272862
+T	च	चand	च41
+T	तद्दानं	तत्thatदानम्giving	तत्173दानम्5190
+T	सात्त्विकं	सात्त्विकम्pure	सात्त्विकम्18179
+T	स्मृतम्	स्मृतम्remembered	स्मृतम्29232
+V	bg	17.21		That given with a view to receiving in return, or looking for fruit again, or grudgingly, that alms is accounted of passion.		यत्तुप्रत्युपकारार्थंफलमुद्दिश्यवापुनः~।दीयतेचपरिक्लिष्टंतद्दानंराजसंस्मृतम्~॥ २१ ॥	11
+T	यत्तु	यत्whichतुbut	यत्175तु123
+T	प्रत्युपकारार्थं	प्रत्युपकार-अर्थम्returning a service-purpose	प्रत्युपकार01987अर्थम्944
+T	फलमुद्दिश्य	फलम्fruitउद्दिश्यhaving intended	फलम्1182उद्दिश्य14intend2455
+T	वा	वाor	वा414
+T	पुनः	पुनःagain	पुनः3120
+T	दीयते	दीयतेis given	दीयते37207
+T	च	चand	च41
+T	परिक्लिष्टं	परिक्लिष्टम्pained	परिक्लिष्टम्292833
+T	तद्दानं	तत्thatदानम्giving	तत्173दानम्5190
+T	राजसं	राजसम्passionate	राजसम्18157
+T	स्मृतम्	स्मृतम्remembered	स्मृतम्29232
+V	bg	17.22		That alms given at unfit place and time, and to unworthy persons, disrespectfully and contemptuously, that is declared of darkness.		अदेशकालेयद्दानमपात्रेभ्यश्चदीयते~।असत्कृतमवज्ञातंतत्तामसमुदाहृतम्~॥ २२ ॥	5
+T	अदेशकाले	अदेश-कालेin not place-time	अ34not15देश0406काले22106
+T	यद्दानमपात्रेभ्यश्च	यत्whichदानम्givingअपात्रेभ्यःfor worthlessesचand	यत्175दानम्5190अपात्रेभ्यः2482264च41
+T	दीयते	दीयतेis given	दीयते37207
+T	असत्कृतमवज्ञातं	असत्कृतम्treated badlyअवज्ञातम्disesteemed	असत्कृतम्291268अवज्ञातम्291259
+T	तत्तामसमुदाहृतम्	तत्thatतामसम्dullउदाहृतम्declared	तत्173तामसम्18170उदाहृतम्29312
+V	bg	17.23		"Aum Tat Sat," this has been considered to be the threefold designation of the Eternal. Bythat were ordained of old Brâhmanas, Vedas and sacrifices.		ओंतत्सदितिनिर्देशोब्रह्मणस्त्रिविधःस्मृतः~।ब्राह्मणास्तेनवेदाश्चयज्ञाश्चविहिताःपुरा~॥ २३ ॥	10
+T	ओं	ॐOm	ॐ76783
+T	तत्सदिति	तत्thatसत्beingइतिthus	तत्173सत्15912इति117
+T	निर्देशो	निर्देशःpointing out	निर्देशः22784
+T	ब्रह्मणस्त्रिविधः	ब्रह्मणःof Brahmanत्रिविधःthreefold	ब्रह्मणः6033त्रिविधः6206
+T	स्मृतः	स्मृतःremembered	स्मृतः15232
+T	ब्राह्मणास्तेन	ब्राह्मणाःbrahminतेनby him	ब्राह्मणाः282973तेन783
+T	वेदाश्च	वेदाःVedasचand	वेदाः20294च41
+T	यज्ञाश्च	यज्ञाःsacrificesचand	यज्ञाः2062च41
+T	विहिताः	विहिताःordained	विहिताः48464
+T	पुरा	पुराof old	पुरा3796
+V	bg	17.24		Therefore with the pronunciation of "Aum" the acts of sacrifice, gift and austerity as laid down in the ordinances are always commenced by the knowers of the Eternal.		तस्मादोमित्युदाहृत्ययज्ञदानतपःक्रियाः~।प्रवर्तन्तेविधानोक्ताःसततंब्रह्मवादिनाम्~॥ २४ ॥	6
+T	तस्मादोमित्युदाहृत्य	तस्मात्thereforeॐOmइतिthusउदाहृत्यhaving declared	तस्मात्377ॐ76783इति117उदाहृत्य14312
+T	यज्ञदानतपःक्रियाः	यज्ञ-दान-तपः-क्रियाःsacrifice-giving-austerity-activities	यज्ञ0202दान0635तपः071क्रियाः69369
+T	प्रवर्तन्ते	प्रवर्तन्तेengage	प्रवर्तन्ते25379
+T	विधानोक्ताः	विधान-उक्ताःorder-said	विधान01149उक्ताः14011
+T	सततं	सततम्always	सततम्3110
+T	ब्रह्मवादिनाम्	ब्रह्म-वादिनाम्Brahman-saying	ब्रह्म033वादिनाम्751500

@@ -1,70 +1,154 @@
-V	bg	15.20		Thus by Me this most secret teaching hath been told O sinless one. This known, he hath become illuminated and hath finished his work, O Bhârata.		इतिगुह्यतमंशास्त्रमिदमुक्तंमयाऽनघ~।एतद्‌बुध्वाबुद्धिमान्स्यात्कृतकृत्यश्चभारत~॥ २० ॥	8
-T	इति	इतिthus	इतिparticlesoin this manner; thus (in its original signification iti refers to something that has been said or thought); so
-T	गुह्यतमं	गुह्यतमम्most secret	गुह्यतमम्  (गुह्यतम)adjective, neuter nominative singulartop-secretmost secret
-T	शास्त्रमिदमुक्तं	शास्त्रम्scriptureइदम्thisउक्तम्said	शास्त्रम्  (शास्त्र)noun, neuter nominative singularShâstraan order; command; precept; ruleइदम्pronoun, neuter nominative singularthisthis; (near deictic pronoun in Vedic)उक्तम्  (वच्)participle, neuter nominative singulardeclareto speak; to say; to tell; to declare
-T	मयाऽनघ	मयाby meअनघO sinless one	मया  (मद्)pronoun, instrumental singularII; weअनघadjective, masculine vocative singularblamelesssinless; faultless; uninjured; handsome
-T	एतद्‌बुध्वा	एतत्thisबुद्ध्वाhaving understood	एतत्  (एतद्)pronoun, neuter accusative singularthisthisबुद्ध्वा  (बुध्)absolutive (having ...)understandto wake; to wake up; to be awake; to recover consciousness (after a swoon)
-T	बुद्धिमान्	बुद्धिमान्	
-T	स्यात्कृतकृत्यश्च	बुद्धिमान्wiseस्यात्should beकृतकृत्यःone who has done his dutyचand	बुद्धिमान्  (बुद्धिमत्)adjective, masculine nominative singularendowed with understanding; intelligent; learned; wiseस्यात्  (अस्)verb: present optative 3rd person singularto be; to live; to exist; to be presentकृतकृत्यः  (कृतकृत्य)adjective, masculine nominative singularone who has done his duty or accomplished a business; one who has attained any object or purpose; contented; satisfied withचconjunctionand; both; also; moreover
-T	भारत	भारतO Bharata	भारतnoun, masculine vocative singularBhârataactor; fire; a descendant of Bharata; name of the author of RV, V. 27
-V	bg	16.1	The Blessed Lord said:	Fearlessness, cleanness of life, steadfastness in the Yoga of wisdom, almsgiving, self-restraint and sacrifice and study of the Scriptures, austerity and straightforwardness,		श्रीभगवानुवाच~।अभयंसत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः~।दानंदमश्चयज्ञश्चस्वाध्यायस्तपआर्जवम्~॥ १ ॥	8
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्रीfirst part of a compoundlight; lustre; radiance; splendourभगवान्  (भगवन्त्)noun, masculine nominative singularname of Krishna; name of Shiva; name of a Buddha or a Bodhisattva or a Jina; name of Vishnuउवाच  (वच्)verb: perfect 3rd person singularto speak; to say; to tell; to declare
-T	अभयं	अभयम्fearlessness	अभयम्  (अभय)noun, neuter nominative singularabsence or removal of fear; peace; safety; security
-T	सत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः	सत्त्व-संशुद्धिःgoodness-perfect purificationज्ञान-योग-व्यवस्थितिःknowledge-yoga-staying	सत्त्वfirst part of a compoundbeing; existence; reality; true essenceसंशुद्धिः  (संशुद्धि)noun, feminine nominative singularperfect purification or purity (also in a ritual sense); cleaning (the body); acquittal; acquittanceज्ञानfirst part of a compoundknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)योगfirst part of a compoundthe act of yoking; joining; attaching; harnessingव्यवस्थितिः  (व्यवस्थिति)noun, feminine nominative singularstaying; stay; position
-T	दानं	दानम्giving	दानम्  (दान)noun, neuter nominative singularthe act of giving; giving in marriage; giving up; communicating
-T	दमश्च	दमःself-controlचand	दमः  (दम)noun, masculine nominative singularself-restraint; selfcontrol; self-command; tamingचconjunctionand; both; also; moreover
-T	यज्ञश्च	यज्ञःsacrificeचand	यज्ञः  (यज्ञ)noun, masculine nominative singularworship; devotion; prayer; praiseचconjunctionand; both; also; moreover
-T	स्वाध्यायस्तप	स्वाध्यायःscripture studyतपःausterity	स्वाध्यायः  (स्वाध्याय)noun, masculine nominative singularreciting or repeating or rehearsing to one's self; repetition or recitation of the Veda in a low voice to one's self; repeating the Veda aloudतपः  (तपस्)noun, neuter nominative singularwarmth; heat; pain; suffering
-T	आर्जवम्	आर्जवम्uprightness	आर्जवम्  (आर्जव)noun, neuter nominative singularstraightness; straight direction; rectitude; propriety of act or observance
-V	bg	16.2		Harmlessness, truth, absence of wrath, renunciation, peacefulness, absence of crookedness, compassion to living beings, uncovetousness, mildness, modesty, absence of fickleness,		अहिंसासत्यमक्रोधस्त्यागःशान्तिरपैशुनम्~।दयाभूतेष्वलोलुप्त्वंमार्दवंह्रीरचापलम्~॥ २ ॥	7
-T	अहिंसा	अहिंसाnon-violence	अहिंसाnoun, feminine nominative singularnot injuring anything; harmlessness (one of the cardinal virtues of most Hindû sects); security; safeness
-T	सत्यमक्रोधस्त्यागः	सत्यम्truthअक्रोधःsuppression of angerत्यागःrelinquishment	सत्यम्  (सत्य)noun, neuter nominative singulartruth; sincerity; vow; dogmaअक्रोधः  (अक्रोध)noun, masculine nominative singularsuppression of angerत्यागः  (त्याग)noun, masculine nominative singularleaving; abandoning; forsaking; quitting (a place)
-T	शान्तिरपैशुनम्	शान्तिःpeaceअपैशुनम्not tale-bearing	शान्तिः  (शान्ति)noun, feminine nominative singulartranquillity; peace; quiet; peace or calmness of mindअnegative prefixnotnot; un-; in-पैशुनम्  (पैशुन)noun, neuter nominative singulartale-bearing; backbiting; calumny; malignity
-T	दया	दयाsympathy	दयाnoun, feminine nominative singularsympathy; compassion; pity for; Pity (daughter of Daksha and mother of Abhaya)
-T	भूतेष्वलोलुप्त्वं	भूतेषुin beingsअलोलुप्त्वम्freedom from any desire	भूतेषु  (भूत)noun, masculine locative pluralthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased personअलोलुप्त्वम्  (अलोलुप्त्व)noun, neuter nominative singularfreedom from any desire
-T	मार्दवं	मार्दवम्softness	मार्दवम्  (मार्दव)noun, neuter nominative singularsoftness (lit. and fig.); pliancy; weakness; gentleness
-T	ह्रीरचापलम्	ह्रीःshameअचापलम्constancy	ह्रीः  (ह्री)noun, feminine nominative singularshame; modesty; shyness; timidityअचापलम्  (अचापल)noun, neuter nominative singularconstancy
-V	bg	16.3		Vigour, forgiveness, fortitude, purity, absence of envy and pride - these are his who is born with the divine properties, O Bhârata.		तेजःक्षमाधृतिःशौचमद्रोहोनातिमानिता~।भवन्तिसम्पदंदैवीमभिजातस्यभारत~॥ ३ ॥	9
-T	तेजः	तेजःsplendour	तेजः  (तेजस्)noun, neuter nominative singularthe sharp edge (of a knife etc.); point or top of a flame or ray; glow; glare
-T	क्षमा	क्षमाforgiveness	क्षमाnoun, feminine nominative singularpatience; forbearance; indulgence (one of the sâmânyadharmâs i.e. an obligation to all castes); patience personified
-T	धृतिः	धृतिःfirmness	धृतिः  (धृति)noun, feminine nominative singularholding; seizing; keeping; supporting
-T	शौचमद्रोहो	शौचम्purityअद्रोहःfreedom from malice	शौचम्  (शौच)noun, neuter nominative singularcleanness; purity; purification (esp. from defilement caused by the death of a relation); purity of mindअद्रोहः  (अद्रोह)noun, masculine nominative singularfreedom from malice or treachery
-T	नातिमानिता	नnotअतिमानि-ताvery haughty-ifc. abstracta	नparticlenot; no; nor; neitherअतिमानि  (अतिमानिन्)first part of a compound (adjective)very haughtyताnoun, feminine nominative singularifc. abstracta; name of Lakshmî
-T	भवन्ति	भवन्तिare	भवन्ति  (भू)verb: present 3rd person pluralto be; to become; to come into being; to happen
-T	सम्पदं	संपदम्endowment	संपदम्  (सम्पद्)noun, feminine accusative singularsuccess; accomplishment; completion; fulfilment
-T	दैवीमभिजातस्य	दैवीम्divineअभिजातस्यborn	दैवीम्  (दैव)adjective, feminine accusative singulardivine; sacred to the gods; royal; depending on fateअभिजातस्य  (अभिजन्)participle, masculine genitive singularto be born for or to; to claim as one's birthright; to be born or produced; to be reproduced or born again
-T	भारत	भारतO Bharata	भारतnoun, masculine vocative singularactor; fire; a descendant of Bharata; name of the author of RV, V. 27
-V	bg	16.4		Hypocrisy, arrogance and conceit, wrath and also harshness and unwisdom are his who is born, O Pârtha, with demoniacal properties.	Asuric; the Asuras were the enemies of the Suras or Gods.	दम्भोदर्पोऽभिमानश्चक्रोधःपारुष्यमेवच~।अज्ञानंचाभिजातस्यपार्थसम्पदमासुरीम्~॥ ४ ॥	9
-T	दम्भो	दम्भःhypocrisy	दम्भः  (दम्भ)noun, masculine nominative singulardeceit; fraud; feigning; hypocrisy
-T	दर्पोऽभिमानश्च	दर्पःprideअतिमानःgreat haughtinessचand	दर्पः  (दर्प)noun, masculine nominative singularpride; arrogance; haughtiness; insolenceअतिमानः  (अतिमान)noun, masculine nominative singulargreat haughtinessचconjunctionand; both; also; moreover
-T	क्रोधः	क्रोधःanger	क्रोधः  (क्रोध)noun, masculine nominative singularanger; wrath; passion; Anger (personified as a child of Lobha and Nikriti)
-T	पारुष्यमेव	पारुष्यम्roughnessएवindeed	पारुष्यम्  (पारुष्य)noun, neuter nominative singularroughness; shagginess; dishevelled state (of the hair); harshness (esp. of language)एवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	च	चand	चconjunctionand; both; also; moreover
-T	अज्ञानं	अज्ञानम्ignorance	अज्ञानम्  (अज्ञान)noun, neuter nominative singularnon-cognizance; ignorance; (in philosophy) spiritual ignorance; Prakriti
-T	चाभिजातस्य	चandअभिजातस्यborn	चconjunctionand; both; also; moreoverअभिजातस्य  (अभिजन्)participle, masculine genitive singularto be born for or to; to claim as one's birthright; to be born or produced; to be reproduced or born again
-T	पार्थ	पार्थO son of Pritha	पार्थnoun, masculine vocative singularpatr. of Tânva; metron. of Yudhishthira; name of a king of Kashmîra (son of Pangu) and of another man; the tree Terminalia Arjuna
-T	सम्पदमासुरीम्	संपदम्endowmentआसुरीम्demonic	संपदम्  (सम्पद्)noun, feminine accusative singularsuccess; accomplishment; completion; fulfilmentआसुरीम्  (आसुर)adjective, feminine accusative singularspiritual; divine; belonging or devoted to evil spirits; belonging or relating to the Asuras
-V	bg	16.5		The divine properties are deemed to be for liberation, the demoniacal for bondage. Grieve not, thou art born with divine properties, O Pândava.		दैवीसम्पद्विमोक्षायनिबन्धायासुरीमता~।माशुचःसम्पदंदैवीमभिजातोऽसिपाण्डव~॥ ५ ॥	9
-T	दैवी	दैवीdivine	दैवी  (दैव)adjective, feminine nominative singulardivine; sacred to the gods; royal; depending on fate
-T	सम्पद्विमोक्षाय	संपद्endowmentविमोक्षायfor being loosened	संपद्  (सम्पद्)noun, feminine nominative singularsuccess; accomplishment; completion; fulfilmentविमोक्षाय  (विमोक्ष)noun, masculine dative singularthe being loosened or undone; release; deliverance from (abl. or comp.); liberation of the soul
-T	निबन्धायासुरी	निबन्धायfor binding onआसुरीdemonic	निबन्धाय  (निबन्ध)noun, masculine dative singularbinding on; tying; fastening; chainआसुरी  (आसुर)adjective, feminine nominative singularspiritual; divine; belonging or devoted to evil spirits; belonging or relating to the Asuras
-T	मता	मताthought	मता  (मन्)participle, feminine nominative singularto think; to believe; to imagine; to suppose
-T	मा	माnot	माparticlenot
-T	शुचः	शुचःgrieve	शुचः  (शुच्)verb: perfect injunctive 2nd person singularto shine; to gleam; to glow; to burn
-T	सम्पदं	संपदम्endowment	संपदम्  (सम्पद्)noun, feminine accusative singularsuccess; accomplishment; completion; fulfilment
-T	दैवीमभिजातोऽसि	दैवीम्divineअभिजातःbornअसिyou are	दैवीम्  (दैव)adjective, feminine accusative singulardivine; sacred to the gods; royal; depending on fateअभिजातः  (अभिजन्)participle, masculine nominative singularto be born for or to; to claim as one's birthright; to be born or produced; to be reproduced or born againअसि  (अस्)verb: present 2nd person singularto be; to live; to exist; to be present
-T	पाण्डव	पाण्डवO son of Pandu	पाण्डवnoun, masculine vocative singulara son or descendant of Pându; the 5 reputed sons of Pându (pl.); name of a mountain; name of a country
-V	bg	16.6		Twofold is the animal creation in this world, the divine and the demoniacal: the divine hath been described at length: hear from Me, O Pârtha, the demoniacal.		द्वौभूतसर्गौलोकेऽस्मिन्दैवआसुरएवच~।दैवोविस्तरशःप्रोक्तआसुरंपार्थमेशृणु~॥ ६ ॥	13
-T	द्वौ	द्वौtwo	द्वौ  (द्वि)number, masculine nominative dualtwo
-T	भूतसर्गौ	भूत-सर्गौbeing-creations	भूतfirst part of a compoundthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased personसर्गौ  (सर्ग)noun, masculine nominative dualletting go; discharging; voiding (as excrement); starting (a race-horse)
-T	लोकेऽस्मिन्दैव	लोकेin worldअस्मिन्in thisदैवःdivine	लोके  (लोक)noun, masculine locative singularfree or open space; room; place; scopeअस्मिन्  (इदम्)pronoun, masculine locative singularthis; (near deictic pronoun in Vedic)दैवः  (दैव)adjective, masculine nominative singulardivine; sacred to the gods; royal; depending on fate
-T	आसुर	आसुरःdemonic	आसुरः  (आसुर)adjective, masculine nominative singularspiritual; divine; belonging or devoted to evil spirits; belonging or relating to the Asuras
-T	एव	एवindeed	एवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	च	चand	चconjunctionand; both; also; moreover
-T	दैवो	दैवःdivine	दैवः  (दैव)adjective, masculine nominative singulardivine; sacred to the gods; royal; depending on fate
-T	विस्तरशः	विस्तरशःextensively	विस्तरशःadverbextensively
-T	प्रोक्त	प्रोक्तःdeclared	प्रोक्तः  (प्रवच्)participle, masculine nominative singularto proclaim; to announce; to praise; to commend
-T	आसुरं	आसुरम्demonic	आसुरम्  (आसुर)adjective, masculine accusative singularspiritual; divine; belonging or devoted to evil spirits; belonging or relating to the Asuras
-T	पार्थ	पार्थO son of Pritha	पार्थnoun, masculine vocative singularpatr. of Tânva; metron. of Yudhishthira; name of a king of Kashmîra (son of Pangu) and of another man; the tree Terminalia Arjuna
-T	मे	मेmy	मे  (मद्)pronoun, genitive singularI; we
-T	शृणु	शृणुhear!	शृणु  (श्रु)verb: present imperative 2nd person singularto hear; to listen to; to study
+V	av	5.3		In spite of being in front of your eyes, all this, being insubstantial, does not exist in you, spotless as you are. It is an appearance like the snake in a rope, so you can go to your rest.		प्रत्यक्षमप्यवस्तुत्वाद्विश्वंनास्त्यमलेत्वयि~।रज्जुसर्पइवव्यक्तमेवमेवलयंव्रज~॥ ३ ॥	9
+T	प्रत्यक्षमप्यवस्तुत्वाद्	प्रत्यक्षम्visibleअपिalsoअवस्तु-त्वात्from unreality	प्रत्यक्षम्182912अपि16अवस्तु01688त्वात्4338
+T	विश्वं	विश्वम्universe	विश्वम्1863
+T	नास्त्यमले	नnotअस्तिisअमलेstainless	न10अस्ति712अमले109648
+T	त्वयि	त्वयिin you	त्वयि619
+T	रज्जुसर्प	रज्जु-सर्पःrope-snake	रज्जु0778सर्पः21582
+T	इव	इवlike	इव147
+T	व्यक्तमेवमेव	व्यक्तम्manifestएवम्thusएवindeed	व्यक्तम्183211एवम्340एव14
+T	लयं	लयम्dissolution	लयम्9229
+T	व्रज	व्रजgo!	व्रज26386
+V	av	5.4		Equal in pain and in pleasure, equal in hope and in disappointment, equal in life and in death, and complete as you are, you can go to your rest.		समदुःखसुखःपूर्णआशानैराश्ययोःसमः~।समजीवितमृत्युःसन्नेवमेवलयंव्रज~॥ ४ ॥	8
+T	समदुःखसुखः	सम-दुःख-सुखःsame in pain and pleasure	सम13123दुःख0101सुखः253
+T	पूर्ण	पूर्णःfull	पूर्णः15448
+T	आशानैराश्ययोः	आशा-नैराश्ययोःin hope and despair	आशा01207नैराश्ययोः249690
+T	समः	समःsame	समः10113
+T	समजीवितमृत्युः	सम-जीवित-मृत्युःsame in life and death	सम13123जीवित01057मृत्युः2290
+T	सन्नेवमेव	सन्beingएवम्thusएवindeed	सन्4012एवम्340एव14
+T	लयं	लयम्dissolution	लयम्9229
+T	व्रज	व्रजgo!	व्रज26386
+V	av	6.1	Ashtavakra:	I am infinite like space, and the natural world is like a jar. To know this is knowledge, and then there is neither renunciation, acceptance or cessation of it.		अष्टावक्रउवाच~।आकाशवदनन्तोऽहंघटवत्प्रकृतंजगत्~।इतिज्ञानंतथैतस्यनत्यागोनग्रहोलयः~॥ १ ॥	14
+T	अष्टावक्र	अष्टावक्रःAshtavakra	अष्टावक्रः2186
+T	उवाच	उवाचsaid	उवाच4111
+T	आकाशवदनन्तोऽहं	आकाश-वत्space-likeअनन्तःendlessअहम्I	आकाश01056वत्372अनन्तः6500अहम्212
+T	घटवत्	घट-वत्jar-like	घट01640वत्372
+T	प्रकृतं	प्रकृतम्produced	प्रकृतम्292894
+T	जगत्	जगन्त्world	जगन्त्5264
+T	इति	इतिthus	इति117
+T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्529
+T	तथैतस्य	तथाlikewiseएतस्यof this	तथा325एतस्य4522
+T	न	नnot	न10
+T	त्यागो	त्यागःrelinquishment	त्यागः2119
+T	न	नnot	न10
+T	ग्रहो	ग्रहःgrasping	ग्रहः2675
+T	लयः	लयःdissolution	लयः2229
+V	av	6.2		I am like the ocean, and the multiplicity of objects is comparable to a wave. To know this is knowledge, and then there is neither renunciation, acceptance or cessation of it.		महोदधिरिवाहंसप्रपञ्चोवीचिसंनिभः~।इतिज्ञानंतथैतस्यनत्यागोनग्रहोलयः~॥ २ ॥	12
+T	महोदधिरिवाहं	महोदधिःgreat oceanइवlikeअहम्I	महोदधिः23020इव147अहम्212
+T	स	सःhe	सः103
+T	प्रपञ्चो	प्रपञ्चःworld-appearance	प्रपञ्चः22924
+T	वीचिसंनिभः	वीचि-संनिभःwave-like	वीचि01686संनिभः61557
+T	इति	इतिthus	इति117
+T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्529
+T	तथैतस्य	तथाlikewiseएतस्यof this	तथा325एतस्य4522
+T	न	नnot	न10
+T	त्यागो	त्यागःrelinquishment	त्यागः2119
+T	न	नnot	न10
+T	ग्रहो	ग्रहःgrasping	ग्रहः2675
+T	लयः	लयःdissolution	लयः2229
+V	av	6.3		I am like the mother of pearl, and the imagined world is like the silver. To know this is knowledge, and then there is neither renunciation, acceptance or cessation of it.		अहंसशुक्तिसङ्काशोरूप्यवद्विश्वकल्पना~।इतिज्ञानंतथैतस्यनत्यागोनग्रहोलयः~॥ ३ ॥	13
+T	अहं	अहम्I	अहम्212
+T	स	सःhe	सः103
+T	शुक्तिसङ्काशो	शुक्ति-संकाशःoyster shell-like	शुक्ति01659संकाशः23265
+T	रूप्यवद्	रूप्य-वत्silver-like	रूप्य02019वत्372
+T	विश्वकल्पना	विश्व-कल्पनाimagining of the universe	विश्व8477कल्पना12400
+T	इति	इतिthus	इति117
+T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्529
+T	तथैतस्य	तथाlikewiseएतस्यof this	तथा325एतस्य4522
+T	न	नnot	न10
+T	त्यागो	त्यागःrelinquishment	त्यागः2119
+T	न	नnot	न10
+T	ग्रहो	ग्रहःgrasping	ग्रहः2675
+T	लयः	लयःdissolution	लयः2229
+V	av	6.4		Alternatively, I am in all beings, and all beings are in me. To know this is knowledge, and then there is neither renunciation, acceptance or cessation of it.		अहंवासर्वभूतेषुसर्वभूतान्यथोमयि~।इतिज्ञानंतथैतस्यनत्यागोनग्रहोलयः~॥ ४ ॥	13
+T	अहं	अहम्I	अहम्212
+T	वा	वाor	वा414
+T	सर्वभूतेषु	सर्व-भूतेषुin all-beings	सर्व1319भूतेषु6735
+T	सर्वभूतान्यथो	सर्व-भूतानिall-beingsअथोnow	सर्व1319भूतानि5035अथो31937
+T	मयि	मयिin me	मयि612
+T	इति	इतिthus	इति117
+T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्529
+T	तथैतस्य	तथाlikewiseएतस्यof this	तथा325एतस्य4522
+T	न	नnot	न10
+T	त्यागो	त्यागःrelinquishment	त्यागः2119
+T	न	नnot	न10
+T	ग्रहो	ग्रहःgrasping	ग्रहः2675
+T	लयः	लयःdissolution	लयः2229
+V	av	7.1	Janaka:	It is in the infinite ocean of myself that the world bark wanders here and there, driven by its own inner wind. I am not upset by that.		जनकउवाच~।मय्यनन्तमहाम्भोधौविश्वपोतइतस्ततः~।भ्रमतिस्वान्तवातेननममास्त्यसहिष्णुता~॥ १ ॥	9
+T	जनक	जनकःJanaka	जनकः2319
+T	उवाच	उवाचsaid	उवाच4111
+T	मय्यनन्तमहाम्भोधौ	मयिin meअनन्त-महा-अम्भोधौin infinite great ocean	मयि612अनन्त8161महा831अम्भोधौ22307
+T	विश्वपोत	विश्व-पोतःship of the universe	विश्व8477पोतः21434
+T	इतस्ततः	इतःfrom hereततःthen	इतः3882ततः346
+T	भ्रमति	भ्रमतिwanders	भ्रमति7973
+T	स्वान्तवातेन	स्वान्त-वातेनwith wind of the mind	स्वान्त02068वातेन44732
+T	न	नnot	न10
+T	ममास्त्यसहिष्णुता	ममmyअस्तिisअसहिष्णु-ताimpatience	मम232अस्ति712असहिष्णु82107ता1275
+V	av	7.2		Let the world wave rise or vanish of its own nature in the infinite ocean of myself. There is no increase or diminution to me from it.		मय्यनन्तमहाम्भोधौजगद्वीचिःस्वभावतः~।उदेतुवस्तमायातुनमेवृद्धिर्नचक्षतिः~॥ २ ॥	10
+T	मय्यनन्तमहाम्भोधौ	मयिin meअनन्त-महा-अम्भोधौin infinite great ocean	मयि612अनन्त8161महा831अम्भोधौ22307
+T	जगद्वीचिः	जगत्-वीचिःworld-wave	जगत्0118वीचिः2745
+T	स्वभावतः	स्वभावात्from own nature	स्वभावात्35180
+T	उदेतु	उदेतुlet it arise	उदेतु104427
+T	वस्तमायातु	वःyourतम्himआयातुlet it come	वः1259तम्463आयातु104308
+T	न	नnot	न10
+T	मे	ममmy	मम232
+T	वृद्धिर्न	वृद्धिःgrowthनnot	वृद्धिः121018न10
+T	च	चand	च41
+T	क्षतिः	क्षतिःloss	क्षतिः121322
+V	av	7.3		It is in the infinite ocean of myself that the imagination called the world takes place. I am supremely peaceful and formless, and as such I remain.		मय्यनन्तमहाम्भोधौविश्वंनामविकल्पना~।अतिशान्तोनिराकारएतदेवाहमास्थितः~॥ ३ ॥	7
+T	मय्यनन्तमहाम्भोधौ	मयिin meअनन्त-महा-अम्भोधौin infinite great ocean	मयि612अनन्त8161महा831अम्भोधौ22307
+T	विश्वं	विश्वम्universe	विश्वम्1863
+T	नाम	नामindeed	नाम31737
+T	विकल्पना	विकल्पनाimagining	विकल्पना121000
+T	अतिशान्तो	अतिveryशान्तःcalm	अति100265शान्तः1589
+T	निराकार	निराकारःformless	निराकारः6687
+T	एतदेवाहमास्थितः	एतत्thisएवindeedअहम्Iआस्थितःresorted to	एतत्2422एव14अहम्212आस्थितः15135
+V	av	7.4		My true nature is not contained in objects, nor does any object exist in it, for it is infinite and spotless. So it is unattached, desireless and at peace, and as such I remain.		नात्माभावेषुनोभावस्तत्रानन्तेनिरञ्जने~।इत्यसक्तोऽस्पृहःशान्तएतदेवाहमास्थितः~॥ ४ ॥	9
+T	नात्मा	नnotआत्माself	न10आत्मा27
+T	भावेषु	भावेषुin states	भावेषु5854
+T	नो	नोnot	नो1773
+T	भावस्	भावःstate	भावः254
+T	तत्रानन्ते	तत्रthereअनन्तेendless	तत्र380अनन्ते109500
+T	निरञ्जने	निरञ्जनेspotless	निरञ्जने109443
+T	इत्यसक्तोऽस्पृहः	इतिthusअसक्तःnot clungअस्पृहःfree of longing	इति117अ34not15सक्तः15122अस्पृहः62372
+T	शान्त	शान्तःcalm	शान्तः1589
+T	एतदेवाहमास्थितः	एतत्thisएवindeedअहम्Iआस्थितःresorted to	एतत्2422एव14अहम्212आस्थितः15135
+V	av	7.5		Truly I am but pure consciousness, and the world is like a conjuror's show, so how could I imagine there is anything there to take up or reject?		अहोचिन्मात्रमेवाहमिन्द्रजालोपमंजगत्~।अतोममकथंकुत्रहेयोपादेयकल्पना~॥ ५ ॥	8
+T	अहो	अहोoh	अहो76141
+T	चिन्मात्रमेवाहमिन्द्रजालोपमं	चित्-मात्रम्pure consciousnessएवindeedअहम्Iइन्द्रजाल-उपमम्like a magic show	चित्0166मात्रम्5103एव14अहम्212इन्द्रजाल01191उपमम्18889
+T	जगत्	जगन्त्world	जगन्त्5264
+T	अतो	अतःhence	अतः3268
+T	मम	ममmy	मम232
+T	कथं	कथम्how	कथम्3124
+T	कुत्र	कुत्रwhere	कुत्र3419
+T	हेयोपादेयकल्पना	हेय-उपादेय-कल्पनाnotion of rejecting and accepting	हेय19129उपादेय19519कल्पना12400
+V	av	8.1	Ashtavakra:	Bondage is when the mind longs for something, grieves about something, rejects something, holds on to something, is pleased about something or displeased about something.		अष्टावक्रउवाच~।तदाबन्धोयदाचित्तंकिंचिद्वाञ्छतिशोचति~।किंचिन्मुञ्चतिगृह्णातिकिंचिद्धृष्यतिकुप्यति~॥ १ ॥	14
+T	अष्टावक्र	अष्टावक्रःAshtavakra	अष्टावक्रः2186
+T	उवाच	उवाचsaid	उवाच4111
+T	तदा	तदाthen	तदा385
+T	बन्धो	बन्धःbondage	बन्धः2154
+T	यदा	यदाwhen	यदा486
+T	चित्तं	चित्तम्mind	चित्तम्560
+T	किंचिद्	किंचित्someone	किंचित्2457
+T	वाञ्छति	वाञ्छतिdesires	वाञ्छति7998
+T	शोचति	शोचतिgrieves	शोचति7231
+T	किंचिन्	किंचित्someone	किंचित्2457
+T	मुञ्चति	मुञ्चतिfrees	मुञ्चति745
+T	गृह्णाति	गृह्णातिgrasps	गृह्णाति7188
+T	किंचिद्धृष्यति	किंचित्someoneहृष्यतिrejoices	किंचित्2457हृष्यति7346
+T	कुप्यति	कुप्यतिis angry	कुप्यति7524
+V	av	8.2		Liberation is when the mind does not long for anything, grieve about anything, reject anything, or hold on to anything, and is not pleased about anything or displeased about anything.		तदामुक्तिर्यदाचित्तंनवाञ्छतिनशोचति~।नमुञ्चतिनगृह्णातिनहृष्यतिनकुप्यति~॥ २ ॥	15
+T	तदा	तदाthen	तदा385
+T	मुक्तिर्यदा	मुक्तिःliberationयदाwhen	मुक्तिः12458यदा486
+T	चित्तं	चित्तम्mind	चित्तम्560
+T	न	नnot	न10
+T	वाञ्छति	वाञ्छतिdesires	वाञ्छति7998
+T	न	नnot	न10
+T	शोचति	शोचतिgrieves	शोचति7231
+T	न	नnot	न10
+T	मुञ्चति	मुञ्चतिfrees	मुञ्चति745
+T	न	नnot	न10
+T	गृह्णाति	गृह्णातिgrasps	गृह्णाति7188
+T	न	नnot	न10
+T	हृष्यति	हृष्यतिrejoices	हृष्यति7346
+T	न	नnot	न10
+T	कुप्यति	कुप्यतिis angry	कुप्यति7524

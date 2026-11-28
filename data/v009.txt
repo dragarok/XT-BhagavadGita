@@ -1,87 +1,120 @@
-V	bg	2.12		Nor at any time verily was I not, nor thou, nor these princes of men, nor verily shall we ever cease to be, hereafter.		नत्वेवाहंजातुनासंनत्वंनेमेजनाधिपाः~।नचैवनभविष्यामःसर्वेवयमतःपरम्~॥ १२ ॥	15
-T	न	नnot	नparticlenotnot; no; nor; neither
-T	त्वेवाहं	तुbutएवindeedअहम्I	तुparticlenowdo; now; then; butएवparticleindeedso; just so; exactly so (in the sense of the later evam); indeedअहम्  (मद्)pronoun, nominative singularII; we
-T	जातु	जातुever	जातुadverbeverat all; ever; once
-T	नासं	नnotआसम्I was	नparticlenotnot; no; nor; neitherआसम्  (अस्)verb: imperfect 1st person singularexistto be; to live; to exist; to be present
-T	न	नnot	नparticlenotnot; no; nor; neither
-T	त्वं	त्वम्you	त्वम्  (त्वद्)pronoun, nominative singularyouyou
-T	नेमे	नnotइमेthese	नparticlenotnot; no; nor; neitherइमे  (इदम्)pronoun, masculine nominative pluralthisthis; (near deictic pronoun in Vedic)
-T	जनाधिपाः	जनाधिपाःkings	जनाधिपाः  (जनाधिप)noun, masculine nominative pluralking
-T	न	नnot	नparticlenotnot; no; nor; neither
-T	चैव	चandएवindeed	चconjunctionandand; both; also; moreoverएवparticleindeedso; just so; exactly so (in the sense of the later evam); indeed
-T	न	नnot	नparticlenotnot; no; nor; neither
-T	भविष्यामः	भविष्यामःwe will be	भविष्यामः  (भू)verb: future 1st person pluralexistto be; to become; to come into being; to happen
-T	सर्वे	सर्वेall	सर्वे  (सर्व)pronoun, masculine nominative pluralall(a)whole; entire; all; every
-T	वयमतः	वयम्weअतःhence	वयम्  (मद्)pronoun, nominative pluralII; weअतः  (अतस्)adverbnowfrom this; than this; hence; henceforth
-T	परम्	परम्beyond	परम्adverbsubsequentlyafterwards; extremely; further on
-V	bg	2.13		As the dweller in the body experienceth in the body childhood, youth, old age, so passeth he on to another body; the steadfast one grieveth not thereat.		देहिनोऽस्मिन्यथादेहेकौमारंयौवनंजरा~।तथादेहान्तरप्राप्तिर्धीरस्तत्रनमुह्यति~॥ १३ ॥	9
-T	देहिनोऽस्मिन्यथा	देहिनःof embodied oneअस्मिन्in thisयथाas	देहिनः  (देहिन्)noun, masculine genitive singularmana living creature; man; the spirit; soul (enveloped in the body)अस्मिन्  (इदम्)pronoun, neuter locative singularthisthis; (near deictic pronoun in Vedic)यथाparticleasaccording; as; like
-T	देहे	देहेin body	देहे  (देह)noun, neuter locative singularbodyform; shape; mass; bulk (as of a cloud)
-T	कौमारं	कौमारम्childhood	कौमारम्  (कौमार)noun, neuter nominative singularchildhoodchildhood; youth (from birth to the age of five); maidenhood (to the age of sixteen); name of the Varsha ruled by Kumâra
-T	यौवनं	यौवनम्youth	यौवनम्  (यौवन)noun, neuter nominative singularyouthyouth; youthfulness; adolescence; puberty
-T	जरा	जराold age	जराnoun, feminine nominative singularold agethe act of becoming old; old age; digestion; decrepitude
-T	तथा	तथाlikewise	तथाadverbsoin that manner; so; thus; yes
-T	देहान्तरप्राप्तिर्धीरस्तत्र	देह-अन्तर-प्राप्तिःbody-inner-adventधीरःwiseतत्रthere	देहfirst part of a compoundform; shape; mass; bulk (as of a cloud)अन्तरfirst part of a compound (adjective)being in the interior; interior; near; proximateप्राप्तिः  (प्राप्ति)noun, feminine nominative singularadvent; occurrence; reach; rangeधीरः  (धीर)adjective, masculine nominative singularsteady; firm; resolute; courageousतत्रadverbin that place; there (in comp.); thither; to that place
-T	न	नnot	नparticlenotnot; no; nor; neither
-T	मुह्यति	मुह्यतिis deluded	मुह्यति  (मुह्)verb: present 3rd person singularerrto become stupefied or unconscious; to be bewildered or perplexed; to err; to be mistaken
-V	bg	2.14		The contacts of matter, O son of Kuntî, giving cold and heat, pleasure and pain, they come and go, impermanent; endure them bravely, O Bhârata.		मात्रास्पर्शास्तुकौन्तेयशीतोष्णसुखदुःखदाः~।आगमापायिनोऽनित्यास्तांस्तितिक्षस्वभारत~॥ १४ ॥	5
-T	मात्रास्पर्शास्तु	मात्रा-स्पर्शाःmeasure-contactsतुbut	मात्राfirst part of a compoundmeasure (of any kind); quantity; duration; numberस्पर्शाः  (स्पर्श)noun, masculine nominative pluralcontacttouch; contact (fig. applied to the beginning of an eclipse or to any astron. contact)तुparticlebutdo; now; then; but
-T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेयnoun, masculine vocative singularArjunametron. from Kuntî; name of Yudhishthira; Bhîmasena; Arjuna
-T	शीतोष्णसुखदुःखदाः	शीत-उष्ण-सुख-दुःख-दाःcold-heat-happiness-pain-causing	शीतfirst part of a compoundcoldnesscold; coldness; cold weather; cold waterउष्णfirst part of a compoundhotnessheat; warmth; the hot season; any hot objectसुखfirst part of a compoundjoyease; easiness; comfort; prosperityदुःखfirst part of a compoundsufferinguneasiness; pain; sorrow; troubleदाः  (द)adjective, masculine nominative pluralcausinggranting; offering; effecting; producing
-T	आगमापायिनोऽनित्यास्तांस्तितिक्षस्व	आगम-अपायिनःcoming-vanishingअनित्याःnot everlastingतान्themतितिक्षस्वbear!	आगमfirst part of a compoundarrivalarrival; coming; approach; originअपायिनः  (अपायिन्)adjective, masculine nominative pluralvanishinggoing away; departing; vanishing; perishableअनित्याः  (अनित्य)adjective, masculine nominative pluralnot everlasting; transient; occasional; incidentalतान्  (तद्)pronoun, masculine accusative pluralthis; gleicherतितिक्षस्व  (तितिक्ष्)verb: present imperative 2nd person singularto bear; to want to leave; (einer Anschuldigung) trotzen
-T	भारत	भारतO Bharata	भारतnoun, masculine vocative singularBhârataactor; fire; a descendant of Bharata; name of the author of RV, V. 27
-V	bg	2.15		The man whom these torment not, O chief of men, balanced in pain and pleasure, steadfast, he is fitted for immortality.		यंहिनव्यथयन्त्येतेपुरुषंपुरुषर्षभ~।समदुःखसुखंधीरंसोऽमृतत्वायकल्पते~॥ १५ ॥	10
-T	यं	यम्whom	यम्  (यद्)pronoun, masculine accusative singularwhowhat; which; who
-T	हि	हिfor	हिparticlebecausefor; because; on account of
-T	न	नnot	नparticlenotnot; no; nor; neither
-T	व्यथयन्त्येते	व्यथयन्तिafflictएतेthese	व्यथयन्ति  (व्यथय्)verb: present 3rd person pluralafflictto cause to tremble or fall; to cause to swerve from (abl.); to disquiet; to frightenएते  (एतद्)pronoun, masculine nominative pluralhe,she,it (pers. pron.)this
-T	पुरुषं	पुरुषम्person	पुरुषम्  (पुरुष)noun, masculine accusative singularmana man; male; human being (people); a person
-T	पुरुषर्षभ	पुरुष-ऋषभO best of men	पुरुषfirst part of a compoundmana man; male; human being (people); a personऋषभnoun, masculine vocative singularbesta bull (as impregnating the flock); any male animal in general; the best or most excellent of any kind or race; the second of the seven notes of the Hindû gamut
-T	समदुःखसुखं	सम-दुःख-सुखम्equal-pain-happiness	समfirst part of a compound (pronoun)equaleven; flat; level; parallelदुःखfirst part of a compoundpainuneasiness; pain; sorrow; troubleसुखम्  (सुख)noun, masculine accusative singularpleasureease; easiness; comfort; prosperity
-T	धीरं	धीरम्wise	धीरम्  (धीर)adjective, masculine accusative singularcomposedsteady; firm; resolute; courageous
-T	सोऽमृतत्वाय	सःheअमृत-त्वायfor immortalness	सः  (तद्)pronoun, masculine nominative singularhe,she,it (pers. pron.)this; gleicherअमृतfirst part of a compound (adjective)immortalnot dead; immortal; imperishable; beautifulत्वाय  (त्व)noun, neuter dative singularstate(suffix creating abstract nouns)
-T	कल्पते	कल्पतेis fitting	कल्पते  (क्ﾱप्)verb: present 3rd person singularbefitto be well ordered or regulated; to be well managed; to succeed; to bear suitable relation to anything
-V	bg	2.16		The unreal hath no being; the real never ceaseth to be; the truth about both hath been perceived by the seers of the essence of things.	Tattva.	नासतोविद्यतेभावोनाभावोविद्यतेसतः~।उभयोरपिदृष्टोऽन्तस्त्वनयोस्तत्त्वदर्शिभिः~॥ १६ ॥	8
-T	नासतो	नnotअसतःunreal	नparticlenotnot; no; nor; neitherअसतः  (असत्)adjective, neuter genitive singularnonexistentuntrue; wrong; bad; not existing
-T	विद्यते	विद्यतेis known	विद्यते  (विद्)verb: passive present 3rd person singulardetectto find; to discover; to meet or fall in with; to obtain
-T	भावो	भावःstate	भावः  (भाव)noun, masculine nominative singularbeingbecoming; being; existing; occurring
-T	नाभावो	नnotअभावःnonexistence	नparticlenotnot; no; nor; neitherअभावः  (अभाव)noun, masculine nominative singularnonexistencenon-existence; nullity; absence; non-entity
-T	विद्यते	विद्यतेis known	विद्यते  (विद्)verb: passive present 3rd person singulardetectto find; to discover; to meet or fall in with; to obtain
-T	सतः	सतःbeing	सतः  (अस्)present participle, neuter genitive singularexistto be; to live; to exist; to be present
-T	उभयोरपि	उभयोःbothअपिalso	उभयोः  (उभय)adjective, neuter genitive dualboth(a)both; of both kinds; in both ways; in both mannersअपिparticlesurelyalso; moreover; besides; assuredly
-T	दृष्टोऽन्तस्त्वनयोस्तत्त्वदर्शिभिः	दृष्टःseenअन्तःendतुbutअनयोःof theseतत्त्व-दर्शिभिःtruth-seer	दृष्टः  (दृश्)participle, masculine nominative singularseeto behold; to look at; to regard; to considerअन्तः  (अन्त)noun, masculine nominative singularendend; limit; boundary; termतुparticlenowdo; now; then; butअनयोः  (इदम्)pronoun, neuter genitive dualthisthis; (near deictic pronoun in Vedic)तत्त्वfirst part of a compoundtruthtrue or real state; truth; reality; (in phil.) a true principleदर्शिभिः  (दर्शिन्)adjective, masculine instrumental pluralconversant(p)ifc. seeing; looking at; observing; examining
-V	bg	2.17		Know That to be indestructible by whom all this is pervaded. Nor can any work the destruction of that imperishable One.		अविनाशितुतद्विद्धियेनसर्वमिदंततम्~।विनाशमव्ययस्यास्यनकश्चित्कर्तुमर्हति~॥ १७ ॥	9
-T	अविनाशि	अविनाशिnot perishing	अnegative prefixnotnot; un-; in-विनाशि  (विनाशिन्)adjective, neuter accusative singularperishing; undergoing transformation; (mostly ifc.) destructive; destroying
-T	तु	तुbut	तुparticlenowdo; now; then; but
-T	तद्विद्धि	तत्thatविद्धिknow!	तत्  (तद्)pronoun, neuter accusative singularthisthis; gleicherविद्धि  (विद्)verb: present imperative 2nd person singularknowto know; to understand; to learn; to be conscious of
-T	येन	येनby which	येन  (यद्)pronoun, neuter instrumental singularwhichwhat; which; who
-T	सर्वमिदं	सर्वम्allइदम्this	सर्वम्  (सर्व)pronoun, neuter nominative singularall(a)whole; entire; all; everyइदम्pronoun, neuter nominative singularthisthis; (near deictic pronoun in Vedic)
-T	ततम्	ततम्pervaded	ततम्  (तन्)participle, neuter nominative singularexpandto extend; to spread; to be diffused (as light) over; to shine
-T	विनाशमव्ययस्यास्य	विनाशम्destructionअव्ययस्यimperishableअस्यof this	विनाशम्  (विनाश)noun, masculine accusative singulardestructionutter loss; annihilation; perdition; destructionअव्ययस्य  (अव्यय)adjective, neuter genitive singularimperishablenot liable to change; imperishable; undecaying; parsimoniousअस्य  (इदम्)pronoun, neuter genitive singularthisthis; (near deictic pronoun in Vedic)
-T	न	नnot	नparticlenotnot; no; nor; neither
-T	कश्चित्कर्तुमर्हति	कश्चिद्someoneकर्तुम्to doअर्हतिought	कश्चिद्  (कश्चित्)pronoun, masculine nominative singularany(a)someone; something; anyकर्तुम्  (कृ)infinitivecauseto make like or similar; to consider equivalent; to reduce anything to; to cause to becomeअर्हति  (अर्ह्)verb: present 3rd person singularcanto deserve; to merit; to be worthy of; to be allowed to
-V	bg	2.18		These bodies of the embodied One, who is eternal, indestructible and immeasurable, are known as finite. Therefore fight, O Bhârata.		अन्तवन्तइमेदेहानित्यस्योक्ताःशरीरिणः~।अनाशिनोऽप्रमेयस्यतस्माद्युध्यस्वभारत~॥ १८ ॥	8
-T	अन्तवन्त	अन्तवन्तःperishable	अन्तवन्तः  (अन्तवत्)adjective, masculine nominative pluralperishablehaving an end or term; limited; perishable; containing a word which has the meaning of anta
-T	इमे	इमेthese	इमे  (इदम्)pronoun, masculine nominative pluralthisthis; (near deictic pronoun in Vedic)
-T	देहा	देहाःbodies	देहाः  (देह)noun, masculine nominative pluralbodyform; shape; mass; bulk (as of a cloud)
-T	नित्यस्योक्ताः	नित्यस्यeternalउक्ताःsaid	नित्यस्य  (नित्य)adjective, masculine genitive singulareverlastinginnate; native; one's own (opp. to arana); continualउक्ताः  (वच्)participle, masculine nominative pluralsayto speak; to say; to tell; to declare
-T	शरीरिणः	शरीरिणःof man	शरीरिणः  (शरीरिन्)noun, masculine genitive singularmanan embodied being; creature; a man; the soul
-T	अनाशिनोऽप्रमेयस्य	अनाशिनःnot perishingअप्रमेयस्यnot to be measured	अnegative prefixnotnot; un-; in-नाशिनः  (नाशिन्)adjective, masculine genitive singularperishing; perishable; ifc. destroying; removingअnegative prefixnotnot; un-; in-प्रमेयस्य  (प्रमा)gerundive (to be ...), masculine genitive singularto measure; to mete out; to estimate; to form
-T	तस्माद्युध्यस्व	तस्मात्thereforeयुध्यस्वfight!	तस्मात्adverbthereforethereforeयुध्यस्व  (युध्)verb: present imperative 2nd person singularfightto fight; to wage war; to fight with
-T	भारत	भारतO Bharata	भारतnoun, masculine vocative singularBhârataactor; fire; a descendant of Bharata; name of the author of RV, V. 27
-V	bg	2.19		He who regardeth this as a slayer, and he who thinketh he is slain, both of them are ignorant. He slayeth not, nor is he slain.	The dweller in the body.	यएनंवेत्तिहन्तारंयश्चैनंमन्यतेहतम्~।उभौतौनविजानीतोनायंहन्तिनहन्यते~॥ १९ ॥	15
-T	य	यःwho	यः  (यद्)pronoun, masculine nominative singularwhowhat; which; who
-T	एनं	एनम्him	एनम्  (एनद्)pronoun, masculine accusative singularthisthis; (anaphoric pronoun in Vedic)
-T	वेत्ति	वेत्तिknows	वेत्ति  (विद्)verb: present 3rd person singularknowto know; to understand; to learn; to be conscious of
-T	हन्तारं	हन्तारम्killer	हन्तारम्  (हन्तृ)adjective, masculine accusative singularkillerkilling; robber; destroyer
-T	यश्चैनं	यःwhoचandएनम्him	यः  (यद्)pronoun, masculine nominative singularwhowhat; which; whoचconjunctionandand; both; also; moreoverएनम्  (एनद्)pronoun, masculine accusative singularthisthis; (anaphoric pronoun in Vedic)
-T	मन्यते	मन्यतेthinks	मन्यते  (मन्)verb: present 3rd person singularthink ofto think; to believe; to imagine; to suppose
-T	हतम्	हतम्slain	हतम्  (हन्)participle, masculine accusative singularkillto strike; to beat; to pound; to hammer
-T	उभौ	उभौboth	उभौ  (उभ्)pronoun, masculine nominative dualboth(a)both
-T	तौ	तौthey	तौ  (तद्)pronoun, masculine nominative dualhe,she,it (pers. pron.)this; gleicher
-T	न	नnot	नparticlenotnot; no; nor; neither
-T	विजानीतो	विजानीतःunderstand	विजानीतः  (विज्ञा)verb: present 3rd person dualknowto distinguish; to discern; to observe; to investigate
-T	नायं	नnotअयम्this	नparticlenotnot; no; nor; neitherअयम्  (इदम्)pronoun, masculine nominative singularthisthis; (near deictic pronoun in Vedic)
-T	हन्ति	हन्तिslays	हन्ति  (हन्)verb: present 3rd person singularkillto strike; to beat; to pound; to hammer
-T	न	नnot	नparticlenotnot; no; nor; neither
-T	हन्यते	हन्यतेis slain	हन्यते  (हन्)verb: passive present 3rd person singularkillto strike; to beat; to pound; to hammer
+V	bg	2.48		Perform action, O Dhananjaya, dwelling in union with the divine, renouncing attachments and balanced evenly in success and failure: equilibrium is called yoga.	Dwelling in yoga, union.	योगस्थःकुरुकर्माणिसङ्गंत्यक्त्वाधनञ्जय~।सिद्ध्यसिद्ध्योःसमोभूत्वासमत्वंयोगउच्यते~॥ ४८ ॥	12
+T	योगस्थः	योग-स्थःyoga-abiding	योग070स्थः6104
+T	कुरु	कुरुdo!	कुरु2613
+T	कर्माणि	कर्माणिactions	कर्माणि558
+T	सङ्गं	सङ्गम्attachment	सङ्गम्9147
+T	त्यक्त्वा	त्यक्त्वाhaving abandoned	त्यक्त्वा1461
+T	धनञ्जय	धनंजयO Dhananjaya	धनंजय16304
+T	सिद्ध्यसिद्ध्योः	सिद्धि-असिद्ध्योःin success-failures	सिद्धि01068असिद्ध्योः172870
+T	समो	समःequal	समः10113
+T	भूत्वा	भूत्वाhaving been	भूत्वा1420
+T	समत्वं	सम-त्वम्equalness	सम13123त्वम्538
+T	योग	योगःyoga	योगः236
+T	उच्यते	उच्यतेis said	उच्यते3711
+V	bg	2.49		Far lower than the Yoga of Discrimination is action, O Dhananjaya. Take thou refuge in the Pure Reason; pitiable are they who work for fruit.	Union with Buddhi, the innermost sheath (or vehicle) of Atma.Buddhi.	दूरेणह्यवरंकर्मबुद्धियोगाद्धनञ्जय~।बुद्धौशरणमन्विच्छकृपणाःफलहेतवः~॥ ४९ ॥	8
+T	दूरेण	दूरेणdistant	दूरेण962714
+T	ह्यवरं	हिforअवरम्below	हि121अवरम्182325
+T	कर्म	कर्मaction	कर्म58
+T	बुद्धियोगाद्धनञ्जय	बुद्धि-योगात्from intellect-yogaधनंजयO Dhananjaya	बुद्धि0165योगात्3536धनंजय16304
+T	बुद्धौ	बुद्धौin intellect	बुद्धौ6642
+T	शरणमन्विच्छ	शरणम्refugeअन्विच्छseek!	शरणम्11750अन्विच्छ262255
+T	कृपणाः	कृपणाःpitiable	कृपणाः282556
+T	फलहेतवः	फल-हेतवःfruit-causes	फल0132हेतवः20215
+V	bg	2.50		United to the Pure Reason one abandoneth here both good and evil deeds; therefore cleave thou to yoga; yoga is skill in action.	Buddhi.	बुद्धियुक्तोजहातीहउभेसुकृतदुष्कृते~।तस्माद्योगाययुज्यस्वयोगःकर्मसुकौशलम्~॥ ५० ॥	9
+T	बुद्धियुक्तो	बुद्धि-युक्तःintellect-harmonized	बुद्धि0165युक्तः1537
+T	जहातीह	जहातिcasts offइहhere	जहाति7129इह369
+T	उभे	उभेboth	उभे187659
+T	सुकृतदुष्कृते	सुकृत-दुष्कृतेgood deed-evil deeds	सुकृत01637दुष्कृते1522710
+T	तस्माद्योगाय	तस्मात्thereforeयोगायfor yoga	तस्मात्377योगाय8936
+T	युज्यस्व	युज्यस्वlet it be harmonized	युज्यस्व21937
+T	योगः	योगःyoga	योगः236
+T	कर्मसु	कर्मसुin actions	कर्मसु678
+T	कौशलम्	कौशलम्well-being	कौशलम्51319
+V	bg	2.51		The Sages, united to the Pure Reason, renounce the fruit which action yieldeth, and, liberated from the bonds of birth, they go to the blissful seat.	Buddhi.	कर्मजंबुद्धियुक्ताहिफलंत्यक्त्वामनीषिणः~।जन्मबन्धविनिर्मुक्ताःपदंगच्छन्त्यनामयम्~॥ ५१ ॥	9
+T	कर्मजं	कर्म-जम्action-born	कर्म08जम्3095
+T	बुद्धियुक्ता	बुद्धि-युक्ताःintellect-harmonized	बुद्धि0165युक्ताः4837
+T	हि	हिfor	हि121
+T	फलं	फलम्fruit	फलम्1182
+T	त्यक्त्वा	त्यक्त्वाhaving abandoned	त्यक्त्वा1461
+T	मनीषिणः	मनीषिणःwise	मनीषिणः28974
+T	जन्मबन्धविनिर्मुक्ताः	जन्म-बन्ध-विनिर्मुक्ताःbirth-bondage-abandoned	जन्म096बन्ध0395विनिर्मुक्ताः481513
+T	पदं	पदम्abode	पदम्11210
+T	गच्छन्त्यनामयम्	गच्छन्तिgoअनामयम्healthy	गच्छन्ति2541अनामयम्301228
+V	bg	2.52		When thy mind shall escape from this tangle of delusion, then thou shalt rise to indifference as to what has been heard and shall be heard.	Buddhi.	यदातेमोहकलिलंबुद्धिर्व्यतितरिष्यति~।तदागन्तासिनिर्वेदंश्रोतव्यस्यश्रुतस्यच~॥ ५२ ॥	10
+T	यदा	यदाwhen	यदा486
+T	ते	तेyour	ते239
+T	मोहकलिलं	मोह-कलिलम्delusion-large heap	मोह0618कलिलम्112523
+T	बुद्धिर्व्यतितरिष्यति	बुद्धिःintellectव्यतितरिष्यतिwill pass completely across	बुद्धिः1242व्यतितरिष्यति1033212
+T	तदा	तदाthen	तदा385
+T	गन्तासि	गन्तासिyou will go	गन्तासि6441
+T	निर्वेदं	निर्वेदम्despair	निर्वेदम्9943
+T	श्रोतव्यस्य	श्रोतव्यस्यto be heard	श्रोतव्यस्य19955
+T	श्रुतस्य	श्रुतस्यheard	श्रुतस्य18055
+T	च	चand	च41
+V	bg	2.53		When thy mind, bewildered by the Scriptures, shall stand immovable, fixed in contemplation, then shalt thou attain unto yoga.	Buddhi.Sruti.To union with Atma, the Self; yoga implies harmony with the divine will. The word translated contemplation is, as before, Samâdhi.	श्रुतिविप्रतिपन्नातेयदास्थास्यतिनिश्चला~।समाधावचलाबुद्धिस्तदायोगमवाप्स्यसि~॥ ५३ ॥	8
+T	श्रुतिविप्रतिपन्ना	श्रुति-विप्रतिपन्नाhearing-gone in different	श्रुति01106विप्रतिपन्ना853162
+T	ते	तेyour	ते239
+T	यदा	यदाwhen	यदा486
+T	स्थास्यति	स्थास्यतिwill stand	स्थास्यति10339
+T	निश्चला	निश्चलाmotionless	निश्चला561412
+T	समाधावचला	समाधौin samadhiअचलाunmoving	समाधौ22148अचला56421
+T	बुद्धिस्तदा	बुद्धिःintellectतदाthen	बुद्धिः1242तदा385
+T	योगमवाप्स्यसि	योगम्yogaअवाप्स्यसिyou will attain	योगम्936अवाप्स्यसि64169
+V	bg	2.54	Arjuna said:	What the mark, of him who is stable of mind, steadfast in contemplation, O Keshava? How doth the stable-minded talk, how doth he sit, how walk?	Prajnâ.Dhî.	अर्जुनउवाच~।स्थितप्रज्ञस्यकाभाषासमाधिस्थस्यकेशव~।स्थितधीःकिंप्रभाषेतकिमासीतव्रजेतकिम्~॥ ५४ ॥	13
+T	अर्जुन	अर्जुनःArjuna	अर्जुनः2Arjuna87
+T	उवाच	उवाचsaid	उवाच4111
+T	स्थितप्रज्ञस्य	स्थित-प्रज्ञस्यof stood-wisdom	स्थित1939प्रज्ञस्य32700
+T	का	काwho	का6327
+T	भाषा	भाषाspeech	भाषा122028
+T	समाधिस्थस्य	समाधि-स्थस्यsamadhi-abiding	समाधि0407स्थस्य49104
+T	केशव	केशवO Keshava	केशव16402
+T	स्थितधीः	स्थित-धीःstood-thought	स्थित1939धीः2279
+T	किं	किम्what	किम्2427
+T	प्रभाषेत	प्रभाषेतshould speak	प्रभाषेत532927
+T	किमासीत	किम्whatआसीतshould sit	किम्3361आसीत53125
+T	व्रजेत	व्रजेतshould go	व्रजेत53386
+T	किम्	किम्what	किम्3361
+V	bg	2.55	The Blessed Lord said:	When a man abandoneth, O Pârtha, all the desires of the heart, and is satisfied in the Self by the Self, then is he called stable in mind.	Manah.Prajnâ.	श्रीभगवानुवाच~।प्रजहातियदाकामान्सर्वान्पार्थमनोगतान्~।आत्मन्येवात्मनातुष्टःस्थितप्रज्ञस्तदोच्यते~॥ ५५ ॥	8
+T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री073भगवान्267उवाच4111
+T	प्रजहाति	प्रजहातिcasts off	प्रजहाति7963
+T	यदा	यदाwhen	यदा486
+T	कामान्सर्वान्पार्थ	कामान्desiresसर्वान्allपार्थO son of Pritha	कामान्4292सर्वान्6824पार्थ1652
+T	मनोगतान्	मनः-गतान्mind-gone	मनः032गतान्26641
+T	आत्मन्येवात्मना	आत्मनिin selfएवindeedआत्मनाwith self	आत्मनि227एव14आत्मना447
+T	तुष्टः	तुष्टःpleased	तुष्टः142678
+T	स्थितप्रज्ञस्तदोच्यते	स्थित-प्रज्ञःstood-wisdomतदाthenउच्यतेis said	स्थित1939प्रज्ञः2700तदा385उच्यते3711
+V	bg	2.56		He whose mind is free from anxiety amid pains, indifferent amid pleasures, loosed frompassion, fear and anger, is called a sage of stable mind.	Prajnâ.A Muni, i.e., a saint or ascetic: in its original meaning, one who observed the vow of silence.Dhî.	दुःखेष्वनुद्विग्नमनाःसुखेषुविगतस्पृहः~।वीतरागभयक्रोधःस्थितधीर्मुनिरुच्यते~॥ ५६ ॥	5
+T	दुःखेष्वनुद्विग्नमनाः	दुःखेषुin painsअनुद्विग्न-मनाःfree from apprehension-mind	दुःखेषु6797अनुद्विग्न81821मनाः232
+T	सुखेषु	सुखेषुin happiness	सुखेषु6753
+T	विगतस्पृहः	विगत-स्पृहःgone away-longing	विगत19339स्पृहः21040
+T	वीतरागभयक्रोधः	वीत-राग-भय-क्रोधःpassed-passion-fear-anger	वीत19340राग0201भय0398क्रोधः2243
+T	स्थितधीर्मुनिरुच्यते	स्थित-धीःstood-thoughtमुनिःsageउच्यतेis said	स्थित1939धीः2279मुनिः2228उच्यते3711
+V	bg	2.57		He who on every side is without attachments, whatever hap of fair and foul, who neither likes nor dislikes, of such a one the understanding is well poised.	Prajnâ.	यःसर्वत्रानभिस्नेहस्तत्तत्प्राप्यशुभाशुभम्~।नाभिनन्दतिनद्वेष्टितस्यप्रज्ञाप्रतिष्ठिता~॥ ५७ ॥	9
+T	यः	यःwho	यः105
+T	सर्वत्रानभिस्नेहस्तत्तत्प्राप्य	सर्वत्रeverywhereअनभिस्नेहःwithout affectionतत्thatतत्thatप्राप्यhaving attained	सर्वत्र3105अनभिस्नेहः62199तत्243तत्243प्राप्य1474
+T	शुभाशुभम्	शुभ-अशुभम्auspicious-evil	शुभ8632अशुभम्30366
+T	नाभिनन्दति	नnotअभिनन्दतिpleases	न10अभिनन्दति71244
+T	न	नnot	न10
+T	द्वेष्टि	द्वेष्टिhates	द्वेष्टि7278
+T	तस्य	तस्यhis	तस्य453
+T	प्रज्ञा	प्रज्ञाwisdom	प्रज्ञा12267
+T	प्रतिष्ठिता	प्रतिष्ठिताestablished	प्रतिष्ठिता85547
+V	bg	2.58		When, again, as a tortoise draws in on all sides its limbs, he withdraws his senses from the objects of sense, then is his understanding well poised.	Prajnâ.	यदासंहरतेचायंकूर्मोऽङ्गानीवसर्वशः~।इन्द्रियाणीन्द्रियार्थेभ्यस्तस्यप्रज्ञाप्रतिष्ठिता~॥ ५८ ॥	8
+T	यदा	यदाwhen	यदा486
+T	संहरते	संहरतेbrings	संहरते73319
+T	चायं	चandअयम्this	च41अयम्1016
+T	कूर्मोऽङ्गानीव	कूर्मःtortoiseअङ्गानिlimbs of the bodyइवlike	कूर्मः22549अङ्गानि551214इव147
+T	सर्वशः	सर्वशःwholly	सर्वशः3344
+T	इन्द्रियाणीन्द्रियार्थेभ्यस्तस्य	इन्द्रियाणिsensesइन्द्रिय-अर्थेभ्यःfrom sense-purposesतस्यhis	इन्द्रियाणि5564इन्द्रिय0100अर्थेभ्यः13544तस्य453
+T	प्रज्ञा	प्रज्ञाwisdom	प्रज्ञा12267
+T	प्रतिष्ठिता	प्रतिष्ठिताestablished	प्रतिष्ठिता85547
+V	bg	2.59		The objects of sense, but not the relish for them, turn away from an abstemious dweller in the body; and even relish turneth away from him after the Supreme is seen.	The objects turn away when rejected, but still desire for them remains; even desire is lost when the Supreme is seen.	विषयाविनिवर्तन्तेनिराहारस्यदेहिनः~।रसवर्जंरसोऽप्यस्यपरंदृष्ट्वानिवर्तते~॥ ५९ ॥	9
+T	विषया	विषयाःsense-objects	विषयाः20146
+T	विनिवर्तन्ते	विनिवर्तन्तेturn back	विनिवर्तन्ते251514
+T	निराहारस्य	निराहारस्यhaving no food	निराहारस्य492775
+T	देहिनः	देहिनःof embodied one	देहिनः32222
+T	रसवर्जं	रस-वर्जम्taste-with the exception of	रस0637वर्जम्31608
+T	रसोऽप्यस्य	रसःtasteअपिalsoअस्यof this	रसः2460अपि16अस्य4516
+T	परं	परम्supreme	परम्2430
+T	दृष्ट्वा	दृष्ट्वाhaving seen	दृष्ट्वा1418
+T	निवर्तते	निवर्ततेturns back	निवर्तते7328

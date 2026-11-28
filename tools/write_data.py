@@ -20,6 +20,13 @@ data/books.txt      B<TAB>id<TAB>title<TAB>Devanagari title<TAB>short title<TAB>
 data/index.txt      "fff oooooo": verse k of the library is record k (fixed width): its file and byte
                     offset; the books follow each other in BOOKS order (the verse's V line says which
                     book and verse it is, and the app checks that)
+data/gram.txt       the grammar labels ("noun, masculine nominative singular"): line k is label k; the
+                    app reads it once, and a word gives its grammar as k
+data/xNN.txt        the lexicon: entry k is in file k // X (X: books.txt's X line), its line k % X after
+                    the first; the first line is the byte offsets of the entries in the file. An entry
+                    is "k\tbase form (Devanagari, empty when it is the word itself)\x1fdictionary
+                    meaning". The word page seeks to its entries; without seek it reads the file from
+                    the top, and the most frequent entries come first, so that mostly stops early.
 data/vNNN.txt       a verse is one V line, then one T line per printed word:
   V<TAB>book<TAB>ref<TAB>speaker<TAB>english<TAB>notes<TAB>shloka<TAB>n
     notes separated by \\x1f (Besant's footnotes, or Vivekananda's commentary, a paragraph each);
@@ -27,7 +34,7 @@ data/vNNN.txt       a verse is one V line, then one T line per printed word:
     word, or punctuation marked with a leading ~ (। or ॥ १२ ॥)
   T<TAB>printed word<TAB>padas<TAB>words
     padas: pada\\x1fgloss, separated by \\x1e (the padachheda of this word, with the short meaning)
-    words: label\\x1fgrammar\\x1fsense\\x1fmeaning, separated by \\x1e (the word page)
+    words: word\\x1fgrammar k\\x1fsense\\x1flexicon k, separated by \\x1e (the word page)
 English is folded to the letters the reader's system font has (Krishna, Ârya), as Besant writes it.
 """
 import json, os, re, sys
@@ -40,7 +47,9 @@ sys.path.insert(0, HERE)
 import gloss  # noqa: E402
 from gloss import pada_gloss  # noqa: E402
 
-FILES_MAX = 120              # xtpack takes 128 data files: banks.tsv, books.txt and index.txt, and a few spare
+LEX_FILES = 20               # the lexicon (about 200 KB) in files of about 10 KB
+FILES_MAX = 128 - 4 - LEX_FILES - 2   # xtpack takes 128 data files: banks.tsv, books.txt, index.txt, gram.txt,
+                                      # the lexicon, and two spare
 SMALL = {'of', 'the', 'and', 'by', 'from', 'between', 'a', 'to', 'in'}
 MEAN_MAX = 160               # dictionary meanings on the word page are cut here
 
@@ -71,6 +80,15 @@ BOOKS = [
                 'those were analysed for this app in the same terms.',
                 "The numbering is Vivekananda's: 51, 55, 56 and 33 sutras. He counts 3.22, and gives the "
                 'disputed 4.16 in a note, so his 4.16 to 4.33 are 4.17 to 4.34 in most editions.']),
+    dict(id='av', src='av.json', glossary='glossary_av.tsv', title='The Ashtavakra Gita', deva='अष्टावक्रगीता',
+         short='Ashtavakra Gita', tag='Ashtavakra', chapter='Chapter', verse='verse', verses='verses',
+         sub='Richards translation, padachheda', notes='notes',
+         about=['Translation: John Richards (1994), presented by him to the public domain, as on Wikisource.',
+                'Sanskrit text, padachheda, grammar and meanings: the Digital Corpus of Sanskrit (DCS), Oliver '
+                'Hellwig 2010-2024, CC BY 4.0, which has the whole text verse by verse; the Devanagari is written '
+                'from it. Eight verses where the corpus has a typo or leaves words out were analysed for this app.',
+                'The book has no chapter titles: a chapter is listed by who speaks and the first words of its '
+                'translation.']),
 ]
 
 # IAST letters the reader's system font may lack, written the way Besant writes them (Krishna, Ârya)
@@ -120,6 +138,25 @@ def cut(s, n):
     return (s.rsplit(';', 1)[0] if ';' in s else s.rsplit(' ', 1)[0]).rstrip(' ;,')
 
 
+class Table:
+    """strings to numbers, the most frequent first (numbered once all are counted)"""
+    def __init__(self):
+        self.count, self.order = {}, None
+
+    def key(self, s):
+        self.count[s] = self.count.get(s, 0) + 1
+        return s
+
+    def number(self):
+        ranked = sorted(self.count, key=lambda s: (-self.count[s], s))
+        self.order = {s: k for k, s in enumerate(ranked)}
+        return ranked
+
+
+GRAM, LEX = Table(), Table()
+MARK = re.compile('\x02([GL])(.*?)\x03', re.S)     # a string to number once the tables are counted
+
+
 def verse_records(book, ch, v):
     ref = '%d.%d' % (ch['n'], v['v'])
     lines, toks = [], []
@@ -143,11 +180,12 @@ def verse_records(book, ch, v):
             units = [(t['d'], ' '.join(pada_gloss(g) for g in gs))]
         words = []
         for w in t['w']:
-            label = w['d'] if w['ld'] in (w['d'], '') else '%s  (%s)' % (w['d'], w['ld'])
             sense, mean = w['sense'], w['mean']
             if not sense and not mean:     # a word the dictionary lacks: the glossary's meaning
                 mean = gloss.base_meaning(w)
-            words.append('\x1f'.join([deva(label), clean(w['gram']), cut(sense, 60), cut(mean, MEAN_MAX)]))
+            gram = GRAM.key(clean(w['gram']))
+            lex = LEX.key(deva(w['ld'] if w['ld'] != w['d'] else '') + '\x1f' + cut(mean, MEAN_MAX))
+            words.append('\x1f'.join([deva(w['d']), '\x02G' + gram + '\x03', cut(sense, 60), '\x02L' + lex + '\x03']))
         out.append('\t'.join(['T', deva(t['d']), '\x1e'.join(deva(p) + '\x1f' + clean(g) for p, g in units),
                               '\x1e'.join(words)]))
     return ref, out
@@ -177,7 +215,7 @@ def chapter_title(ch):
 def main():
     os.makedirs(DATA, exist_ok=True)
     for f in os.listdir(DATA):           # this script's files, and those of earlier versions
-        if re.match(r'^(v\d\d\d|gita\d\d|pool\d\d|poolidx|index|chapters|books)\.txt$', f):
+        if re.match(r'^(v\d\d\d|x\d\d|gita\d\d|pool\d\d|poolidx|index|chapters|books|gram)\.txt$', f):
             os.remove(os.path.join(DATA, f))
     verses, books_txt = [], []
     for bi, book in enumerate(BOOKS, 1):
@@ -190,10 +228,16 @@ def main():
                                         chapter_name(ch)]))
             for v in ch['verses']:
                 ref, lines = verse_records(book, ch, v)
-                verses.append((bi, ch['n'], v['v'], ('\n'.join(lines) + '\n').encode('utf-8')))
+                verses.append((bi, ch['n'], v['v'], '\n'.join(lines) + '\n'))
         books_txt += ['\t'.join(['A', book['id'], clean(p)]) for p in book['about']]
     gloss.use_glossary(None)
     books_txt += ['\t'.join(['A', '*', clean(p)]) for p in ABOUT]
+    grams, lexicon = GRAM.number(), LEX.number()
+    per = -(-len(lexicon) // LEX_FILES)
+    books_txt.append('X\t%d' % per)
+    table = {'G': GRAM.order, 'L': LEX.order}
+    verses = [(b, c, v, MARK.sub(lambda m: str(table[m.group(1)][m.group(2)]), text).encode('utf-8'))
+              for b, c, v, text in verses]
     total = sum(len(b) for *_k, b in verses)
     target = max(12_000, total // FILES_MAX + 1)
     while True:                          # files as small as the file count allows
@@ -215,11 +259,29 @@ def main():
             fh.write('%03d %06d\n' % (f, off))
     with open(os.path.join(DATA, 'books.txt'), 'w', encoding='utf-8', newline='\n') as fh:
         fh.write('\n'.join(books_txt) + '\n')
+    with open(os.path.join(DATA, 'gram.txt'), 'w', encoding='utf-8', newline='\n') as fh:
+        fh.write('\n'.join(grams) + '\n')
+    lex_sizes = []
+    for k0 in range(0, len(lexicon), per):
+        entries = [('%d\t%s\n' % (k, lexicon[k])).encode('utf-8') for k in range(k0, min(k0 + per, len(lexicon)))]
+        head = b''
+        while True:                      # the offsets count the line of offsets itself
+            offs, pos = [], len(head)
+            for e in entries:
+                offs.append(pos); pos += len(e)
+            new = (' '.join(map(str, offs)) + '\n').encode('ascii')
+            if new == head:
+                break
+            head = new
+        blob = head + b''.join(entries)
+        open(os.path.join(DATA, 'x%02d.txt' % (k0 // per)), 'wb').write(blob)
+        lex_sizes.append(len(blob))
     biggest = max(sum(len(p) for p in parts) for parts in files)
     longest = max(len(l) for *_k, b in verses for l in b.split(b'\n'))
     per_book = {book['id']: sum(1 for b, *_r in verses if b == bi) for bi, book in enumerate(BOOKS, 1)}
     print(f'{len(index)} verses {per_book} in {len(files)} files of at most {biggest} bytes, '
-          f'{total / 1e6:.2f} MB; longest line {longest} B')
+          f'{total / 1e6:.2f} MB; longest line {longest} B; {len(grams)} grammar labels; lexicon of '
+          f'{len(lexicon)} entries in {len(lex_sizes)} files of at most {max(lex_sizes)} bytes')
 
 
 if __name__ == '__main__':

@@ -1,75 +1,120 @@
-V	bg	4.31		The eaters of the life-giving remains of sacrifice go to the changeless Eternal. This world is not for the non-sacrificer, much less the other, O best of the Kurus.	Amrita: it is the elixir of immortality, and the amrita-remains, therefore, are foods that give immortality.	यज्ञशिष्टामृतभुजोयान्तिब्रह्मसनातनम्~।नायंलोकोऽस्त्ययज्ञस्यकुतोऽन्यःकुरुसत्तम~॥ ३१ ॥	8
-T	यज्ञशिष्टामृतभुजो	यज्ञ-शिष्ट-अमृत-भुजःsacrifice-anything that remains-immortal-enjoy	यज्ञfirst part of a compoundworship; devotion; prayer; praiseशिष्टfirst part of a compoundanything that remains or is left; remains; remnantअमृतfirst part of a compoundcollective body of immortals; world of immortality; heaven; eternityभुजः  (भुज्)adjective, masculine nominative pluralenjoying; eating; consuming; partaking of
-T	यान्ति	यान्तिgo	यान्ति  (या)verb: present 3rd person pluralto go; to move; to set out; to travel
-T	ब्रह्म	ब्रह्मBrahman	ब्रह्म  (ब्रह्मन्)noun, neuter accusative singularpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)
-T	सनातनम्	सनातनम्eternal	सनातनम्  (सनातन)adjective, neuter accusative singularperpetual; permanent; everlasting; primeval
-T	नायं	नnotअयम्this	नparticlenot; no; nor; neitherअयम्  (इदम्)pronoun, masculine nominative singularthis; (near deictic pronoun in Vedic)
-T	लोकोऽस्त्ययज्ञस्य	लोकःworldअस्तिisअयज्ञस्यnot offering a sacrifice	लोकः  (लोक)noun, masculine nominative singularfree or open space; room; place; scopeअस्ति  (अस्)verb: present 3rd person singularto be; to live; to exist; to be presentअयज्ञस्य  (अयज्ञ)adjective, masculine genitive singularnot offering a sacrifice
-T	कुतोऽन्यः	कुतःwhenceअन्यःother	कुतः  (कुतस्)adverbfrom whom?; from where? whence?; whereto? in which direction?; where?अन्यः  (अन्य)pronoun, masculine nominative singularother; another
-T	कुरुसत्तम	कुरुसत्तमO Arjuna	कुरुसत्तमnoun, masculine vocative singularname of Arjuna; name of Yudhishthira
-V	bg	4.32		Many and various sacrifices are thus spread out before the Eternal. Know thou that all these are born of action, and thus knowing thou shalt be free.	"In the Vedas" is another interpretation.	एवंबहुविधायज्ञावितताब्रह्मणोमुखे~।कर्मजान्विद्धितान्सर्वानेवंज्ञात्वाविमोक्ष्यसे~॥ ३२ ॥	10
-T	एवं	एवम्thus	एवम्adverbthus; in this way; in such a manner; such
-T	बहुविधा	बहुविधाःof many sorts	बहुविधाः  (बहुविध)adjective, masculine nominative pluralof many sorts or kinds; manifold; various
-T	यज्ञा	यज्ञाःsacrifices	यज्ञाः  (यज्ञ)noun, masculine nominative pluralworship; devotion; prayer; praise
-T	वितता	वितताःperformed	वितताः  (वितन्)participle, masculine nominative pluralperformto spread out or through or over; to cover; to pervade; to fill
-T	ब्रह्मणो	ब्रह्मणःof Brahman	ब्रह्मणः  (ब्रह्मन्)noun, masculine genitive singularone who Prays; a devot or religious man; a Brâhman who is a knower of Vedic texts or spells; one versed in sacred knowledge
-T	मुखे	मुखेin face	मुखे  (मुख)noun, neuter locative singularthe mouth; face; countenance; the beak of a bird
-T	कर्मजान्विद्धि	कर्म-जान्action-bornविद्धिknow!	कर्म  (कर्मन्)first part of a compoundact; action; performance; businessजान्  (ज)adjective, masculine accusative pluralifc. born or descended from; produced or caused by; born or produced in or at or upon; growing inविद्धि  (विद्)verb: present imperative 2nd person singularto know; to understand; to learn; to be conscious of
-T	तान्सर्वानेवं	तान्themसर्वान्allएवम्thus	तान्  (तद्)pronoun, masculine accusative pluralthis; gleicherसर्वान्  (सर्व)pronoun, masculine accusative pluralwhole; entire; all; everyएवम्adverbthus; in this way; in such a manner; such
-T	ज्ञात्वा	ज्ञात्वाhaving known	ज्ञात्वा  (ज्ञा)absolutive (having ...)to know; to have knowledge; to become acquainted with; to perceive
-T	विमोक्ष्यसे	विमोक्ष्यसेyou will liberate	विमोक्ष्यसे  (विमुच्)verb: future 2nd person singularto unloose; to unharness; to unyoke; to take off (clothes)
-V	bg	4.33		Better than the sacrifice of any objects is the sacrifice of wisdom, O Parantapa. All actions in their entirety, O Pârtha, culminate in wisdom.		श्रेयान्द्रव्यमयाद्यज्ञाज्ज्ञानयज्ञःपरन्तप~।सर्वंकर्माखिलंपार्थज्ञानेपरिसमाप्यते~॥ ३३ ॥	7
-T	श्रेयान्द्रव्यमयाद्यज्ञाज्ज्ञानयज्ञः	श्रेयान्betterद्रव्य-मयात्substance-made ofयज्ञात्from sacrificeज्ञान-यज्ञःknowledge-sacrifice	श्रेयान्  (श्रेयस्)adjective, masculine nominative singularmore splendid or beautiful; more excellent or distinguished; superior; preferableद्रव्यfirst part of a compounda substance; thing; object; the ingredients or materials of anythingमयात्  (मय)adjective, masculine ablative singularconsisting or made ofयज्ञात्  (यज्ञ)noun, masculine ablative singularworship; devotion; prayer; praiseज्ञानfirst part of a compoundknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)यज्ञः  (यज्ञ)noun, masculine nominative singularworship; devotion; prayer; praise
-T	परन्तप	परंतपO scorcher of foes	परंतपadjective, masculine vocative singulardestroying foes (said of heroes)
-T	सर्वं	सर्वम्all	सर्वम्  (सर्व)pronoun, neuter nominative singularwhole; entire; all; every
-T	कर्माखिलं	कर्मactionअखिलम्entire	कर्म  (कर्मन्)noun, neuter nominative singularact; action; performance; businessअखिलम्  (अखिल)adjective, neuter nominative singularwithout a gap; complete; whole
-T	पार्थ	पार्थO son of Pritha	पार्थnoun, masculine vocative singularpatr. of Tânva; metron. of Yudhishthira; name of a king of Kashmîra (son of Pangu) and of another man; the tree Terminalia Arjuna
-T	ज्ञाने	ज्ञानेin knowledge	ज्ञाने  (ज्ञान)noun, neuter locative singularknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)
-T	परिसमाप्यते	परिसमाप्यतेis fully completed	परिसमाप्यते  (परिसमाप्)verb: passive present 3rd person singularto be fully completed; to arrive at completion; to be contained in; to relate or belong to
-V	bg	4.34		Learn thou this by discipleship, by investigation, and by service. The wise, the seers of the essence of things, will instruct thee in wisdom.	Literally, falling at the feet, i.e., the feet of the teacher.	तद्विद्धिप्रणिपातेनपरिप्रश्नेनसेवया~।उपदेक्ष्यन्तितेज्ञानंज्ञानिनस्तत्त्वदर्शिनः~॥ ३४ ॥	8
-T	तद्विद्धि	तत्thatविद्धिknow!	तत्  (तद्)pronoun, neuter accusative singularthis; gleicherविद्धि  (विद्)verb: present imperative 2nd person singularto know; to understand; to learn; to be conscious of
-T	प्रणिपातेन	प्रणिपातेनwith falling at a person's feet	प्रणिपातेन  (प्रणिपात)noun, masculine instrumental singularfalling at a person's feet; prostration; humble submission to (gen.); salutation
-T	परिप्रश्नेन	परिप्रश्नेनwith question	परिप्रश्नेन  (परिप्रश्न)noun, masculine instrumental singularquestion; interrogation; inquiry about (comp.)
-T	सेवया	सेवयाwith going	सेवया  (सेवा)noun, feminine instrumental singulargoing or resorting to; visiting; frequenting; service
-T	उपदेक्ष्यन्ति	उपदेक्ष्यन्तिwill point out to	उपदेक्ष्यन्ति  (उपदिश्)verb: future 3rd person pluralto point out to; to indicate; to specify; to explain
-T	ते	तेfor you	ते  (त्वद्)pronoun, dative singularyou
-T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्  (ज्ञान)noun, neuter accusative singularknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)
-T	ज्ञानिनस्तत्त्वदर्शिनः	ज्ञानिनःwiseतत्त्व-दर्शिनःtruth-seer	ज्ञानिनः  (ज्ञानिन्)adjective, masculine nominative pluralknowing; endowed with knowledge or intelligence; wise; knowing the higher knowledge or knowledge of spiritतत्त्वfirst part of a compoundtrue or real state; truth; reality; (in phil.) a true principleदर्शिनः  (दर्शिन्)adjective, masculine nominative pluralifc. seeing; looking at; observing; examining
-V	bg	4.35		And having known this, thou shalt not again fall into this confusion, O Pândava; for by this thou wilt see all beings without exception in the Self, and thus in Me.		यज्ज्ञात्वानपुनर्मोहमेवंयास्यसिपाण्डव~।येनभूतान्यशेषेणद्रक्ष्यस्यात्मन्यथोमयि~॥ ३५ ॥	9
-T	यज्ज्ञात्वा	यत्whichज्ञात्वाhaving known	यत्  (यद्)pronoun, neuter accusative singularwhat; which; whoज्ञात्वा  (ज्ञा)absolutive (having ...)to know; to have knowledge; to become acquainted with; to perceive
-T	न	नnot	नparticlenot; no; nor; neither
-T	पुनर्मोहमेवं	पुनःagainमोहम्delusionएवम्thus	पुनः  (पुनर्)adverbback; home; in an opposite direction; again and againमोहम्  (मोह)noun, masculine accusative singularloss of consciousness; bewilderment; perplexity; distractionएवम्adverbthus; in this way; in such a manner; such
-T	यास्यसि	यास्यसिyou will go	यास्यसि  (या)verb: future 2nd person singularto go; to move; to set out; to travel
-T	पाण्डव	पाण्डवO son of Pandu	पाण्डवnoun, masculine vocative singulara son or descendant of Pându; the 5 reputed sons of Pându (pl.); name of a mountain; name of a country
-T	येन	येनby which	येन  (यद्)pronoun, neuter instrumental singularwhat; which; who
-T	भूतान्यशेषेण	भूतानिbeingsअशेषेणwithout remainder	भूतानि  (भूत)noun, neuter accusative pluralthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased personअशेषेण  (अशेष)adjective, neuter instrumental singularwithout remainder; entire; perfect; all
-T	द्रक्ष्यस्यात्मन्यथो	द्रक्ष्यसिyou will seeआत्मनिin selfअथnowउparticle	द्रक्ष्यसि  (दृश्)verb: future 2nd person singularto behold; to look at; to regard; to considerआत्मनि  (आत्मन्)noun, masculine locative singularthe breath; the soul; principle of life and sensation; the individual soulअथadverban auspicious and inceptive particle (not easily expressed in English); now; then; moreoverउparticlea particle; also; further; on the other hand
-T	मयि	मयिin me	मयि  (मद्)pronoun, locative singularI; we
-V	bg	4.36		Even if thou art the most sinful of all sinners, yet shalt thou cross over all sin by the raft of wisdom.		अपिचेदसिपापेभ्यःसर्वेभ्यःपापकृत्तमः~।सर्वंज्ञानप्लवेनैववृजिनंसन्तरिष्यसि~॥ ३६ ॥	9
-T	अपि	अपिalso	अपिparticlealso; moreover; besides; assuredly
-T	चेदसि	चेद्ifअसिyou are	चेद्conjunction(never found at the beginning of a sentence or verse) = ca; whenअसि  (अस्)verb: present 2nd person singularto be; to live; to exist; to be present
-T	पापेभ्यः	पापेभ्यःsin	पापेभ्यः  (पाप)adjective, masculine ablative pluralbad; wicked; evil; vile
-T	सर्वेभ्यः	सर्वेभ्यःall	सर्वेभ्यः  (सर्व)pronoun, masculine ablative pluralwhole; entire; all; every
-T	पापकृत्तमः	पाप-कृत्तमःsin-doing most of	पापfirst part of a compoundevil; misfortune; ill-luck; troubleकृत्तमः  (कृत्तम)adjective, masculine nominative singular(ifc.) doing most of ...
-T	सर्वं	सर्वम्all	सर्वम्  (सर्व)pronoun, neuter accusative singularwhole; entire; all; every
-T	ज्ञानप्लवेनैव	ज्ञान-प्लवेनwith knowledge-kind of aquatic birdएवindeed	ज्ञानfirst part of a compoundknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)प्लवेन  (प्लव)noun, masculine instrumental singulara kind of aquatic bird; a frog; a monkey; sheepएवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	वृजिनं	वृजिनम्guile	वृजिनम्  (वृजिन)noun, neuter accusative singularguile; sin; vice; wickedness
-T	सन्तरिष्यसि	संतरिष्यसिyou will cross	संतरिष्यसि  (संतृ)verb: future 2nd person singularto cross or traverse together; to pass through (acc.); to escape or be rescued from (abl.); to bring safely over
-V	bg	4.37		As the burning fire reduces fuel to ashes, O Arjuna, so doth the fire of wisdom reduce all actions to ashes.		यथैधांसिसमिद्धोऽग्निर्भस्मसात्कुरुतेऽर्जुन~।ज्ञानाग्निःसर्वकर्माणिभस्मसात्कुरुतेतथा~॥ ३७ ॥	6
-T	यथैधांसि	यथाasएधांसिfuels	यथाparticleaccording; as; likeएधांसि  (एधस्)noun, neuter accusative pluralfuel
-T	समिद्धोऽग्निर्भस्मसात्कुरुतेऽर्जुन	समिद्धःseted fire toअग्निःfireभस्मसात्or into ashesकुरुतेdoesअर्जुनO Arjuna	समिद्धः  (समिन्ध्)participle, masculine nominative singularto set fire to; to set alight; to light up; to kindleअग्निः  (अग्नि)noun, masculine nominative singularfire; sacrificial fire (of three kinds); the number three; the god of fireभस्मसात्adverbto or into ashesकुरुते  (कृ)verb: present 3rd person singularto make like or similar; to consider equivalent; to reduce anything to; to cause to becomeअर्जुनnoun, masculine vocative singularArjunaa peacock; cutaneous disease; Terminalia arjuna Bedd.; name of a man
-T	ज्ञानाग्निः	ज्ञान-अग्निःknowledge-fire	ज्ञानfirst part of a compoundknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)अग्निः  (अग्नि)noun, masculine nominative singularfire; sacrificial fire (of three kinds); the number three; the god of fire
-T	सर्वकर्माणि	सर्व-कर्माणिall-actions	सर्वfirst part of a compound (pronoun)whole; entire; all; everyकर्माणि  (कर्मन्)noun, neuter accusative pluralact; action; performance; business
-T	भस्मसात्कुरुते	भस्मसात्or into ashesकुरुतेdoes	भस्मसात्adverbto or into ashesकुरुते  (कृ)verb: present 3rd person singularto make like or similar; to consider equivalent; to reduce anything to; to cause to become
-T	तथा	तथाlikewise	तथाadverbin that manner; so; thus; yes
-V	bg	4.38		Verily there is no purifier in this world like wisdom; he that is perfected in yoga finds it in the Self in due season.		नहिज्ञानेनसदृशंपवित्रमिहविद्यते~।तत्स्वयंयोगसंसिद्धःकालेनात्मनिविन्दति~॥ ३८ ॥	10
-T	न	नnot	नparticlenot; no; nor; neither
-T	हि	हिfor	हिparticlefor; because; on account of
-T	ज्ञानेन	ज्ञानेनwith knowledge	ज्ञानेन  (ज्ञान)noun, neuter instrumental singularknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)
-T	सदृशं	सदृशम्like	सदृशम्  (सदृश)adjective, neuter nominative singularlike; resembling
-T	पवित्रमिह	पवित्रम्purifierइहhere	पवित्रम्  (पवित्र)noun, neuter nominative singulara means of purification; filter; strainer; Kusha grassइहadverbin this place; here; to this place; in this world
-T	विद्यते	विद्यतेis known	विद्यते  (विद्)verb: passive present 3rd person singularto find; to discover; to meet or fall in with; to obtain
-T	तत्स्वयं	तत्thatस्वयम्oneself	तत्  (तद्)pronoun, neuter accusative singularthis; gleicherस्वयम्adverbself; one's self (applicable to all persons); of or by one's self spontaneously; voluntarily
-T	योगसंसिद्धः	योग-संसिद्धःyoga-accomplished	योगfirst part of a compoundthe act of yoking; joining; attaching; harnessingसंसिद्धः  (संसिध्)participle, masculine nominative singularto be accomplished or performed thoroughly; to succeed; to attain beatitude or bliss
-T	कालेनात्मनि	कालेनwith timeआत्मनिin self	कालेन  (काल)noun, masculine instrumental singulartime; the proper time or season for; a spot; tenseआत्मनि  (आत्मन्)noun, masculine locative singularthe breath; the soul; principle of life and sensation; the individual soul
-T	विन्दति	विन्दतिknows	विन्दति  (विद्)verb: present 3rd person singularto find; to discover; to meet or fall in with; to obtain
+V	bg	8.8		With the mind not wandering after aught else, harmonised by continual practice, constantly meditating, O Pârtha, one goeth to the Spirit supreme, divine.	Chetah.	अभ्यासयोगयुक्तेनचेतसानान्यगामिना~।परमंपुरुषंदिव्यंयातिपार्थानुचिन्तयन्~॥ ८ ॥	8
+T	अभ्यासयोगयुक्तेन	अभ्यास-योग-युक्तेनpractice-yoga-harmonized	अभ्यास0357योग070युक्तेन14137
+T	चेतसा	चेतसाwith mind	चेतसा52136
+T	नान्यगामिना	नnotअन्य-गामिनाother-going anywhere	न10अन्य13217गामिना962592
+T	परमं	परमम्supreme	परमम्3398
+T	पुरुषं	पुरुषम्person	पुरुषम्981
+T	दिव्यं	दिव्यम्divine	दिव्यम्33191
+T	याति	यातिgoes	याति779
+T	पार्थानुचिन्तयन्	पार्थO son of Prithaअनुचिन्तयन्meditating	पार्थ1652अनुचिन्तयन्402226
+V	bg	8.9		He who thinketh upon the Ancient, the Omniscient, the All-Ruler, minuter than the minute, the supporter of all, of form unimaginable, refulgent as the sun beyond the darkness,		कविंपुराणमनुशासितारमणोरणीयांसमनुस्मरेद्यः~।सर्वस्यधातारमचिन्त्यरूपमादित्यवर्णंतमसःपरस्तात्~॥ ९ ॥	6
+T	कविं	कविम्seer	कविम्9522
+T	पुराणमनुशासितारमणोरणीयांसमनुस्मरेद्यः	पुराणम्ancientअनुशासितारम्governingअणोःfineअणीयांसम्smallerअनुस्मरेत्should rememberयःwho	पुराणम्33698अनुशासितारम्332243अणोः1492169अणीयांसम्332168अनुस्मरेत्53856यः105
+T	सर्वस्य	सर्वस्यall	सर्वस्य10124
+T	धातारमचिन्त्यरूपमादित्यवर्णं	धातारम्supporterअचिन्त्य-रूपम्inconceivable-formआदित्य-वर्णम्Aditya-caste	धातारम्9930अचिन्त्य81857रूपम्958आदित्य0827वर्णम्9995
+T	तमसः	तमसःfrom darkness	तमसः43138
+T	परस्तात्	परस्तात्further away	परस्तात्31828
+V	bg	8.10		In the time of forthgoing, with unshaken mind, fixed in devotion, by the power of yoga drawing together his life-breath in the centre of the two eyebrows, he goeth to this Spirit, supreme, divine.	Manah.	प्रयाणकालेमनसाऽचलेनभक्त्यायुक्तोयोगबलेनचैव~।भ्रुवोर्मध्येप्राणमावेश्यसम्यक्सतंपरंपुरुषमुपैतिदिव्यम्~॥ १० ॥	14
+T	प्रयाणकाले	प्रयाण-कालेin departure-time	प्रयाण0831काले22106
+T	मनसाऽचलेन	मनसाwith mindअचलेनunmoving	मनसा5232अचलेन96421
+T	भक्त्या	भक्त्याwith devotion	भक्त्या54227
+T	युक्तो	युक्तःharmonized	युक्तः1537
+T	योगबलेन	योग-बलेनwith yoga-strength	योग070बलेन52285
+T	चैव	चandएवindeed	च41एव14
+T	भ्रुवोर्मध्ये	भ्रुवोःof eyebrowsमध्येin middle	भ्रुवोः1201473मध्ये27288
+T	प्राणमावेश्य	प्राणम्breathआवेश्यhaving fixed	प्राणम्9284आवेश्य14880
+T	सम्यक्	सम्यक्rightlyसhe	सम्यक्3628स103
+T	स	सhe	स10he,she,it (pers. pron.)3
+T	तं	तम्him	तम्463
+T	परं	परम्supreme	परम्4630
+T	पुरुषमुपैति	पुरुषम्personउपैतिcomes to	पुरुषम्981उपैति7313
+T	दिव्यम्	दिव्यम्divine	दिव्यम्33191
+V	bg	8.11		That which is declared indestructible by the Veda-knowers, that which the controlled and passion-free enter, that desiring which Brahmacharya is performed, that path I will declare to thee with brevity.	The vow of continence.	यदक्षरंवेदविदोवदन्तिविशन्तियद्यतयोवीतरागाः~।यदिच्छन्तोब्रह्मचर्यंचरन्तितत्तेपदंसङ्ग्रहेणप्रवक्ष्ये~॥ ११ ॥	13
+T	यदक्षरं	यत्whichअक्षरम्imperishable	यत्245अक्षरम्11497
+T	वेदविदो	वेद-विदःVeda-know	वेद0489विदः28176
+T	वदन्ति	वदन्तिspeak	वदन्ति25462
+T	विशन्ति	विशन्तिenter	विशन्ति25252
+T	यद्यतयो	यत्whichयतयःascetics	यत्245यतयः20984
+T	वीतरागाः	वीत-रागाःpassed-passion	वीत19340रागाः20556
+T	यदिच्छन्तो	यत्whichइच्छन्तःdesiring	यत्245इच्छन्तः8288
+T	ब्रह्मचर्यं	ब्रह्मचर्यम्study of the Veda	ब्रह्मचर्यम्111462
+T	चरन्ति	चरन्तिmove	चरन्ति25204
+T	तत्ते	तत्thatतेfor you	तत्243ते739
+T	पदं	पदम्abode	पदम्11210
+T	सङ्ग्रहेण	संग्रहेणwith welfare	संग्रहेण44755
+T	प्रवक्ष्ये	प्रवक्ष्येI will declare	प्रवक्ष्ये88126
+V	bg	8.12		All the gates closed, the mind confined in the heart, the life-breath fixed in his own head, concentrated by yoga,	The gates of the body, i.e., the sense-organs.	सर्वद्वाराणिसंयम्यमनोहृदिनिरुध्यच~।मूर्ध्न्याधायात्मनःप्राणमास्थितोयोगधारणाम्~॥ १२ ॥	9
+T	सर्वद्वाराणि	सर्व-द्वाराणिall-gates	सर्व1319द्वाराणि55440
+T	संयम्य	संयम्यhaving restrained	संयम्य14471
+T	मनो	मनःmind	मनः1132
+T	हृदि	हृदिin heart	हृदि27301
+T	निरुध्य	निरुध्यhaving held back	निरुध्य141406
+T	च	चand	च41
+T	मूर्ध्न्याधायात्मनः	मूर्ध्निin foreheadआधायhaving placedआत्मनःof self	मूर्ध्नि221480आधाय14876आत्मनः327
+T	प्राणमास्थितो	प्राणम्breathआस्थितःresorted to	प्राणम्9284आस्थितः15135
+T	योगधारणाम्	योग-धारणाम्yoga-act of holding	योग070धारणाम्361380
+V	bg	8.13		"Aum!" the one syllabled Eternal, reciting, thinking upon Me, he who goeth forth, abandoning the body, he goeth on the highest path.		ओमित्येकाक्षरंब्रह्मव्याहरन्मामनुस्मरन्~।यःप्रयातित्यजन्देहंसयातिपरमांगतिम्~॥ १३ ॥	10
+T	ओमित्येकाक्षरं	ॐOmइतिthusएक-अक्षरम्one-imperishable	ॐ76783इति117एक90199अक्षरम्11497
+T	ब्रह्म	ब्रह्मBrahman	ब्रह्म1133
+T	व्याहरन्मामनुस्मरन्	व्याहरत्utteredमाम्meअनुस्मरन्remembering	व्याहरत्1103224माम्382अनुस्मरन्40856
+T	यः	यःwho	यः105
+T	प्रयाति	प्रयातिdeparts	प्रयाति7708
+T	त्यजन्देहं	त्यजन्abandoningदेहम्body	त्यजन्4061देहम्965
+T	स	सhe	स103
+T	याति	यातिgoes	याति779
+T	परमां	परमाम्supreme	परमाम्7998
+T	गतिम्	गतिम्goal	गतिम्36117
+V	bg	8.14		He who constantly thinketh upon Me, not thinking ever of another, of him I am easily reached, O Pârtha, of this ever-harmonised Yogî.		अनन्यचेताःसततंयोमांस्मरतिनित्यशः~।तस्याहंसुलभःपार्थनित्ययुक्तस्ययोगिनः~॥ १४ ॥	11
+T	अनन्यचेताः	अनन्य-चेताःnot other-mind	अन्34not15अन्य13217चेताः2136
+T	सततं	सततम्always	सततम्3110
+T	यो	यःwho	यः105
+T	मां	माम्me	माम्382
+T	स्मरति	स्मरतिremembers	स्मरति7232
+T	नित्यशः	नित्यशःalways	नित्यशः32761
+T	तस्याहं	तस्यhisअहम्I	तस्य453अहम्212
+T	सुलभः	सुलभःeasy to be obtained	सुलभः63390
+T	पार्थ	पार्थO son of Pritha	पार्थ1652
+T	नित्ययुक्तस्य	नित्य-युक्तस्यeternal-harmonized	नित्य8162युक्तस्य6537
+T	योगिनः	योगिनःof yogi	योगिनः3248
+V	bg	8.15		Having come to Me, these Mahâtmâs come not again to birth, the place of pain, non-eternal; they have gone to the highest bliss.		मामुपेत्यपुनर्जन्मदुःखालयमशाश्वतम्~।नाप्नुवन्तिमहात्मानःसंसिद्धिंपरमांगताः~॥ १५ ॥	8
+T	मामुपेत्य	माम्meउपेत्यhaving come to	माम्382उपेत्य14313
+T	पुनर्जन्म	पुनर्जन्मrebirth	पुनर्जन्म11951
+T	दुःखालयमशाश्वतम्	दुःख-आलयम्pain-houseअशाश्वतम्not permanent	दुःख0101आलयम्92410अशाश्वतम्332344
+T	नाप्नुवन्ति	नnotआप्नुवन्तिobtain	न10आप्नुवन्ति25134
+T	महात्मानः	महात्मानःgreat-souled	महात्मानः28248
+T	संसिद्धिं	संसिद्धिम्perfection	संसिद्धिम्36568
+T	परमां	परमाम्supreme	परमाम्7998
+T	गताः	गताःgone	गताः4841
+V	bg	8.16		The worlds, beginning with the world of Brahmâ, they come and go, O Arjuna; but he who cometh unto Me, O Kaunteya, he knoweth birth no more.		आब्रह्मभुवनाल्लोकाःपुनरावर्तिनोऽर्जुन~।मामुपेत्यतुकौन्तेयपुनर्जन्मनविद्यते~॥ १६ ॥	8
+T	आब्रह्मभुवनाल्लोकाः	आup toब्रह्म-भुवनात्from Brahman-beingलोकाःworlds	आ100586ब्रह्म0247भुवनात्432984लोकाः2051
+T	पुनरावर्तिनोऽर्जुन	पुनरावर्तिनःreturningअर्जुनO Arjuna	पुनरावर्तिनः492872अर्जुन1693
+T	मामुपेत्य	माम्meउपेत्यhaving come to	माम्382उपेत्य14313
+T	तु	तुbut	तु123
+T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेय1690
+T	पुनर्जन्म	पुनर्जन्मrebirth	पुनर्जन्म5951
+T	न	नnot	न10
+T	विद्यते	विद्यतेis known	विद्यते37158
+V	bg	8.17		The people who know the day of Brahmâ, a thousand ages in duration, and the night a thousand ages in ending, they know day and night.	Yugas.	सहस्रयुगपर्यन्तमहर्यद्ब्रह्मणोविदुः~।रात्रिंयुगसहस्रान्तांतेऽहोरात्रविदोजनाः~॥ १७ ॥	6
+T	सहस्रयुगपर्यन्तमहर्यद्ब्रह्मणो	सहस्र-युग-पर्यन्तम्thousand-age-circuitअहःdayयत्whichब्रह्मणःof Brahman	सहस्र90781युग01066पर्यन्तम्11693अहः11509यत्245ब्रह्मणः32247
+T	विदुः	विदुःknew	विदुः8726
+T	रात्रिं	रात्रिम्night	रात्रिम्361492
+T	युगसहस्रान्तां	युग-सहस्र-अन्ताम्age-thousand-end	युग01066सहस्र90781अन्ताम्36133
+T	तेऽहोरात्रविदो	तेtheyअहर्-रात्र-विदःday-= râtri-know	ते313अहः0509रात्र01616विदः28176
+T	जनाः	जनाःpeople	जनाः20137
+V	bg	8.18		From the unmanifested all the manifested stream forth at the coming of day; at the coming of night they dissolve, even in That called the unmanifested.		अव्यक्ताद्व्यक्तयःसर्वाःप्रभवन्त्यहरागमे~।रात्र्यागमेप्रलीयन्तेतत्रैवाव्यक्तसंज्ञके~॥ १८ ॥	6
+T	अव्यक्ताद्व्यक्तयः	अव्यक्तात्from unmanifestव्यक्तयःmanifestations	अव्यक्तात्43506व्यक्तयः691020
+T	सर्वाः	सर्वाःall	सर्वाः16024
+T	प्रभवन्त्यहरागमे	प्रभवन्तिcome forthअहर्-आगमेin day-coming	प्रभवन्ति25959अहः0509आगमे22510
+T	रात्र्यागमे	रात्रि-आगमेin night-coming	रात्रि01138आगमे22510
+T	प्रलीयन्ते	प्रलीयन्तेdissolve	प्रलीयन्ते25960
+T	तत्रैवाव्यक्तसंज्ञके	तत्रthereएवindeedअव्यक्त-संज्ञकेunmanifest-benannt nach	तत्र380एव14अव्यक्त01048संज्ञके1093279
+V	bg	8.19		This multitude of beings, going forth repeatedly, is dissolved at the coming of night: by ordination, O Pârtha, it streams forth at the coming of day.		भूतग्रामःसएवायंभूत्वाभूत्वाप्रलीयते~।रात्र्यागमेऽवशःपार्थप्रभवत्यहरागमे~॥ १९ ॥	9
+T	भूतग्रामः	भूत-ग्रामःbeing-multitude	भूत076ग्रामः2433
+T	स	सःhe	सः103
+T	एवायं	एवindeedअयम्this	एव14अयम्1016
+T	भूत्वा	भूत्वाhaving been	भूत्वा1420
+T	भूत्वा	भूत्वाhaving been	भूत्वा1420
+T	प्रलीयते	प्रलीयतेdissolves	प्रलीयते7960
+T	रात्र्यागमेऽवशः	रात्रि-आगमेin night-comingअवशःhelpless	रात्रि01138आगमे22510अवशः6505
+T	पार्थ	पार्थO son of Pritha	पार्थ1652
+T	प्रभवत्यहरागमे	प्रभवतिcomes forthअहर्-आगमेin day-coming	प्रभवति7959अहः0509आगमे22510

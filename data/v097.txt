@@ -1,52 +1,202 @@
-V	bg	18.75		By the favour of Vyâsa I listened to this secret and supreme yoga from the Lord of Yoga, Krishna Himself, speaking before mine eyes.		व्यासप्रसादाच्छ्रुतवानेतद्गुह्यमहंपरम्~।योगंयोगेश्वरात्कृष्णात्साक्षात्कथयतःस्वयम्~॥ ७५ ॥	6
-T	व्यासप्रसादाच्छ्रुतवानेतद्	व्यास-प्रसादात्from Vyasa-serenityश्रुतवान्heardएतत्thisगुह्यम्secretअहम्I	व्यासfirst part of a compoundsevering; separation; division; a kind of drawl (as a fault in pronunciation)प्रसादात्  (प्रसाद)noun, masculine ablative singularclearness; brightness; pellucidnees; purityश्रुतवान्  (श्रु)participle, masculine nominative singularto hear; to listen to; to studyएतत्  (एतद्)pronoun, neuter accusative singularthisगुह्यम्  (गुह्य)adjective, neuter accusative singularto be covered or concealed or hidden or kept secret; concealable; private; secretअहम्  (मद्)pronoun, nominative singularI; we
-T	गुह्यमहं	गुह्यमहं	
-T	परम्	परम्supreme	परम्  (पर)pronoun, neuter accusative singularfar; remote; opposite; previous
-T	योगं	योगम्yoga	योगम्  (योग)noun, masculine accusative singularthe act of yoking; joining; attaching; harnessing
-T	योगेश्वरात्कृष्णात्साक्षात्कथयतः	योगेश्वरात्from Krishnaकृष्णात्from Krishnaसाक्षात्personallyकथयतःtelling	योगेश्वरात्  (योगेश्वर)noun, masculine ablative singularKrishnaa master in magical art; a master or adept in the Yoga; a deity; the object of devout contemplationकृष्णात्  (कृष्ण)noun, masculine ablative singularKrishnathe dark half of the lunar month from full to new moon; fourth or Kaliyuga; black; antelopeसाक्षात्adverbpersonallywith the eyes; with one's own eyes; before one's eyes; evidentlyकथयतः  (कथय्)present participle, masculine ablative singulartellto call; to name; to tell; to designate
-T	स्वयम्	स्वयम्oneself	स्वयम्adverbpersonallyself; one's self (applicable to all persons); of or by one's self spontaneously; voluntarily
-V	bg	18.76		O King, remembering, remembering this marvellous and holy dialogue between Keshava and Arjuna, I rejoice again and again.		राजन्संस्मृत्यसंस्मृत्यसंवादमिममद्भुतम्~।केशवार्जुनयोःपुण्यंहृष्यामिचमुहुर्मुहुः~॥ ७६ ॥	8
-T	राजन्संस्मृत्य	राजन्O kingसंस्मृत्यhaving remembered	राजन्noun, masculine vocative singulara king; sovereign; prince; chief (often applied to gods)संस्मृत्य  (संस्मृ)absolutive (having ...)to remember fully; to recollect
-T	संस्मृत्य	संस्मृत्यhaving remembered	संस्मृत्य  (संस्मृ)absolutive (having ...)to remember fully; to recollect
-T	संवादमिममद्भुतम्	संवादम्dialogueइमम्thisअद्भुतम्wondrous	संवादम्  (संवाद)noun, masculine accusative singularspeaking together; conversation; colloquy with (instr. with and without saha loc); appointmentइमम्  (इदम्)pronoun, masculine accusative singularthis; (near deictic pronoun in Vedic)अद्भुतम्  (अद्भुत)adjective, masculine accusative singularextraordinary; supernatural; wonderful; unerforschlich
-T	केशवार्जुनयोः	केशव-अर्जुनयोःof Keshava-Arjunas	केशवfirst part of a compoundname of Vishnu or Krishna; name of the month Mârgashîrsha; Rottleria tinctoria; name of the author of a lexicon called Kalpadruअर्जुनयोः  (अर्जुन)noun, masculine genitive duala peacock; cutaneous disease; Terminalia arjuna Bedd.; name of a man
-T	पुण्यं	पुण्यम्holy	पुण्यम्  (पुण्य)adjective, masculine accusative singularauspicious; propitious; fair; pleasant
-T	हृष्यामि	हृष्यामिI rejoice	हृष्यामि  (हृष्)verb: present 1st person singularto thrill with rapture; to rejoice; to exult; to be glad or pleased
-T	च	चand	चconjunctionand; both; also; moreover
-T	मुहुर्मुहुः	मुहुःsuddenlyमुहुःsuddenly	मुहुः  (मुहुर्)adverbsuddenly; at once; in a moment (often with a following ); for a momentमुहुः  (मुहुर्)adverbsuddenly; at once; in a moment (often with a following ); for a moment
-V	bg	18.77		Remembering, remembering, also that most marvellous form of Hari, great is my wonder, O King. I rejoice, again and again.		तच्चसंस्मृत्यसंस्मृत्यरूपमत्यद्भुतंहरेः~।विस्मयोमेमहान्राजन्हृष्यामिचपुनःपुनः~॥ ७७ ॥	13
-T	तच्च	तत्thatचand	तत्  (तद्)pronoun, neuter accusative singularthis; gleicherचconjunctionand; both; also; moreover
-T	संस्मृत्य	संस्मृत्यhaving remembered	संस्मृत्य  (संस्मृ)absolutive (having ...)rememberto remember fully; to recollect
-T	संस्मृत्य	संस्मृत्यhaving remembered	संस्मृत्य  (संस्मृ)absolutive (having ...)to remember fully; to recollect
-T	रूपमत्यद्भुतं	रूपम्formअतिveryअद्भुतम्wondrous	रूपम्  (रूप)noun, neuter accusative singularany outward appearance or phenomenon or colour (often pl.); form; shape; phantom shapesअतिprepositionvery; extremelyअद्भुतम्  (अद्भुत)adjective, neuter accusative singularextraordinary; supernatural; wonderful; unerforschlich
-T	हरेः	हरेःof yellow	हरेः  (हरि)noun, masculine genitive singularyellow or reddish brown or green (the colour); a horse; steed (esp. of Indra); a lion
-T	विस्मयो	विस्मयःwonder	विस्मयः  (विस्मय)noun, masculine nominative singularwonder; surprise; bewilderment; perplexity (in rhet. one of the sthâyibhâvas)
-T	मे	मेmy	मे  (मद्)pronoun, genitive singularI; we
-T	महान्	महान्great	महान्  (महत्)adjective, masculine nominative singulargreat; large; big; huge
-T	राजन्	महान्greatराजन्O king	महान्  (महत्)adjective, masculine nominative singulargreat; large; big; hugeराजन्noun, masculine vocative singulara king; sovereign; prince; chief (often applied to gods)
-T	हृष्यामि	हृष्यामिI rejoice	हृष्यामि  (हृष्)verb: present 1st person singularto thrill with rapture; to rejoice; to exult; to be glad or pleased
-T	च	चand	चconjunctionand; both; also; moreover
-T	पुनः	पुनःagain	पुनः  (पुनर्)adverbback; home; in an opposite direction; again and again
-T	पुनः	पुनःagain	पुनः  (पुनर्)adverbback; home; in an opposite direction; again and again
-V	bg	18.78		Wherever is Krishna, Yoga's Lord, whereveris Pârtha, the archer, assured are there prosperity, victory and happiness. So I think.	Shri Shankaracharya's reading would run, translated: "There is prosperity, victory, happiness, and firm morality."	यत्रयोगेश्वरःकृष्णोयत्रपार्थोधनुर्धरः~।तत्रश्रीर्विजयोभूतिर्ध्रुवानीतिर्मतिर्मम~॥ ७८ ॥	10
-T	यत्र	यत्रwhere	यत्रconjunctionwhere; wherein; wherever; whither
-T	योगेश्वरः	योगेश्वरःKrishna	योगेश्वरः  (योगेश्वर)noun, masculine nominative singularKrishnaa master in magical art; a master or adept in the Yoga; a deity; the object of devout contemplation
-T	कृष्णो	कृष्णःKrishna	कृष्णः  (कृष्ण)noun, masculine nominative singularKrishnathe dark half of the lunar month from full to new moon; fourth or Kaliyuga; black; antelope
-T	यत्र	यत्रwhere	यत्रconjunctionwhere; wherein; wherever; whither
-T	पार्थो	पार्थःson of Pritha	पार्थः  (पार्थ)noun, masculine nominative singularArjunapatr. of Tânva; metron. of Yudhishthira; name of a king of Kashmîra (son of Pangu) and of another man; the tree Terminalia Arjuna
-T	धनुर्धरः	धनुः-धरःbow-carrying	धनुः  (धनुस्)first part of a compoundbowa bow; a measure of length = 4 Hastas or 1/2000 Gavyûti; (geom.) an Arc or past of a circleधरः  (धर)adjective, masculine nominative singularcarryingbearing; supporting; ifc. holding; carrying
-T	तत्र	तत्रthere	तत्रadverbtherein that place; there (in comp.); thither; to that place
-T	श्रीर्विजयो	श्रीःblessedविजयःvictory	श्रीः  (श्री)noun, feminine nominative singularLakshmilight; lustre; radiance; splendourविजयः  (विजय)noun, masculine nominative singularvictorycontest for victory; victory; conquest; triumph
-T	भूतिर्ध्रुवा	भूतिःwell-beingध्रुवाcertain	भूतिः  (भूति)noun, feminine nominative singularwell-beingexistence; being; wellbeing; thrivingध्रुवा  (ध्रुव)adjective, feminine nominative singularcertainfixed; firm; immovable; constant
-T	नीतिर्मतिर्मम	नीतिःgood behaviorमतिःmindममmy	नीतिः  (नीति)noun, feminine nominative singulargood behaviorleading or bringing; guidance; management; conductमतिः  (मति)noun, feminine nominative singularopiniondevotion; prayer; worship; hymnमम  (मद्)pronoun, genitive singularII; we
-V	ys	1.1		Now concentration is explained.		अथयोगानुशासनम्~॥ १ ॥	2
-T	अथ	अथnow	अथadverban auspicious and inceptive particle (not easily expressed in English); now; then; moreover
-T	योगानुशासनम्	योग-अनुशासनम्yoga-teaching	योगfirst part of a compoundthe act of yoking; joining; attaching; harnessingअनुशासनम्  (अनुशासन)noun, neuter nominative singularinstruction; direction; command; precept
-V	ys	1.2		Yoga is restraining the mind-stuff (Chitta) from taking various forms (Vrittis).	A good deal of explanation is necessary here. We have to understand what Chitta is, and what the Vrittis are. I have eyes. Eyes do not see. Take away the brain centre which is in the head, the eyes will still be there, the retinae complete, as also the pictures of objects on them and yet the eyes will not see. So the eyes are only a secondary instrument, not the organ of vision. The organ of vision is in a nerve centre of the brain. The two eyes will not be sufficient. Sometimes a man is asleep with his eyes open. The light is there and the picture is there, but a third thing is necessary  -  the mind must be joined to the organ. The eye is the external instrument; we need also the brain centre and the agency of the mind. Carriages roll down a street, and you do not hear them. Why? Because your mind has not attached itself to the organ of hearing. First, there is the instrument, then there is the organ, and third, the mind attached to these two. The mind takes the impression farther in, and presents it to the determinative faculty  -  Buddhi  -  which reacts. Along with this reaction flashes the idea of egoism. Then this mixture of action and reaction is presented to the Purusha, the real Soul, who perceives an object in this mixture. The organs (Indriyas), together with the mind (Manas), the determinative faculty (Buddhi), and egoism (Ahamkâra), form the group called the Antahkarana (the internal instrument). They are but various processes in the mind-stuff, called Chitta. The waves of thought in the Chitta are called Vrittis (literally "whirlpool"). What is thought? Thought is a force, as is gravitation or repulsion. From the infinite storehouse of force in nature, the instrument called Chitta takes hold of some, absorbs it and sends it out as thought. Force is supplied to us through food, and out of that food the body obtains the power of motion etc. Others, the finer forces, it throws out in what we call thought. So we see that the mind is not intelligent; yet it appears to be intelligent. Why? Because the intelligent soul is behind it. You are the only sentient being; mind is only the instrument through which you catch the external world. Take this book; as a book it does not exist outside, what exists outside is unknown and unknowable. The unknowable furnishes the suggestion that gives a blow to the mind, and the mind gives out the reaction in the form of a book, in the same manner as when a stone is thrown into the water, the water is thrown against it in the form of waves. The real universe is the occasion of the reaction of the mind. A book form, or an elephant form, or a man form, is not outside; all that we know is our mental reaction from the outer suggestion. "Matter is the permanent possibility of sensations," said John Stuart Mill. It is only the suggestion that is outside. Take an oyster for example. You know how pearls are made. A parasite gets inside the shell and causes irritation, and the oyster throws a sort of enamelling round it, and this makes the pearl. The universe of experience is our own enamel, so to say, and the real universe is the parasite serving as nucleus. The ordinary man will never understand it, because when he tries to do so, he throws out an enamel, and sees only his own enamel. Now we understand what is meant by these Vrittis. The real man is behind the mind; the mind is the instrument in his hands; it is his intelligence that is percolating through the mind. It is only when you stand behind the mind that it becomes intelligent. When man gives it up, it falls to pieces and is nothing. Thus you understand what is meant by Chitta. It is the mind-stuff, and Vrittis are the waves and ripples rising in it when external causes impinge on it. These Vrittis are our universe.The bottom of a lake we cannot see, because its surface is covered with ripples. It is only possible for us to catch a glimpse of the bottom, when the ripples have subsided, and the water is calm. If the water is muddy or is agitated all the time, the bottom will not be seen. If it is clear, and there are no waves, we shall see the bottom. The bottom of the lake is our own true Self; the lake is the Chitta and the waves the Vrittis. Again, the mind is in three states, one of which is darkness, called Tamas, found in brutes and idiots; it only acts to injure. No other idea comes into that state of mind. Then there is the active state of mind, Rajas, whose chief motives are power and enjoyment. "I will be powerful and rule others." Then there is the state called Sattva, serenity, calmness, in which the waves cease, and the water of the mind-lake becomes clear. It is not inactive, but rather intensely active. It is the greatest manifestation of power to be calm. It is easy to be active. Let the reins go, and the horses will run away with you. Anyone can do that, but he who can stop the plunging horses is the strong man. Which requires the greater strength, letting go or restraining? The calm man is not the man who is dull. You must not mistake Sattva for dullness or laziness. The calm man is the one who has control over the mind waves. Activity is the manifestation of inferior strength, calmness, of the superior.The Chitta is always trying to get back to its natural pure state, but the organs draw it out. To restrain it, to check this outward tendency, and to start it on the return journey to the essence of intelligence is the first step in Yoga, because only in this way can the Chitta get into its proper course.Although the Chitta is in every animal, from the lowest to the highest, it is only in the human form that we find it as the intellect. Until the mind-stuff can take the form of intellect it is not possible for it to return through all these steps, and liberate the soul. Immediate salvation is impossible for the cow or the dog, although they have mind, because their Chitta cannot as yet take that form which we call intellect.The Chitta manifests itself in the following forms  -  scattering, darkening, gathering, one-pointed, and concentrated. The scattering form is activity. Its tendency is to manifest in the form of pleasure or of pain. The darkening form is dullness which tends to injury. The commentator says, the third form is natural to the Devas, the angels, and the first and second to the demons. The gathering form is when it struggles to centre itself. The one-pointed form is when it tries to concentrate, and the concentrated form is what brings us to Samâdhi.	योगश्चित्तवृत्तिनिरोधः~॥ २ ॥	1
-T	योगश्चित्तवृत्तिनिरोधः	योगःyogaचित्त-वृत्ति-निरोधःmind-modification-restraint	योगः  (योग)noun, masculine nominative singularthe act of yoking; joining; attaching; harnessingचित्तfirst part of a compoundattending; observing; thinking; reflectingवृत्तिfirst part of a compoundrolling; rolling down (of tears); mode of life or conduct; course of actionनिरोधः  (निरोध)noun, masculine nominative singularconfinement; locking up; investment; enclosing
-V	ys	1.3		At that time (After all waves have finished. This is nothing to take with concentration)the seer (Purusha) rests in his own (unmodified) state.	As soon as the waves have stopped, and the lake has become quiet, we see its bottom. So with the mind; when it is calm, we see what our own nature is; we do not mix ourselves but remain our own selves.	तदाद्रष्टुःस्वरूपेऽवस्थानम्~॥ ३ ॥	3
-T	तदा	तदाthen	तदाadverbat that time; then; in that case (often used redundantly)
-T	द्रष्टुः	द्रष्टुःof seer	द्रष्टुः  (द्रष्टृ)noun, masculine genitive singularone who sees; one who sees well; one who examines or decides in a court of law; a judge
-T	स्वरूपेऽवस्थानम्	स्व-रूपेin own natureअवस्थानम्abiding	स्वfirst part of a compound (adjective)own; one's own; related; akinरूपे  (रूप)noun, neuter locative singularany outward appearance or phenomenon or colour (often pl.); form; shape; phantom shapesअवस्थानम्  (अवस्थान)noun, neuter nominative singularstanding; taking up one's place; situation; condition
-V	ys	1.4		At other times (other than that of concentration) the seer is identified with the modifications.	For instance, someone blames me; this produces a modification, Vritti, in my mind, and I identify myself with it, and the result is misery.	वृत्तिसारूप्यमितरत्र~॥ ४ ॥	1
-T	वृत्तिसारूप्यमितरत्र	वृत्ति-सारूप्यम्modification-samenessइतरत्रat other times	वृत्तिfirst part of a compoundrolling; rolling down (of tears); mode of life or conduct; course of actionसारूप्यम्  (सारूप्य)noun, neuter nominative singularsameness of form; resemblance; assimilation to the deityइतरत्रadverbelsewhere; on the other hand; else
+V	av	20.3		There is no knowledge or ignorance, no 'me', 'this' or 'mine', no bondage, no liberation and no property of self-nature.		क्वविद्याक्वचवाविद्याक्वाहंक्वेदंममक्ववा~।क्वबन्धःक्वचवामोक्षःस्वरूपस्यक्वरूपिता~॥ ३ ॥	19
+T	क्व	क्वwhere	क्व310
+T	विद्या	विद्याlearning	विद्या12488
+T	क्व	क्वwhere	क्व310
+T	च	चand	च41
+T	वाविद्या	वाorअविद्याignorance	वा414अविद्या12399
+T	क्वाहं	क्वwhereअहम्I	क्व310अहम्212
+T	क्वेदं	क्वwhereइदम्this	क्व310इदम्1728
+T	मम	ममmy	मम232
+T	क्व	क्वwhere	क्व310
+T	वा	वाor	वा414
+T	क्व	क्वwhere	क्व310
+T	बन्धः	बन्धःbondage	बन्धः2154
+T	क्व	क्वwhere	क्व310
+T	च	चand	च41
+T	वा	वाor	वा414
+T	मोक्षः	मोक्षःliberation	मोक्षः2128
+T	स्वरूपस्य	स्वरूपस्यof own nature	स्वरूपस्य60768
+T	क्व	क्वwhere	क्व310
+T	रूपिता	रूपि-ताhaving form	रूपि8557ता1275
+V	av	20.4		For him who is always free from individual characteristics there is no antecedent causal action, no liberation during life, and no fulfilment at death.		क्वप्रारब्धानिकर्माणिजीवन्मुक्तिरपिक्ववा~।क्वतद्विदेहकैवल्यंनिर्विशेषस्यसर्वदा~॥ ४ ॥	11
+T	क्व	क्वwhere	क्व310
+T	प्रारब्धानि	प्रारब्धानिbegun	प्रारब्धानि1321455
+T	कर्माणि	कर्माणिactions	कर्माणि508
+T	जीवन्मुक्तिरपि	जीवन्मुक्तिःliberation while livingअपिalso	जीवन्मुक्तिः121353अपि16
+T	क्व	क्वwhere	क्व310
+T	वा	वाor	वा414
+T	क्व	क्वwhere	क्व310
+T	तद्	तत्that	तत्173
+T	विदेहकैवल्यं	विदेह-कैवल्यम्bodiless aloneness	विदेह81080कैवल्यम्5368
+T	निर्विशेषस्य	निर्विशेषस्यunqualified	निर्विशेषस्य492801
+T	सर्वदा	सर्वदाalways	सर्वदा3159
+V	av	20.5		For me free from individuality, there is no doer and no reaper of the consequences, no cessation of action, no arising of thought, no immediate object, and no idea of results.		क्वकर्ताक्वचवाभोक्तानिष्क्रियंस्फुरणंक्ववा~।क्वापरोक्षंफलंवाक्वनिःस्वभावस्यमेसदा~॥ ५ ॥	17
+T	क्व	क्वwhere	क्व310
+T	कर्ता	कर्ताdoer	कर्ता2221
+T	क्व	क्वwhere	क्व310
+T	च	चand	च41
+T	वा	वाor	वा414
+T	भोक्ता	भोक्ताenjoyer	भोक्ता2971
+T	निष्क्रियं	निष्क्रियम्actionless	निष्क्रियम्18945
+T	स्फुरणं	स्फुरणम्flashing	स्फुरणम्51598
+T	क्व	क्वwhere	क्व310
+T	वा	वाor	वा414
+T	क्वापरोक्षं	क्वwhereअपरोक्षम्direct	क्व310अपरोक्षम्182261
+T	फलं	फलम्fruit	फलम्582
+T	वा	वाor	वा414
+T	क्व	क्वwhere	क्व310
+T	निःस्वभावस्य	निःस्वभावस्यwithout substance	निःस्वभावस्य491393
+T	मे	ममmy	मम232
+T	सदा	सदाalways	सदा3196
+V	av	20.6		There is no world, no seeker for liberation, no yogi, no seer, no-one bound and no-one liberated. I remain in my own non-dual nature.		क्वलोकःक्वमुमुक्षुर्वाक्वयोगीज्ञानवान्क्ववा~।क्वबद्धःक्वचवामुक्तःस्वस्वरूपेऽहमद्वये~॥ ६ ॥	16
+T	क्व	क्वwhere	क्व310
+T	लोकः	लोकःworld	लोकः251
+T	क्व	क्वwhere	क्व310
+T	मुमुक्षुर्वा	मुमुक्षुःseeker of liberationवाor	मुमुक्षुः6459वा414
+T	क्व	क्वwhere	क्व310
+T	योगी	योगीyogi	योगी248
+T	ज्ञानवान्	ज्ञानवान्wise	ज्ञानवान्6677
+T	क्व	क्वwhere	क्व310
+T	वा	वाor	वा414
+T	क्व	क्वwhere	क्व310
+T	बद्धः	बद्धःbound	बद्धः15331
+T	क्व	क्वwhere	क्व310
+T	च	चand	च41
+T	वा	वाor	वा414
+T	मुक्तः	मुक्तःfreed	मुक्तः1545
+T	स्वस्वरूपेऽहमद्वये	स्व-स्वरूपेin own-own natureअहम्Iअद्वयेnon-dual	स्व843स्वरूपे27768अहम्212अद्वये112641
+V	av	20.7		There is no emanation or return, no goal, means, seeker or achievement. I remain in my own non-dual nature.		क्वसृष्टिःक्वचसंहारःक्वसाध्यंक्वचसाधनम्~।क्वसाधकःक्वसिद्धिर्वास्वस्वरूपेऽहमद्वये~॥ ७ ॥	15
+T	क्व	क्वwhere	क्व310
+T	सृष्टिः	सृष्टिःcreation	सृष्टिः123396
+T	क्व	क्वwhere	क्व310
+T	च	चand	च41
+T	संहारः	संहारःdissolution	संहारः23318
+T	क्व	क्वwhere	क्व310
+T	साध्यं	साध्यम्to be straightened	साध्यम्59760
+T	क्व	क्वwhere	क्व310
+T	च	चand	च41
+T	साधनम्	साधनम्means	साधनम्51586
+T	क्व	क्वwhere	क्व310
+T	साधकः	साधकःseeker	साधकः23374
+T	क्व	क्वwhere	क्व310
+T	सिद्धिर्वा	सिद्धिःsuccessवाor	सिद्धिः12108वा414
+T	स्वस्वरूपेऽहमद्वये	स्व-स्वरूपेin own-own natureअहम्Iअद्वयेnon-dual	स्व843स्वरूपे27768अहम्212अद्वये112641
+V	av	20.8		For I am forever unblemished; there is no judge, no standard, nothing to judge, and no judgement.		क्वप्रमाताप्रमाणंवाक्वप्रमेयंक्वचप्रमा~।क्वकिंचित्क्वनकिंचिद्वासर्वदाविमलस्यमे~॥ ८ ॥	18
+T	क्व	क्वwhere	क्व310
+T	प्रमाता	प्रमाताknower	प्रमाता62928
+T	प्रमाणं	प्रमाणम्measure	प्रमाणम्5706
+T	वा	वाor	वा414
+T	क्व	क्वwhere	क्व310
+T	प्रमेयं	प्रमेयम्to be measured	प्रमेयम्59705
+T	क्व	क्वwhere	क्व310
+T	च	चand	च41
+T	प्रमा	प्रमाmeasure	प्रमा121720
+T	क्व	क्वwhere	क्व310
+T	किंचित्	किंचित्someone	किंचित्1757
+T	क्व	क्वwhere	क्व310
+T	न	नnot	न10
+T	किंचिद्	किंचित्someone	किंचित्1757
+T	वा	वाor	वा414
+T	सर्वदा	सर्वदाalways	सर्वदा3159
+T	विमलस्य	विमलस्यstainless	विमलस्य491519
+T	मे	ममmy	मम232
+V	av	20.9		For I am forever actionless; there is no distraction or one-pointedness of mind, no lack of understanding, no stupidity, no joy and no sorrow.		क्वविक्षेपःक्वचैकाग्र्यंक्वनिर्बोधःक्वमूढता~।क्वहर्षःक्वविषादोवासर्वदानिष्क्रियस्यमे~॥ ९ ॥	16
+T	क्व	क्वwhere	क्व310
+T	विक्षेपः	विक्षेपःdistraction	विक्षेपः2463
+T	क्व	क्वwhere	क्व310
+T	चैकाग्र्यं	चandऐकाग्र्यम्one-pointedness	च41ऐकाग्र्यम्51302
+T	क्व	क्वwhere	क्व310
+T	निर्बोधः	निर्बोधःignorance	निर्बोधः22790
+T	क्व	क्वwhere	क्व310
+T	मूढता	मूढ-ताdeludedness	मूढ1983ता1275
+T	क्व	क्वwhere	क्व310
+T	हर्षः	हर्षःjoy	हर्षः2584
+T	क्व	क्वwhere	क्व310
+T	विषादो	विषादःdejection	विषादः21013
+T	वा	वाor	वा414
+T	सर्वदा	सर्वदाalways	सर्वदा3159
+T	निष्क्रियस्य	निष्क्रियस्यactionless	निष्क्रियस्य49945
+T	मे	ममmy	मम232
+V	av	20.10		For I am always free from deliberations; there is neither conventional truth nor absolute truth, no happiness and no suffering.		क्वचैषव्यवहारोवाक्वचसापरमार्थता~।क्वसुखंक्वचवादुःखंनिर्विमर्शस्यमेसदा~॥ १० ॥	17
+T	क्व	क्वwhere	क्व310
+T	चैष	चandएषthis	च41एष1022
+T	व्यवहारो	व्यवहारःworldly activity	व्यवहारः21021
+T	वा	वाor	वा414
+T	क्व	क्वwhere	क्व310
+T	च	चand	च41
+T	सा	साshe	सा633
+T	परमार्थता	परम-अर्थ-ताultimate truth	परम8409अर्थ0115ता1275
+T	क्व	क्वwhere	क्व310
+T	सुखं	सुखम्happiness	सुखम्553
+T	क्व	क्वwhere	क्व310
+T	च	चand	च41
+T	वा	वाor	वा414
+T	दुःखं	दुःखम्pain	दुःखम्597
+T	निर्विमर्शस्य	निर्विमर्शस्यunreflecting	निर्विमर्शस्य492800
+T	मे	ममmy	मम232
+T	सदा	सदाalways	सदा3196
+V	av	20.11		For I am forever pure; there is no illusion, no samsara, no attachment or detachment, no living being and no God.		क्वमायाक्वचसंसारःक्वप्रीतिर्विरतिःक्ववा~।क्वजीवःक्वचतद्ब्रह्मसर्वदाविमलस्यमे~॥ ११ ॥	17
+T	क्व	क्वwhere	क्व310
+T	माया	मायाillusion	माया12479
+T	क्व	क्वwhere	क्व310
+T	च	चand	च41
+T	संसारः	संसारःworldly existence	संसारः2256
+T	क्व	क्वwhere	क्व310
+T	प्रीतिर्विरतिः	प्रीतिःloveविरतिःcessation	प्रीतिः12964विरतिः121522
+T	क्व	क्वwhere	क्व310
+T	वा	वाor	वा414
+T	क्व	क्वwhere	क्व310
+T	जीवः	जीवःsoul	जीवः22647
+T	क्व	क्वwhere	क्व310
+T	च	चand	च41
+T	तद्ब्रह्म	तत्thatब्रह्मBrahman	तत्173ब्रह्म533
+T	सर्वदा	सर्वदाalways	सर्वदा3159
+T	विमलस्य	विमलस्यstainless	विमलस्य491519
+T	मे	ममmy	मम232
+V	av	20.12		For I am forever immovable and indivisible, established in myself; there is no activity or inactivity, no liberation and no bondage.		क्वप्रवृत्तिर्निर्वृत्तिर्वाक्वमुक्तिःक्वचबन्धनम्~।कूटस्थनिर्विभागस्यस्वस्थस्यममसर्वदा~॥ १२ ॥	11
+T	क्व	क्वwhere	क्व310
+T	प्रवृत्तिर्निर्वृत्तिर्वा	प्रवृत्तिःactivityनिर्वृत्तिःcessationवाor	प्रवृत्तिः12193निर्वृत्तिः12942वा414
+T	क्व	क्वwhere	क्व310
+T	मुक्तिः	मुक्तिःliberation	मुक्तिः12458
+T	क्व	क्वwhere	क्व310
+T	च	चand	च41
+T	बन्धनम्	बन्धनम्bondage	बन्धनम्5549
+T	कूटस्थनिर्विभागस्य	कूटस्थ-निर्विभागस्यunchanging, undivided	कूटस्थ82034निर्विभागस्य492799
+T	स्वस्थस्य	स्वस्थस्यself-abiding	स्वस्थस्य49476
+T	मम	ममmy	मम232
+T	सर्वदा	सर्वदाalways	सर्वदा3159
+V	av	20.13		For I am blessed and without limitation; there is no initiation or scripture, no disciple or teacher and no goal of human existence.		क्वोपदेशःक्ववाशास्त्रंक्वशिष्यःक्वचवागुरुः~।क्वचास्तिपुरुषार्थोवानिरुपाधेःशिवस्यमे~॥ १३ ॥	17
+T	क्वोपदेशः	क्वwhereउपदेशःteaching	क्व310उपदेशः2655
+T	क्व	क्वwhere	क्व310
+T	वा	वाor	वा414
+T	शास्त्रं	शास्त्रम्scripture	शास्त्रम्5467
+T	क्व	क्वwhere	क्व310
+T	शिष्यः	शिष्यःpupil	शिष्यः21025
+T	क्व	क्वwhere	क्व310
+T	च	चand	च41
+T	वा	वाor	वा414
+T	गुरुः	गुरुःteacher	गुरुः2432
+T	क्व	क्वwhere	क्व310
+T	चास्ति	चandअस्तिis	च41अस्ति712
+T	पुरुषार्थो	पुरुष-अर्थःgoal of life	पुरुष0259अर्थः244
+T	वा	वाor	वा414
+T	निरुपाधेः	निरुपाधेःwithout attributes	निरुपाधेः492779
+T	शिवस्य	शिवस्यof happiness	शिवस्य323245
+T	मे	ममmy	मम232
+V	av	20.14		There is no being or non-being, no unity or dualism. What more is there to say? Nothing arises out of me.		क्वचास्तिक्वचवानास्तिक्वास्तिचैकंक्वचद्वयम्~।बहुनात्रकिमुक्तेनकिंचिन्नोत्तिष्ठतेमम~॥ १४ ॥	16
+T	क्व	क्वwhere	क्व310
+T	चास्ति	चandअस्तिis	च41अस्ति712
+T	क्व	क्वwhere	क्व310
+T	च	चand	च41
+T	वा	वाor	वा414
+T	नास्ति	नnotअस्तिis	न10अस्ति712
+T	क्वास्ति	क्वwhereअस्तिis	क्व310अस्ति712
+T	चैकं	चandएकम्one	च41एकम्13159
+T	क्व	क्वwhere	क्व310
+T	च	चand	च41
+T	द्वयम्	द्वयम्twofold	द्वयम्52731
+T	बहुनात्र	बहुनाmanyअत्रhere	बहुना96225अत्र3198
+T	किमुक्तेन	किम्whatउक्तेनsaid	किम्1727उक्तेन14111
+T	किंचिन्	किंचित्someone	किंचित्1757
+T	नोत्तिष्ठते	नnotउत्तिष्ठतेstands up	न10उत्तिष्ठते7426
+T	मम	ममmy	मम232

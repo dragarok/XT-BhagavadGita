@@ -1,63 +1,80 @@
-V	bg	11.8		But verily thou art not able to behold Me with these thine eyes; the divine eye I give unto thee. Behold My sovereign Yoga.		नतुमांशक्यसेद्रष्टुमनेनैवस्वचक्षुषा~।दिव्यंददामितेचक्षुःपश्यमेयोगमैश्वरम्~॥ ८ ॥	13
-T	न	नnot	नparticlenot; no; nor; neither
-T	तु	तुbut	तुparticledo; now; then; but
-T	मां	माम्me	माम्  (मद्)pronoun, accusative singularI; we
-T	शक्यसे	शक्यसेyou are able	शक्यसे  (शक्)verb: passive present 2nd person singularto be strong or powerful; to be able to or capable of or competent for; to be overcome or subdued; to succumb
-T	द्रष्टुमनेनैव	द्रष्टुम्to seeअनेनby thisएवindeed	द्रष्टुम्  (दृश्)infinitiveto behold; to look at; to regard; to considerअनेन  (इदम्)pronoun, neuter instrumental singularthis; (near deictic pronoun in Vedic)एवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	स्वचक्षुषा	स्व-चक्षुषाwith own-eye	स्वfirst part of a compound (adjective)own; one's own; related; akinचक्षुषा  (चक्षुस्)noun, neuter instrumental singularfaculty of seeing; sight; a look; the eye
-T	दिव्यं	दिव्यम्divine	दिव्यम्  (दिव्य)adjective, neuter accusative singulardivine; heavenly; celestial; supernatural
-T	ददामि	ददामिI give	ददामि  (दा)verb: present 1st person singularto give; to offer to; to yield; to give (a daughter) in marriage
-T	ते	तेfor you	ते  (त्वद्)pronoun, dative singularyou
-T	चक्षुः	चक्षुःeye	चक्षुः  (चक्षुस्)noun, neuter accusative singularfaculty of seeing; sight; a look; the eye
-T	पश्य	पश्यsee!	पश्य  (पश्)verb: present imperative 2nd person singularto see; to see with the spiritual eye; to compose; to consider
-T	मे	मेmy	मे  (मद्)pronoun, genitive singularI; we
-T	योगमैश्वरम्	योगम्yogaऐश्वरम्sovereign	योगम्  (योग)noun, masculine accusative singularthe act of yoking; joining; attaching; harnessingऐश्वरम्  (ऐश्वर)adjective, masculine accusative singularrelating to or coming from a mighty lord or king; mighty; majestic; belonging to or coming from Shiva
-V	bg	11.9	Sanjaya said:	Having thus spoken, O King, the great Lord of Yoga, Hari, showed to Pârtha His supreme Form as Lord.	Ishvara.	सञ्जयउवाच~।एवमुक्त्वाततोराजन्महायोगेश्वरोहरिः~।दर्शयामासपार्थायपरमंरूपमैश्वरम्~॥ ९ ॥	11
-T	सञ्जय	संजयःSanjaya	संजयः  (संजय)noun, masculine nominative singularconquest; victory; a kind of military array; name of a chief of the Yakshas
-T	उवाच	उवाचsaid	उवाच  (वच्)verb: perfect 3rd person singularto speak; to say; to tell; to declare
-T	एवमुक्त्वा	एवम्thusउक्त्वाhaving said	एवम्adverbthus; in this way; in such a manner; suchउक्त्वा  (वच्)absolutive (having ...)to speak; to say; to tell; to declare
-T	ततो	ततःthen	ततः  (ततस्)adverbfrom that; in consequence of that; for that reason; consequently
-T	राजन्	महान्greatराजन्O king	महान्  (महत्)adjective, masculine nominative singulargreat; large; big; hugeराजन्noun, masculine vocative singulara king; sovereign; prince; chief (often applied to gods)
-T	महायोगेश्वरो	राजन्O kingमहा-योग-ईश्वरःgreat-yoga-Lord	राजन्noun, masculine vocative singulara king; sovereign; prince; chief (often applied to gods)महा  (महत्)first part of a compound (adjective)great; large; big; hugeयोगfirst part of a compoundthe act of yoking; joining; attaching; harnessingईश्वरः  (ईश्वर)noun, masculine nominative singulara husband; God; the Supreme Being; king
-T	हरिः	हरिःyellow	हरिः  (हरि)noun, masculine nominative singularyellow or reddish brown or green (the colour); a horse; steed (esp. of Indra); a lion
-T	दर्शयामास	दर्शयामासshowed	दर्शयामास  (दर्शय्)verb: perfect 3rd person singularto prove; to demonstrate; to produce; to show
-T	पार्थाय	पार्थायfor son of Pritha	पार्थाय  (पार्थ)noun, masculine dative singularpatr. of Tânva; metron. of Yudhishthira; name of a king of Kashmîra (son of Pangu) and of another man; the tree Terminalia Arjuna
-T	परमं	परमम्supreme	परमम्  (परम)adjective, neuter accusative singularremotest; extreme; last; chief
-T	रूपमैश्वरम्	रूपम्formऐश्वरम्sovereign	रूपम्  (रूप)noun, neuter accusative singularany outward appearance or phenomenon or colour (often pl.); form; shape; phantom shapesऐश्वरम्  (ऐश्वर)adjective, neuter accusative singularrelating to or coming from a mighty lord or king; mighty; majestic; belonging to or coming from Shiva
-V	bg	11.10		With many mouths and eyes, with many visions of marvel, with many divine ornaments, with many upraised divine weapons;		अनेकवक्त्रनयनमनेकाद्भुतदर्शनम्~।अनेकदिव्याभरणंदिव्यानेकोद्यतायुधम्~॥ १० ॥	3
-T	अनेकवक्त्रनयनमनेकाद्भुतदर्शनम्	अनेक-वक्त्र-नयनम्many-mouth-leadingअनेक-अद्भुत-दर्शनम्many-wondrous-vision	अनेकfirst part of a compound (pronoun)not one; many; much; separatedवक्त्रfirst part of a compoundthe mouth; face; muzzle; snoutनयनम्  (नयन)noun, neuter accusative singularleading; directing; managing; conductingअनेकfirst part of a compound (pronoun)not one; many; much; separatedअद्भुतfirst part of a compound (adjective)extraordinary; supernatural; wonderful; unerforschlichदर्शनम्  (दर्शन)noun, neuter accusative singularseeing; observing; looking; noticing
-T	अनेकदिव्याभरणं	अनेक-दिव्य-आभरणम्many-divine-decorating	अनेकfirst part of a compound (pronoun)not one; many; much; separatedदिव्यfirst part of a compound (adjective)divine; heavenly; celestial; supernaturalआभरणम्  (आभरण)noun, neuter accusative singulardecorating; ornament; decoration (as jewels etc.); name of several works (especially ifc.)
-T	दिव्यानेकोद्यतायुधम्	दिव्य-अनेक-उद्यत-आयुधम्divine-many-raised-weapon	दिव्यfirst part of a compound (adjective)divine; heavenly; celestial; supernaturalअनेकfirst part of a compound (pronoun)not one; many; much; separatedउद्यत  (उद्यम्)first part of a compound (verb)to lift up; to raise; to set up; to elevateआयुधम्  (आयुध)noun, neuter accusative singulara weapon; implement; gold used for ornaments; name of Shiva
-V	bg	11.11		Wearing divine necklaces and vestures, anointed with divine unguents, the God all-marvellous, boundless, with face turned everywhere.		दिव्यमाल्याम्बरधरंदिव्यगन्धानुलेपनम्~।सर्वाश्चर्यमयंदेवमनन्तंविश्वतोमुखम्~॥ ११ ॥	5
-T	दिव्यमाल्याम्बरधरं	दिव्य-माल्य-अम्बर-धरम्divine-wreath-circumference-bearing	दिव्यfirst part of a compound (adjective)divine; heavenly; celestial; supernaturalमाल्यfirst part of a compounda wreath; garland; chaplet; a flowerअम्बरfirst part of a compoundcircumference; compass; neighbourhood; clothesधरम्  (धर)adjective, neuter accusative singularbearing; supporting; ifc. holding; carrying
-T	दिव्यगन्धानुलेपनम्	दिव्य-गन्ध-अनुलेपनम्divine-fragrance-anointing the body	दिव्यfirst part of a compound (adjective)divine; heavenly; celestial; supernaturalगन्धfirst part of a compoundsmell; odour; a fragrant substance; fragranceअनुलेपनम्  (अनुलेपन)noun, neuter accusative singularanointing the body; unguent so used; oily or emollient application
-T	सर्वाश्चर्यमयं	सर्व-आश्चर्य-मयम्all-wonder-made of	सर्वfirst part of a compound (pronoun)whole; entire; all; everyआश्चर्यfirst part of a compoundstrange appearance; a wonder; miracle; marvelमयम्  (मय)adjective, masculine accusative singularconsisting or made of
-T	देवमनन्तं	देवम्godअनन्तम्endless	देवम्  (देव)noun, masculine accusative singulara deity; god; (rarely applied to) evil demons; the gods as the heavenly or shining onesअनन्तम्  (अनन्त)adjective, masculine accusative singularendless; boundless; eternal; infinite
-T	विश्वतोमुखम्	विश्वतोमुखम्facing everywhere	विश्वतोमुखम्  (विश्वतोमुख)adjective, masculine accusative singularfacing all sides; one whose face is turned everywhere
-V	bg	11.12		If the splendour of a thousand suns were toblaze out together in the sky, that might resemble the glory of that Mahâtman.		दिविसूर्यसहस्रस्यभवेद्युगपदुत्थिता~।यदिभाःसदृशीसास्याद्भासस्तस्यमहात्मनः~॥ १२ ॥	9
-T	दिवि	दिविin heaven	दिवि  (दिव्)noun, masculine locative singularthe sky; heaven
-T	सूर्यसहस्रस्य	सूर्य-सहस्रस्यsun-thousand	सूर्यfirst part of a compoundthe sun or its deity; a symbolical expression for the number "twelve" (in allusion to the sun in the 12 signs of the zodiac); the swallow-wortसहस्रस्य  (सहस्र)number, neuter genitive singulara thousandth; the thousandth
-T	भवेद्युगपदुत्थिता	भवेत्should beयुगपद्togetherउत्थिताstood up	भवेत्  (भू)verb: present optative 3rd person singularto be; to become; to come into being; to happenयुगपद्adverbtogether; at the same time; simultaneouslyउत्थिता  (उत्था)participle, feminine nominative singularto stand up; to spring up; to rise; to raise one's self
-T	यदि	यदिif	यदिconjunctionin case that; if; whether
-T	भाः	भाःlight	भाः  (भास्)noun, feminine nominative singularlight or ray of light; lustre; brightness; an image
-T	सदृशी	सदृशीlike	सदृशी  (सदृश)adjective, feminine nominative singularlike; resembling
-T	सा	साshe	सा  (तद्)pronoun, feminine nominative singularthis; gleicher
-T	स्याद्भासस्तस्य	स्यात्should beभासःof lightतस्यhis	स्यात्  (अस्)verb: present optative 3rd person singularto be; to live; to exist; to be presentभासः  (भास्)noun, feminine genitive singularlight or ray of light; lustre; brightness; an imageतस्य  (तद्)pronoun, masculine genitive singularthis; gleicher
-T	महात्मनः	महात्मनःgreat-souled	महात्मनः  (महात्मन्)adjective, masculine genitive singularmagnanimous; having a great or noble nature; high-minded; noble
-V	bg	11.13		There Pândava beheld the whole universe, divided into manifold parts, standing in one in the body of the Deity of Deities.		तत्रैकस्थंजगत्कृत्स्नंप्रविभक्तमनेकधा~।अपश्यद्देवदेवस्यशरीरेपाण्डवस्तदा~॥ १३ ॥	6
-T	तत्रैकस्थं	तत्रthereएकस्थम्gathered in one	तत्रadverbin that place; there (in comp.); thither; to that placeएकस्थम्  (एकस्थ)adjective, neuter accusative singularstanding together; remaining in the same place; conjoined; combined
-T	जगत्कृत्स्नं	जगत्worldकृत्स्नम्whole	जगत्  (जगन्त्)noun, neuter accusative singularthat which is alive; men and animals; the world; peopleकृत्स्नम्  (कृत्स्न)adjective, neuter accusative singularall; whole; entire
-T	प्रविभक्तमनेकधा	प्रविभक्तम्separatedअनेकधाin various ways	प्रविभक्तम्  (प्रविभज्)participle, neuter accusative singularto separate; to divide; to distribute; to apportionअनेकधाadverbin various ways; name often
-T	अपश्यद्देवदेवस्य	अपश्यत्sawदेवदेवस्यof Brahmâ	अपश्यत्  (पश्)verb: imperfect 3rd person singularto see; to see with the spiritual eye; to compose; to considerदेवदेवस्य  (देवदेव)noun, masculine genitive singularname of Brahmâ; name of Rudra-Shiva; name of Vishnu-Krishna; name of Ganesha
-T	शरीरे	शरीरेin body	शरीरे  (शरीर)noun, neuter locative singularthe body; bodily frame; solid parts of the body; any solid body (opp. to udaka etc.)
-T	पाण्डवस्तदा	पाण्डवःson of Panduतदाthen	पाण्डवः  (पाण्डव)noun, masculine nominative singulara son or descendant of Pându; the 5 reputed sons of Pându (pl.); name of a mountain; name of a countryतदाadverbat that time; then; in that case (often used redundantly)
-V	bg	11.14		Then he, Dhananjaya, overwhelmed with astonishment, his hair upstanding, bowed down his head to the Shining One, and with joined palms spake.		ततःसविस्मयाविष्टोहृष्टरोमाधनञ्जयः~।प्रणम्यशिरसादेवंकृताञ्जलिरभाषत~॥ १४ ॥	9
-T	ततः	ततःthen	ततः  (ततस्)adverbfrom that; in consequence of that; for that reason; consequently
-T	स	सhe	स  (तद्)pronoun, masculine nominative singularthis; gleicher
-T	विस्मयाविष्टो	विस्मय-आविष्टःwonder-entered	विस्मयfirst part of a compoundwonder; surprise; bewilderment; perplexity (in rhet. one of the sthâyibhâvas)आविष्टः  (आविश्)participle, masculine nominative singularto go or drive in or towards; to approach; to enter; to take possession of
-T	हृष्टरोमा	हृष्ट-रोमाrejoiced-hair on the body of men	हृष्ट  (हृष्)first part of a compound (verb)to thrill with rapture; to rejoice; to exult; to be glad or pleasedरोमा  (रोमन्)noun, masculine nominative singularthe hair on the body of men and animals; (esp.) short hair; bristles; wool
-T	धनञ्जयः	धनंजयःDhananjaya	धनंजयः  (धनंजय)noun, masculine nominative singularfire; a particular vital air supposed to nourish the body; Plumbago Zeylanica; name of Arjuna
-T	प्रणम्य	प्रणम्यhaving bowed	प्रणम्य  (प्रणम्)absolutive (having ...)to bend or bow down before; to make obeisance to
-T	शिरसा	शिरसाwith head	शिरसा  (शिरस्)noun, neuter instrumental singularthe head; skull; the upper end or highest part of anything; top
-T	देवं	देवम्god	देवम्  (देव)noun, masculine accusative singulara deity; god; (rarely applied to) evil demons; the gods as the heavenly or shining ones
-T	कृताञ्जलिरभाषत	कृत-अञ्जलिःdone-open hands placed side byअभाषतsaid	कृत  (कृ)first part of a compound (verb)to make like or similar; to consider equivalent; to reduce anything to; to cause to becomeअञ्जलिः  (अञ्जलि)noun, masculine nominative singularthe open hands placed side by side and slightly hollowed (as if by a beggar to receive food); reverence; salutation; benedictionअभाषत  (भाष्)verb: imperfect 3rd person singularsayto speak; to talk; to say; to tell
+V	bg	18.72		Hath this been heard, O son of Prithâ, with one-pointed mind? Has thy delusion, caused by unwisdom, been destroyed, O Dhananjaya?		कच्चिदेतच्छ्रुतंपार्थत्वयैकाग्रेणचेतसा~।कच्चिदज्ञानसम्मोहःप्रणष्टस्तेधनञ्जय~॥ ७२ ॥	7
+T	कच्चिदेतच्छ्रुतं	कच्चित्is it thatएतत्thisश्रुतम्heard	कच्चित्3772एतत्1722श्रुतम्2955
+T	पार्थ	पार्थO son of Pritha	पार्थ1652
+T	त्वयैकाग्रेण	त्वयाby youएकाग्रेणconcentrated	त्वया719एकाग्रेण96concentrated1300
+T	चेतसा	चेतसाwith mind	चेतसा52mind136
+T	कच्चिदज्ञानसम्मोहः	कच्चित्is it thatअज्ञान-संमोहःignorance-bewilderment	कच्चित्3772अज्ञान0356संमोहः2573
+T	प्रणष्टस्ते	प्रनष्टःperishedतेyour	प्रनष्टः15449ते239
+T	धनञ्जय	धनंजयO Dhananjaya	धनंजय16Arjuna304
+V	bg	18.73	Arjuna said:	Destroyed is my delusion. I have gained knowledge through Thy grace, O Immutable one. I am firm, my doubts have fled away. I will do according to Thy word.	Literally "memory".	अर्जुनउवाच~।नष्टोमोहःस्मूतिर्लब्धात्वत्प्रसादान्मयाऽच्युत~।स्थितोऽस्मिगतसन्देहःकरिष्येवचनंतव~॥ ७३ ॥	11
+T	अर्जुन	अर्जुनःArjuna	अर्जुनः287
+T	उवाच	उवाचsaid	उवाच4111
+T	नष्टो	नष्टःperished	नष्टः15280
+T	मोहः	मोहःdelusion	मोहः2156
+T	स्मूतिर्लब्धा	स्मृतिःmemoryलब्धाobtained	स्मृतिः12581लब्धा85121
+T	त्वत्प्रसादान्मयाऽच्युत	त्वद्-प्रसादात्from your-serenityमयाby meअच्युतO Achyuta	त्वत्139प्रसादात्35283मया712अच्युत16825
+T	स्थितोऽस्मि	स्थितःstoodअस्मिI am	स्थितः1539अस्मि3912
+T	गतसन्देहः	गत-संदेहःgone-conglomeration	गत1941संदेहः21031
+T	करिष्ये	करिष्येI will do	करिष्ये8813
+T	वचनं	वचनम्word	वचनम्11993
+T	तव	तवyour	तव239
+V	bg	18.74	Sanjaya said:	I heard this marvellous dialogue of Vâsudeva, and of the great-souled Partha, causing my hair to stand on end.		सञ्जयउवाच~।इत्यहंवासुदेवस्यपार्थस्यचमहात्मनः~।संवादमिममश्रौषमद्भुतंरोमहर्षणम्~॥ ७४ ॥	9
+T	सञ्जय	संजयःSanjaya	संजयः2388
+T	उवाच	उवाचsaid	उवाच4111
+T	इत्यहं	इतिthusअहम्I	इति117अहम्212
+T	वासुदेवस्य	वासुदेवस्यof Vasudeva	वासुदेवस्य32734
+T	पार्थस्य	पार्थस्यof son of Pritha	पार्थस्य32695
+T	च	चand	च41
+T	महात्मनः	महात्मनःgreat-souled	महात्मनः49248
+T	संवादमिममश्रौषमद्भुतं	संवादम्dialogueइमम्thisअश्रौषम्I heardअद्भुतम्wondrous	संवादम्9dialogue1032इमम्4616अश्रौषम्19155अद्भुतम्33640
+T	रोमहर्षणम्	रोम-हर्षणम्hair on the body of men-causing the hair of the	रोम01494हर्षणम्333433
+V	bg	18.75		By the favour of Vyâsa I listened to this secret and supreme yoga from the Lord of Yoga, Krishna Himself, speaking before mine eyes.		व्यासप्रसादाच्छ्रुतवानेतद्गुह्यमहंपरम्~।योगंयोगेश्वरात्कृष्णात्साक्षात्कथयतःस्वयम्~॥ ७५ ॥	6
+T	व्यासप्रसादाच्छ्रुतवानेतद्	व्यास-प्रसादात्from Vyasa-serenityश्रुतवान्heardएतत्thisगुह्यम्secretअहम्I	व्यास02009प्रसादात्35283श्रुतवान्1555एतत्2422गुह्यम्301334अहम्212
+T	गुह्यमहं	गुह्यमहं	
+T	परम्	परम्supreme	परम्2430
+T	योगं	योगम्yoga	योगम्936
+T	योगेश्वरात्कृष्णात्साक्षात्कथयतः	योगेश्वरात्from Krishnaकृष्णात्from Krishnaसाक्षात्personallyकथयतःtelling	योगेश्वरात्35Krishna1489कृष्णात्35Krishna668साक्षात्3personally2134कथयतः271tell429
+T	स्वयम्	स्वयम्oneself	स्वयम्3personally630
+V	bg	18.76		O King, remembering, remembering this marvellous and holy dialogue between Keshava and Arjuna, I rejoice again and again.		राजन्संस्मृत्यसंस्मृत्यसंवादमिममद्भुतम्~।केशवार्जुनयोःपुण्यंहृष्यामिचमुहुर्मुहुः~॥ ७६ ॥	8
+T	राजन्संस्मृत्य	राजन्O kingसंस्मृत्यhaving remembered	राजन्16590संस्मृत्य14756
+T	संस्मृत्य	संस्मृत्यhaving remembered	संस्मृत्य14756
+T	संवादमिममद्भुतम्	संवादम्dialogueइमम्thisअद्भुतम्wondrous	संवादम्91032इमम्4616अद्भुतम्33640
+T	केशवार्जुनयोः	केशव-अर्जुनयोःof Keshava-Arjunas	केशव0402अर्जुनयोः11387
+T	पुण्यं	पुण्यम्holy	पुण्यम्33697
+T	हृष्यामि	हृष्यामिI rejoice	हृष्यामि39346
+T	च	चand	च41
+T	मुहुर्मुहुः	मुहुःsuddenlyमुहुःsuddenly	मुहुः3722मुहुः3722
+V	bg	18.77		Remembering, remembering, also that most marvellous form of Hari, great is my wonder, O King. I rejoice, again and again.		तच्चसंस्मृत्यसंस्मृत्यरूपमत्यद्भुतंहरेः~।विस्मयोमेमहान्राजन्हृष्यामिचपुनःपुनः~॥ ७७ ॥	13
+T	तच्च	तत्thatचand	तत्243च41
+T	संस्मृत्य	संस्मृत्यhaving remembered	संस्मृत्य14remember756
+T	संस्मृत्य	संस्मृत्यhaving remembered	संस्मृत्य14756
+T	रूपमत्यद्भुतं	रूपम्formअतिveryअद्भुतम्wondrous	रूपम्1158अति100265अद्भुतम्30640
+T	हरेः	हरेःof yellow	हरेः32770
+T	विस्मयो	विस्मयःwonder	विस्मयः23194
+T	मे	मेmy	मे232
+T	महान्	महान्great	महान्631
+T	राजन्	महान्greatराजन्O king	महान्631राजन्16590
+T	हृष्यामि	हृष्यामिI rejoice	हृष्यामि39346
+T	च	चand	च41
+T	पुनः	पुनःagain	पुनः3120
+T	पुनः	पुनःagain	पुनः3120
+V	bg	18.78		Wherever is Krishna, Yoga's Lord, whereveris Pârtha, the archer, assured are there prosperity, victory and happiness. So I think.	Shri Shankaracharya's reading would run, translated: "There is prosperity, victory, happiness, and firm morality."	यत्रयोगेश्वरःकृष्णोयत्रपार्थोधनुर्धरः~।तत्रश्रीर्विजयोभूतिर्ध्रुवानीतिर्मतिर्मम~॥ ७८ ॥	10
+T	यत्र	यत्रwhere	यत्र4151
+T	योगेश्वरः	योगेश्वरःKrishna	योगेश्वरः2Krishna1489
+T	कृष्णो	कृष्णःKrishna	कृष्णः2Krishna668
+T	यत्र	यत्रwhere	यत्र4151
+T	पार्थो	पार्थःson of Pritha	पार्थः2Arjuna695
+T	धनुर्धरः	धनुः-धरःbow-carrying	धनुः0bow1377धरः6carrying1378
+T	तत्र	तत्रthere	तत्र3there80
+T	श्रीर्विजयो	श्रीःblessedविजयःvictory	श्रीः12Lakshmi1552विजयः2victory1506
+T	भूतिर्ध्रुवा	भूतिःwell-beingध्रुवाcertain	भूतिः12well-being2988ध्रुवा56certain536
+T	नीतिर्मतिर्मम	नीतिःgood behaviorमतिःmindममmy	नीतिः12good behavior1414मतिः12opinion456मम23I2
+V	ys	1.1		Now concentration is explained.		अथयोगानुशासनम्~॥ १ ॥	2
+T	अथ	अथnow	अथ3131
+T	योगानुशासनम्	योग-अनुशासनम्yoga-teaching	योग070अनुशासनम्52242
+V	ys	1.2		Yoga is restraining the mind-stuff (Chitta) from taking various forms (Vrittis).	A good deal of explanation is necessary here. We have to understand what Chitta is, and what the Vrittis are. I have eyes. Eyes do not see. Take away the brain centre which is in the head, the eyes will still be there, the retinae complete, as also the pictures of objects on them and yet the eyes will not see. So the eyes are only a secondary instrument, not the organ of vision. The organ of vision is in a nerve centre of the brain. The two eyes will not be sufficient. Sometimes a man is asleep with his eyes open. The light is there and the picture is there, but a third thing is necessary  -  the mind must be joined to the organ. The eye is the external instrument; we need also the brain centre and the agency of the mind. Carriages roll down a street, and you do not hear them. Why? Because your mind has not attached itself to the organ of hearing. First, there is the instrument, then there is the organ, and third, the mind attached to these two. The mind takes the impression farther in, and presents it to the determinative faculty  -  Buddhi  -  which reacts. Along with this reaction flashes the idea of egoism. Then this mixture of action and reaction is presented to the Purusha, the real Soul, who perceives an object in this mixture. The organs (Indriyas), together with the mind (Manas), the determinative faculty (Buddhi), and egoism (Ahamkâra), form the group called the Antahkarana (the internal instrument). They are but various processes in the mind-stuff, called Chitta. The waves of thought in the Chitta are called Vrittis (literally "whirlpool"). What is thought? Thought is a force, as is gravitation or repulsion. From the infinite storehouse of force in nature, the instrument called Chitta takes hold of some, absorbs it and sends it out as thought. Force is supplied to us through food, and out of that food the body obtains the power of motion etc. Others, the finer forces, it throws out in what we call thought. So we see that the mind is not intelligent; yet it appears to be intelligent. Why? Because the intelligent soul is behind it. You are the only sentient being; mind is only the instrument through which you catch the external world. Take this book; as a book it does not exist outside, what exists outside is unknown and unknowable. The unknowable furnishes the suggestion that gives a blow to the mind, and the mind gives out the reaction in the form of a book, in the same manner as when a stone is thrown into the water, the water is thrown against it in the form of waves. The real universe is the occasion of the reaction of the mind. A book form, or an elephant form, or a man form, is not outside; all that we know is our mental reaction from the outer suggestion. "Matter is the permanent possibility of sensations," said John Stuart Mill. It is only the suggestion that is outside. Take an oyster for example. You know how pearls are made. A parasite gets inside the shell and causes irritation, and the oyster throws a sort of enamelling round it, and this makes the pearl. The universe of experience is our own enamel, so to say, and the real universe is the parasite serving as nucleus. The ordinary man will never understand it, because when he tries to do so, he throws out an enamel, and sees only his own enamel. Now we understand what is meant by these Vrittis. The real man is behind the mind; the mind is the instrument in his hands; it is his intelligence that is percolating through the mind. It is only when you stand behind the mind that it becomes intelligent. When man gives it up, it falls to pieces and is nothing. Thus you understand what is meant by Chitta. It is the mind-stuff, and Vrittis are the waves and ripples rising in it when external causes impinge on it. These Vrittis are our universe.The bottom of a lake we cannot see, because its surface is covered with ripples. It is only possible for us to catch a glimpse of the bottom, when the ripples have subsided, and the water is calm. If the water is muddy or is agitated all the time, the bottom will not be seen. If it is clear, and there are no waves, we shall see the bottom. The bottom of the lake is our own true Self; the lake is the Chitta and the waves the Vrittis. Again, the mind is in three states, one of which is darkness, called Tamas, found in brutes and idiots; it only acts to injure. No other idea comes into that state of mind. Then there is the active state of mind, Rajas, whose chief motives are power and enjoyment. "I will be powerful and rule others." Then there is the state called Sattva, serenity, calmness, in which the waves cease, and the water of the mind-lake becomes clear. It is not inactive, but rather intensely active. It is the greatest manifestation of power to be calm. It is easy to be active. Let the reins go, and the horses will run away with you. Anyone can do that, but he who can stop the plunging horses is the strong man. Which requires the greater strength, letting go or restraining? The calm man is not the man who is dull. You must not mistake Sattva for dullness or laziness. The calm man is the one who has control over the mind waves. Activity is the manifestation of inferior strength, calmness, of the superior.The Chitta is always trying to get back to its natural pure state, but the organs draw it out. To restrain it, to check this outward tendency, and to start it on the return journey to the essence of intelligence is the first step in Yoga, because only in this way can the Chitta get into its proper course.Although the Chitta is in every animal, from the lowest to the highest, it is only in the human form that we find it as the intellect. Until the mind-stuff can take the form of intellect it is not possible for it to return through all these steps, and liberate the soul. Immediate salvation is impossible for the cow or the dog, although they have mind, because their Chitta cannot as yet take that form which we call intellect.The Chitta manifests itself in the following forms  -  scattering, darkening, gathering, one-pointed, and concentrated. The scattering form is activity. Its tendency is to manifest in the form of pleasure or of pain. The darkening form is dullness which tends to injury. The commentator says, the third form is natural to the Devas, the angels, and the first and second to the demons. The gathering form is when it struggles to centre itself. The one-pointed form is when it tries to concentrate, and the concentrated form is what brings us to Samâdhi.	योगश्चित्तवृत्तिनिरोधः~॥ २ ॥	1
+T	योगश्चित्तवृत्तिनिरोधः	योगःyogaचित्त-वृत्ति-निरोधःmind-modification-restraint	योगः236चित्त0111वृत्ति0830निरोधः2374
+V	ys	1.3		At that time (After all waves have finished. This is nothing to take with concentration)the seer (Purusha) rests in his own (unmodified) state.	As soon as the waves have stopped, and the lake has become quiet, we see its bottom. So with the mind; when it is calm, we see what our own nature is; we do not mix ourselves but remain our own selves.	तदाद्रष्टुःस्वरूपेऽवस्थानम्~॥ ३ ॥	3
+T	तदा	तदाthen	तदा385
+T	द्रष्टुः	द्रष्टुःof seer	द्रष्टुः321371
+T	स्वरूपेऽवस्थानम्	स्व-रूपेin own natureअवस्थानम्abiding	स्व843रूपे2758अवस्थानम्52330

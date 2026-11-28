@@ -1,80 +1,106 @@
-V	bg	3.21		Whatsoever a great man doeth, that other men also do; the standard he setteth up, by that the people go.		यद्यदाचरतिश्रेष्ठस्तत्तदेवेतरोजनः~।सयत्प्रमाणंकुरुतेलोकस्तदनुवर्तते~॥ २१ ॥	7
-T	यद्यदाचरति	यत्whichयत्whichआचरतिperforms	यत्  (यद्)pronoun, neuter accusative singularwhat; which; whoयत्  (यद्)pronoun, neuter accusative singularwhat; which; whoआचरति  (आचर्)verb: present 3rd person singularto come near to (acc.); to approach; to lead hither (as a path); to address
-T	श्रेष्ठस्तत्तदेवेतरो	श्रेष्ठःbestतत्thatतत्thatएवindeedइतरःother	श्रेष्ठः  (श्रेष्ठ)adjective, masculine nominative singularmost splendid or beautiful; most beautiful of or amongतत्  (तद्)pronoun, neuter accusative singularthis; gleicherतत्  (तद्)pronoun, neuter accusative singularthis; gleicherएवparticleso; just so; exactly so (in the sense of the later evam); indeedइतरः  (इतर)pronoun, masculine nominative singularthe other (of two); another
-T	जनः	जनःperson	जनः  (जन)noun, masculine nominative singularliving being; man; person; name of a man
-T	स	सhe	स  (तद्)pronoun, masculine nominative singularthis; gleicher
-T	यत्प्रमाणं	यत्whichप्रमाणम्measure	यत्  (यद्)pronoun, neuter accusative singularwhat; which; whoप्रमाणम्  (प्रमाण)noun, neuter accusative singularmeasure; scale; standard; measure of any kind (as size)
-T	कुरुते	कुरुतेdoes	कुरुते  (कृ)verb: present 3rd person singularto make like or similar; to consider equivalent; to reduce anything to; to cause to become
-T	लोकस्तदनुवर्तते	लोकःworldतत्thatअनुवर्ततेfollows	लोकः  (लोक)noun, masculine nominative singularfree or open space; room; place; scopeतत्  (तद्)pronoun, neuter accusative singularthis; gleicherअनुवर्तते  (अनुवृत्)verb: present 3rd person singularto go after; to follow; to pursue; to follow from a previous rule
-V	bg	3.22		There is nothing in the three worlds, O Pârtha, that should be done by Me, nor anything unattained that might be attained; yet I mingle in action.		नमेपार्थास्तिकर्तव्यंत्रिषुलोकेषुकिञ्चन~।नानवाप्तमवाप्तव्यंवर्तएवचकर्मणि~॥ २२ ॥	12
-T	न	नnot	नparticlenot; no; nor; neither
-T	मे	मेmy	मे  (मद्)pronoun, genitive singularI; we
-T	पार्थास्ति	पार्थO son of Prithaअस्तिis	पार्थnoun, masculine vocative singularArjunapatr. of Tânva; metron. of Yudhishthira; name of a king of Kashmîra (son of Pangu) and of another man; the tree Terminalia Arjunaअस्ति  (अस्)verb: present 3rd person singularto be; to live; to exist; to be present
-T	कर्तव्यं	कर्तव्यम्to be done	कर्तव्यम्  (कृ)gerundive (to be ...), neuter nominative singularto make like or similar; to consider equivalent; to reduce anything to; to cause to become
-T	त्रिषु	त्रिषुthree	त्रिषु  (त्रि)number, masculine locative pluralthree
-T	लोकेषु	लोकेषुin worlds	लोकेषु  (लोक)noun, masculine locative pluralLokafree or open space; room; place; scope
-T	किञ्चन	किंचनanyone	किंचन  (कश्चन)pronoun, neuter nominative singularsomething; anything
-T	नानवाप्तमवाप्तव्यं	नnotअनवाप्तम्not obtainedअवाप्तव्यम्to be attained	नparticlenot; no; nor; neitherअनवाप्तम्  (अनवाप्त)adjective, neuter nominative singularnot obtainedअवाप्तव्यम्  (अवाप्)gerundive (to be ...), neuter nominative singularto reach; to attain; to obtain; to gain
-T	वर्त	वर्तेI abide	वर्ते  (वृत्)verb: present 1st person singularto turn; to turn round; to revolve; to roll
-T	एव	एवindeed	एवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	च	चand	चconjunctionand; both; also; moreover
-T	कर्मणि	कर्मणिin action	कर्मणि  (कर्मन्)noun, neuter locative singularact; action; performance; business
-V	bg	3.23		For if I mingled not ever in action unwearied, men all around would follow My path, O son of Prithâ.		यदिह्यहंनवर्तेयंजातुकर्मण्यतन्द्रितः~।ममवर्त्मानुवर्तन्तेमनुष्याःपार्थसर्वशः~॥ २३ ॥	11
-T	यदि	यदिif	यदिconjunctionin case that; if; whether
-T	ह्यहं	हिforअहम्I	हिparticlefor; because; on account ofअहम्  (मद्)pronoun, nominative singularI; we
-T	न	नnot	नparticlenot; no; nor; neither
-T	वर्तेयं	वर्तेयम्I should abide	वर्तेयम्  (वृत्)verb: present optative 1st person singularto turn; to turn round; to revolve; to roll
-T	जातु	जातुever	जातुadverbat all; ever; once
-T	कर्मण्यतन्द्रितः	कर्मणिin actionअतन्द्रितःunwearied	कर्मणि  (कर्मन्)noun, neuter locative singularact; action; performance; businessअतन्द्रितः  (अतन्द्रित)adjective, masculine nominative singularunwearied
-T	मम	ममmy	मम  (मद्)pronoun, genitive singularI; we
-T	वर्त्मानुवर्तन्ते	वर्त्मpathअनुवर्तन्तेfollow	वर्त्म  (वर्त्मन्)noun, neuter accusative singularthe track or rut of a wheel; path; road; wayअनुवर्तन्ते  (अनुवृत्)verb: present 3rd person pluralto go after; to follow; to pursue; to follow from a previous rule
-T	मनुष्याः	मनुष्याःhumans	मनुष्याः  (मनुष्य)noun, masculine nominative plurala man; human being; a man (as opp. to woman); a husband
-T	पार्थ	पार्थO son of Pritha	पार्थnoun, masculine vocative singularArjunapatr. of Tânva; metron. of Yudhishthira; name of a king of Kashmîra (son of Pangu) and of another man; the tree Terminalia Arjuna
-T	सर्वशः	सर्वशःwholly	सर्वशः  (सर्वशस्)adverbwholly; completely; entirely; thoroughly
-V	bg	3.24		These worlds would fall into ruin, if I did not perform action; I should be the author of confusion of castes, and should destroy these creatures.		उत्सीदेयुरिमेलोकानकुर्यांकर्मचेदहम्~।सङ्करस्यचकर्तास्यामुपहन्यामिमाःप्रजाः~॥ २४ ॥	11
-T	उत्सीदेयुरिमे	उत्सीदेयुःshould sit upwardsइमेthese	उत्सीदेयुः  (उत्सद्)verb: present optative 3rd person pluralto sit upwards; to raise one's self or rise up to (acc.); to withdraw; to leave offइमे  (इदम्)pronoun, masculine nominative pluralthis; (near deictic pronoun in Vedic)
-T	लोका	लोकाःworlds	लोकाः  (लोक)noun, masculine nominative pluralfree or open space; room; place; scope
-T	न	नnot	नparticlenot; no; nor; neither
-T	कुर्यां	कुर्याम्I should do	कुर्याम्  (कृ)verb: present optative 1st person singularto make like or similar; to consider equivalent; to reduce anything to; to cause to become
-T	कर्म	कर्मaction	कर्म  (कर्मन्)noun, neuter accusative singularact; action; performance; business
-T	चेदहम्	चेद्ifअहम्I	चेद्conjunction(never found at the beginning of a sentence or verse) = ca; whenअहम्  (मद्)pronoun, nominative singularI; we
-T	सङ्करस्य	संकरस्यof confusion	संकरस्य  (संकर)noun, masculine genitive singularmixing together; commingling; intermixture; the offspring of a mixed marriage
-T	च	चand	चconjunctionand; both; also; moreover
-T	कर्ता	कर्ताdoer	कर्ता  (कर्तृ)noun, masculine nominative singularthe creator of the world; name of Vishnu; name of Brahman; name of Shiva
-T	स्यामुपहन्यामिमाः	स्याम्I should beउपहन्याम्I should ruinइमाःthese	स्याम्  (अस्)verb: present optative 1st person singularto be; to live; to exist; to be presentउपहन्याम्  (उपहन्)verb: present optative 1st person singularto beat; to hit at; to strike; to touchइमाः  (इदम्)pronoun, feminine accusative pluralthis; (near deictic pronoun in Vedic)
-T	प्रजाः	प्रजाःcreatures	प्रजाः  (प्रजा)noun, feminine accusative pluralprocreation; propagation; birth; offspring
-V	bg	3.25		As the ignorant act from attachment to action, O Bhârata, so should the wise act without attachment, desiring the welfare of the world.		सक्ताःकर्मण्यविद्वांसोयथाकुर्वन्तिभारत~।कुर्याद्विद्वांस्तथाऽसक्तश्चिकीर्षुर्लोकसङ्ग्रहम्~॥ २५ ॥	6
-T	सक्ताः	सक्ताःclung	सक्ताः  (सञ्ज्)participle, masculine nominative pluralto cling or stick or adhere to; to be attached to or engaged in or occupied with; to be attached or fastened; to adhere
-T	कर्मण्यविद्वांसो	कर्मणिin actionअविद्वांसःnot known	कर्मणि  (कर्मन्)noun, neuter locative singularact; action; performance; businessअnegative prefixnotnot; un-; in-विद्वांसः  (विद्)past participle, masculine nominative pluralto know; to understand; to learn; to be conscious of
-T	यथा	यथाas	यथाparticleaccording; as; like
-T	कुर्वन्ति	कुर्वन्तिdo	कुर्वन्ति  (कृ)verb: present 3rd person pluralto make like or similar; to consider equivalent; to reduce anything to; to cause to become
-T	भारत	भारतO Bharata	भारतnoun, masculine vocative singularactor; fire; a descendant of Bharata; name of the author of RV, V. 27
-T	कुर्याद्विद्वांस्तथाऽसक्तश्चिकीर्षुर्लोकसङ्ग्रहम्	कुर्यात्should doविद्वान्knownतथाlikewiseअसक्तःnot clungचिकीर्षुःintending to makeलोक-संग्रहम्world-welfare	कुर्यात्  (कृ)verb: present optative 3rd person singularto make like or similar; to consider equivalent; to reduce anything to; to cause to becomeविद्वान्  (विद्)past participle, masculine nominative singularto know; to understand; to learn; to be conscious ofतथाadverbin that manner; so; thus; yesअnegative prefixnotnot; un-; in-सक्तः  (सञ्ज्)participle, masculine nominative singularto cling or stick or adhere to; to be attached to or engaged in or occupied with; to be attached or fastened; to adhereचिकीर्षुः  (चिकीर्षु)adjective, masculine nominative singularintending to make or do or perform (with acc. or ifc.); wishing to exercise one's self in the use of (acc.)लोकfirst part of a compoundfree or open space; room; place; scopeसंग्रहम्  (संग्रह)noun, masculine accusative singularholding together; seizing; grasping; taking
-V	bg	3.26		Let no wise man unsettle the mind of ignorant people attached to action; but acting in harmony with Me let him render all action attractive.		नबुद्धिभेदंजनयेदज्ञानांकर्मसङ्गिनाम्~।जोषयेत्सर्वकर्माणिविद्वान्युक्तःसमाचरन्~॥ २६ ॥	7
-T	न	नnot	नparticlenot; no; nor; neither
-T	बुद्धिभेदं	बुद्धि-भेदम्intellect-distinction	बुद्धिfirst part of a compoundthe power of forming and retaining conceptions and general notions; intelligence; reason; intellectभेदम्  (भेद)noun, masculine accusative singularbreaking; splitting; cleaving; rending
-T	जनयेदज्ञानां	जनयेत्should generateअज्ञानाम्not knowing	जनयेत्  (जनय्)verb: present optative 3rd person singularto generate; to produce; to createअज्ञानाम्  (अज्ञ)adjective, masculine genitive pluralnot knowing; ignorant; inexperienced; unconscious
-T	कर्मसङ्गिनाम्	कर्म-सङ्गिनाम्action-hanging on	कर्म  (कर्मन्)first part of a compoundact; action; performance; businessसङ्गिनाम्  (सङ्गिन्)adjective, masculine genitive pluralhanging on; sticking in; clinging or adhering to (comp.); coming into contact with
-T	जोषयेत्सर्वकर्माणि	जोषयेत्should loveसर्व-कर्माणिall-actions	जोषयेत्  (जोषय्)verb: present optative 3rd person singularto love; to behave kindly towards; to delight in; Gefallen findenसर्वfirst part of a compound (pronoun)whole; entire; all; everyकर्माणि  (कर्मन्)noun, neuter accusative pluralact; action; performance; business
-T	विद्वान्युक्तः	विद्वान्one who knowsयुक्तःharmonized	विद्वान्  (विद्वस्)adjective, masculine nominative singularone who knows; knowing; learned; wiseयुक्तः  (युज्)participle, masculine nominative singularto yoke or join or fasten or harness (horses or a chariot); to make ready; to prepare; to arrange
-T	समाचरन्	समाचरन्performing	समाचरन्  (समाचर्)present participle, masculine nominative singularto act or behave or conduct one's self towards; to practise; to perform thoroughly; to do
-V	bg	3.27		All actions are wrought by the qualities of nature only. The self, deluded by egoism, thinketh: "I am the doer."	Gunas.Ahamkâra, the separate "I am."	प्रकृतेःक्रियमाणानिगुणैःकर्माणिसर्वशः~।अहङ्कारविमूढात्माकर्ताऽहमितिमन्यते~॥ २७ ॥	8
-T	प्रकृतेः	प्रकृतेःof nature	प्रकृतेः  (प्रकृति)noun, feminine genitive singularthe original or natural form or condition of anything; original or primary substance (opp. to vi-kriti); cause; origin
-T	क्रियमाणानि	क्रियमाणानिbeing done	क्रियमाणानि  (कृ)present participle, neuter accusative pluralto make like or similar; to consider equivalent; to reduce anything to; to cause to become
-T	गुणैः	गुणैःwith qualities	गुणैः  (गुण)noun, masculine instrumental plurala single thread or strand of a cord or twine; string or thread; rope; a garland
-T	कर्माणि	कर्माणिactions	कर्माणि  (कर्मन्)noun, neuter accusative pluralact; action; performance; business
-T	सर्वशः	सर्वशःwholly	सर्वशः  (सर्वशस्)adverbwholly; completely; entirely; thoroughly
-T	अहङ्कारविमूढात्मा	अहंकार-विमूढ-आत्माegoism-bewildered-self	अहंकारfirst part of a compoundconception of one's individuality; self-consciousness; the making of self; thinking of selfविमूढ  (विमुह्)first part of a compound (verb)to be confused; to become bewildered or stupefied; to faint awayआत्मा  (आत्मन्)noun, masculine nominative singularthe breath; the soul; principle of life and sensation; the individual soul
-T	कर्ताऽहमिति	कर्ताहम्I will doइतिthus	कर्ताहम्  (कृ)verb: future 1st person singularto make like or similar; to consider equivalent; to reduce anything to; to cause to becomeइतिparticlein this manner; thus (in its original signification iti refers to something that has been said or thought); so
-T	मन्यते	मन्यतेthinks	मन्यते  (मन्)verb: present 3rd person singularto think; to believe; to imagine; to suppose
-V	bg	3.28		But he, O mighty-armed, who knoweth the essence of the divisions of the qualities and functions, holding that "the qualities move amid the qualities," is not attached.	The Gunas, qualities, as sense-organs move amid the Gunas, qualities, as sense-objects. A suggested reading is "The functions dwell in the propensities." Sankarâchârya says, "of the class of qualities and the class of actions;" or the arrangement, or relations of qualities and actions.	तत्त्ववित्तुमहाबाहोगुणकर्मविभागयोः~।गुणागुणेषुवर्तन्तइतिमत्वानसज्जते~॥ २८ ॥	10
-T	तत्त्ववित्तु	तत्त्व-विद्truth-knowतुbut	तत्त्वfirst part of a compoundtrue or real state; truth; reality; (in phil.) a true principleविद्adjective, masculine nominative singularknowing; understanding; a knowerतुparticledo; now; then; but
-T	महाबाहो	महा-बाहोO mighty-armed	महा  (महत्)first part of a compound (adjective)great; large; big; hugeबाहो  (बाहु)noun, masculine vocative singularthe arm; the fore-arm; the arm between the elbow and the wrist (opp. to pra-ganda); the whole upper extremity of the body
-T	गुणकर्मविभागयोः	गुण-कर्म-विभागयोःof quality-action-distributions	गुणfirst part of a compounda single thread or strand of a cord or twine; string or thread; rope; a garlandकर्म  (कर्मन्)first part of a compoundact; action; performance; businessविभागयोः  (विभाग)noun, masculine genitive dualdistribution; apportionment; partition of patrimony; law of inheritance (one of the 18 titles or branches of law)
-T	गुणा	गुणाःqualities	गुणाः  (गुण)noun, masculine nominative plurala single thread or strand of a cord or twine; string or thread; rope; a garland
-T	गुणेषु	गुणेषुin qualities	गुणेषु  (गुण)noun, masculine locative plurala single thread or strand of a cord or twine; string or thread; rope; a garland
-T	वर्तन्त	वर्तन्तेabide	वर्तन्ते  (वृत्)verb: present 3rd person pluralto turn; to turn round; to revolve; to roll
-T	इति	इतिthus	इतिparticlein this manner; thus (in its original signification iti refers to something that has been said or thought); so
-T	मत्वा	मत्वाhaving thought	मत्वा  (मन्)absolutive (having ...)to think; to believe; to imagine; to suppose
-T	न	नnot	नparticlenot; no; nor; neither
-T	सज्जते	सज्जतेclings	सज्जते  (सञ्ज्)verb: present 3rd person singularto cling or stick or adhere to; to be attached to or engaged in or occupied with; to be attached or fastened; to adhere
+V	bg	5.27		Having external contacts excluded, and with gaze fixed between the eyebrows; having made equal the outgoing and ingoing breaths moving within the nostrils;		स्पर्शान्कृत्वाबहिर्बाह्यांश्चक्षुश्चैवान्तरेभ्रुवोः~।प्राणापानौसमौकृत्वानासाभ्यन्तरचारिणौ~॥ २७ ॥	7
+T	स्पर्शान्कृत्वा	स्पर्शान्contactsकृत्वाhaving done	स्पर्शान्42contact767कृत्वा14make13
+T	बहिर्बाह्यांश्चक्षुश्चैवान्तरे	बहिःawayबाह्यान्outerचक्षुःeyeचandएवindeedअन्तरेin inner	बहिः3away454बाह्यान्83outer966चक्षुः11eye370च4and1एव1indeed4अन्तरे27646
+T	भ्रुवोः	भ्रुवोःof eyebrows	भ्रुवोः120eyebrow1473
+T	प्राणापानौ	प्राण-अपानौbreath-out-breaths	प्राण0prâna (coll.)492अपानौ121apâna859
+T	समौ	समौequal	समौ214equal113
+T	कृत्वा	कृत्वाhaving done	कृत्वा14make13
+T	नासाभ्यन्तरचारिणौ	नासा-अभ्यन्तर-चारिणौnose-cavity-moving	नासा0nose2072अभ्यन्तर0cavity1862चारिणौ164moving1344
+V	bg	5.28		With senses, mind, and Reason ever controlled, solely pursuing liberation, the Sage, having for ever cast away desire, fear and passion, verily is liberated.	Manah.Buddhi.	यतेन्द्रियमनोबुद्धिर्मुनिर्मोक्षपरायणः~।विगतेच्छाभयक्रोधोयःसदामुक्तएवसः~॥ २८ ॥	7
+T	यतेन्द्रियमनोबुद्धिर्मुनिर्मोक्षपरायणः	यत-इन्द्रिय-मनः-बुद्धिःcontrolled-sense-mind-intellectमुनिःsageमोक्ष-परायणःliberation-devoted to	यत19concentrate251इन्द्रिय0sense organ100मनः0mind32बुद्धिः2intelligence42मुनिः2ascetic228मोक्ष0final emancipation351परायणः2aim447
+T	विगतेच्छाभयक्रोधो	विगत-इच्छा-भय-क्रोधःgone away-desire-fear-anger	विगत19disappear339इच्छा0desire495भय0fear398क्रोधः2anger243
+T	यः	यःwho	यः10who5
+T	सदा	सदाalways	सदा3always196
+T	मुक्त	मुक्तःfreed	मुक्तः15liberate45
+T	एव	एवindeed	एव1indeed4
+T	सः	सःhe	सः10he,she,it (pers. pron.)3
+V	bg	5.29		Having known Me, as the Enjoyer of sacrifice and of austerity, the mighty Ruler of all theworlds, and the Lover of all beings, he goeth to Peace.		भोक्तारंयज्ञतपसांसर्वलोकमहेश्वरम्~।सुहृदंसर्वभूतानांज्ञात्वामांशान्तिमृच्छति~॥ २९ ॥	8
+T	भोक्तारं	भोक्तारम्enjoyer	भोक्तारम्9enjoyer971
+T	यज्ञतपसां	यज्ञ-तपसाम्of sacrifice-austerities	यज्ञ0yajna202तपसाम्62penance71
+T	सर्वलोकमहेश्वरम्	सर्व-लोक-महा-ईश्वरम्all-world-great-Lord	सर्व13all(a)19लोक0world197महा8mighty31ईश्वरम्9ruler187
+T	सुहृदं	सुहृदम्well-wisher	सुहृदम्9friend763
+T	सर्वभूतानां	सर्व-भूतानाम्of all-beings	सर्व13all(a)19भूतानाम्47being35
+T	ज्ञात्वा	ज्ञात्वाhaving known	ज्ञात्वा14know34
+T	मां	माम्me	माम्38I2
+T	शान्तिमृच्छति	शान्तिम्peaceऋच्छतिenters	शान्तिम्36bliss194ऋच्छति7enter (a state)1298
+V	bg	6.1	The Blessed Lord said:	He that performeth such action as his duty, independently of the fruit of action, he is an ascetic, he is a Yogî, not he that is without fire, and without rites.	The ascetic, the Sannyâsî, lights no sacrificial fire and performs no sacrifices nor ceremonies; but merely to omit these, without true renunciation, is not to be a real ascetic.	श्रीभगवानुवाच~।अनाश्रितःकर्मफलंकार्यंकर्मकरोतियः~।ससंन्यासीचयोगीचननिरग्निर्नचाक्रियः~॥ १ ॥	15
+T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री073भगवान्267उवाच4111
+T	अनाश्रितः	अनाश्रितःnot supported	अनाश्रितः62215
+T	कर्मफलं	कर्म-फलम्action-fruit	कर्म08फलम्1182
+T	कार्यं	कार्यम्to be done	कार्यम्15113
+T	कर्म	कर्मaction	कर्म118
+T	करोति	करोतिdoes	करोति713
+T	यः	यःwho	यः105
+T	स	सhe	स103
+T	संन्यासी	संन्यासीrenouncer	संन्यासी6567
+T	च	चand	च41
+T	योगी	योगीyogi	योगी248
+T	च	चand	च41
+T	न	नnot	न10
+T	निरग्निर्न	निरग्निःhaving no fireनnot	निरग्निः62769न10
+T	चाक्रियः	चandअक्रियःwithout works	च41अक्रियः61213
+V	bg	6.2		That which is called renunciation, know thou that as yoga, O Pândava; nor doth any one become a Yogî with the formative will unrenounced.	Sankalpa, the imaginative faculty that makes plans for the future.	यंसंन्यासमितिप्राहुर्योगंतंविद्धिपाण्डव~।नह्यसंन्यस्तसङ्कल्पोयोगीभवतिकश्चन~॥ २ ॥	11
+T	यं	यम्whom	यम्465
+T	संन्यासमिति	संन्यासम्renunciationइतिthus	संन्यासम्9296इति117
+T	प्राहुर्योगं	प्राहुःcalledयोगम्yoga	प्राहुः87453योगम्936
+T	तं	तम्him	तम्463
+T	विद्धि	विद्धिknow!	विद्धि2626
+T	पाण्डव	पाण्डवO son of Pandu	पाण्डव16393
+T	न	नnot	न10
+T	ह्यसंन्यस्तसङ्कल्पो	हिforअसंन्यस्त-संकल्पःnot given up-intention	हि121असंन्यस्त81929संकल्पः23264
+T	योगी	योगीyogi	योगी248
+T	भवति	भवतिis	भवति720
+T	कश्चन	कश्चनanyone	कश्चन10411
+V	bg	6.3		For a Sage who is seeking Yoga, action is called the means; for the same Sage, when he is enthroned in yoga, serenity is called the means.		आरुरुक्षोर्मुनेर्योगंकर्मकारणमुच्यते~।योगारूढस्यतस्यैवशमःकारणमुच्यते~॥ ३ ॥	7
+T	आरुरुक्षोर्मुनेर्योगं	आरुरुक्षोःdesirous to riseमुनेःof sageयोगम्yoga	आरुरुक्षोः492407मुनेः32228योगम्936
+T	कर्म	कर्मaction	कर्म58
+T	कारणमुच्यते	कारणम्causeउच्यतेis said	कारणम्5523उच्यते3711
+T	योगारूढस्य	योग-आरूढस्यyoga-ascended	योग070आरूढस्य65652
+T	तस्यैव	तस्यhisएवindeed	तस्य453एव14
+T	शमः	शमःcalm	शमः2563
+T	कारणमुच्यते	कारणम्causeउच्यतेis said	कारणम्5523उच्यते3711
+V	bg	6.4		When a man feeleth no attachment either for the objects of sense or for actions, renouncing the formative will, then, he is said to be enthroned in yoga.	Sankalpa.	यदाहिनेन्द्रियार्थेषुनकर्मस्वनुषज्जते~।सर्वसङ्कल्पसंन्यासीयोगारूढस्तदोच्यते~॥ ४ ॥	7
+T	यदा	यदाwhen	यदा486
+T	हि	हिfor	हि121
+T	नेन्द्रियार्थेषु	नnotइन्द्रिय-अर्थेषुin sense-purposes	न10इन्द्रिय0100अर्थेषु5844
+T	न	नnot	न10
+T	कर्मस्वनुषज्जते	कर्मसुin actionsअनुषज्जतेclings to	कर्मसु678अनुषज्जते71234
+T	सर्वसङ्कल्पसंन्यासी	सर्व-संकल्प-संन्यासीall-intention-renouncer	सर्व1319संकल्प0482संन्यासी6567
+T	योगारूढस्तदोच्यते	योग-आरूढःyoga-ascendedतदाthenउच्यतेis said	योग070आरूढः15652तदा385उच्यते3711
+V	bg	6.5		Let him raise the self by the Self and not let the self become depressed; for verily is the Self the friend of the self, and also the Self the self's enemy;		उद्धरेदात्मनाऽऽत्मानंनात्मानमवसादयेत्~।आत्मैवह्यात्मनोबन्धुरात्मैवरिपुरात्मनः~॥ ५ ॥	6
+T	उद्धरेदात्मनाऽऽत्मानं	उद्धरेत्should bring out ofआत्मनाwith selfआत्मानम्self	उद्धरेत्532458आत्मना447आत्मानम्97
+T	नात्मानमवसादयेत्	नnotआत्मानम्selfअवसादयेत्should cause to sink	न10आत्मानम्97अवसादयेत्532329
+T	आत्मैव	आत्माselfएवindeed	आत्मा27एव14
+T	ह्यात्मनो	हिforआत्मनःof self	हि121आत्मनः327
+T	बन्धुरात्मैव	बन्धुःkinsmanआत्माselfएवindeed	बन्धुः2713आत्मा27एव14
+T	रिपुरात्मनः	रिपुःdeceiverआत्मनःof self	रिपुः23074आत्मनः327
+V	bg	6.6		The Self is the friend of the self of him in whom the self by the Self is vanquished; but to the unsubdued self the Self verily becometh hostile as an enemy.	Literally, the non-self.	बन्धुरात्माऽऽत्मनस्तस्ययेनात्मैवात्मनाजितः~।अनात्मनस्तुशत्रुत्वेवर्तेतात्मैवशत्रुवत्~॥ ६ ॥	7
+T	बन्धुरात्माऽऽत्मनस्तस्य	बन्धुःkinsmanआत्माselfआत्मनःof selfतस्यhis	बन्धुः2713आत्मा27आत्मनः327तस्य453
+T	येनात्मैवात्मना	येनby whomआत्माselfएवindeedआत्मनाwith self	येन785आत्मा27एव14आत्मना447
+T	जितः	जितःconquered	जितः15205
+T	अनात्मनस्तु	अनात्मनःof not selfतुbut	अनात्मनः321226तु123
+T	शत्रुत्वे	शत्रु-त्वेin enemyness	शत्रु01073त्वे2738
+T	वर्तेतात्मैव	वर्तेतshould abideआत्माselfएवindeed	वर्तेत53140आत्मा27एव14
+T	शत्रुवत्	शत्रु-वत्enemy-like	शत्रु01073वत्372
+V	bg	6.7		The higher Self of him who is Self-controlled and peaceful is uniform in cold and heat, pleasure and pain, as well as in honour and dishonour.		जितात्मनःप्रशान्तस्यपरमात्मासमाहितः~।शीतोष्णसुखदुःखेषुतथामानापमानयोः~॥ ७ ॥	7
+T	जितात्मनः	जित-आत्मनःof conquered-self	जित19205आत्मनः327
+T	प्रशान्तस्य	प्रशान्तस्यbecome calm	प्रशान्तस्य65711
+T	परमात्मा	परमात्माSupreme Self	परमात्मा2446
+T	समाहितः	समाहितःfixed	समाहितः151034
+T	शीतोष्णसुखदुःखेषु	शीत-उष्ण-सुख-दुःखेषुin cold-heat-happiness-pains	शीत0799उष्ण0814सुख0150दुःखेषु6797
+T	तथा	तथाlikewise	तथा325
+T	मानापमानयोः	मान-अवमानयोःin honour-dishonours	मान0404अवमानयोः139865
+V	bg	6.8		The Yogî who is satisfied with wisdom and knowledge, unwavering, whose senses are subdued, to whom a lump of earth, a stone and gold are the same, is said to be harmonised.	The word Yogi is used for any one who is practising yoga, as well as for the man who has attained union.Literally, rock-seated.	ज्ञानविज्ञानतृप्तात्माकूटस्थोविजितेन्द्रियः~।युक्तइत्युच्यतेयोगीसमलोष्टाश्मकाञ्चनः~॥ ८ ॥	7
+T	ज्ञानविज्ञानतृप्तात्मा	ज्ञान-विज्ञान-तृप्त-आत्माknowledge-realization-satisfied-self	ज्ञान056विज्ञान0415तृप्त19244आत्मा27
+T	कूटस्थो	कूटस्थःunchanging	कूटस्थः6666
+T	विजितेन्द्रियः	विजित-इन्द्रियःconquered-sense	विजित191507इन्द्रियः264
+T	युक्त	युक्तःharmonized	युक्तः1537
+T	इत्युच्यते	इतिthusउच्यतेis said	इति117उच्यते3711
+T	योगी	योगीyogi	योगी248
+T	समलोष्टाश्मकाञ्चनः	सम-लोष्ट-अश्म-काञ्चनःequal-lump of earth-stone-gold	सम13123लोष्ट0777अश्म0866काञ्चनः2895
+V	bg	6.9		He who regards impartially lovers, friends, and foes, strangers, neutrals, foreigners and relatives, also the righteous and unrighteous, he excelleth.		सुहृन्मित्रार्युदासीनमध्यस्थद्वेष्यबन्धुषु~।साधुष्वपिचपापेषुसमबुद्धिर्विशिष्यते~॥ ९ ॥	5
+T	सुहृन्मित्रार्युदासीनमध्यस्थद्वेष्यबन्धुषु	सुहृद्-मित्र-अरि-उदासीन-मध्यस्थ-द्वेष्य-बन्धुषुin well-wisher-friend-foe-neutral-being in the middle-hated-kinsmans	सुहृत्0763मित्र0589अरि0786उदासीन01063मध्यस्थ81727द्वेष्य19278बन्धुषु58713
+T	साधुष्वपि	साधुषुrighteousअपिalso	साधुषु165761अपि16
+T	च	चand	च41
+T	पापेषु	पापेषुsin	पापेषु165949
+T	समबुद्धिर्विशिष्यते	सम-बुद्धिःequal-intellectविशिष्यतेis excelled	सम13123बुद्धिः242विशिष्यते37465

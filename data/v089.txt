@@ -1,82 +1,174 @@
-V	bg	18.16		That being so, he verily who - owing to untrained Reason - looketh on his Self, which is isolated, as the actor, he of perverted intelligence, seeth not.	Buddhi.	तत्रैवंसतिकर्तारमात्मानंकेवलंतुयः~।पश्यत्यकृतबुद्धित्वान्नसपश्यतिदुर्मतिः~॥ १६ ॥	10
-T	तत्रैवं	तत्रthereएवम्thus	तत्रadverbin that place; there (in comp.); thither; to that placeएवम्adverbthus; in this way; in such a manner; such
-T	सति	सतिbeing	सति  (अस्)present participle, neuter locative singularto be; to live; to exist; to be present
-T	कर्तारमात्मानं	कर्तारम्doerआत्मानम्self	कर्तारम्  (कर्तृ)noun, masculine accusative singularthe creator of the world; name of Vishnu; name of Brahman; name of Shivaआत्मानम्  (आत्मन्)noun, masculine accusative singularthe breath; the soul; principle of life and sensation; the individual soul
-T	केवलं	केवलम्only	केवलम्adverbonly; wholly; totally
-T	तु	तुbut	तुparticledo; now; then; but
-T	यः	यःwho	यः  (यद्)pronoun, masculine nominative singularwhat; which; who
-T	पश्यत्यकृतबुद्धित्वान्न	पश्यतिseesअकृतबुद्धि-त्वात्from having an unformed mindnessनnot	पश्यति  (दृश्)verb: present 3rd person singularto behold; to look at; to regard; to considerअकृतबुद्धिfirst part of a compound (adjective)having an unformed mind; stupidत्वात्  (त्व)noun, neuter ablative singular(suffix creating abstract nouns)नparticlenot; no; nor; neither
-T	स	सhe	स  (तद्)pronoun, masculine nominative singularthis; gleicher
-T	पश्यति	पश्यतिsees	पश्यति  (दृश्)verb: present 3rd person singularto behold; to look at; to regard; to consider
-T	दुर्मतिः	दुर्मतिःweak-minded	दुर्मतिः  (दुर्मति)adjective, masculine nominative singularweak-minded; silly; ignorant (rarely "malicious")
-V	bg	18.17		He who is free from the egoistic notion, whose Reason is not affected, though he slay these peoples, he slayeth not, nor is bound.	Buddhi.	यस्यनाहंकृतोभावोबुद्धिर्यस्यनलिप्यते~।हत्वाऽपिसइमाँल्लोकान्नहन्तिननिबध्यते~॥ १७ ॥	12
-T	यस्य	यस्यwhose	यस्य  (यद्)pronoun, masculine genitive singularwhat; which; who
-T	नाहंकृतो	नnotअहंकृतःconscious of one's	नparticlenot; no; nor; neitherअहंकृतः  (अहंकृत)adjective, masculine nominative singularconscious of one's individuality; egotistic; proud; haughty
-T	भावो	भावःstate	भावः  (भाव)noun, masculine nominative singularbecoming; being; existing; occurring
-T	बुद्धिर्यस्य	बुद्धिःintellectयस्यwhose	बुद्धिः  (बुद्धि)noun, feminine nominative singularthe power of forming and retaining conceptions and general notions; intelligence; reason; intellectयस्य  (यद्)pronoun, masculine genitive singularwhat; which; who
-T	न	नnot	नparticlenot; no; nor; neither
-T	लिप्यते	लिप्यतेis stained	लिप्यते  (लिप्)verb: passive present 3rd person singularto smear; to besmear; to anoint with (instr.); to stain
-T	हत्वाऽपि	हत्वाhaving slainअपिalso	हत्वा  (हन्)absolutive (having ...)to strike; to beat; to pound; to hammerअपिparticlealso; moreover; besides; assuredly
-T	स	सःhe	सः  (तद्)pronoun, masculine nominative singularthis; gleicher
-T	इमाँल्लोकान्न	इमान्theseलोकान्worldsनnot	इमान्  (इदम्)pronoun, masculine accusative pluralthis; (near deictic pronoun in Vedic)लोकान्  (लोक)noun, masculine accusative pluralfree or open space; room; place; scopeनparticlenot; no; nor; neither
-T	हन्ति	हन्तिslays	हन्ति  (हन्)verb: present 3rd person singularto strike; to beat; to pound; to hammer
-T	न	नnot	नparticlenot; no; nor; neither
-T	निबध्यते	निबध्यतेis bound	निबध्यते  (निबन्ध्)verb: passive present 3rd person singularto bind on; to tie; to fasten to; to enchain
-V	bg	18.18		Knowledge, the knowable and the knower, the threefold impulse to action; the organ, the action, the actor, the threefold constituents of action.		ज्ञानंज्ञेयंपरिज्ञातात्रिविधाकर्मचोदना~।करणंकर्मकर्तेतित्रिविधःकर्मसङ्ग्रहः~॥ १८ ॥	10
-T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्  (ज्ञान)noun, neuter nominative singularknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)
-T	ज्ञेयं	ज्ञेयम्to be known	ज्ञेयम्  (ज्ञा)gerundive (to be ...), neuter nominative singularto know; to have knowledge; to become acquainted with; to perceive
-T	परिज्ञाता	परिज्ञाताone who knows	परिज्ञाता  (परिज्ञातृ)adjective, masculine nominative singularone who knows or perceives; an observer; knower; wise
-T	त्रिविधा	त्रिविधाthreefold	त्रिविधा  (त्रिविध)adjective, feminine nominative singularof 3 kinds; triple; threefold
-T	कर्मचोदना	कर्म-चोदनाaction-impelling	कर्म  (कर्मन्)first part of a compoundact; action; performance; businessचोदना  (चोदन)noun, feminine nominative singularimpelling; invitation; direction; rule
-T	करणं	करणम्act of making	करणम्  (करण)noun, neuter nominative singularact of making; doing; producing; effecting
-T	कर्म	कर्मaction	कर्म  (कर्मन्)noun, neuter nominative singularact; action; performance; business
-T	कर्तेति	कर्ताdoerइतिthus	कर्ता  (कर्तृ)noun, masculine nominative singularthe creator of the world; name of Vishnu; name of Brahman; name of Shivaइतिparticlein this manner; thus (in its original signification iti refers to something that has been said or thought); so
-T	त्रिविधः	त्रिविधःthreefold	त्रिविधः  (त्रिविध)adjective, masculine nominative singularof 3 kinds; triple; threefold
-T	कर्मसङ्ग्रहः	कर्म-संग्रहःaction-welfare	कर्म  (कर्मन्)first part of a compoundact; action; performance; businessसंग्रहः  (संग्रह)noun, masculine nominative singularholding together; seizing; grasping; taking
-V	bg	18.19		Knowledge, action and actor in the category of qualities are also said to be severally threefold, from the difference of qualities; hear thou duly these also.	Gunas.Gunas.	ज्ञानंकर्मचकर्ताचत्रिधैवगुणभेदतः~।प्रोच्यतेगुणसङ्ख्यानेयथावच्छृणुतान्यपि~॥ १९ ॥	11
-T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्  (ज्ञान)noun, neuter nominative singularknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)
-T	कर्म	कर्मaction	कर्म  (कर्मन्)noun, neuter nominative singularact; action; performance; business
-T	च	चand	चconjunctionand; both; also; moreover
-T	कर्ता	कर्ताdoer	कर्ता  (कर्तृ)noun, masculine nominative singularthe creator of the world; name of Vishnu; name of Brahman; name of Shiva
-T	च	चand	चconjunctionand; both; also; moreover
-T	त्रिधैव	त्रिधाin 3 waysएवindeed	त्रिधाadverbin 3 ways; in 3 parts; in 3 places; triplyएवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	गुणभेदतः	गुण-भेदतःfrom quality-distinction	गुणfirst part of a compounda single thread or strand of a cord or twine; string or thread; rope; a garlandभेदतः  (भेद)noun, masculine ablative singularbreaking; splitting; cleaving; rending
-T	प्रोच्यते	प्रोच्यतेis declared	प्रोच्यते  (प्रवच्)verb: passive present 3rd person singularto proclaim; to announce; to praise; to commend
-T	गुणसङ्ख्याने	गुण-संख्यानेin quality-becoming seen	गुणfirst part of a compounda single thread or strand of a cord or twine; string or thread; rope; a garlandसंख्याने  (संख्यान)noun, neuter locative singularbecoming seen; appearance; reckoning up; enumeration
-T	यथावच्छृणु	यथावत्dulyशृणुhear!	यथावत्adverbduly; properly; rightly; suitablyशृणु  (श्रु)verb: present imperative 2nd person singularto hear; to listen to; to study
-T	तान्यपि	तानिthoseअपिalso	तानि  (तद्)pronoun, neuter accusative pluralthis; gleicherअपिparticlealso; moreover; besides; assuredly
-V	bg	18.20		That by which one indestructible Being is seen in all beings, inseparate in the separated, know thou that knowledge as pure.		सर्वभूतेषुयेनैकंभावमव्ययमीक्षते~।अविभक्तंविभक्तेषुतज्ज्ञानंविद्धिसात्त्विकम्~॥ २० ॥	8
-T	सर्वभूतेषु	सर्व-भूतेषुin all-beings	सर्वfirst part of a compound (pronoun)whole; entire; all; everyभूतेषु  (भूत)noun, neuter locative pluralthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased person
-T	येनैकं	येनby whichएकम्one	येन  (यद्)pronoun, neuter instrumental singularwhat; which; whoएकम्  (एक)number, masculine accusative singularone; alone; happening only once; single of its kind
-T	भावमव्ययमीक्षते	भावम्stateअव्ययम्imperishableईक्षतेsees	भावम्  (भाव)noun, masculine accusative singularbecoming; being; existing; occurringअव्ययम्  (अव्यय)adjective, masculine accusative singularnot liable to change; imperishable; undecaying; parsimoniousईक्षते  (ईक्ष्)verb: present 3rd person singularto see; to look; to view; to behold
-T	अविभक्तं	अविभक्तम्undivided	अविभक्तम्  (अविभक्त)adjective, masculine accusative singularundivided; joint (as co-heirs who have not divided their inheritance); unaltered
-T	विभक्तेषु	विभक्तेषुdivided	विभक्तेषु  (विभज्)participle, neuter locative pluralto divide; to distribute; to apportion; to assign
-T	तज्ज्ञानं	तत्thatज्ञानम्knowledge	तत्  (तद्)pronoun, neuter accusative singularthis; gleicherज्ञानम्  (ज्ञान)noun, neuter accusative singularknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)
-T	विद्धि	विद्धिknow!	विद्धि  (विद्)verb: present imperative 2nd person singularto know; to understand; to learn; to be conscious of
-T	सात्त्विकम्	सात्त्विकम्pure	सात्त्विकम्  (सात्त्विक)adjective, neuter accusative singularspirited; vigorous; energetic; relating to or endowed with the quality Sattva
-V	bg	18.21		But that knowledge which regardeth theseveral manifold existences in all beings as separate, that knowledge know thou as of passion;		पृथक्त्वेनतुयज्ज्ञानंनानाभावान्पृथग्विधान्~।वेत्तिसर्वेषुभूतेषुतज्ज्ञानंविद्धिराजसम्~॥ २१ ॥	10
-T	पृथक्त्वेन	पृथक्त्वेनwith separateness	पृथक्त्वेन  (पृथक्त्व)noun, neuter instrumental singularseparateness
-T	तु	तुbut	तुparticledo; now; then; but
-T	यज्ज्ञानं	यत्whichज्ञानम्knowledge	यत्  (यद्)pronoun, neuter accusative singularwhat; which; whoज्ञानम्  (ज्ञान)noun, neuter accusative singularknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)
-T	नानाभावान्पृथग्विधान्	नानाvariousभावान्statesपृथग्विधान्diverse	नानाadverbdifferently; variously; distinctly; separatelyभावान्  (भाव)noun, masculine accusative pluralbecoming; being; existing; occurringपृथग्विधान्  (पृथग्विध)adjective, masculine accusative pluralof distinct kinds; manifold; various; distinct from (abl.)
-T	वेत्ति	वेत्तिknows	वेत्ति  (विद्)verb: present 3rd person singularto know; to understand; to learn; to be conscious of
-T	सर्वेषु	सर्वेषुall	सर्वेषु  (सर्व)pronoun, neuter locative pluralwhole; entire; all; every
-T	भूतेषु	भूतेषुin beings	भूतेषु  (भूत)noun, neuter locative pluralthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased person
-T	तज्ज्ञानं	तत्thatज्ञानम्knowledge	तत्  (तद्)pronoun, neuter accusative singularthis; gleicherज्ञानम्  (ज्ञान)noun, neuter accusative singularknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)
-T	विद्धि	विद्धिknow!	विद्धि  (विद्)verb: present imperative 2nd person singularto know; to understand; to learn; to be conscious of
-T	राजसम्	राजसम्passionate	राजसम्  (राजस)adjective, neuter accusative singularbelonging or relating to the quality rajas; endowed with or influenced by the quality of passion
-V	bg	18.22		While that which clingeth to each one thing as if it were the whole, without reason, without grasping the reality, narrow, that is declared to be dark.		यत्तुकृत्स्नवदेकस्मिन्कार्येसक्तमहैतुकम्~।अतत्त्वार्थवदल्पंचतत्तामसमुदाहृतम्~॥ २२ ॥	7
-T	यत्तु	यत्whichतुbut	यत्  (यद्)pronoun, neuter nominative singularwhat; which; whoतुparticledo; now; then; but
-T	कृत्स्नवदेकस्मिन्	कृत्स्न-वत्whole-likeएकस्मिन्oneकार्येin duty	कृत्स्नfirst part of a compound (adjective)all; whole; entireवत्adverb(Vergleichspartikel)एकस्मिन्  (एक)number, neuter locative singularone; alone; happening only once; single of its kindकार्ये  (कार्य)noun, neuter locative singularwork or business to be done; duty; affair; a religious action or performance
-T	कार्ये	कार्ये	
-T	सक्तमहैतुकम्	सक्तम्clungअहैतुकम्groundless	सक्तम्  (सञ्ज्)participle, neuter nominative singularto cling or stick or adhere to; to be attached to or engaged in or occupied with; to be attached or fastened; to adhereअहैतुकम्  (अहैतुक)adjective, neuter nominative singulargroundless; causeless; unexpected (as samriddhi); having no motive
-T	अतत्त्वार्थवदल्पं	अतत्त्व-अर्थवत्not truth-wealthyअल्पम्small	अnegative prefixnotnot; un-; in-तत्त्वfirst part of a compoundtrue or real state; truth; reality; (in phil.) a true principleअर्थवत्adjective, neuter nominative singularwealthy; full of sense; significant; suitable to the objectअल्पम्  (अल्प)adjective, neuter nominative singularsmall; minute; trifling; little
-T	च	चand	चconjunctionand; both; also; moreover
-T	तत्तामसमुदाहृतम्	तत्thatतामसम्dullउदाहृतम्declared	तत्  (तद्)pronoun, neuter nominative singularthis; gleicherतामसम्  (तामस)adjective, neuter nominative singulardark; appertaining to or affected by the quality tamas; ignorant; variousउदाहृतम्  (उदाहृ)participle, neuter nominative singularto set up; to put up; to relate; to declare
-V	bg	18.23		An action which is ordained, done by one undesirous of fruit, devoid of attachment, without love or hate, that is called pure.		नियतंसङ्गरहितमरागद्वेषतःकृतम्~।अफलप्रेप्सुनाकर्मयत्तत्सात्त्विकमुच्यते~॥ २३ ॥	6
-T	नियतं	नियतम्controlled	नियतम्  (नियम्)participle, neuter nominative singularto stop (trans.); to hold back; to detain with; to stop (intrans.)
-T	सङ्गरहितमरागद्वेषतः	सङ्ग-रहितम्attachment-leftअराग-द्वेषतःfrom not passion-hatred	सङ्गfirst part of a compoundsticking; clinging to; touch; contact withरहितम्  (रहित)adjective, neuter nominative singularleft; quitted; forsaken; desertedअnegative prefixnotnot; un-; in-रागfirst part of a compoundthe act of colouring or dyeing; colour; hue; tintद्वेषतः  (द्वेष)noun, masculine ablative singularhatred; dislike; repugnance; enmity to (comp.)
-T	कृतम्	कृतम्done	कृतम्  (कृ)participle, neuter nominative singularto make like or similar; to consider equivalent; to reduce anything to; to cause to become
-T	अफलप्रेप्सुना	अफल-प्रेप्सुनाnot fruit-desirous	अnegative prefixnotnot; un-; in-फलfirst part of a compoundconsequencefruit (esp. of trees); the kernel or seed of a fruit; a nutmeg; the 3 myrobalansप्रेप्सुना  (प्रेप्सु)adjective, masculine instrumental singulardesirouswishing to attain; desirous of obtaining; seeking; longing for
-T	कर्म	कर्मaction	कर्म  (कर्मन्)noun, neuter nominative singularact; action; performance; business
-T	यत्तत्सात्त्विकमुच्यते	यत्whichतत्thatसात्त्विकम्pureउच्यतेis said	यत्  (यद्)pronoun, neuter nominative singularwhat; which; whoतत्  (तद्)pronoun, neuter nominative singularthis; gleicherसात्त्विकम्  (सात्त्विक)adjective, neuter nominative singularspirited; vigorous; energetic; relating to or endowed with the quality Sattvaउच्यते  (वच्)verb: passive present 3rd person singularto speak; to say; to tell; to declare
+V	av	18.8		Knowing himself to be God and being and non-being just imagination, what should the man free from desire learn, say or do?		आत्माब्रह्मेतिनिश्चित्यभावाभावौचकल्पितौ~।निष्कामःकिंविजानातिकिंब्रूतेचकरोतिकिम्~॥ ८ ॥	14
+T	आत्मा	आत्माself	आत्मा27
+T	ब्रह्मेति	ब्रह्मBrahmanइतिthus	ब्रह्म533इति117
+T	निश्चित्य	निश्चित्यhaving ascertained	निश्चित्य14246
+T	भावाभावौ	भाव-अभावौbeing and non-being	भाव0181अभावौ94203
+T	च	चand	च41
+T	कल्पितौ	कल्पितौimagined	कल्पितौ155521
+T	निष्कामः	निष्कामःdesireless	निष्कामः6376
+T	किं	किम्what	किम्2427
+T	विजानाति	विजानातिunderstands	विजानाति7213
+T	किं	किम्what	किम्2427
+T	ब्रूते	ब्रूतेtells	ब्रूते7226
+T	च	चand	च41
+T	करोति	करोतिdoes	करोति713
+T	किम्	किम्what	किम्2427
+V	av	18.9		Considerations like 'I am this' or 'I am not this' are finished for the yogi who has gone silent realising 'Everything is myself'.		अयंसोऽहमयंनाहमितिक्षीणाविकल्पनाः~।सर्वमात्मेतिनिश्चित्यतुष्णीभूतस्ययोगिनः~॥ ९ ॥	9
+T	अयं	अयम्this	अयम्1016
+T	सोऽहमयं	सःheअहम्Iअयम्this	सः103अहम्212अयम्1016
+T	नाहमिति	नnotअहम्Iइतिthus	न10अहम्212इति117
+T	क्षीणा	क्षीणाःdestroyed	क्षीणाः140274
+T	विकल्पनाः	विकल्पनाःimaginings	विकल्पनाः691000
+T	सर्वमात्मेति	सर्वम्allआत्माselfइतिthus	सर्वम्1724आत्मा27इति117
+T	निश्चित्य	निश्चित्यhaving ascertained	निश्चित्य14246
+T	तुष्णीभूतस्य	तुष्णीभूतस्यbecome silent	तुष्णीभूतस्य652667
+T	योगिनः	योगिनःof yogi	योगिनः3248
+V	av	18.10		For the yogi who has found peace, there is no distraction or one-pointedness, no higher knowledge or ignorance, no pleasure and no pain.		नविक्षेपोनचैकाग्र्यंनातिबोधोनमूढता~।नसुखंनचवादुःखमुपशान्तस्ययोगिनः~॥ १० ॥	14
+T	न	नnot	न10
+T	विक्षेपो	विक्षेपःdistraction	विक्षेपः2distraction463
+T	न	नnot	न10
+T	चैकाग्र्यं	चandऐकाग्र्यम्one-pointedness	च41ऐकाग्र्यम्5concentration1302
+T	नातिबोधो	नnotअतिveryबोधःawareness	न10अति100265बोधः2334
+T	न	नnot	न10
+T	मूढता	मूढ-ताdeludedness	मूढ1983ता1275
+T	न	नnot	न10
+T	सुखं	सुखम्happiness	सुखम्553
+T	न	नnot	न10
+T	च	चand	च41
+T	वा	वाor	वा414
+T	दुःखमुपशान्तस्य	दुःखम्painउपशान्तस्यbecome calm	दुःखम्597उपशान्तस्य65657
+T	योगिनः	योगिनःof yogi	योगिनः3248
+V	av	18.11		The dominion of heaven or beggary, gain or loss, life among men or in the forest, these make no difference to a yogi whose nature it is to be free from distinctions.		स्वाराज्येभैक्षवृत्तौचलाभालाभेजनेवने~।निर्विकल्पस्वभावस्यनविशेषोऽस्तियोगिनः~॥ ११ ॥	10
+T	स्वाराज्ये	स्वाराज्येin self-rule	स्वाराज्ये273426
+T	भैक्षवृत्तौ	भैक्ष-वृत्तौin living on alms	भैक्ष01718वृत्तौ66293
+T	च	चand	च41
+T	लाभालाभे	लाभ-अलाभेin gain and loss	लाभ0822अलाभे22863
+T	जने	जनेin person	जने22137
+T	वने	वनेin forest	वने273092
+T	निर्विकल्पस्वभावस्य	निर्विकल्प-स्वभावस्यof whose nature is free of distinctions	निर्विकल्प81925स्वभावस्य32180
+T	न	नnot	न10
+T	विशेषोऽस्ति	विशेषःdifferenceअस्तिis	विशेषः2742अस्ति712
+T	योगिनः	योगिनःof yogi	योगिनः3248
+V	av	18.12		There is no religion, wealth, sensuality or discrimination for a yogi free from the pairs of opposites such as 'I have done this' and 'I have not done that'.		क्वधर्मःक्वचवाकामःक्वचार्थःक्वविवेकिता~।इदंकृतमिदंनेतिद्वन्द्वैर्मुक्तस्ययोगिनः~॥ १२ ॥	15
+T	क्व	क्वwhere	क्व310
+T	धर्मः	धर्मःdharma	धर्मः2107
+T	क्व	क्वwhere	क्व310
+T	च	चand	च41
+T	वा	वाor	वा414
+T	कामः	कामःdesire	कामः292
+T	क्व	क्वwhere	क्व310
+T	चार्थः	चandअर्थःpurpose	च41अर्थः244
+T	क्व	क्वwhere	क्व310
+T	विवेकिता	विवेकि-ताdiscernment	विवेकि8560ता1275
+T	इदं	इदम्this	इदम्1728
+T	कृतमिदं	कृतम्doneइदम्this	कृतम्2913इदम्1728
+T	नेति	नnotइतिthus	न10इति117
+T	द्वन्द्वैर्मुक्तस्य	द्वंद्वैःwith dualitiesमुक्तस्यfreed	द्वंद्वैः77439मुक्तस्य6545
+T	योगिनः	योगिनःof yogi	योगिनः3248
+V	av	18.13		There is nothing needing to be done, or any attachment in his heart for the yogi liberated while still alive. Things are just for a life-time.		कृत्यंकिमपिनैवास्तिनकापिहृदिरञ्जना~।यथाजीवनमेवेहजीवन्मुक्तस्ययोगिनः~॥ १३ ॥	10
+T	कृत्यं	कृत्यम्to be done	कृत्यम्5913
+T	किमपि	किम्whatअपिalso	किम्1727अपि16
+T	नैवास्ति	नnotएवindeedअस्तिis	न10एव14अस्ति712
+T	न	नnot	न10
+T	कापि	काwhoअपिalso	का6327अपि16
+T	हृदि	हृदिin heart	हृदि27301
+T	रञ्जना	रञ्जनाpleasing	रञ्जना121915
+T	यथाजीवनमेवेह	यथाasआजीवनम्livelihoodएवindeedइहhere	यथा149आजीवनम्52386एव14इह369
+T	जीवन्मुक्तस्य	जीवन्मुक्तस्यliberated while living	जीवन्मुक्तस्य491352
+T	योगिनः	योगिनःof yogi	योगिनः3248
+V	av	18.14		There is no delusion, world, meditation on That, or liberation for the pacified great soul. All these things are just the realm of imagination.		क्वमोहःक्वचवाविश्वंक्वतद्ध्यानंक्वमुक्तता~।सर्वसङ्कल्पसीमायांविश्रान्तस्यमहात्मनः~॥ १४ ॥	14
+T	क्व	क्वwhere	क्व310
+T	मोहः	मोहःdelusion	मोहः2156
+T	क्व	क्वwhere	क्व310
+T	च	चand	च41
+T	वा	वाor	वा414
+T	विश्वं	विश्वम्universe	विश्वम्1863
+T	क्व	क्वwhere	क्व310
+T	तद्	तत्that	तत्173
+T	ध्यानं	ध्यानम्meditation	ध्यानम्5324
+T	क्व	क्वwhere	क्व310
+T	मुक्तता	मुक्त-ताliberation	मुक्त1945ता1275
+T	सर्वसङ्कल्पसीमायां	सर्व-संकल्प-सीमायाम्in the end of all intentions	सर्व1319संकल्प0482सीमायाम्663384
+T	विश्रान्तस्य	विश्रान्तस्यrested	विश्रान्तस्य65743
+T	महात्मनः	महात्मनःgreat-souled	महात्मनः49248
+V	av	18.15		He by whom all this is seen may well make out he doesn't exist, but what is the desireless one to do? Even in seeing he does not see.		येनविश्वमिदंदृष्टंसनास्तीतिकरोतुवै~।निर्वासनःकिंकुरुतेपश्यन्नपिनपश्यति~॥ १५ ॥	13
+T	येन	येनby whom	येन785
+T	विश्वमिदं	विश्वम्universeइदम्this	विश्वम्1863इदम्1728
+T	दृष्टं	दृष्टम्seen	दृष्टम्2918
+T	स	सःhe	सः103
+T	नास्तीति	नnotअस्तिisइतिthus	न10अस्ति712इति117
+T	करोतु	करोतुlet it do	करोतु10413
+T	वै	वैindeed	वै1592
+T	निर्वासनः	निर्वासनःfree of desires	निर्वासनः6444
+T	किं	किम्what	किम्2427
+T	कुरुते	कुरुतेdoes	कुरुते713
+T	पश्यन्नपि	पश्यन्seeingअपिalso	पश्यन्4018अपि16
+T	न	नnot	न10
+T	पश्यति	पश्यतिsees	पश्यति718
+V	av	18.16		He by whom the Supreme Brahma is seen may think 'I am Brahma', but what is he to think who is without thought, and who sees no duality.		येनदृष्टंपरंब्रह्मसोऽहंब्रह्मेतिचिन्तयेत्~।किंचिन्तयतिनिश्चिन्तोद्वितीयंयोनपश्यति~॥ १६ ॥	14
+T	येन	येनby whom	येन785
+T	दृष्टं	दृष्टम्seen	दृष्टम्2918
+T	परं	परम्supreme	परम्1730
+T	ब्रह्म	ब्रह्मBrahman	ब्रह्म533
+T	सोऽहं	सःheअहम्I	सः103अहम्212
+T	ब्रह्मेति	ब्रह्मBrahmanइतिthus	ब्रह्म533इति117
+T	चिन्तयेत्	चिन्तयेत्should think of	चिन्तयेत्53318
+T	किं	किम्what	किम्2427
+T	चिन्तयति	चिन्तयतिthinks of	चिन्तयति7318
+T	निश्चिन्तो	निश्चिन्तःcarefree	निश्चिन्तः6944
+T	द्वितीयं	द्वितीयम्second	द्वितीयम्302732
+T	यो	यःwho	यः105
+T	न	नnot	न10
+T	पश्यति	पश्यतिsees	पश्यति718
+V	av	18.17		He by whom inner distraction is seen may put an end to it, but the noble one is not distracted. When there is nothing to achieve, what is he to do?		दृष्टोयेनात्मविक्षेपोनिरोधंकुरुतेत्वसौ~।उदारस्तुनविक्षिप्तःसाध्याभावात्करोतिकिम्~॥ १७ ॥	12
+T	दृष्टो	दृष्टःseen	दृष्टः1518
+T	येनात्मविक्षेपो	येनby whomआत्म-विक्षेपःdistraction of self	येन785आत्म07विक्षेपः2463
+T	निरोधं	निरोधम्restraint	निरोधम्9374
+T	कुरुते	कुरुतेdoes	कुरुते713
+T	त्वसौ	तुbutअसौthat	तु123असौ10185
+T	उदारस्	उदारःnoble	उदारः6886
+T	तु	तुbut	तु123
+T	न	नnot	न10
+T	विक्षिप्तः	विक्षिप्तःdistracted	विक्षिप्तः151001
+T	साध्याभावात्	साध्य-अभावात्from straightened-non-existence	साध्य19760अभावात्35203
+T	करोति	करोतिdoes	करोति713
+T	किम्	किम्what	किम्2427
+V	av	18.18		The wise man, unlike the worldly man, does not see inner stillness, distraction or fault in himself, even when living like a worldly man.		धीरोलोकविपर्यस्तोवर्तमानोऽपिलोकवत्~।नसमाधिंनविक्षेपंनलेपंस्वस्यपश्यति~॥ १८ ॥	12
+T	धीरो	धीरःwise	धीरः666
+T	लोकविपर्यस्तो	लोक-विपर्यस्तःthe world's opposite	लोक0197विपर्यस्तः63159
+T	वर्तमानोऽपि	वर्तमानःabidingअपिalso	वर्तमानः40140अपि16
+T	लोकवत्	लोक-वत्world-like	लोक0197वत्372
+T	न	नnot	न10
+T	समाधिं	समाधिम्samadhi	समाधिम्9148
+T	न	नnot	न10
+T	विक्षेपं	विक्षेपम्distraction	विक्षेपम्9463
+T	न	नnot	न10
+T	लेपं	लेपम्stain	लेपम्91495
+T	स्वस्य	स्वस्यown	स्वस्य49257
+T	पश्यति	पश्यतिsees	पश्यति718
+V	av	18.19		Nothing is done by him who is free from being and non-being, who is contented, desireless and wise, even if in the world's eyes he does act.		भावाभावविहीनोयस्तृप्तोनिर्वासनोबुधः~।नैवकिंचित्कृतंतेनलोकदृष्ट्याविकुर्वता~॥ १९ ॥	11
+T	भावाभावविहीनो	भाव-अभाव-विहीनःbeyond being and non-being	भाव0181अभाव0622विहीनः15253
+T	यस्	यःwho	यः105
+T	तृप्तो	तृप्तःsatisfied	तृप्तः15244
+T	निर्वासनो	निर्वासनःfree of desires	निर्वासनः6444
+T	बुधः	बुधःwise one	बुधः6332
+T	नैव	नnotएवindeed	न10एव14
+T	किंचित्	किंचित्someone	किंचित्1757
+T	कृतं	कृतम्done	कृतम्2913
+T	तेन	तेनby him	तेन783
+T	लोकदृष्ट्या	लोक-दृष्ट्याwith world-view	लोक0197दृष्ट्या54277
+T	विकुर्वता	विकुर्वताmaking different	विकुर्वता1831502
+V	av	18.20		The wise man who just goes on doing what presents itself for him to do, encounters no difficulty in either activity or inactivity.		प्रवृत्तौवानिर्वृत्तौवानैवधीरस्यदुर्ग्रहः~।यदायत्कर्तुमायातितत्कृत्वातिष्ठतःसुखम्~॥ २० ॥	13
+T	प्रवृत्तौ	प्रवृत्तौin activity	प्रवृत्तौ66193
+T	वा	वाor	वा414
+T	निर्वृत्तौ	निर्वृत्तौin cessation	निर्वृत्तौ66942
+T	वा	वाor	वा414
+T	नैव	नnotएवindeed	न10एव14
+T	धीरस्य	धीरस्यwise	धीरस्य4966
+T	दुर्ग्रहः	दुर्ग्रहःobstinacy	दुर्ग्रहः62698
+T	यदा	यदाwhen	यदा486
+T	यत्	यत्which	यत्245
+T	कर्तुमायाति	कर्तुम्to doआयातिcomes	कर्तुम्5713आयाति7308
+T	तत्कृत्वा	तत्thatकृत्वाhaving done	तत्243कृत्वा1413
+T	तिष्ठतः	तिष्ठतःstanding	तिष्ठतः8639
+T	सुखम्	सुखम्happiness	सुखम्553

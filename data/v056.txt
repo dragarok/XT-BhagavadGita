@@ -1,76 +1,123 @@
-V	bg	10.34		And all-devouring Death am I, and the origin of all to come; and of feminine qualities, fame, prosperity, speech, memory, intelligence, constancy, forgiveness.		मृत्युःसर्वहरश्चाहमुद्भवश्चभविष्यताम्~।कीर्तिःश्रीर्वाक्चनारीणांस्मृतिर्मेधाधृतिःक्षमा~॥ ३४ ॥	9
-T	मृत्युः	मृत्युःdeath	मृत्युः  (मृत्यु)noun, masculine nominative singulardeath; dying; Death personified; the god of disease (sometimes identified with Yama or with Vishnu)
-T	सर्वहरश्चाहमुद्भवश्च	सर्व-हरःall-bearingचandअहम्Iउद्भवःarisingचand	सर्वfirst part of a compound (pronoun)whole; entire; all; everyहरः  (हर)adjective, masculine nominative singularbearing; wearing; taking; removingचconjunctionand; both; also; moreoverअहम्  (मद्)pronoun, nominative singularI; weउद्भवः  (उद्भव)noun, masculine nominative singularexistence; generation; origin; productionचconjunctionand; both; also; moreover
-T	भविष्यताम्	भविष्यताम्about to be	भविष्यताम्  (भू)future participle, masculine genitive pluralto be; to become; to come into being; to happen
-T	कीर्तिः	कीर्तिःfame	कीर्तिः  (कीर्ति)noun, feminine nominative singularmention; making mention of; speech; report
-T	श्रीर्वाक्च	श्रीःblessedवाच्speechचand	श्रीः  (श्री)noun, feminine nominative singularlight; lustre; radiance; splendourवाच्noun, feminine nominative singularspeech; voice; talk; languageचconjunctionand; both; also; moreover
-T	नारीणां	नारीणाम्of women	नारीणाम्  (नारी)noun, feminine genitive plurala woman; a wife; a female or any object regarded as feminine; sacrifice
-T	स्मृतिर्मेधा	स्मृतिःmemoryमेधाmental vigour	स्मृतिः  (स्मृति)noun, feminine nominative singularremembrance; reminiscence; thinking of or upon; calling to mindमेधाnoun, feminine nominative singularmental vigour or power; intelligence; prudence; wisdom
-T	धृतिः	धृतिःfirmness	धृतिः  (धृति)noun, feminine nominative singularholding; seizing; keeping; supporting
-T	क्षमा	क्षमाforgiveness	क्षमाnoun, feminine nominative singularpatience; forbearance; indulgence (one of the sâmânyadharmâs i.e. an obligation to all castes); patience personified
-V	bg	10.35		Of hymns also Brihatsâman; Gâyatrî of metres am I; of months I am Mârgasîrsha; of seasons the flowery.		बृहत्सामतथासाम्नांगायत्रीछन्दसामहम्~।मासानांमार्गशीर्षोऽहमृतूनांकुसुमाकरः~॥ ३५ ॥	8
-T	बृहत्साम	बृहत्सामSâman	बृहत्साम  (बृहत्सामन्)noun, neuter nominative singularname of a Sâman
-T	तथा	तथाlikewise	तथाadverbin that manner; so; thus; yes
-T	साम्नां	साम्नाम्of metrical hymns	साम्नाम्  (सामन्)noun, neuter genitive plurala metrical hymn or song of praise; a particular kind of sacred text or verse called a Sâman; any song or tune (sacred or profane); melody
-T	गायत्री	गायत्रीancient metre of	गायत्रीnoun, feminine nominative singularan ancient metre of twentyfour syllables; any hymn composed in the Gâyatrî metre; the Gâyatrî; name of Durgâ
-T	छन्दसामहम्	छन्दसाम्of hymnsअहम्I	छन्दसाम्  (छन्दस्)noun, neuter genitive pluraldesire; longing for; will; intentionअहम्  (मद्)pronoun, nominative singularI; we
-T	मासानां	मासानाम्of months	मासानाम्  (मास)noun, masculine genitive plurallunar monththe moon; a month or the 12th part of the Hindû year
-T	मार्गशीर्षोऽहमृतूनां	मार्गशीर्षःAghanअहम्Iऋतूनाम्of seasons	मार्गशीर्षः  (मार्गशीर्ष)noun, masculine nominative singularAghanname of the month in which the full moon enters the constellation Mrigashiras; the 10th or (in later times) the 1st month in the year = November-decemberअहम्  (मद्)pronoun, nominative singularI; weऋतूनाम्  (ऋतु)noun, masculine genitive pluralseasonany settled point of time; fixed time; time appointed for any action (esp. for sacrifices and other regular worship); right or fit time
-T	कुसुमाकरः	कुसुमाकरःspring	कुसुमाकरः  (कुसुमाकर)noun, masculine nominative singularspringnosegay; spring; [alchemy] name of an alchemical preparation
-V	bg	10.36		I am the gambling of the cheat, and the splendour of splendid things I; I am victory, I am determination, and the truth of the truthful I.		द्यूतंछलयतामस्मितेजस्तेजस्विनामहम्~।जयोऽस्मिव्यवसायोऽस्मिसत्त्वंसत्त्ववतामहम्~॥ ३६ ॥	7
-T	द्यूतं	द्यूतम्gambling	द्यूतम्  (द्यूत)noun, neuter nominative singulargamblingplay; gaming; gambling (esp. with dice); battle or fight (fig.)
-T	छलयतामस्मि	छलयताम्deceivingअस्मिI am	छलयताम्  (छलय्)present participle, masculine genitive pluralto deceive; to cheat; to delude; to outwitअस्मि  (अस्)verb: present 1st person singularto be; to live; to exist; to be present
-T	तेजस्तेजस्विनामहम्	तेजःsplendourतेजस्विनाम्sharpअहम्I	तेजः  (तेजस्)noun, neuter nominative singularthe sharp edge (of a knife etc.); point or top of a flame or ray; glow; glareतेजस्विनाम्  (तेजस्विन्)adjective, masculine genitive pluralsharp (the eye); brilliant; splendid; brightअहम्  (मद्)pronoun, nominative singularI; we
-T	जयोऽस्मि	जयःconquestअस्मिI am	जयः  (जय)noun, masculine nominative singularconquest; victory; triumph; winningअस्मि  (अस्)verb: present 1st person singularto be; to live; to exist; to be present
-T	व्यवसायोऽस्मि	व्यवसायःresolveअस्मिI am	व्यवसायः  (व्यवसाय)noun, masculine nominative singularstrenuous effort or exertion; settled determination; resolve; purposeअस्मि  (अस्)verb: present 1st person singularto be; to live; to exist; to be present
-T	सत्त्वं	सत्त्वम्goodness	सत्त्वम्  (सत्त्व)noun, neuter nominative singularbeing; existence; reality; true essence
-T	सत्त्ववतामहम्	सत्त्ववताम्endowed with lifeअहम्I	सत्त्ववताम्  (सत्त्ववत्)adjective, masculine genitive pluralendowed with life; living; existent; a living beingअहम्  (मद्)pronoun, nominative singularI; we
-V	bg	10.37		Of the Vriishnis Vâsudeva am I; of the Pândavas Dhananjaya; of the Sages also I am Vyâsa; of poets Ushanâ the Bard.	A family, or clan, among the Hindus.A family, or clan, among the Hindus.Munis.	वृष्णीनांवासुदेवोऽस्मिपाण्डवानांधनञ्जयः~।मुनीनामप्यहंव्यासःकवीनामुशनाकविः~॥ ३७ ॥	8
-T	वृष्णीनां	वृष्णीनाम्of rams	वृष्णीनाम्  (वृष्णि)noun, masculine genitive plurala ram; a bull; a ray of light; air
-T	वासुदेवोऽस्मि	वासुदेवःVasudevaअस्मिI am	वासुदेवः  (वासुदेव)noun, masculine nominative singularpatr. of Krishna; name of a king of the Pundras; name of a class of beings peculiar to the Jainas; a horseअस्मि  (अस्)verb: present 1st person singularto be; to live; to exist; to be present
-T	पाण्डवानां	पाण्डवानाम्of sons of Pandu	पाण्डवानाम्  (पाण्डव)noun, masculine genitive plurala son or descendant of Pându; the 5 reputed sons of Pându (pl.); name of a mountain; name of a country
-T	धनञ्जयः	धनंजयःDhananjaya	धनंजयः  (धनंजय)noun, masculine nominative singularfire; a particular vital air supposed to nourish the body; Plumbago Zeylanica; name of Arjuna
-T	मुनीनामप्यहं	मुनीनाम्of sagesअपिalsoअहम्I	मुनीनाम्  (मुनि)noun, masculine genitive pluralimpulse; eagerness (?); any one who is moved by inward impulse; an inspired or ecstatic personअपिparticlealso; moreover; besides; assuredlyअहम्  (मद्)pronoun, nominative singularI; we
-T	व्यासः	व्यासःVyasa	व्यासः  (व्यास)noun, masculine nominative singularsevering; separation; division; a kind of drawl (as a fault in pronunciation)
-T	कवीनामुशना	कवीनाम्of seersउशनाancient sage with the	कवीनाम्  (कवि)noun, masculine genitive plurala thinker; intelligent man; man of understanding; leaderउशना  (उशनस्)noun, masculine nominative singularname of an ancient sage with the patronymic Kâvya; name of the planet Venus; name of the author of a Dharmashâstra; name of a son of Suyajna
-T	कविः	कविःseer	कविः  (कवि)noun, masculine nominative singulara thinker; intelligent man; man of understanding; leader
-V	bg	10.38		Of rulers I am the sceptre; of those that seek victory I am statesmanship; and of secrets I am also silence; the knowledge of knowers am I.		दण्डोदमयतामस्मिनीतिरस्मिजिगीषताम्~।मौनंचैवास्मिगुह्यानांज्ञानंज्ञानवतामहम्~॥ ३८ ॥	9
-T	दण्डो	दण्डःstick	दण्डः  (दण्ड)noun, masculine nominative singulara stick; staff; rod; pole
-T	दमयतामस्मि	दमयताम्subduingअस्मिI am	दमयताम्  (दमय्)present participle, masculine genitive pluralto subdue; to overpowerअस्मि  (अस्)verb: present 1st person singularto be; to live; to exist; to be present
-T	नीतिरस्मि	नीतिःleadingअस्मिI am	नीतिः  (नीति)noun, feminine nominative singularleading or bringing; guidance; management; conductअस्मि  (अस्)verb: present 1st person singularto be; to live; to exist; to be present
-T	जिगीषताम्	जिगीषताम्wanting to overcome	जिगीषताम्  (जिगीष्)present participle, masculine genitive pluralto want to overcome; to want to win; to strive to gain; to wish to defeat
-T	मौनं	मौनम्office	मौनम्  (मौन)noun, neuter nominative singularthe office or position of a Muni or holy sage; silence; taciturnity
-T	चैवास्मि	चandएवindeedअस्मिI am	चconjunctionand; both; also; moreoverएवparticleso; just so; exactly so (in the sense of the later evam); indeedअस्मि  (अस्)verb: present 1st person singularto be; to live; to exist; to be present
-T	गुह्यानां	गुह्यानाम्of secrets	गुह्यानाम्  (गुह्य)noun, neuter genitive plurala secret; mystery; the pudenda; the anus
-T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्  (ज्ञान)noun, neuter nominative singularknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)
-T	ज्ञानवतामहम्	ज्ञानवताम्wiseअहम्I	ज्ञानवताम्  (ज्ञानवत्)adjective, masculine genitive pluralknowing; endowed with knowledge or science; intelligent; wiseअहम्  (मद्)pronoun, nominative singularI; we
-V	bg	10.39		And whatsoever is the seed of all beings, that am I, O Arjuna; nor is there aught, moving or unmoving, that may exist bereft of Me.		यच्चापिसर्वभूतानांबीजंतदहमर्जुन~।नतदस्तिविनायत्स्यान्मयाभूतंचराचरम्~॥ ३९ ॥	10
-T	यच्चापि	यत्whichचandअपिalso	यत्  (यद्)pronoun, neuter nominative singularwhat; which; whoचconjunctionand; both; also; moreoverअपिparticlealso; moreover; besides; assuredly
-T	सर्वभूतानां	सर्व-भूतानाम्of all-beings	सर्वfirst part of a compound (pronoun)whole; entire; all; everyभूतानाम्  (भूत)noun, neuter genitive pluralthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased person
-T	बीजं	बीजम्seed	बीजम्  (बीज)noun, neuter nominative singularseed (of plants); semen (of men and animals); seed-corn; grain
-T	तदहमर्जुन	तत्thatअहम्Iअर्जुनO Arjuna	तत्  (तद्)pronoun, neuter nominative singularthis; gleicherअहम्  (मद्)pronoun, nominative singularI; weअर्जुनnoun, masculine vocative singulara peacock; cutaneous disease; Terminalia arjuna Bedd.; name of a man
-T	न	नnot	नparticlenot; no; nor; neither
-T	तदस्ति	तत्thatअस्तिis	तत्  (तद्)pronoun, neuter nominative singularthis; gleicherअस्ति  (अस्)verb: present 3rd person singularto be; to live; to exist; to be present
-T	विना	विनाwithout	विनाadverbwithout; except; short or exclusive of
-T	यत्स्यान्मया	यत्whichस्यात्should beमयाby me	यत्  (यद्)pronoun, neuter nominative singularwhat; which; whoस्यात्  (अस्)verb: present optative 3rd person singularto be; to live; to exist; to be presentमया  (मद्)pronoun, instrumental singularI; we
-T	भूतं	भूतम्been	भूतम्  (भू)participle, neuter nominative singularto be; to become; to come into being; to happen
-T	चराचरम्	चराचरम्aggregate of all created	चराचरम्  (चराचर)noun, neuter nominative singularthe aggregate of all created things whether animate or inanimate; world
-V	bg	10.40		There is no end of My divine powers, O Parantapa. What has been declared is illustrative of My infinite glory.		नान्तोऽस्तिममदिव्यानांविभूतीनांपरन्तप~।एषतूद्देशतःप्रोक्तोविभूतेर्विस्तरोमया~॥ ४० ॥	10
-T	नान्तोऽस्ति	नnotअन्तःendअस्तिis	नparticlenot; no; nor; neitherअन्तः  (अन्त)noun, masculine nominative singularend; limit; boundary; termअस्ति  (अस्)verb: present 3rd person singularto be; to live; to exist; to be present
-T	मम	ममmy	मम  (मद्)pronoun, genitive singularI; we
-T	दिव्यानां	दिव्यानाम्divine	दिव्यानाम्  (दिव्य)adjective, feminine genitive pluraldivine; heavenly; celestial; supernatural
-T	विभूतीनां	विभूतीनाम्of glories	विभूतीनाम्  (विभूति)noun, feminine genitive pluraldevelopment; multiplication; expansion; plenty
-T	परन्तप	परंतपO scorcher of foes	परंतपadjective, masculine vocative singulardestroying foes (said of heroes)
-T	एष	एषthis	एष  (एतद्)pronoun, masculine nominative singularthis
-T	तूद्देशतः	तुbutउद्देशतःfrom act of pointing to	तुparticledo; now; then; butउद्देशतः  (उद्देश)noun, masculine ablative singularthe act of pointing to or at; direction; ascertainment; brief statement
-T	प्रोक्तो	प्रोक्तःdeclared	प्रोक्तः  (प्रवच्)participle, masculine nominative singularto proclaim; to announce; to praise; to commend
-T	विभूतेर्विस्तरो	विभूतेःof gloryविस्तरःdetail	विभूतेः  (विभूति)noun, feminine genitive singulardevelopment; multiplication; expansion; plentyविस्तरः  (विस्तर)noun, masculine nominative singularspreading; extension; expansion; prolixity
-T	मया	मयाby me	मया  (मद्)pronoun, instrumental singularI; we
-V	bg	10.41		Whatsoever is glorious, good, beautiful, and mighty, understand thou that to go forth from a fragment of My splendour.		यद्यद्विभूतिमत्सत्त्वंश्रीमदूर्जितमेववा~।तत्तदेवावगच्छत्वंममतेजोंऽशसम्भवम्~॥ ४१ ॥	7
-T	यद्यद्विभूतिमत्सत्त्वं	यत्whichयत्whichविभूतिमत्gloriousसत्त्वम्goodness	यत्  (यद्)pronoun, neuter nominative singularwhat; which; whoयत्  (यद्)pronoun, neuter nominative singularwhat; which; whoविभूतिमत्adjective, neuter nominative singularglorious; powerfulसत्त्वम्  (सत्त्व)noun, neuter nominative singularbeing; existence; reality; true essence
-T	श्रीमदूर्जितमेव	श्रीमत्beautifulऊर्जितम्strengthenedएवindeed	श्रीमत्adjective, neuter nominative singularbeautiful; charming; lovely; pleasantऊर्जितम्  (ऊर्जय्)participle, neuter nominative singularto strengthenएवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	वा	वाor	वाconjunctioneither - or; on the one side - on the other side; optionally
-T	तत्तदेवावगच्छ	तत्thatतत्thatएवindeedअवगच्छgo down!	तत्  (तद्)pronoun, neuter accusative singularthis; gleicherतत्  (तद्)pronoun, neuter accusative singularthis; gleicherएवparticleso; just so; exactly so (in the sense of the later evam); indeedअवगच्छ  (अवगम्)verb: present imperative 2nd person singularto go down; to descend to (acc. or loc.); to come to; to visit
-T	त्वं	त्वम्you	त्वम्  (त्वद्)pronoun, nominative singularyou
-T	मम	ममmy	मम  (मद्)pronoun, genitive singularI; we
-T	तेजोंऽशसम्भवम्	तेजः-अंश-संभवम्splendour-part-origin	तेजः  (तेजस्)first part of a compoundthe sharp edge (of a knife etc.); point or top of a flame or ray; glow; glareअंशfirst part of a compoundshare; portion; part; partyसंभवम्  (सम्भव)noun, neuter accusative singularbeing or coming together; meeting; union; intercourse (esp. sexual intercourse)
+V	bg	18.47		Better is one's own duty though destitute of merits than the well-executed duty of another. He who doeth the duty laid down by his own nature incurreth not sin.	Dharma. There is a subtle difference in these words, here used almost interchangeably. Karma arises from the past; Dharma also so arises, but implies also the law by which the next step in evolution is made.Dharma. There is a subtle difference in these words, here used almost interchangeably. Karma arises from the past; Dharma also so arises, but implies also the law by which the next step in evolution is made.Karma.	श्रेयान्स्वधर्मोविगुणःपरधर्मात्स्वनुष्ठितात्~।स्वभावनियतंकर्मकुर्वन्नाप्नोतिकिल्बिषम्~॥ ४७ ॥	8
+T	श्रेयान्	श्रेयान्	
+T	स्वधर्मो	श्रेयान्betterस्वधर्मःown dharma	श्रेयान्6255स्वधर्मः2582
+T	विगुणः	विगुणःwithout a string	विगुणः61503
+T	परधर्मात्स्वनुष्ठितात्	पर-धर्मात्from supreme-dharmaसुwellअनुष्ठितात्followed	पर13235धर्मात्35107सु3130अनुष्ठितात्209502
+T	स्वभावनियतं	स्वभाव-नियतम्own nature-controlled	स्वभाव0263नियतम्81209
+T	कर्म	कर्मaction	कर्म118
+T	कुर्वन्नाप्नोति	कुर्वन्doingनnotआप्नोतिobtains	कुर्वन्4013न10आप्नोति7134
+T	किल्बिषम्	किल्बिषम्guilt	किल्बिषम्11665
+V	bg	18.48		Congenital duty, O son of Kunti, though defective, ought not to be abandoned. All undertakings indeed are clouded by defects as fire by smoke.	Karma.	सहजंकर्मकौन्तेयसदोषमपिनत्यजेत्~।सर्वारम्भाहिदोषेणधूमेनाग्निरिवावृताः~॥ ४८ ॥	10
+T	सहजं	सहजम्natural	सहजम्30natural3365
+T	कर्म	कर्मaction	कर्म118
+T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेय1690
+T	सदोषमपि	सwithदोषम्faultअपिalso	स3114दोषम्11438अपि16
+T	न	नnot	न10
+T	त्यजेत्	त्यजेत्should abandon	त्यजेत्5361
+T	सर्वारम्भा	सर्व-आरम्भाःall-undertakings	सर्व1319आरम्भाः20878
+T	हि	हिfor	हि121
+T	दोषेण	दोषेणwith fault	दोषेण44438
+T	धूमेनाग्निरिवावृताः	धूमेनwith smokeअग्निःfireइवlikeआवृताःcovered	धूमेन44685अग्निः2184इव147आवृताः48241
+V	bg	18.49		He whose Reason is everywhere unattached, the self-subdued, dead to desires, he goeth by renunciation to the supreme perfection of freedom from obligation.	Buddhi.Karma.	असक्तबुद्धिःसर्वत्रजितात्माविगतस्पृहः~।नैष्कर्म्यसिद्धिंपरमांसंन्यासेनाधिगच्छति~॥ ४९ ॥	7
+T	असक्तबुद्धिः	असक्त-बुद्धिःnot clung-intellect	अ34not15सक्त19122बुद्धिः242
+T	सर्वत्र	सर्वत्रeverywhere	सर्वत्र3105
+T	जितात्मा	जित-आत्माconquered-self	जित19205आत्मा27
+T	विगतस्पृहः	विगत-स्पृहःgone away-longing	विगत19339स्पृहः21040
+T	नैष्कर्म्यसिद्धिं	नैष्कर्म्य-सिद्धिम्inactivity-success	नैष्कर्म्य01118सिद्धिम्36108
+T	परमां	परमाम्supreme	परमाम्7998
+T	संन्यासेनाधिगच्छति	संन्यासेनwith renunciationअधिगच्छतिattains	संन्यासेन44296अधिगच्छति7269
+V	bg	18.50		How he who hath attained perfection obtaineth the Eternal, that highest state of wisdom, learn thou from Me only succinctly, O Kaunteya.		सिद्धिंप्राप्तोयथाब्रह्मतथाऽऽप्नोतिनिबोधमे~।समासेनैवकौन्तेयनिष्ठाज्ञानस्ययापरा~॥ ५० ॥	13
+T	सिद्धिं	सिद्धिम्success	सिद्धिम्36108
+T	प्राप्तो	प्राप्तःattained	प्राप्तः1574
+T	यथा	यथाas	यथा149
+T	ब्रह्म	ब्रह्मBrahman	ब्रह्म1133
+T	तथाऽऽप्नोति	तथाlikewiseआप्नोतिobtains	तथा325आप्नोति7134
+T	निबोध	निबोधknow!	निबोध26935
+T	मे	मेmy	मे232
+T	समासेनैव	समासेनbrieflyएवindeed	समासेन3concisely801एव14
+T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेय1690
+T	निष्ठा	निष्ठाpath	निष्ठा12835
+T	ज्ञानस्य	ज्ञानस्यof knowledge	ज्ञानस्य6029
+T	या	याwho	या635
+T	परा	पराsupreme	परा6330
+V	bg	18.51		United to this Reason, purified, controlling the self by firmness, having abandoned sound and the other objects of the senses, having laid aside passion and malice,	Buddhi.	बुद्ध्याविशुद्धयायुक्तोधृत्याऽऽत्मानंनियस्यच~।शब्दादीन्विषयांस्त्यक्त्वारागद्वेषौव्युदस्यच~॥ ५१ ॥	10
+T	बुद्ध्या	बुद्ध्याwith intellect	बुद्ध्या5442
+T	विशुद्धया	विशुद्धयाbecome perfectly pure	विशुद्धया2081010
+T	युक्तो	युक्तःharmonized	युक्तः1537
+T	धृत्याऽऽत्मानं	धृत्यhaving heldआत्मानम्self	धृत्य141382आत्मानम्97
+T	नियस्य	नियम्यhaving controlled	नियम्य14209
+T	च	चand	च41
+T	शब्दादीन्विषयांस्त्यक्त्वा	शब्द-आदीन्sound-beginningsविषयान्sense-objectsत्यक्त्वाhaving abandoned	शब्द0355आदीन्42116विषयान्42146त्यक्त्वा1461
+T	रागद्वेषौ	राग-द्वेषौpassion-hatreds	राग0201द्वेषौ121323
+T	व्युदस्य	व्युदस्यhaving thrown about	व्युदस्य143226
+T	च	चand	च41
+V	bg	18.52		Dwelling in solitude, abstemious, speech, body and mind subdued, constantly fixed in meditation and yoga, taking refuge in dispassion,	Manah.Some read "dhyânayoga", Yoga of "meditation."	विविक्तसेवीलघ्वाशीयतवाक्कायमानसः~।ध्यानयोगपरोनित्यंवैराग्यंसमुपाश्रितः~॥ ५२ ॥	7
+T	विविक्तसेवी	विविक्त-सेवीseparation-going	विविक्त02007सेवी61593
+T	लघ्वाशी	लघु-आशीlight-ifc. eating	लघु81124आशी61281
+T	यतवाक्कायमानसः	यत-वाच्-काय-मानसःcontrolled-speech-body-mind	यत19concentrate251वाच्0speech412काय0body237मानसः2mind249
+T	ध्यानयोगपरो	ध्यान-योग-परःmeditation-yoga-supreme	ध्यान0contemplation620योग0yoga70परः10devoted(p)30
+T	नित्यं	नित्यम्always	नित्यम्3always110
+T	वैराग्यं	वैराग्यम्dispassion	वैराग्यम्11emotionlessness254
+T	समुपाश्रितः	समुपाश्रितःleaned against	समुपाश्रितः153351
+V	bg	18.53		Having cast aside egoism, violence, arrogance, desire, wrath, covetousness, selfless and peaceful - he is fit to become the Eternal.		अहङ्कारंबलंदर्पंकामंक्रोधंपरिग्रहम्~।विमुच्यनिर्ममःशान्तोब्रह्मभूयायकल्पते~॥ ५३ ॥	11
+T	अहङ्कारं	अहंकारम्egoism	अहंकारम्9self-consciousness240
+T	बलं	बलम्strength	बलम्11violence285
+T	दर्पं	दर्पम्pride	दर्पम्9arrogance919
+T	कामं	कामम्desire	कामम्9sexual desire92
+T	क्रोधं	क्रोधम्anger	क्रोधम्9anger243
+T	परिग्रहम्	परिग्रहम्possession	परिग्रहम्9possession947
+T	विमुच्य	विमुच्यhaving liberated	विमुच्य14292
+T	निर्ममः	निर्ममःunpossessive	निर्ममः6327
+T	शान्तो	शान्तःcalm	शान्तः1589
+T	ब्रह्मभूयाय	ब्रह्म-भूयायfor Brahman-more	ब्रह्म033भूयाय122970
+T	कल्पते	कल्पतेis fitting	कल्पते7suit430
+V	bg	18.54		Becoming the Eternal, serene in the Self, he neither grieveth nor desireth; the same to all beings, he obtaineth supreme devotion unto Me.		ब्रह्मभूतःप्रसन्नात्मानशोचतिनकाङ्क्षति~।समःसर्वेषुभूतेषुमद्भक्तिंलभतेपराम्~॥ ५४ ॥	12
+T	ब्रह्मभूतः	ब्रह्म-भूतःBrahman-been	ब्रह्म033भूतः1520
+T	प्रसन्नात्मा	प्रसन्न-आत्माgracious-self	प्रसन्न19452आत्मा27
+T	न	नnot	न10
+T	शोचति	शोचतिgrieves	शोचति7231
+T	न	नnot	न10
+T	काङ्क्षति	काङ्क्षतिdesires	काङ्क्षति7367
+T	समः	समःequal	समः10113
+T	सर्वेषु	सर्वेषुall	सर्वेषु14524
+T	भूतेषु	भूतेषुin beings	भूतेषु6735
+T	मद्भक्तिं	मद्-भक्तिम्my-devotion	मत्132भक्तिम्36227
+T	लभते	लभतेobtains	लभते7121
+T	पराम्	पराम्supreme	पराम्7430
+V	bg	18.55		By devotion he knoweth Me in essence, who and what I am; having thus known Me in essence he forthwith entereth into the Supreme.	That.	भक्त्यामामभिजानातियावान्यश्चास्मितत्त्वतः~।ततोमांतत्त्वतोज्ञात्वाविशतेतदनन्तरम्~॥ ५५ ॥	10
+T	भक्त्या	भक्त्याwith devotion	भक्त्या54227
+T	मामभिजानाति	माम्meअभिजानातिknows	माम्382अभिजानाति7503
+T	यावान्यश्चास्मि	यावान्as long asयःwhoचandअस्मिI am	यावान्61485यः105च41अस्मि3912
+T	तत्त्वतः	तत्त्वतःfrom truth	तत्त्वतः43144
+T	ततो	ततःthen	ततः346
+T	मां	माम्me	माम्382
+T	तत्त्वतो	तत्त्वतःfrom truth	तत्त्वतः43144
+T	ज्ञात्वा	ज्ञात्वाhaving known	ज्ञात्वा1434
+T	विशते	विशतेenters	विशते7252
+T	तदनन्तरम्	तत्thatअनन्तरम्subsequently	तत्24this3अनन्तरम्3subsequently1159
+V	bg	18.56		Though ever performing all actions, taking refuge in Me, by My grace he obtaineth the eternal indestructible abode.		सर्वकर्माण्यपिसदाकुर्वाणोमद्व्यपाश्रयः~।मत्प्रसादादवाप्नोतिशाश्वतंपदमव्ययम्~॥ ५६ ॥	7
+T	सर्वकर्माण्यपि	सर्व-कर्माणिall-actionsअपिalso	सर्व1319कर्माणि558अपि16
+T	सदा	सदाalways	सदा3196
+T	कुर्वाणो	कुर्वाणःdoing	कुर्वाणः4013
+T	मद्व्यपाश्रयः	मद्-व्यपाश्रयःmy-going away	मत्132व्यपाश्रयः21534
+T	मत्प्रसादादवाप्नोति	मद्-प्रसादात्from my-serenityअवाप्नोतिattains	मत्132प्रसादात्35283अवाप्नोति7169
+T	शाश्वतं	शाश्वतम्everlasting	शाश्वतम्30342
+T	पदमव्ययम्	पदम्abodeअव्ययम्imperishable	पदम्11210अव्ययम्3094
+V	bg	18.57		Renouncing mentally all works in Me, intent on Me, resorting to the yoga of discrimination, have thy thought ever on Me.	Buddhi-yoga.	चेतसासर्वकर्माणिमयिसंन्यस्यमत्परः~।बुद्धियोगमुपाश्रित्यमच्चित्तःसततंभव~॥ ५७ ॥	9
+T	चेतसा	चेतसाwith mind	चेतसा52136
+T	सर्वकर्माणि	सर्व-कर्माणिall-actions	सर्व1319कर्माणि558
+T	मयि	मयिin me	मयि612
+T	संन्यस्य	संन्यस्यhaving renounced	संन्यस्य14566
+T	मत्परः	मद्-परःmy-supreme	मत्132परः1030
+T	बुद्धियोगमुपाश्रित्य	बुद्धि-योगम्intellect-yogaउपाश्रित्यhaving resorted to	बुद्धि0165योगम्936उपाश्रित्य14658
+T	मच्चित्तः	मद्-चित्तःmy-mind	मत्132चित्तः2thinking60
+T	सततं	सततम्always	सततम्3110
+T	भव	भवbe!	भव2620
+V	bg	18.58		Thinking on Me, thou shalt overcome all obstacles by My grace: but if from egoism thou wilt not listen, thou shalt be destroyed utterly.		मच्चित्तःसर्वदुर्गाणिमत्प्रसादात्तरिष्यसि~।अथचेत्त्वमहङ्कारान्नश्रोष्यसिविनङ्क्ष्यसि~॥ ५८ ॥	7
+T	मच्चित्तः	मद्-चित्तःmy-mind	मत्132चित्तः260
+T	सर्वदुर्गाणि	सर्व-दुर्गाणिall-difficults	सर्व1319दुर्गाणि552696
+T	मत्प्रसादात्तरिष्यसि	मद्-प्रसादात्from my-serenityतरिष्यसिyou will overcome	मत्132प्रसादात्35283तरिष्यसि64overcome1358
+T	अथ	अथnow	अथ3131
+T	चेत्त्वमहङ्कारान्न	चेत्ifत्वम्youअहंकारात्from egoismनnot	चेत्4371त्वम्219अहंकारात्35240न10
+T	श्रोष्यसि	श्रोष्यसिyou will hear	श्रोष्यसि6455
+T	विनङ्क्ष्यसि	विनङ्क्ष्यसिyou will be destroyed	विनङ्क्ष्यसि64737

@@ -1,0 +1,174 @@
+913 998 1042 1098 1150 1196 1290 1337 1413 1459 1489 1567 1689 1779 1808 1846 1867 1940 2070 2210 2296 2373 2459 2568 2650 2718 2800 2862 2973 3040 3113 3176 3261 3394 3511 3567 3732 3813 3872 3958 4028 4086 4118 4211 4279 4343 4357 4402 4512 4565 4598 4665 4725 4759 4888 4936 4981 5116 5228 5267 5318 5350 5461 5530 5566 5611 5636 5671 5719 5743 5831 5925 5976 6013 6067 6144 6186 6249 6326 6438 6486 6562 6660 6725 6782 6902 7017 7164 7259 7306 7390 7476 7517 7561 7659 7709 7781 7818 7878 7936 8067 8133 8225 8295 8363 8445 8534 8682 8751 8818 8921 8967 9046 9141 9294 9415 9488 9542 9646 9712 9811 9896 9955 10032 10151 10221 10297 10361 10393 10493 10632 10722 10756 10812 10907 10975 11021 11107 11159 11243 11255 11306 11335 11382 11452 11483 11551 11602 11658 11720 11785 11845 11907 11955 12026 12084 12146 12235 12322 12459 12537 12651 12727 12784 12807 12855 12950 13014 13109 13155 13197 13302 13427
+346	हृष्to thrill with rapture; to rejoice; to exult; to be glad or pleased
+347	auspicious; propitious; fair; pleasant
+348	birth; production; re-birth; the form of existence
+349	differently; variously; distinctly; separately
+350	eager desire; desire; covetousness; envy
+351	emancipation; liberation; release from; release from worldly existence or transmigration
+352	enjoyment; eating; feeding on; possession
+353	going or wandering through; undergoing transmigration; course; passage
+354	making; doing; performing; accomplishing
+355	noise; voice; tone; note
+356	non-cognizance; ignorance; (in philosophy) spiritual ignorance; Prakriti
+357	the act of adding anything; (in Gr.) "what is prefixed"; the first syllable of a reduplicated radical; reduplication
+358	the body; bodily frame; solid parts of the body; any solid body (opp. to udaka etc.)
+359	to-day; now-a-days; now
+360	untrue; wrong; bad; not existing
+361	why?; what for?
+362	अन्वितgone along with; joined; attended; accompanied by
+363	अभिजन्to be born for or to; to claim as one's birthright; to be born or produced; to be reproduced or born again
+364	अभ्यासthe act of adding anything; (in Gr.) "what is prefixed"; the first syllable of a reduplicated radical; reduplication
+365	अमृतcollective body of immortals; world of immortality; heaven; eternity
+366	अशुभnot beautiful or agreeable; disagreeable; inauspicious; bad
+367	काङ्क्ष्to wish; to desire; to long for; to hope for (with acc.)
+368	कैवल्यisolation; abstraction; detachment of the soul from matter or further transmigrations
+369	क्रियाdoing; performing; performance; occupation with (in comp.)
+370	चक्षुस्faculty of seeing; sight; a look; the eye
+371	चेद्(never found at the beginning of a sentence or verse) = ca; when
+372	धारय्to hold; to keep; to possess; to maintain
+373	धार्तराष्ट्रa son of Dhritarâshtra; a Kuru; patr. of Duryodhana; a kind of snake
+374	निरोधconfinement; locking up; investment; enclosing
+375	निर्विकारunchanged; unchangeable; uniform; normal
+376	निष्कामdesireless; disinterested; unselfish
+377	परिणामchange; alteration; transformation into (instr.); development
+378	प्रपद्to fall or drop down from (abl.); to throw one's self down (at a person's feet); to go forwards; to resort to
+379	प्रवृत्to roll or go onwards (as a carriage); to be set in motion or going; to set out; to depart
+380	महिमन्greatness; might; power; majesty
+381	मूलa root (of any plant or tree); the foot or lowest part or bottom of anything; a radish or the root of various other plants (esp. of Arum Campanulatum)
+382	युद्धfight; war; (in astron.) opposition; conflict of the planets
+383	राज्यroyalty; kingship; sovereignty; empire
+384	वायुwind; air (as one of the 5 elements); the god of the wind; breathing
+385	विभूतिdevelopment; multiplication; expansion; plenty
+386	व्रज्to go; to walk; to proceed; to travel
+387	शून्यempty; void
+388	संजयconquest; victory; a kind of military array; name of a chief of the Yakshas
+389	संतुष्to feel satisfied; to have great pleasure in
+390	Vishnu or Krishna; name of several men; name of a locality
+391	a father
+392	a husband; God; the Supreme Being; king
+393	a son or descendant of Pându; the 5 reputed sons of Pându (pl.); name of a mountain; name of a country
+394	belief; trust; faith; assurance or certainty of
+395	binding; tying; a bond; tie
+396	change; alteration; transformation into (instr.); development
+397	discrimination; distinction; consideration; discussion
+398	fear; alarm; fear of; terror
+399	ignorance; spiritual ignorance; (in Vedânta phil.) illusion (personified as Mâyâ); ignorance together with non-existence
+400	making; manufacturing; preparing; practice
+401	much; many; abundant; great in quantity
+402	name of Vishnu or Krishna; name of the month Mârgashîrsha; Rottleria tinctoria; name of the author of a lexicon called Kalpadru
+403	not injuring anything; harmlessness (one of the cardinal virtues of most Hindû sects); security; safeness
+404	opinion; notion; conception; idea
+405	pain; affliction; distress; pain from disease
+406	point; region; spot; place
+407	putting together; joining or combining with (instr.); a joint or a particular position of the neck; union
+408	remembrance; reminiscence; thinking of or upon; calling to mind
+409	remotest; extreme; last; chief
+410	sleep; sleeping; sleepiness; drowsiness
+411	something; anything
+412	speech; voice; talk; language
+413	sticking; clinging to; touch; contact with
+414	the Supreme spirit
+415	the act of distinguishing or discerning; understanding; comprehending; recognizing
+416	the seat or place of; any really existing or abiding substance or essence; thing; object
+417	thought; care; anxiety; anxious thought about
+418	together with; along with; with
+419	where? whereto? in which case? when?; wherefore?
+420	अकर्मन्absence of work; observances; improper work; crime
+421	अचलnot moving; immovable; firm
+422	अतीto pass by; to elapse; to pass over; to overflow
+423	आकाशa free or open space; vacuity; the ether; sky or atmosphere
+424	आगम्to come; to make one's appearance; to come near from (abl.) or to (acc. or loc.); to arrive at
+425	आत्मक(ifc.) having the nature of
+426	उत्थाto stand up; to spring up; to rise; to raise one's self
+427	उदिto go up to; to proceed or move up; to proceed; to rise (as the sun or a star etc.)
+428	उभयboth; of both kinds; in both ways; in both manners
+429	कथय्to call; to name; to tell; to designate
+430	कॢप्to be well ordered or regulated; to be well managed; to succeed; to bear suitable relation to anything
+431	खिद्to press; to be depressed or wearied; to be pressed down or depressed; to feel tired or exhausted
+432	गुरुany venerable or respectable person; a spiritual parent or preceptor (from whom a youth receives the initiatory Mantra or prayer)
+433	ग्रामan inhabited place; village; hamlet; the collective inhabitants of a place
+434	जयconquest; victory; triumph; winning
+435	ज्ञknowing; familiar with (chiefly in comp.); intelligent; having a soul
+436	ज्योतिस्light; brightness (of the sky); fire; flash of lightning
+437	देशpoint; region; spot; place
+438	दोषfault; vice; deficiency; want
+439	द्वंद्वpair; couple; male and female; a pair of opposites (e.g. heat and cold)
+440	द्वारdoor; gate; passage; entrance
+441	धन्यbringing or bestowing wealth; opulent; rich; fortunate
+442	नरकhell; place of torment
+443	निरञ्जनunpainted; spotless; pure; simple
+444	निर्वासनwithout fancy or imagination
+445	निर्विकल्पnot admitting an alternative; free from change or differences; admitting no doubt; not wavering
+446	परमात्मन्all the heart; the Supreme spirit
+447	परायणfinal end or aim; last resort or refuge; principal object; chief matter
+448	पृto fill with air; to blow into (acc.); to sate; to cherish
+449	प्रणश्to be lost; to disappear; to vanish; to flee
+450	प्रतिष्ठाstanding still; resting; remaining; steadfastness
+451	प्रभवproduction; source; origin; cause of existence (as father or mother)
+452	प्रसद्to fall into the power of (acc.); to settle down; to grow clear and bright; to become placid or tranquil (as the sea or sky)
+453	प्राह्to announce; to declare; to utter; to express
+454	बहिस्forth; outwards; outside (a house); apart from
+455	भावय्to cause to be or become; to call into existence or life; to originate; to produce
+456	मतिdevotion; prayer; worship; hymn
+457	मनुष्यa man; human being; a man (as opp. to woman); a husband
+458	मुक्तिsetting or becoming free; release; liberation; deliverance from (comp.)
+459	मुमुक्षुdesirous of freeing; wishing to deliver from (abl.); eager to be free (from mundane existence); striving after emancipation
+460	रसthe sap or juice of plants; Juice of fruit; any liquid or fluid; the best or finest or prime part of anything
+461	लिप्to smear; to besmear; to anoint with (instr.); to stain
+462	वद्to speak; to say; to tell; to talk with
+463	विक्षेपthe act of throwing asunder or away or about; scattering; dispersion; casting
+464	विधाto distribute; to apportion; to grant; to bestow
+465	विशिष्to distinguish; to make distinct or different; to particularize; to specify
+466	व्याप्to reach or spread through; to pervade; to permeate; to cover
+467	शास्त्रan order; command; precept; rule
+468	शुभ्to beautify; to embellish; to adorn; to beautify one's self
+469	शौचcleanness; purity; purification (esp. from defilement caused by the death of a relation); purity of mind
+470	संघany collection or assemblage; heap; multitude; quantity
+471	संयम्to hold together; to hold in; to hold fast; to restrain
+472	संयोगconjunction; combination; union; absorption
+473	सखिfriend; companion
+474	सम्भवbeing or coming together; meeting; union; intercourse (esp. sexual intercourse)
+475	साक्षिन्the Ego or subject (as opp. to the object or to that which is external to the mind); name of a man; a witness
+476	स्वस्थself-abiding; being in one's natural state; unmolested; sound well
+477	all; every; every one; whole
+478	anything living; life; existence; any living being
+479	art; wisdom; extraordinary or supernatural power (only in the earlier language); illusion
+480	as often; how many or often; as many as (= Lat. quot); because
+481	clearness; brightness; splendour; lustre
+482	conception or idea or notion formed in the mind or heart; will; volition; desire
+483	confinement; locking up; investment; enclosing
+484	difference between; characteristic difference; peculiar mark; special property
+485	egoism
+486	faith; confidence; trustfulness; faithfulness
+487	great; large; big; huge
+488	knowledge; science; learning; scholarship
+489	knowledge; true or sacred knowledge or lore; knowledge of ritual
+490	minute; small; fine; thin
+491	putting together; forming well; making perfect; accomplishment
+492	the breath of life; breath; respiration; life
+493	time; the proper time or season for; a spot; tense
+494	under pain of; with the exclusion of; excepting; besides
+495	wish; desire; inclination; (in math.) a question or problem
+496	अकृतundone; not committed; not made; uncreated
+497	अक्षरthe syllable om; a vowel; a sound; a word
+498	अजnot born; existing from all eternity
+499	अधर्मunrighteousness; injustice; irreligion; wickedness
+500	अनन्तendless; boundless; eternal; infinite
+501	अनुशुच्to mourn over; to regret; to bewail
+502	अनुष्ठाto stand near or by; to follow out; to carry out; to attend to
+503	अभिज्ञाto recognize; to perceive; to know; to be or become aware of
+504	अभिधाto surrender any one to; to bring upon (dat.); to put on the furniture of a horse; to cover (a country) with an army
+505	अवशunsubmissive to another's will; independent; unrestrained; free
+506	अव्यक्त(in Sânkhya phil.) "the unevolved (Evolver of all things)"; the primary germ of nature
+507	अव्यक्तundeveloped; not manifest; unapparent; indistinct
+508	अश्to come to; to reach; to arrive at; to get
+509	अहर्a day
+510	आगमarrival; coming; approach; origin
+511	आद्यimmediately preceding (e.g. ekâdashâdya); earlier; older; being at the head
+512	आरामdelight; pleasure; place of pleasure; a garden
+513	आविश्to go or drive in or towards; to approach; to enter; to take possession of
+514	आशाwish; desire; hope; expectation
+515	इतरthe other (of two); another
+516	उद्विज्to gush or spring upwards; to be agitated; to grieved or afflicted; to shudder
+517	उपजन्to be produced or originate in addition; to be added or put to; to follow (as a consequence); to be born
+518	उपपद्to go towards or against; to attack; to approach; to come to

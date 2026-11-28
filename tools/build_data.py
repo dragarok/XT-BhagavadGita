@@ -33,9 +33,16 @@ def deva(iast):
     return S.transliterate(iast, S.IAST, S.DEVANAGARI)
 
 
+PAUSA = {'d': 't', 'g': 'k', 'ḍ': 'ṭ', 'b': 'p'}
+
+
 def pada_form(iast):
-    """a word as a padachheda prints it: a final s or r as visarga (kutas -> kutaḥ)"""
-    return re.sub(r'(?<=[aāiīuūeo])[sr]$', 'ḥ', iast) if len(iast) > 1 else iast
+    """a word as a padachheda prints it, in pausa: a final s or r as visarga (kutas -> kutaḥ), a
+    final voiced stop unvoiced (ced -> cet, as the corpus sometimes writes a word it unsandhies)"""
+    if len(iast) < 2:
+        return iast
+    iast = re.sub(r'(?<=[aāiīuūeo])[sr]$', 'ḥ', iast)
+    return iast[:-1] + PAUSA[iast[-1]] if iast[-1] in PAUSA else iast
 
 
 def slp_of_deva(s):
@@ -159,11 +166,13 @@ def dcs_chapter(n):
 
 def dcs_file(path):
     """sentences of tokens; a token is a printed string of the corpus with its words"""
-    sents, cur, rng = [], None, None
+    sents, cur, rng, prev = [], None, None, None
     for line in open(path, encoding='utf-8'):
-        line = line.rstrip('\n')
+        line = line.rstrip('\n').replace('\uffb1', 'ḷ')     # the corpus writes ḷ as a halfwidth sign
         if line.startswith('# text = '):
             cur = {'text': line[9:], 'tokens': []}; sents.append(cur); rng = None; continue
+        if line.startswith('# sent_counter = ') and cur is not None:     # the verse, in metrical texts
+            cur['counter'] = int(line.split('=')[1]); continue
         if not line or line.startswith('#'):
             continue
         f = line.split('\t')
@@ -177,6 +186,12 @@ def dcs_file(path):
         w = {'form': f[1], 'lemma': f[2], 'upos': f[3], 'feats': f[5] if f[5] != '_' else '',
              'lemma_id': misc.get('LemmaId', ''), 'sem': misc.get('WordSem', ''),
              'unsandhied': misc.get('Unsandhied', f[1])}
+        if 'Case=Voc' in w['feats'] and w['unsandhied'].endswith('aiḥ') and w['form'].endswith('a'):
+            w['unsandhied'] = w['form']      # the corpus unsandhies some vocatives as -aiḥ (tāta: tātaiḥ)
+        if w['lemma'] == 'tva' and w['unsandhied'] == 'tvam' and (prev is None or 'Case=Cpd' not in prev['feats']):
+            # tvam after an inflected word is "you", not the suffix -tva (which ends a compound)
+            w.update(lemma='tvad', upos='PRON', feats='Case=Nom|Number=Sing', lemma_id='37880')
+        prev = w
         if rng and int(f[0]) <= rng['end']:
             rng['words'].append(w)
             if int(f[0]) == rng['end']:

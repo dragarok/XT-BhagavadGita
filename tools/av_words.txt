@@ -1,0 +1,122 @@
+# The Ashtavakra Gita: analyses of the verses the Digital Corpus of Sanskrit analyses badly,
+# written for this app in the corpus's terms. build_av.py uses an entry here instead of the
+# corpus's; an entry covers the verse's two half-verses (the speaker line stays the corpus's).
+#
+# = chapter.verse, then a line per printed word of the corpus (as it spaces the text):
+#   surface<TAB>word ; word ; ...     word = unsandhied lemma[#LemmaId] UPOS features|-
+# features: Nom Acc Ins Dat Abl Gen Loc Voc Cpd, Masc Fem Neut, Sg Du Pl, Part Gdv Conv Inf,
+#   Past Pres Fut Impf Aor, Pass, Ind Opt Imp, 1 2 3 (tools/build_ys.py, FEATS)
+#
+# Why each is here:
+#   2.5   the corpus reads ātmatanmatram (a typo for -tanmātram) and leaves that word unanalysed
+#   3.14  nirāśiṣaḥ: āśis has no form
+#   4.1   saṃsāravāhīkaiḥ is left out
+#   4.3   saṅgatiḥ is left out (and its visarga)
+#   10.7  ebhyaḥ has no form
+#   17.10 nidrāti is left out
+#   18.3  the corpus cuts the compound ...jvālādagdhāntarātmanaḥ as jvālād agdhā... and leaves
+#         ṛte and sukham out; dhārāsāram is dhārā + āsāra (a downpour of streams)
+#   19.5  the corpus reads turiyaṃ (for turīyaṃ) and leaves it unanalysed
+
+= 2.5
+tantumātro	tantu tantu NOUN Cpd ; mātraḥ mātra NOUN Nom,Masc,Sg
+bhaved	bhavet bhū VERB Pres,Opt,3,Sg
+eva	eva eva PART -
+paṭo	paṭaḥ paṭa NOUN Nom,Masc,Sg
+yadvad	yadvat yadvat ADV -
+vicāritaḥ	vicāritaḥ vicāray VERB Nom,Masc,Sg,Part,Past
+ātmatanmātram	ātma ātman NOUN Cpd ; tanmātram tanmātra NOUN Nom,Neut,Sg
+evedaṃ	eva eva PART - ; idam idam PRON Nom,Neut,Sg
+tadvad	tadvat tadvat ADV -
+viśvaṃ	viśvam viśva ADJ Nom,Neut,Sg
+vicāritam	vicāritam vicāray VERB Nom,Neut,Sg,Part,Past
+
+= 3.14
+antastyaktakaṣāyasya	antar antar ADV - ; tyakta tyaj VERB Cpd,Part,Past ; kaṣāyasya kaṣāya NOUN Gen,Masc,Sg
+nirdvandvasya	nirdvaṃdvasya nirdvaṃdva ADJ Gen,Masc,Sg
+nirāśiṣaḥ	niḥ niḥ ADP - ; āśiṣaḥ āśis NOUN Gen,Masc,Sg
+yadṛcchayāgato	yadṛcchayā yadṛcchā NOUN Ins,Fem,Sg ; āgataḥ āgam VERB Nom,Masc,Sg,Part,Past
+bhogo	bhogaḥ bhoga NOUN Nom,Masc,Sg
+na	na na PART -
+duḥkhāya	duḥkhāya duḥkha NOUN Dat,Neut,Sg
+na	na na PART -
+tuṣṭaye	tuṣṭaye tuṣṭi NOUN Dat,Fem,Sg
+
+= 4.1
+hantātmajñasya	hanta hanta INTJ - ; ātma ātman NOUN Cpd ; jñasya jña ADJ Gen,Masc,Sg
+dhīrasya	dhīrasya dhīra ADJ Gen,Masc,Sg
+khelato	khelataḥ khel VERB Gen,Masc,Sg,Pres,Part
+bhogalīlayā	bhoga bhoga NOUN Cpd ; līlayā līlā NOUN Ins,Fem,Sg
+na	na na PART -
+hi	hi hi PART -
+saṃsāravāhīkair	saṃsāra saṃsāra NOUN Cpd ; vāhīkaiḥ vāhīka NOUN Ins,Masc,Pl
+mūḍhaiḥ	mūḍhaiḥ muh VERB Ins,Masc,Pl,Part,Past
+saha	saha saha ADV -
+samānatā	samāna samāna ADJ Cpd ; tā tā NOUN Nom,Fem,Sg
+
+= 4.3
+tajjñasya	tad tad PRON Cpd ; jñasya jña ADJ Gen,Masc,Sg
+puṇyapāpābhyāṃ	puṇya puṇya NOUN Cpd ; pāpābhyām pāpa NOUN Ins,Neut,Du
+sparśo	sparśaḥ sparśa NOUN Nom,Masc,Sg
+hy	hi hi PART -
+antar	antar antar ADV -
+na	na na PART -
+jāyate	jāyate jan VERB Pres,Ind,3,Sg
+na	na na PART -
+hy	hi hi PART -
+ākāśasya	ākāśasya ākāśa NOUN Gen,Neut,Sg
+dhūmena	dhūmena dhūma NOUN Ins,Masc,Sg
+dṛśyamānāpi	dṛśyamānā dṛś VERB Nom,Fem,Sg,Pres,Part,Pass ; api api PART -
+saṅgatiḥ	saṅgatiḥ saṃgati NOUN Nom,Fem,Sg
+
+= 10.7
+alam	alam alam ADV -
+arthena	arthena artha NOUN Ins,Masc,Sg
+kāmena	kāmena kāma NOUN Ins,Masc,Sg
+sukṛtenāpi	su su ADV - ; kṛtena kṛ VERB Ins,Neut,Sg,Part,Past ; api api PART -
+karmaṇā	karmaṇā karman NOUN Ins,Neut,Sg
+ebhyaḥ	ebhyaḥ idam PRON Abl,Neut,Pl
+saṃsārakāntāre	saṃsāra saṃsāra NOUN Cpd ; kāntāre kāntāra NOUN Loc,Masc,Sg
+na	na na PART -
+viśrāntam	viśrāntam viśram VERB Nom,Neut,Sg,Part,Past
+abhūn	abhūt bhū VERB Aor,Ind,3,Sg
+manaḥ	manaḥ manas NOUN Nom,Neut,Sg
+
+= 17.10
+na	na na PART -
+jāgarti	jāgarti jāgṛ VERB Pres,Ind,3,Sg
+na	na na PART -
+nidrāti	nidrāti nidrā VERB Pres,Ind,3,Sg
+nonmīlati	na na PART - ; unmīlati unmīl VERB Pres,Ind,3,Sg
+na	na na PART -
+mīlati	mīlati mīl VERB Pres,Ind,3,Sg
+aho	aho aho INTJ -
+paradaśā	para para PRON Cpd ; daśā daśā NOUN Nom,Fem,Sg
+kvāpi	kvāpi kvāpi ADV -
+vartate	vartate vṛt VERB Pres,Ind,3,Sg
+muktacetasaḥ	mukta muc VERB Cpd,Part,Past ; cetasaḥ cetas NOUN Gen,Masc,Sg
+
+= 18.3
+kartavyaduḥkhamārtaṇḍajvālādagdhāntarātmanaḥ	kartavya kṛ VERB Cpd,Gdv ; duḥkha duḥkha NOUN Cpd ; mārtaṇḍa mārtaṇḍa NOUN Cpd ; jvālā jvālā NOUN Cpd ; dagdha dah VERB Cpd,Part,Past ; antarātmanaḥ antarātman NOUN Gen,Masc,Sg
+kutaḥ	kutas kutas ADV -
+praśamapīyūṣadhārāsāram	praśama praśama NOUN Cpd ; pīyūṣa pīyūṣa NOUN Cpd ; dhārā dhārā NOUN Cpd ; āsāram āsāra NOUN Acc,Masc,Sg
+ṛte	ṛte ṛte ADV -
+sukham	sukham sukha NOUN Nom,Neut,Sg
+
+= 19.5
+kva	kva kva ADV -
+svapnaḥ	svapnaḥ svapna NOUN Nom,Masc,Sg
+kva	kva kva ADV -
+suṣuptir	suṣuptiḥ suṣupti NOUN Nom,Fem,Sg
+vā	vā vā CONJ -
+kva	kva kva ADV -
+ca	ca ca CONJ -
+jāgaraṇaṃ	jāgaraṇam jāgaraṇa NOUN Nom,Neut,Sg
+tathā	tathā tathā ADV -
+kva	kva kva ADV -
+turīyaṃ	turīyam turīya NOUN Nom,Neut,Sg
+bhayaṃ	bhayam bhaya NOUN Nom,Neut,Sg
+vāpi	vā vā CONJ - ; api api PART -
+svamahimni	sva sva ADJ Cpd ; mahimni mahiman NOUN Loc,Masc,Sg
+sthitasya	sthitasya sthā VERB Gen,Masc,Sg,Part,Past
+me	mama mad PRON Gen,Sg

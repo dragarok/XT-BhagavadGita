@@ -7,8 +7,10 @@
   "too many requests" to faster clients.
 - Swami Vivekananda's Raja-Yoga (1896, public domain): Patanjali's Yoga Aphorisms, the four
   chapters of The Complete Works, volume 1, as Wikisource renders them.
-- The Digital Corpus of Sanskrit (Oliver Hellwig, CC BY 4.0): the Gita's 18 chapters and the Yoga
-  Sutras' four padas in CoNLL-U, and the lookup tables dictionary.csv and word-senses.csv (about
+- The Ashtavakra Gita: John Richards' translation (1994, released by him into the public domain)
+  from English Wikisource, and the Sanskrit text from Sanskrit Wikisource.
+- The Digital Corpus of Sanskrit (Oliver Hellwig, CC BY 4.0): the Gita's 18 chapters, the Yoga
+  Sutras' four padas and the Ashtavakra Gita's 20 chapters in CoNLL-U, and the lookup tables dictionary.csv and word-senses.csv (about
   21 MB together).
 - Tiro Devanagari Hindi and Sanskrit (SIL Open Font License) from google/fonts.
 
@@ -41,12 +43,12 @@ VIVEKANANDA = ("The Complete Works of Swami Vivekananda/Volume 1/Raja-Yoga/Patan
                              'Independence'))
 
 
-def wikisource(path, page):
+def wikisource(path, page, site='en'):
     if os.path.exists(path) and os.path.getsize(path) > 5000:
         return
     q = urllib.parse.urlencode({'action': 'parse', 'page': page, 'prop': 'text', 'format': 'json'})
     for attempt in range(5):
-        data = get('https://en.wikisource.org/w/api.php?' + q)
+        data = get(f'https://{site}.wikisource.org/w/api.php?' + q)
         if b'"parse"' in data[:200]:
             save(path, data); break
         time.sleep(45)                        # rate limited: wait and ask again
@@ -65,12 +67,19 @@ def vivekananda():
         wikisource(os.path.join(CACHE, 'vivekananda', 'ch%d.json' % n), page)
 
 
+def ashtavakra():
+    wikisource(os.path.join(CACHE, 'av', 'richards.json'), 'Ashtavakra Gita')
+    wikisource(os.path.join(CACHE, 'av', 'sanskrit.json'), 'अष्टावक्रगीता', site='sa')
+
+
 def dcs():
     tree = None
     nfc = lambda p: unicodedata.normalize('NFC', p)              # GitHub may give either form
     wanted = [(os.path.join(CACHE, 'dcs', 'bg%02d.conllu' % n), f'MBh, 6, BhaGī {n}-') for n in range(1, 19)]
     wanted += [(os.path.join(CACHE, 'ys', 'ys%d.conllu' % n), f'/Yogasūtra/Yogasūtra-000{n - 1}-YS, {n}-')
                for n in range(1, 5)]
+    wanted += [(os.path.join(CACHE, 'av', 'av%02d.conllu' % n), '/Aṣṭāvakragīta/Aṣṭāvakragīta-%04d-Aṣṭāvakragīta, %d-'
+                % (n - 1, n)) for n in range(1, 21)]
     for path, key in wanted:
         if os.path.exists(path):
             continue
@@ -96,6 +105,7 @@ def fonts():
 if __name__ == '__main__':
     print('Besant (Wikisource)'); besant()
     print('Vivekananda (Wikisource)'); vivekananda()
+    print('Ashtavakra Gita (Wikisource)'); ashtavakra()
     print('Digital Corpus of Sanskrit'); dcs()
     print('Tiro Devanagari'); fonts()
     print('done:', CACHE)

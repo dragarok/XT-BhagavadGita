@@ -1,4 +1,5 @@
-"""Offline test of the app (the Gita and the Yoga Sutras) under Lua 5.4 (lupa), against the data section xtpack builds.
+"""Offline test of the app (the Gita, the Yoga Sutras and the Ashtavakra Gita) under Lua 5.4 (lupa), against the
+data section xtpack builds.
 
     python -I test_gita.py
 
@@ -165,11 +166,49 @@ def check_ys_glosses():
         gloss.use_glossary(None)
 
 
+def check_av_glosses():
+    """the Ashtavakra Gita's glosses: its own glossary, whole compounds, the corpus put right"""
+    import gloss
+    from write_data import groups
+    src = json.load(open(os.path.join(HERE, 'sources', 'av.json'), encoding='utf-8'))
+    gloss.use_glossary('glossary_av.tsv')
+    try:
+        def glosses(c, v):
+            out = {}
+            for line in src['chapters'][c - 1]['verses'][v - 1]['lines']:
+                for t in line:
+                    if 'w' in t:
+                        for p, gr in zip(t['p'] or [t['d']], groups(t)):
+                            out[p] = gloss.pada_gloss(gr)
+            return out
+        g = glosses(1, 1)
+        assert (g['जनकः'], g['कथम्'], g['मुक्तिः'], g['ब्रूहि']) == ('Janaka', 'how', 'liberation', 'tell!'), g
+        g = glosses(1, 2)
+        assert (g['चेत्'], g['तात']) == ('if', 'O dear son'), g
+        g = glosses(1, 6)
+        assert (g['धर्म-अधर्मौ'], g['कर्तासि']) == ('right and wrong', 'you are the doer'), g
+        g = glosses(1, 8)
+        assert g['अहम्मान-महा-कृष्ण-अहि-दंशितः'] == 'bitten by the great black snake of ego', g
+        g = glosses(1, 9)
+        assert g['वीत-शोकः'] == 'free of grief', g
+        g = glosses(15, 8)
+        assert g['त्वम्'] == 'you', g                     # the corpus has the suffix -tva here
+        g = glosses(18, 27)
+        assert g['श्रान्तः'] == 'tired', g
+        words = [t for c in src['chapters'] for v in c['verses'] for line in v['lines'] for t in line if 'w' in t]
+        assert sum(len(c['verses']) for c in src['chapters']) == 298 and all(t['w'] for t in words)
+        assert not any('\uffb1' in w['iast'] + w['lemma'] for t in words for w in t['w'])   # the corpus's ḷ
+    finally:
+        gloss.use_glossary(None)
+
+
 def check_data():
     sizes = {n: len(b.encode('latin-1')) for n, b in BLOBS.items()}
     verse_files = [n for n in sizes if n.startswith('v')]
-    assert len(sizes) <= 128 and len(verse_files) >= 90, len(sizes)
-    assert max(sizes[n] for n in verse_files) <= 22_000, max(sizes.values())
+    lex_files = [n for n in sizes if n.startswith('x')]
+    assert len(sizes) <= 128 and len(verse_files) >= 90 and lex_files and 'gram.txt' in sizes, len(sizes)
+    assert max(sizes[n] for n in verse_files) <= 22_000, max(sizes[n] for n in verse_files)
+    assert max(sizes[n] for n in lex_files) <= 16_000, max(sizes[n] for n in lex_files)
     return len(verse_files), max(sizes[n] for n in verse_files)
 
 
@@ -185,16 +224,17 @@ def every_verse(g, b):
 def main():
     check_glosses()
     check_ys_glosses()
+    check_av_glosses()
     nfiles, biggest = check_data()
     g = new_game()
     api = g.api
 
-    # the library: both books, nothing read yet
+    # the library: the three books, nothing read yet
     t = draw(g)
     assert screen(g) == 'library', screen(g)
-    assert 'श्रीमद्भगवद्गीता' in t and 'पातञ्जलयोगसूत्राणि' in t, t
-    assert 'The Bhagavad Gita' in t and 'The Yoga Sutras of Patanjali' in t, t
-    assert '18 chapters, 701 verses' in t and '4 padas, 195 sutras' in t, t
+    assert 'श्रीमद्भगवद्गीता' in t and 'पातञ्जलयोगसूत्राणि' in t and 'अष्टावक्रगीता' in t, t
+    assert 'The Bhagavad Gita' in t and 'The Yoga Sutras of Patanjali' in t and 'The Ashtavakra Gita' in t, t
+    assert '18 chapters, 701 verses' in t and '4 padas, 195 sutras' in t and '20 chapters, 298 verses' in t, t
     assert 'Start Gita 1.1' in t, t
     assert g.commands() < 1024
 
@@ -382,13 +422,57 @@ def main():
     g.tap_label('Continue Gita 7.4')
     assert (screen(g), int(api.S.b), int(api.S.c), int(api.S.v)) == ('verse', 1, 7, 4)
 
+    # the Ashtavakra Gita: 20 chapters on its home, 100 verses in chapter 18, Janaka and Ashtavakra
+    for _ in range(4):
+        g.key('back')
+    assert screen(g) == 'library'
+    g.tap(100, LIB_Y + 2 * LIB_H + 20)
+    t = draw(g)
+    assert screen(g) == 'home' and int(api.S.b) == 3, (screen(g), api.S.b)
+    assert 'Ashtavakra Gita - Richards translation, padachheda' in t, t
+    assert any(x.startswith('Janaka: How is knowledge') for x in t) and '20' in t and '100' in t, t
+    rh = (744 - 4 - 112) // 20                   # main.lua: home_rows, 20 rows that fit
+    g.tap(100, 112 + 19 * rh + rh // 2)
+    t = draw(g)
+    assert screen(g) == 'chapter' and 'Chapter 20' in t, t
+    g.key('back')
+    g.tap(100, 112 + 17 * rh + rh // 2)
+    t = draw(g)
+    assert screen(g) == 'chapter' and 'Chapter 18' in t and '100 verses' in t and 'अष्टादशं प्रकरणम्' in t, t
+    assert g.commands() < 1024
+    g.tap_label('100')                           # the last button of the longest chapter is on screen
+    t = draw(g)
+    assert screen(g) == 'verse' and 'Ashtavakra Gita 18.100' in t and '॥ १०० ॥' in t, t
+    assert 'उपशान्त-धीः' in t and 'calm in mind' in t, t
+    assert any(x.startswith('A man at peace does not run off') for x in t), t
+    api.open_verse(3, 1, 1, 1)
+    t = draw(g)
+    assert 'जनक' in t and 'उवाच' in t and 'ज्ञानमवाप्नोति' in t and '॥ १ ॥' in t, t
+    assert 'Janaka:' in t and any(x.startswith('How is knowledge to be acquired?') for x in t), t
+    api.open_word(1)
+    t = draw(g)
+    assert screen(g) == 'word' and 'जनकः  (जनक)' in t and 'noun, masculine nominative singular' in t, t
+    assert any(x.startswith('Janaka - ') for x in t), t
+    g.key('back')
+    # labels too long for their button get a shorter form, never a cut one
+    api.open_verse(3, 18, 100, 1)
+    g.key('back'); g.key('back')
+    t = draw(g)
+    assert screen(g) == 'home' and ('Continue 18.100' in t or 'Read 18.100' in t), t
+    g.key('back')
+    t = draw(g)
+    assert 'Continue Ashtavakra 18.100' in t or 'Ashtavakra 18.100' in t, t
+    assert 'read up to 18.100' in ' '.join(t), t
+    g.tap_label([x for x in t if x.endswith('Ashtavakra 18.100')][0])
+    assert (screen(g), int(api.S.b), int(api.S.c), int(api.S.v)) == ('verse', 3, 18, 100)
+
     # every verse of every book opens and draws, with its first and last word, within the host's
     # limits; with notes on and the largest sizes, so the long verses take two pages
     api.cfg.notes = True
     api.cfg.size = 'large'
     api.cfg.dsize = 'large'
     worst_cmds, multi, worst_read, counts = 0, 0, 0, []
-    for b in (1, 2):
+    for b in (1, 2, 3):
         chapters = every_verse(g, b)
         counts.append(sum(n for _c, n in chapters))
         for c, n in chapters:
@@ -409,23 +493,33 @@ def main():
                     assert screen(g) == 'word', (b, c, v, k, api.S.err)
                     draw(g)
                     worst_cmds = max(worst_cmds, g.commands())
-    assert counts == [701, 195], counts
+    assert counts == [701, 195, 298], counts
     assert worst_cmds < 1024, worst_cmds
     assert multi > 0, 'some verses in the largest sizes take two pages'
 
-    # every word page of the Yoga Sutras has its words (the corpus lacks some sutras: hand analyses)
-    empty = []
-    for c, n in every_verse(g, 2):
-        for v in range(1, n + 1):
-            api.open_verse(2, c, v, 1)
-            for k in range(1, int(api.D.verse.ntok) + 1):
-                tok = api.D.verse.toks[k]
-                if not list(tok.words.values()) or any(str(p.g) in ('', '?') or '?' in str(p.g) for p in tok.padas.values()):
-                    empty.append((c, v, str(tok.printed)))
+    # every word page of the Yoga Sutras and the Ashtavakra Gita has its words, each with its grammar
+    # and meaning (the corpus lacks some verses: hand analyses), and reads little: a seek per entry
+    # of the lexicon (the first page also reads gram.txt)
+    empty, worst_word = [], 0
+    for b in (2, 3):
+        for c, n in every_verse(g, b):
+            for v in range(1, n + 1):
+                api.open_verse(b, c, v, 1)
+                for k in range(1, int(api.D.verse.ntok) + 1):
+                    tok = api.D.verse.toks[k]
+                    if not list(tok.words.values()) or any(str(p.g) in ('', '?') or '?' in str(p.g) for p in tok.padas.values()):
+                        empty.append((b, c, v, str(tok.printed)))
+                    g.L.execute('bytes_read = 0')
+                    api.open_word(k)
+                    worst_word = max(worst_word, int(g.g.bytes_read))
+                    if any(str(wd.gram) == '' or (str(wd.mean) == '' and str(wd.sense) == '') for wd in tok.words.values()):
+                        empty.append((b, c, v, k, 'grammar or meaning'))
+                    g.key('back')
     assert not empty, empty
+    assert worst_word <= 16_000, worst_word
 
     # the translation is never cut between two pages (unless it is longer than a page)
-    for b, c, v in ((1, 11, 32), (1, 2, 2), (1, 18, 78), (2, 1, 2), (2, 2, 18), (2, 3, 56)):
+    for b, c, v in ((1, 11, 32), (1, 2, 2), (1, 18, 78), (2, 1, 2), (2, 2, 18), (2, 3, 56), (3, 1, 1), (3, 18, 100)):
         api.open_verse(b, c, v, 1)
         pages = [list(pg.values()) for pg in api.verse_pages().values()]
         where = {i for i, pg in enumerate(pages) for it in pg if it.kind == 'text' and it.block == 'en'}
@@ -443,17 +537,26 @@ def main():
 
     # a host without seek: the files are read from the top, and that stays small
     g.L.execute('SEEK_BROKEN = true')
-    worst_noseek = 0
-    for b in (1, 2):
+    worst_noseek, worst_word_noseek = 0, 0
+    for b in (1, 2, 3):
         for c, n in every_verse(g, b):
             for v in range(1, n + 1):
                 g.L.execute('bytes_read = 0')
                 assert api.open_verse(b, c, v, 1), (b, c, v)
                 worst_noseek = max(worst_noseek, int(g.g.bytes_read))
+                if b == 3:
+                    for k in range(1, int(api.D.verse.ntok) + 1):
+                        g.L.execute('bytes_read = 0')
+                        api.open_word(k)
+                        assert screen(g) == 'word'
+                        assert all(str(wd.gram) != '' for wd in api.D.verse.toks[k].words.values()), (c, v, k)
+                        worst_word_noseek = max(worst_word_noseek, int(g.g.bytes_read))
+                        g.key('back')
     api.open_word(int(api.D.verse.ntok))
     draw(g)
     assert screen(g) == 'word'
-    assert worst_noseek <= 22_000 + 10_000, worst_noseek        # a verse file + the index file
+    assert worst_noseek <= 22_000 + 14_000, worst_noseek        # a verse file + the index file
+    assert worst_word_noseek <= 80_000, worst_word_noseek       # one pass over each lexicon file it needs
     g.L.execute('SEEK_BROKEN = false')
 
     # no undefined globals were read
@@ -464,7 +567,7 @@ def main():
     ''')
     g.restart()
     draw(g)
-    for b, c, v in ((1, 2, 2), (1, 13, 1), (2, 1, 2), (2, 4, 33)):
+    for b, c, v in ((1, 2, 2), (1, 13, 1), (2, 1, 2), (2, 4, 33), (3, 1, 1), (3, 18, 100)):
         g.api.open_verse(b, c, v, 1); draw(g); g.api.open_word(1); draw(g)
     g.key('back'); g.key('back'); g.key('back'); g.key('back')
     draw(g)
@@ -472,9 +575,10 @@ def main():
     undef = list(g.g.undef.values())
     assert not undef, undef
 
-    print(f'books: {counts[0]} verses and {counts[1]} sutras open; worst screen {worst_cmds} draw commands; '
-          f'{multi} verses take more than a page in the largest sizes; {nfiles} verse files of at most {biggest} B; '
-          f'a verse reads at most {worst_read} B ({worst_noseek} B without seek)')
+    print(f'books: {counts[0]} Gita verses, {counts[1]} sutras and {counts[2]} Ashtavakra verses open; worst screen '
+          f'{worst_cmds} draw commands; {multi} verses take more than a page in the largest sizes; {nfiles} verse files '
+          f'of at most {biggest} B; a verse reads at most {worst_read} B ({worst_noseek} B without seek), a word page '
+          f'{worst_word} B ({worst_word_noseek} B without seek)')
     print('tests passed')
 
 

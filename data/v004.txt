@@ -1,65 +1,113 @@
-V	bg	1.24	Sanjaya said:	Thus addressed by Gudâkesha, Hrishîkesha, O Bhârata, having stayed that best of chariots in the midst, between the two armies,	The lord of sleep, Arjuna.	सञ्जयउवाच~।एवमुक्तोहृषीकेशोगुडाकेशेनभारत~।सेनयोरुभयोर्मध्येस्थापयित्वारथोत्तमम्~॥ २४ ॥	9
-T	सञ्जय	संजयO Sanjaya	संजयnoun, masculine vocative singularSamjayaconquest; victory; a kind of military array; name of a chief of the Yakshas
-T	उवाच	उवाचsaid	उवाच  (वच्)verb: perfect 3rd person singularsayto speak; to say; to tell; to declare
-T	एवमुक्तो	एवम्thusउक्तःsaid	एवम्adverbsothus; in this way; in such a manner; suchउक्तः  (वच्)participle, masculine nominative singularaddressto speak; to say; to tell; to declare
-T	हृषीकेशो	हृषीकेशःHrishikesha	हृषीकेशः  (हृषीकेश)noun, masculine nominative singularKrishnaname of the tenth month; name of a Tîrtha; name of a poet; lord of the senses (said of Manas)
-T	गुडाकेशेन	गुडाकेशेनwith Gudakesha	गुडाकेशेन  (गुडाकेश)noun, masculine instrumental singularArjunathe hero Arjuna; Shiva
-T	भारत	भारतO Bharata	भारतnoun, masculine vocative singularBhârataactor; fire; a descendant of Bharata; name of the author of RV, V. 27
-T	सेनयोरुभयोर्मध्ये	सेनयोःof armiesउभयोःbothमध्येin middle	सेनयोः  (सेना)noun, feminine genitive dualarmya missile; dart; spear; name of Indra's wife (or his thunderbolt so personified)उभयोः  (उभय)adjective, feminine genitive dualboth(a)both; of both kinds; in both ways; in both mannersमध्ये  (मध्य)noun, neuter locative singularmidstthe middle; midst; centre; inside
-T	स्थापयित्वा	स्थापयित्वाhaving put	स्थापयित्वा  (स्थापय्)absolutive (having ...)putto cause to stand; to place; to locate; to set
-T	रथोत्तमम्	रथ-उत्तमम्chariot-highest	रथfirst part of a compoundchariota chariot; car; esp. a two-wheeled war-chariot (lighter and swifter than the anas)उत्तमम्  (उत्तम)adjective, masculine accusative singularbestuppermost; highest; chief; most elevated
-V	bg	1.25		Over against Bhîshma, Drona and all the rulers of the world, said: "O Pârtha, behold these Kurus gathered together."		भीष्मद्रोणप्रमुखतःसर्वेषांचमहीक्षिताम्~।उवाचपार्थपश्यैतान्समवेतान्कुरूनिति~॥ २५ ॥	7
-T	भीष्मद्रोणप्रमुखतः	भीष्म-द्रोण-प्रमुखतःBhishma-Drona-in front of	भीष्मfirst part of a compoundBhîshma= bhîshana; death; name of Shiva; a Râkshasaद्रोणfirst part of a compoundDronaa lake or large piece of water of 400 poles length; a kind of cloud from which the rain streams forth as from a bucket; a raven or crow; a scorpionप्रमुखतः  (प्रमुखतस्)adverbin front ofat the head of; in front of; before the face of; before
-T	सर्वेषां	सर्वेषाम्all	सर्वेषाम्  (सर्व)pronoun, masculine genitive pluralall(a)whole; entire; all; every
-T	च	चand	चconjunctionandand; both; also; moreover
-T	महीक्षिताम्	महीक्षिताम्of kings	महीक्षिताम्  (महीक्षित्)noun, masculine genitive pluralkinga king; prince
-T	उवाच	उवाचsaid	उवाच  (वच्)verb: perfect 3rd person singularsayto speak; to say; to tell; to declare
-T	पार्थ	पार्थO son of Pritha	पार्थnoun, masculine vocative singularArjunapatr. of Tânva; metron. of Yudhishthira; name of a king of Kashmîra (son of Pangu) and of another man; the tree Terminalia Arjuna
-T	पश्यैतान्समवेतान्कुरूनिति	पश्यsee!एतान्theseसमवेतान्assembledकुरून्Kurusइतिthus	पश्य  (पश्)verb: present imperative 2nd person singularwatchto see; to see with the spiritual eye; to compose; to considerएतान्  (एतद्)pronoun, masculine accusative pluralthisthisसमवेतान्  (समवे)participle, masculine accusative pluralmeetto come or meet or mix or assemble together; to be united in (acc.); to regard; to consider (with iva)कुरून्  (कुरु)noun, masculine accusative pluralKuruname of a people of India and of their country (situated near the country of the Pancâlas); = ritvijas (priests); = kartâras ("doers")इतिparticlesoin this manner; thus (in its original signification iti refers to something that has been said or thought); so
-V	bg	1.26		Then saw Pârtha standing there, uncles and grandfathers, teachers, mother's brothers, cousins, sons and grandsons, comrades,		तत्रापश्यत्स्थितान्पार्थःपितॄनथपितामहान्~।आचार्यान्मातुलान्भ्रातॄन्पुत्रान्पौत्रान्सखींस्तथा~॥ २६ ॥	4
-T	तत्रापश्यत्स्थितान्पार्थः	तत्रthereअपश्यत्sawस्थितान्stoodपार्थःson of Pritha	तत्रadverbtherein that place; there (in comp.); thither; to that placeअपश्यत्  (पश्)verb: imperfect 3rd person singularseeto see; to see with the spiritual eye; to compose; to considerस्थितान्  (स्था)participle, masculine accusative pluralstandto stand; to station one's self; to get upon; to stayपार्थः  (पार्थ)noun, masculine nominative singularArjunapatr. of Tânva; metron. of Yudhishthira; name of a king of Kashmîra (son of Pangu) and of another man; the tree Terminalia Arjuna
-T	पितॄनथ	पितॄन्fathersअथnow	पितॄन्  (पितृ)noun, masculine accusative pluralfathera father; parents; the fathers; forefathersअथadverbthenan auspicious and inceptive particle (not easily expressed in English); now; then; moreover
-T	पितामहान्	पितामहान्grandfathers	पितामहान्  (पितामह)noun, masculine accusative pluralpaternal grandfathera paternal grandfather; name of Brahmâ; name of several authors; the Pitris
-T	आचार्यान्मातुलान्भ्रातॄन्पुत्रान्पौत्रान्सखींस्तथा	आचार्यान्teachersमातुलान्maternal unclesभ्रातॄन्brothersपुत्रान्sonsपौत्रान्grandsonsसखीन्friendsतथाlikewise	आचार्यान्  (आचार्य)noun, masculine accusative pluralgurua spiritual guide or teacher; a name of Dronaमातुलान्  (मातुल)noun, masculine accusative pluralmaternal unclea maternal uncle (often in respectful or familiar address); name of the solar year; the thorn-apple tree; a species of grainभ्रातॄन्  (भ्रातृ)noun, masculine accusative pluralbrothera brother; relative; siblingपुत्रान्  (पुत्र)noun, masculine accusative pluralsona son; child; a species of small venomous animal; (in astrol.) name of the fifth houseपौत्रान्  (पौत्र)noun, masculine accusative pluralgrandsona grandsonसखीन्  (सखि)noun, masculine accusative pluralfriendfriend; companionतथाadverbandin that manner; so; thus; yes
-V	bg	1.27		Fathers-in-law and benefactors also in both armies; seeing all these kinsmen thus standing arrayed, Kaunteya,	The son of Kuntî, Arjuna.	श्वशुरान्सुहृदश्चैवसेनयोरुभयोरपि~।तान्समीक्ष्यसकौन्तेयःसर्वान्बन्धूनवस्थितान्~॥ २७ ॥	6
-T	श्वशुरान्सुहृदश्चैव	श्वशुरान्father-in-lawsसुहृदःwell-wishersचandएवindeed	श्वशुरान्  (श्वशुर)noun, masculine accusative pluralfather-in-lawa father-in-law; husband's or wife's father (in the oldest language commonly the former); a father and mother-in-lawसुहृदः  (सुहृद्)noun, masculine accusative pluralfrienda friend; ally; name of the fourth astrol. mansionचconjunctionandand; both; also; moreoverएवparticleindeedso; just so; exactly so (in the sense of the later evam); indeed
-T	सेनयोरुभयोरपि	सेनयोःin armiesउभयोःbothअपिalso	सेनयोः  (सेना)noun, feminine locative dualarmya missile; dart; spear; name of Indra's wife (or his thunderbolt so personified)उभयोः  (उभय)adjective, feminine locative dualboth(a)both; of both kinds; in both ways; in both mannersअपिparticlesurelyalso; moreover; besides; assuredly
-T	तान्समीक्ष्य	तान्themसमीक्ष्यhaving seen	तान्  (तद्)pronoun, masculine accusative pluralhe,she,it (pers. pron.)this; gleicherसमीक्ष्य  (समीक्ष्)absolutive (having ...)seeto look at or inspect thoroughly; to investigate closely; to view; to perceive
-T	स	सhe	स  (तद्)pronoun, masculine nominative singularhe,she,it (pers. pron.)this; gleicher
-T	कौन्तेयः	कौन्तेयःson of Kunti	कौन्तेयः  (कौन्तेय)noun, masculine nominative singularArjunametron. from Kuntî; name of Yudhishthira; Bhîmasena; Arjuna
-T	सर्वान्बन्धूनवस्थितान्	सर्वान्allबन्धून्kinsmansअवस्थितान्situated	सर्वान्  (सर्व)pronoun, masculine accusative pluralall(a)whole; entire; all; everyबन्धून्  (बन्धु)noun, masculine accusative pluralrelativeconnection; relation; association; respectअवस्थितान्  (अवस्था)participle, masculine accusative pluralstandto reach down to; to remain standing; to be separated from; to abide
-V	bg	1.28	Arjuna said:	Deeply moved to pity, thus uttered in sadness: Seeing these my kinsmen, O Krishna, arrayed, eager to fight,		कृपयापरयाऽऽविष्टोविषीदन्निदमब्रवीत्~।अर्जुनउवाच~।दृष्ट्वेमंस्वजनंकृष्णयुयुत्सुंसमुपस्थितम्~॥ २८ ॥	10
-T	कृपया	कृपयाwith compassion	कृपया  (कृपा)noun, feminine instrumental singularcompassionpity; tenderness; name of a river
-T	परयाऽऽविष्टो	परयाsupremeआविष्टःentered	परया  (पर)pronoun, feminine instrumental singularextremefar; remote; opposite; previousआविष्टः  (आविश्)participle, masculine nominative singularoverwhelmto go or drive in or towards; to approach; to enter; to take possession of
-T	विषीदन्निदमब्रवीत्	विषीदन्being dejectedइदम्thisअब्रवीत्told	विषीदन्  (विषद्)present participle, masculine nominative singulardespairto be exhausted or dejected; to despond; to despair; to sink downइदम्pronoun, neuter accusative singularthisthis; (near deictic pronoun in Vedic)अब्रवीत्  (ब्रू)verb: imperfect 3rd person singularsayto speak; to say; to tell; to speak about any person or thing (acc. with or without prati)
-T	अर्जुन	अर्जुनःArjuna	अर्जुनः  (अर्जुन)noun, masculine nominative singularArjunaa peacock; cutaneous disease; Terminalia arjuna Bedd.; name of a man
-T	उवाच	उवाचsaid	उवाच  (वच्)verb: perfect 3rd person singularsayto speak; to say; to tell; to declare
-T	दृष्ट्वेमं	दृष्ट्वाhaving seenइमान्theseस्व-जनान्own-peopleकृष्णO Krishna	दृष्ट्वा  (दृश्)absolutive (having ...)seeto behold; to look at; to regard; to considerइमान्  (इदम्)pronoun, masculine accusative pluralthisthis; (near deictic pronoun in Vedic)स्वfirst part of a compound (adjective)own(a)own; one's own; related; akinजनान्  (जन)noun, masculine accusative pluralrelativeliving being; man; person; name of a manकृष्णnoun, masculine vocative singularKrishnathe dark half of the lunar month from full to new moon; fourth or Kaliyuga; black; antelope
-T	स्वजनं	स्व-जनम्own-person	स्वfirst part of a compound (adjective)own(a)own; one's own; related; akinजनम्  (जन)noun, masculine accusative singularrelativeliving being; man; person; name of a man
-T	कृष्ण	कृष्णO Krishna	कृष्णnoun, masculine vocative singularKrishnathe dark half of the lunar month from full to new moon; fourth or Kaliyuga; black; antelope
-T	युयुत्सुं	युयुत्सुं	
-T	समुपस्थितम्	युयुत्सून्eager to fightसमवस्थितान्stayed	युयुत्सून्  (युयुत्सु)adjective, masculine accusative pluralpugnaciouswishing to fight; eager for battle; pugnaciousसमवस्थितान्  (समवस्था)participle, masculine accusative pluralstayto stay; to dwell; to stand
-V	bg	1.29		My limbs fail and my mouth is parched, my body quivers, and my hair stands on end,		सीदन्तिममगात्राणिमुखंचपरिशुष्यति~।वेपथुश्चशरीरेमेरोमहर्षश्चजायते~॥ २९ ॥	11
-T	सीदन्ति	सीदन्तिsink	सीदन्ति  (सद्)verb: present 3rd person pluralsinkto sit down (esp. at a sacrifice); to sit upon or in or at (acc. or loc.); to sit down before; to besiege
-T	मम	ममmy	मम  (मद्)pronoun, genitive singularmineI; we
-T	गात्राणि	गात्राणिbody parts	गात्राणि  (गात्र)noun, neuter nominative pluralbody parta limb or member of the body; the body; the forequarter of an elephant
-T	मुखं	मुखम्face	मुखम्  (मुख)noun, neuter nominative singularmouththe mouth; face; countenance; the beak of a bird
-T	च	चand	चconjunctionandand; both; also; moreover
-T	परिशुष्यति	परिशुष्यतिdehydrates	परिशुष्यति  (परिशुष्)verb: present 3rd person singulardehydrateto be thoroughly dried up; to shrivel; to wither (lit. and fig.); to pine
-T	वेपथुश्च	वेपथुःtremorचand	वेपथुः  (वेपथु)noun, masculine nominative singulartremorquivering; trembling; tremorचconjunctionandand; both; also; moreover
-T	शरीरे	शरीरेin body	शरीरे  (शरीर)noun, neuter locative singularbodythe body; bodily frame; solid parts of the body; any solid body (opp. to udaka etc.)
-T	मे	मेmy	मे  (मद्)pronoun, genitive singularmineI; we
-T	रोमहर्षश्च	रोमहर्षःthrillचand	रोमहर्षः  (रोमहर्ष)noun, masculine nominative singularthrillthe bristling of the hairs of the body; thrill (caused by joy)चconjunctionandand; both; also; moreover
-T	जायते	जायतेis born	जायते  (जन्)verb: present 3rd person singularhappento come into existence; to grow (as plants); to be born as; to be by birth or nature
-V	bg	1.30		Gândîva slips from my hand, and my skin burns all over, I am not able to stand, my mind is whirling,		गाण्डीवंस्रंसतेहस्तात्त्वक्चैवपरिदह्यते~।नचशक्नोम्यवस्थातुंभ्रमतीवचमेमनः~॥ ३० ॥	11
-T	गाण्डीवं	गाण्डीवम्Gandiva	गाण्डीवम्  (गाण्डीव)noun, neuter nominative singularGândîvaname of a bow
-T	स्रंसते	स्रंसतेfalls down	स्रंसते  (स्रंस्)verb: present 3rd person singularfall downto drop; to fall down
-T	हस्तात्त्वक्चैव	हस्तात्from handत्वच्skinचandएवindeed	हस्तात्  (हस्त)noun, masculine ablative singularhandthe hand; trunk (of an elephant); autograph; [astron.] name of a lunar mansionत्वच्noun, feminine nominative singularskinskin (of men); hide (of goats); a cow's hide (used in pressing out the Soma); a leather bagचconjunctionandand; both; also; moreoverएवparticleindeedso; just so; exactly so (in the sense of the later evam); indeed
-T	परिदह्यते	परिदह्यतेis burnt	परिदह्यते  (परिदह्)verb: passive present 3rd person singularburnto burn round or through or entirely; to consume by fire; to dry up; to be burnt through or wholly consumed
-T	न	नnot	नparticlenotnot; no; nor; neither
-T	च	चand	चconjunctionandand; both; also; moreover
-T	शक्नोम्यवस्थातुं	शक्नोमिI am ableअवस्थातुम्to be situated	शक्नोमि  (शक्)verb: present 1st person singularcanto be strong or powerful; to be able to or capable of or competent for; to be overcome or subdued; to succumbअवस्थातुम्  (अवस्था)infinitivestandto reach down to; to remain standing; to be separated from; to abide
-T	भ्रमतीव	भ्रमतिconfusesइवlike	भ्रमति  (भ्रम्)verb: present 3rd person singularconfuseto wander or roam about; to rove; to ramble; to cause to wander or roamइवparticlelike; in the same manner as (in this sense = yathâ); as it were; as if
-T	च	चand	चconjunctionandand; both; also; moreover
-T	मे	मेmy	मे  (मद्)pronoun, genitive singularmineI; we
-T	मनः	मनःmind	मनः  (मनस्)noun, neuter nominative singularmindmind (in its widest sense as applied to all the mental powers); intellect; intelligence; understanding
+V	bg	1.37		Therefore we should not kill the sons of Dhritarâshtra, our relatives; for how, killing our kinsmen, may we be happy, O Mâdhava?		तस्मान्नार्हावयंहन्तुंधार्तराष्ट्रान्स्वबान्धवान्~।स्वजनंहिकथंहत्वासुखिनःस्याममाधव~॥ ३७ ॥	11
+T	तस्मान्नार्हा	तस्मात्thereforeनnotअर्हाःentitled	तस्मात्3therefore77न1not0अर्हाः28entitled1256
+T	वयं	वयम्we	वयम्190I2
+T	हन्तुं	हन्तुम्to slay	हन्तुम्57kill84
+T	धार्तराष्ट्रान्स्वबान्धवान्	धार्तराष्ट्रान्sons of Dhritarashtraसwithबान्धवान्relatives	धार्तराष्ट्रान्42Dhârtarâshtra373स3with114बान्धवान्42relative2965
+T	स्वजनं	स्व-जनम्own-person	स्व8own(a)43जनम्9relative137
+T	हि	हिfor	हि1because21
+T	कथं	कथम्how	कथम्3how124
+T	हत्वा	हत्वाhaving slain	हत्वा14kill84
+T	सुखिनः	सुखिनःhappy	सुखिनः28happy149
+T	स्याम	स्यामwe should be	स्याम223be12
+T	माधव	माधवO Madhava	माधव16Krishna2033
+V	bg	1.38		Although these, with intelligence overpowered by greed, see no guilt in the destruction of a family, no crime in hostility to friends,		यद्यप्येतेनपश्यन्तिलोभोपहतचेतसः~।कुलक्षयकृतंदोषंमित्रद्रोहेचपातकम्~॥ ३८ ॥	9
+T	यद्यप्येते	यदिifअपिalsoएतेthese	यदि4if236अपि1even6एते31he,she,it (pers. pron.)22
+T	न	नnot	न1not0
+T	पश्यन्ति	पश्यन्तिsee	पश्यन्ति25see18
+T	लोभोपहतचेतसः	लोभ-उपहत-चेतसःgreed-ruined-minds	लोभ0avarice1152उपहत19afflict890चेतसः20mind136
+T	कुलक्षयकृतं	कुल-क्षय-कृतम्family-destruction-done	कुल0family258क्षय0destruction619कृतम्72cause13
+T	दोषं	दोषम्fault	दोषम्9evil438
+T	मित्रद्रोहे	मित्र-द्रोहेin friend-hate	मित्र0friend589द्रोहे22hate2729
+T	च	चand	च4and1
+T	पातकम्	पातकम्crime	पातकम्11crime2861
+V	bg	1.39		Why should not we learn to turn away from such a sin, O Janârdana, who see the evils in the destruction of a family?		कथंनज्ञेयमस्माभिःपापादस्मान्निवर्तितुम्~।कुलक्षयकृतंदोषंप्रपश्यद्भिर्जनार्दन~॥ ३९ ॥	7
+T	कथं	कथम्how	कथम्3how124
+T	न	नnot	न1not0
+T	ज्ञेयमस्माभिः	ज्ञेयम्to be knownअस्माभिःby us	ज्ञेयम्59know34अस्माभिः290I2
+T	पापादस्मान्निवर्तितुम्	पापात्from sinअस्मात्from thisनिवर्तितुम्to turn back	पापात्43sin192अस्मात्162this16निवर्तितुम्57turn away328
+T	कुलक्षयकृतं	कुल-क्षय-कृतम्family-destruction-done	कुल0family258क्षय0destruction619कृतम्72cause13
+T	दोषं	दोषम्fault	दोषम्9evil438
+T	प्रपश्यद्भिर्जनार्दन	प्रपश्यद्भिःbeholdingजनार्दनO Janardana	प्रपश्यद्भिः273see703जनार्दन16Krishna390
+V	bg	1.40		In the destruction of a family the immemorialfamily traditions perish; in the perishing of tradition, lawlessness overcomes the whole family;	Dharma; this is a wide word, primarily meaning the essential nature of a thing, that which makes it to be what it is externally: hence, the laws of its being, its duty: and it includes religious rites, appropriate to those laws, customs, also righteousness.	कुलक्षयेप्रणश्यन्तिकुलधर्माःसनातनाः~।धर्मेनष्टेकुलंकृत्स्नमधर्मोऽभिभवत्युत~॥ ४० ॥	8
+T	कुलक्षये	कुल-क्षयेin family-destruction	कुल0family258क्षये22destruction316
+T	प्रणश्यन्ति	प्रणश्यन्तिperish	प्रणश्यन्ति25perish449
+T	कुलधर्माः	कुल-धर्माःfamily-dharmas	कुल0family258धर्माः20Dharma107
+T	सनातनाः	सनातनाःeternal	सनातनाः28everlasting343
+T	धर्मे	धर्मेin dharma	धर्मे22Dharma107
+T	नष्टे	नष्टेperished	नष्टे118perish280
+T	कुलं	कुलम्family	कुलम्11family897
+T	कृत्स्नमधर्मोऽभिभवत्युत	कृत्स्नम्wholeअधर्मःadharmaअभिभवतिovercomesउतalso	कृत्स्नम्30whole273अधर्मः2Adharma499अभिभवति7overcome1246उत4besides789
+V	bg	1.41		Owing to predominance of lawlessness, O Krishna, the women of the family become corrupt; women corrupted, O Vârshneya, there ariseth caste confusion;	Belonging to the family of Vrishni.	अधर्माभिभवात्कृष्णप्रदुष्यन्तिकुलस्त्रियः~।स्त्रीषुदुष्टासुवार्ष्णेयजायतेवर्णसङ्करः~॥ ४१ ॥	8
+T	अधर्माभिभवात्कृष्ण	अधर्म-अभिभवात्from adharma-predominanceकृष्णO Krishna	अधर्म0Adharma2116अभिभवात्35predominance2287कृष्ण16Krishna238
+T	प्रदुष्यन्ति	प्रदुष्यन्तिcorrupt	प्रदुष्यन्ति25corrupt2921
+T	कुलस्त्रियः	कुल-स्त्रियःfamily-women	कुल0family258स्त्रियः69woman766
+T	स्त्रीषु	स्त्रीषुin women	स्त्रीषु117woman766
+T	दुष्टासु	दुष्टासुcorrupted	दुष्टासु260corrupt1367
+T	वार्ष्णेय	वार्ष्णेयO Krishna	वार्ष्णेय16Krishna1151
+T	जायते	जायतेis born	जायते7happen143
+T	वर्णसङ्करः	वर्ण-संकरःcaste-confusion	वर्ण0caste775संकरः2mix565
+V	bg	1.42		This confusion draggeth to hell the slayers of the family, and the family; for their ancestors fall, deprived of rice-balls and libations.		सङ्करोनरकायैवकुलघ्नानांकुलस्यच~।पतन्तिपितरोह्येषांलुप्तपिण्डोदकक्रियाः~॥ ४२ ॥	9
+T	सङ्करो	संकरःconfusion	संकरः2mix565
+T	नरकायैव	नरकायfor hellएवindeed	नरकाय89hell442एव1surely4
+T	कुलघ्नानां	कुल-घ्नानाम्family-destroying	कुल0family258घ्नानाम्75destroying1337
+T	कुलस्य	कुलस्यof family	कुलस्य60family897
+T	च	चand	च4and1
+T	पतन्ति	पतन्तिfall	पतन्ति25fall down692
+T	पितरो	पितरःfathers	पितरः20father282
+T	ह्येषां	हिforएषाम्of these	हि1because21एषाम्80this16
+T	लुप्तपिण्डोदकक्रियाः	लुप्त-पिण्ड-उदक-क्रियाःinterrupted-Shrâddha-Udaka-activities	लुप्त19interrupt3084पिण्ड0Shrâddha1707उदक0Udaka2126क्रियाः20ritual369
+V	bg	1.43		By these caste-confusing misdeeds of the slayers of the family, the everlasting caste customs and family customs are abolished.	Dharma.Dharma.	दोषैरेतैःकुलघ्नानांवर्णसङ्करकारकैः~।उत्साद्यन्तेजातिधर्माःकुलधर्माश्चशाश्वताः~॥ ४३ ॥	7
+T	दोषैरेतैः	दोषैःwith faultsएतैःby these	दोषैः70sin438एतैः108this22
+T	कुलघ्नानां	कुल-घ्नानाम्family-destroying	कुल0family258घ्नानाम्75destroying1337
+T	वर्णसङ्करकारकैः	वर्ण-संकर-कारकैःcaste-confusion-causing	वर्ण0caste775संकर0mix1896कारकैः92causing2533
+T	उत्साद्यन्ते	उत्साद्यन्तेare abolished	उत्साद्यन्ते147abolish2450
+T	जातिधर्माः	जाति-धर्माःcaste-dharmas	जाति0caste348धर्माः20Dharma107
+T	कुलधर्माश्च	कुल-धर्माःfamily-dharmasचand	कुल0family258धर्माः20Dharma107च4and1
+T	शाश्वताः	शाश्वताःeverlasting	शाश्वताः28everlasting342
+V	bg	1.44		The abode of the men whose family customs are extinguished, O Janârdana, is everlastingly in hell. Thus have we heard.	Dharma.	उत्सन्नकुलधर्माणांमनुष्याणांजनार्दन~।नरकेनियतंवासोभवतीत्यनुशुश्रुम~॥ ४४ ॥	7
+T	उत्सन्नकुलधर्माणां	उत्सन्न-कुल-धर्माणाम्of vanished-family-dharmas	उत्सन्न19vanish1291कुल0family258धर्माणाम्47Dharma107
+T	मनुष्याणां	मनुष्याणाम्of humans	मनुष्याणाम्47man457
+T	जनार्दन	जनार्दनO Janardana	जनार्दन16Krishna390
+T	नरके	नरकेin hell	नरके22hell442
+T	नियतं	नियतम्surely	नियतम्3surely1082
+T	वासो	वासःdwelling	वासः2dwelling3111
+T	भवतीत्यनुशुश्रुम	भवतिisइतिthusअनुशुश्रुमwe learned	भवति7become20इति1so17अनुशुश्रुम300learn2245
+V	bg	1.45		Alas! in committing a great sin are we engaged, we who are endeavouring to kill our kindred from greed of the pleasures of kingship.		अहोबतमहत्पापंकर्तुंव्यवसितावयम्~।यद्राज्यसुखलोभेनहन्तुंस्वजनमुद्यताः~॥ ४५ ॥	9
+T	अहो	अहोalas	अहो76unfortunately141
+T	बत	बतalas	बत76deplorably1705
+T	महत्पापं	महत्greatपापम्sin	महत्30great487पापम्11evildoing192
+T	कर्तुं	कर्तुम्to do	कर्तुम्57make13
+T	व्यवसिता	व्यवसिताःdecided	व्यवसिताः48decide1536
+T	वयम्	वयम्we	वयम्190I2
+T	यद्राज्यसुखलोभेन	यत्striveराज्य-सुख-लोभेनwith kingdom-happiness-greed	यत्4because480राज्य0kingdom1993सुख0pleasure150लोभेन44desire558
+T	हन्तुं	हन्तुम्to slay	हन्तुम्57kill84
+T	स्वजनमुद्यताः	स्व-जनम्own-personउद्यताःraised	स्व8own(a)43जनम्9relative137उद्यताः48prepare888
+V	bg	1.46		If the sons of Dhritarâshtra, weapon in hand, should slay me, unresisting, unarmed, in the battle, that would for me be the better.		यदिमामप्रतीकारमशस्त्रंशस्त्रपाणयः~।धार्तराष्ट्रारणेहन्युस्तन्मेक्षेमतरंभवेत्~॥ ४६ ॥	8
+T	यदि	यदिif	यदि4if236
+T	मामप्रतीकारमशस्त्रं	माम्meअप्रतीकारम्resistlessअशस्त्रम्unarmed	माम्38I2अप्रतीकारम्33resistless2275अशस्त्रम्33unarmed2343
+T	शस्त्रपाणयः	शस्त्र-पाणयःweapon-hands	शस्त्र0weapon788पाणयः20hand2859
+T	धार्तराष्ट्रा	धार्तराष्ट्राःsons of Dhritarashtra	धार्तराष्ट्राः20Dhârtarâshtra373
+T	रणे	रणेin battle	रणे22battle989
+T	हन्युस्तन्मे	हन्युःshould slayतत्thatमेmy	हन्युः163kill84तत्17this3मे23I2
+T	क्षेमतरं	क्षेमतरम्easier	क्षेमतरम्18easier2577
+T	भवेत्	भवेत्should be	भवेत्53be20
+V	bg	1.47	Sanjaya said:	Having thus spoken on the battle-field, Arjuna sank down on the seat of the chariot, casting away his bow and arrow, his mind overborne by grief.		सञ्जयउवाच~।एवमुक्त्वाऽर्जुनःसङ्ख्येरथोपस्थउपाविशत्~।विसृज्यसशरंचापंशोकसंविग्नमानसः~॥ ४७ ॥	10
+T	सञ्जय	संजयO Sanjaya	संजय16Samjaya804
+T	उवाच	उवाचsaid	उवाच41say11
+T	एवमुक्त्वाऽर्जुनः	एवम्thusउक्त्वाhaving saidअर्जुनःArjuna	एवम्3so40उक्त्वा14speak11अर्जुनः2Arjuna87
+T	सङ्ख्ये	संख्येin battle	संख्ये27battle1556
+T	रथोपस्थ	रथोपस्थेin seat of a chariots	रथोपस्थे223062
+T	उपाविशत्	उपाविशत्sat down	उपाविशत्110sit down1296
+T	विसृज्य	विसृज्यhaving cast aside	विसृज्य14throw744
+T	सशरं	सwithशरम्arrow	स3with114शरम्9arrow3236
+T	चापं	चापम्bow	चापम्9bow2620
+T	शोकसंविग्नमानसः	शोक-संविग्न-मानसःgrief-trembled-mind	शोक0sorrow809संविग्न19tremble3296मानसः2heart249
+V	bg	2.1	Sanjaya said:	To him thus with pity overcome, with smarting brimming eyes, despondent, Madhusûdana spake these words:		सञ्जयउवाच~।तंतथाकृपयाऽऽविष्टमश्रुपूर्णाकुलेक्षणम्~।विषीदन्तमिदंवाक्यमुवाचमधुसूदनः~॥ १ ॥	8
+T	सञ्जय	संजयःSanjaya	संजयः2Samjaya388
+T	उवाच	उवाचsaid	उवाच41say11
+T	तं	तम्him	तम्46he,she,it (pers. pron.)3
+T	तथा	तथाlikewise	तथा3thus25
+T	कृपयाऽऽविष्टमश्रुपूर्णाकुलेक्षणम्	कृपयाwith compassionआविष्टम्enteredअश्रु-पूर्ण-आकुल-ईक्षणम्tear-filled-perplexed-eye	कृपया54compassion1318आविष्टम्267overwhelm513अश्रु0tear1679पूर्ण19fill448आकुल8perplexed1760ईक्षणम्9eye2433
+T	विषीदन्तमिदं	विषीदन्तम्being dejectedइदम्this	विषीदन्तम्123despair1012इदम्24this28
+T	वाक्यमुवाच	वाक्यम्wordउवाचsaid	वाक्यम्11statement731उवाच41say11
+T	मधुसूदनः	मधुसूदनःMadhusudana	मधुसूदनः2Krishna3008

@@ -1,0 +1,174 @@
+922 969 1003 1076 1172 1266 1397 1501 1610 1737 1847 1884 1932 1978 2074 2187 2242 2363 2432 2504 2624 2740 2823 2924 3021 3170 3237 3294 3344 3407 3491 3651 3798 3916 4054 4133 4205 4302 4347 4440 4504 4578 4656 4754 4865 5041 5138 5298 5391 5447 5464 5485 5524 5678 5816 5892 5958 5978 6027 6040 6055 6140 6177 6192 6254 6286 6325 6398 6431 6520 6614 6659 6699 6735 6827 6877 6927 7019 7103 7212 7249 7316 7444 7542 7593 7643 7656 7810 7955 8008 8086 8139 8205 8305 8428 8490 8570 8657 8707 8747 8791 8893 8944 9057 9189 9263 9362 9420 9470 9603 9646 9706 9743 9875 10032 10075 10240 10277 10332 10395 10427 10519 10554 10567 10602 10753 10865 10887 10901 10953 11057 11112 11171 11214 11245 11291 11337 11406 11529 11560 11598 11637 11677 11722 11771 11891 11940 12054 12187 12243 12330 12392 12470 12606 12758 12823 12907 12955 13012 13053 13093 13166 13235 13265 13305 13349 13394 13408 13472 13495 13538 13698 13747
+1557	संनिभlike; similar; resembling
+1558	संप्रयोगsex
+1559	संयाto go or proceed together; to go; to wander; to travel
+1560	संवृत्to turn or go towards; to approach near to; to arrive at; to go against
+1561	संवेदनthe act of perceiving or feeling; perception; sensation; making known
+1562	संशुद्धिperfect purification or purity (also in a ritual sense); cleaning (the body); acquittal; acquittance
+1563	संसञ्ज्to adhere; to stick to; to encounter; to engage in close combat with (instr)
+1564	संसिध्to be accomplished or performed thoroughly; to succeed; to attain beatitude or bliss
+1565	संसृतिcourse; revolution; (esp.) passage through successive states of existence; course of mundane existence
+1566	सङ्गिन्hanging on; sticking in; clinging or adhering to (comp.); coming into contact with
+1567	सचराचरthe universe
+1568	सञ्जय्to cause to be attached
+1569	सत्यtrue; real; actual; genuine
+1570	समतीto go or pass by entirely; to go through or beyond; to cross over; to surpass
+1571	समन्वितconnected or associated with; completely possessed of; fully endowed with; possessing
+1572	समवस्थाto stay; to dwell; to stand
+1573	समवेto come or meet or mix or assemble together; to be united in (acc.); to regard; to consider (with iva)
+1574	समस्तthrown or put together; combined; united; whole
+1575	समावृto cover all over; to conceal; to veil; to envelop
+1576	समुद्रthe sea; ocean (in Veda also "the aerial waters"); name of the number four; a large Soma vessel
+1577	समुपस्थाto stand near (at any one's service); to lean on (acc.); to go to; to approach (acc.)
+1578	सम्पद्to turn out well; to accrue to; to amount to; to meet with
+1579	सम्प्राप्to reach or attain fully to; to arrive at; to effect; to acomplisch
+1580	सम्भावय्to cause to be born or produced; to effect; to accomplish; to make
+1581	सम्मुह्to become quite stupefied or bewildered or unconscious; to become confused or unrecognizable (as the quarters of the sky)
+1582	सर्पa snake; serpent; serpent-demon; tortuous motion
+1583	सर्वत्रगall-pervading; omnipresent
+1584	सहस्रa thousandth; the thousandth
+1585	सह्to be victorious; to defeat; to win; to be able
+1586	साधनthe act of mastering; overpowering; subduing; subdueing by charms
+1587	सामन्a metrical hymn or song of praise; a particular kind of sacred text or verse called a Sâman; any song or tune (sacred or profane); melody
+1588	सामर्थ्यsameness of aim or object or meaning or signification; belonging or agreeing together (in aim); adequacy; accordance
+1589	सिध्to be accomplished or fulfilled or effected or settled; to be successful; to succeed; to hit a mark
+1590	सुखrunning swiftly or easily (only applied to cars or chariots); easy; pleasant (rarely with this meaning in Veda); agreeable
+1591	सुषुप्तिdeep sleep (in phil. "complete unconsciousness")
+1592	सेवाgoing or resorting to; visiting; frequenting; service
+1593	सेविन्(only ifc.) going or resorting to; frequenting; inhabiting; attending on
+1594	सौभद्रmetron. of Abhimanyu
+1595	स्तम्भ्to fix firmly; to support; to sustain; to prop (esp. the heavens)
+1596	स्तुतिpraise; eulogy; panegyric; commendation
+1597	स्थापय्to cause to stand; to place; to locate; to set
+1598	स्फुरणthe act of trembling; throbbing; vibration; pulsation
+1599	स्वच्छन्दfollowing one's own will; independent; spontaneous; uncultivated
+1600	स्वर्गheaven; the abode of light and of the gods; heavenly bliss; Indra's heaven or paradise
+1601	स्वाध्यायreciting or repeating or rehearsing to one's self; repetition or recitation of the Veda in a low voice to one's self; repeating the Veda aloud
+1602	हस्तthe hand; trunk (of an elephant); autograph; [astron.] name of a lunar mansion
+1603	हस्तिन्an elephant (four kinds of elephant are enumerated); the chief or best of its kind; a kind of plant; name of a son of Dhritarâshtra
+1604	हितanything useful or salutary or suitable or proper; benefit; advantage; profit
+1605	हितput; laid upon; situated in; established
+1606	(ibc.) bad
+1607	(ibc.) without
+1608	(ifc.) with the exception of ...
+1609	(in gram.) a term for the affix or conjugational characteristic which is placed between the root and terminations; the inserted conjugational affix
+1610	(in rhet.) a kind of style descriptive of impressions derived from the senses; care for (gen.); superintendence of; ocular evidence
+1611	(in the Yoga system) name of a certain condition of the Manas or mind
+1612	(often pl.) any cry or noise; roar; yell; neigh (of horses)
+1613	= "a-vidhana"
+1614	= cela; clothes; garment; a piece of cloth
+1615	= prec
+1616	= râtri
+1617	Krishna (or Vishnu); name of the 4th month; a chief herdsman; name of a prince
+1618	Krishna; [rel.] name of Vishnu
+1619	[min.] ?
+1620	a Gandharva; a singer; the Koel or black cuckoo; a sage
+1621	a bed; couch; sofa; lying
+1622	a bracelet worn on the upper arm
+1623	a branch (lit. and fig.); a limb of the body; arm or leg; a finger
+1624	a butt; mark; target; sign
+1625	a chariot; car; esp. a two-wheeled war-chariot (lighter and swifter than the anas)
+1626	a chief thing or person; the principal or first; primary matter or nature; supreme soul
+1627	a chosen tutelary deity; favourite god
+1628	a constituent or part of the Yoga
+1629	a dart; javelin; lance; spear
+1630	a descendant of Yadu; name of Krishna; name of various authors; [rel.] name of Vishnu
+1631	a displeased or malicious look; an evil eye
+1632	a father; parents; the fathers; forefathers
+1633	a fibre; a tone; a monotonous tone (in reciting); an object of sense (or = tâtparya)
+1634	a fixed star; asterism; the pupil of the eye (chiefly ifc.); a kind of meteor
+1635	a follower of the Yoga system; a Yogin (usually called Yogî) or contemplative saint; devotee; ascetic
+1636	a gift; present; goods; wealth
+1637	a good or righteous deed; meritorious act; virtue; a benefit
+1638	a hermitage; the abode of ascetics; the cell of a hermit or of retired saints or sages; a stage in the life of a Brâhman
+1639	a hero; prince; chief among (gen. or comp.); a person excellent or distinguished by (comp.)
+1640	a jar; pitcher; jug; large earthen water-jar
+1641	a jewel; gem; pearl; any ornament or amulet
+1642	a king
+1643	a lake or large piece of water of 400 poles length; a kind of cloud from which the rain streams forth as from a bucket; a raven or crow; a scorpion
+1644	a large military drum beaten at one end; a double drum; a small drum or tabor; a thunder-cloud or a cloud to which the thunder is ascribed
+1645	a limb of the body; a limb; a member; the body
+1646	a little son; boy; child (often used as a term of endearment); a puppet
+1647	a little; slightly; in a small degree; shortly
+1648	a living creature (esp. man); name of Shiva; life; vitality
+1649	a lotus (esp. the flower of the lotus-plant Nelumbium Speciosum which closes towards evening)
+1650	a man of any one of the first 3 classes; any Âryan; a Brâhman (re-born through investiture with the sacred thread)
+1651	a man; human being; a man (as opp. to woman); a husband
+1652	a member of the military or reigning order; a red horse; name of a people
+1653	a missile; dart; spear; name of Indra's wife (or his thunderbolt so personified)
+1654	a mortal; man; person; the world of mortals
+1655	a mountain; hill; rock; elevation
+1656	a net; a hairnet; a net (fig.); snare
+1657	a nostril; the nose; the proboscis of an elephant; name of Ashvinî (mother of the two Ashvins)
+1658	a particle; also; further; on the other hand
+1659	a pearl-oyster or oyster shell; a small shell or cockle; a portion of a skull (used as a cup etc.); a bone
+1660	a peasant; agriculturist; man of the third class or caste (whose business was trade as well as agriculture); name of a people
+1661	a pinion; feather; wing; a leaf (regarded as the plumage of a tree)
+1662	a pleasant sound or cry; name of the conch of Nakula; name of a Buddha; name of an Agrahâra
+1663	a post; pillar in general; stupidity; insensibility
+1664	a post; pillar; column; stem (as of a tree)
+1665	a progenitor; father; (in music) a kind of measure; name of a king of Videha or Mithilâ (son of Mithi and father of Udâvasu)
+1666	a rampart; mound; a causeway; bridge
+1667	a ray; flash of lightning; the sun; the number twelve
+1668	a rein; curb; bridle; a driver
+1669	a respectable or honourable or faithful man; an inhabitant of Âryâvarta; one who is faithful to the religion of his country
+1670	a root (of any plant or tree); the foot or lowest part or bottom of anything; a radish or the root of various other plants (esp. of Arum Campanulatum)
+1671	a sage; a singer; a poet; a Brâhman
+1672	a singer of sacred hymns; an inspired poet or sage; any person who alone or with others invokes the deities in rhythmical speech or song of a sacred character
+1673	a small drum; a kind of cymbal
+1674	a snake; serpent; serpent-demon; tortuous motion
+1675	a snake; the serpent of the sky; the demon Vritra; cloud
+1676	a snare; trap; noose; tie
+1677	a spirit; good spirit; supreme spirit (said of Varuna); the chief of the evil spirits
+1678	a sprout; shoot; twig; spray
+1679	a tear
+1680	a thread; cord; string; line
+1681	a thunderbolt (esp. that of Indra); a diamond (thought to be as hard as the thunderbolt or of the same substance with it); [min.] a kind of talc
+1682	a tiger; any pre-eminently strong or noble person; Pongamia Glabra; a red variety of the castor-oil plant
+1683	a tooth; a bite
+1684	a triad
+1685	a triad (chiefly ifc.); [medic.] = samnipâta
+1686	a wave; ripple; "wave" as name of a subdivision of a chapter (called pravâha); a particular hell
+1687	a wheel; a potter's wheel; a discus; an oil-mill
+1688	a worthless thing; not a substance; an unreal object
+1689	a wreath; garland; chaplet; a flower
+1690	above measure; excessive
+1691	absence of judgment or right perception
+1692	absence of wish or design; indifference
+1693	according to inclination; agreeably to desire; at will; freely
+1694	according to shares or portions; each according to his share; each in his respective place or in the proper pleasure
+1695	according to their parts
+1696	accustomed to swallow or absorb
+1697	advent; occurrence; reach; range
+1698	afterwards; extremely; further on
+1699	agitated; distressed; annoyed; excited
+1700	agitation; perturbation; alarm; uneasiness
+1701	an ancient metre of twentyfour syllables; any hymn composed in the Gâyatrî metre; the Gâyatrî; name of Durgâ
+1702	an assistant; servant; a house; habitation
+1703	an elephant; one of the 8 elephants of the regions; the number "eight"; a measure of length (commonly Gash)
+1704	an infinitesimal particle or atom (30 are said to form a mote in a sun-beam); the passing of a sun-beam past an atom of matter
+1705	an interjection expressing astonishment or regret
+1706	any instrument for holding or restraining or fastening; a prop; support; barrier
+1707	any round or roundish mass or heap; a ball; globe; knob
+1708	any solid body or material form; embodiment; manifestation; incarnation
+1709	any venerable or respectable person; a spiritual parent or preceptor (from whom a youth receives the initiatory Mantra or prayer)
+1710	anything heard; that which has been heard (esp. from the beginning); knowledge as heard by holy men and transmitted from generation to generation
+1711	anything pointed; point of a pin or needle; prickle; sting
+1712	anything useful or salutary or suitable or proper; benefit; advantage; profit
+1713	apartment; dwelling; house; a high number
+1714	appearing rarely; curious; marvellous; astonishing
+1715	appeased; pacified; tranquil; calm
+1716	arrival; coming; approach; origin
+1717	as they like; wie etwas erforderlich ist; according to the meaning
+1718	asking alms; begging; mendicancy; anything obtained by begging
+1719	bad; wicked; evil; vile
+1720	basis; foundation; measure; scale
+1721	beautiful; charming; lovely; pleasant
+1722	beautiful; noble; virtuous; beneficial
+1723	because
+1724	before; forward; in or from the front; in the first place
+1725	before; im Osten
+1726	behavior; acting; act; daily routine
+1727	being in the middle; being between or among (gen. or comp.); being in the middle space i.e. in the air; standing between two persons or parties mediating
+1728	belonging to all; general; universal; like
+1729	beyond the proper end or limit; excessive; very great; very strong

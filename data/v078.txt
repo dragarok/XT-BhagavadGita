@@ -1,67 +1,121 @@
-V	bg	15.6		Nor doth the sun lighten there, nor moon, nor fire; having gone thither they return not; that is My supreme abode.		नतद्भासयतेसूर्योनशशाङ्कोनपावकः~।यद्गत्वाननिवर्तन्तेतद्धामपरमंमम~॥ ६ ॥	13
-T	न	नnot	नparticlenotnot; no; nor; neither
-T	तद्भासयते	तत्thatभासयतेlights	तत्  (तद्)pronoun, neuter accusative singularthatthis; gleicherभासयते  (भासय्)verb: present 3rd person singularlightto make shine; to illuminate; to show; to make evident
-T	सूर्यो	सूर्यःsun	सूर्यः  (सूर्य)noun, masculine nominative singularsunthe sun or its deity; a symbolical expression for the number "twelve" (in allusion to the sun in the 12 signs of the zodiac); the swallow-wort
-T	न	नnot	नparticlenotnot; no; nor; neither
-T	शशाङ्को	शशाङ्कःmoon	शशाङ्कः  (शशाङ्क)noun, masculine nominative singularmoonthe moon; camphor; name of a king
-T	न	नnot	नparticlenotnot; no; nor; neither
-T	पावकः	पावकःfire	पावकः  (पावक)noun, masculine nominative singularfirename of a particular Agni (in the Purânas said to be a son of Agni Abhimânin and Svâhâ or of Antardhâna and Shikhandinî); fire; a saint; Premna Spinosa
-T	यद्गत्वा	यत्whichगत्वाhaving gone	यत्  (यद्)pronoun, neuter accusative singularwhichwhat; which; whoगत्वा  (गम्)absolutive (having ...)goto go; to move; to approach; to understand
-T	न	नnot	नparticlenotnot; no; nor; neither
-T	निवर्तन्ते	निवर्तन्तेturn back	निवर्तन्ते  (निवृत्)verb: present 3rd person pluralreturnto turn back; to stop (trans. and intrans.); to return from (abl.) to; to return into life
-T	तद्धाम	तत्thatधामabode	तत्  (तद्)pronoun, neuter nominative singularthatthis; gleicherधाम  (धामन्)noun, neuter nominative singulardomaindwelling-place; house; abode; domain (esp. seat of the gods)
-T	परमं	परमम्supreme	परमम्  (परम)adjective, neuter nominative singularbestremotest; extreme; last; chief
-T	मम	ममmy	मम  (मद्)pronoun, genitive singularII; we
-V	bg	15.7		A portion of Mine own Self, transformed in the world of life into an immortal Spirit, draweth round itself the senses of which the mind is the sixth, veiled in matter.	Jîva, a life, individualised from the Universal Spirit.Manah.Prakriti.	ममैवांशोजीवलोकेजीवभूतःसनातनः~।मनःषष्ठानीन्द्रियाणिप्रकृतिस्थानिकर्षति~॥ ७ ॥	7
-T	ममैवांशो	ममmyएवindeedअंशःpart	मम  (मद्)pronoun, genitive singularII; weएवparticleindeedso; just so; exactly so (in the sense of the later evam); indeedअंशः  (अंश)noun, masculine nominative singularpartshare; portion; part; party
-T	जीवलोके	जीव-लोकेin soul-world	जीवfirst part of a compoundbeinganything living; life; existence; any living beingलोके  (लोक)noun, masculine locative singularworldfree or open space; room; place; scope
-T	जीवभूतः	जीव-भूतःsoul-been	जीवfirst part of a compoundbeinganything living; life; existence; any living beingभूतः  (भू)participle, masculine nominative singularbecometo be; to become; to come into being; to happen
-T	सनातनः	सनातनःeternal	सनातनः  (सनातन)adjective, masculine nominative singulareverlastingperpetual; permanent; everlasting; primeval
-T	मनःषष्ठानीन्द्रियाणि	मनः-षष्ठानिmind-sixthइन्द्रियाणिsenses	मनः  (मनस्)first part of a compoundManasmind (in its widest sense as applied to all the mental powers); intellect; intelligence; understandingषष्ठानि  (षष्ठ)adjective, neuter accusative pluralsixthsixthइन्द्रियाणि  (इन्द्रिय)noun, neuter accusative pluralsense organpower; force; the quality which belongs especially to the mighty Indra; exhibition of power
-T	प्रकृतिस्थानि	प्रकृति-स्थानिnature-abiding	प्रकृतिfirst part of a compoundPrakritithe original or natural form or condition of anything; original or primary substance (opp. to vi-kriti); cause; originस्थानि  (स्थ)adjective, neuter accusative plurallocatedstanding; staying; abiding; being situated in
-T	कर्षति	कर्षतिpulls	कर्षति  (कृष्)verb: present 3rd person singularpullto draw; to drag; to tear; to lead (an army)
-V	bg	15.8		When the Lord acquireth a body and when He abandoneth it, He seizeth these and goeth with them, as the wind takes fragrances from their retreats	The senses and the mind.	शरीरंयदवाप्नोतियच्चाप्युत्क्रामतीश्वरः~।गृहित्वैतानिसंयातिवायुर्गन्धानिवाशयात्~॥ ८ ॥	6
-T	शरीरं	शरीरम्body	शरीरम्  (शरीर)noun, neuter accusative singularbodythe body; bodily frame; solid parts of the body; any solid body (opp. to udaka etc.)
-T	यदवाप्नोति	यत्whichअवाप्नोतिattains	यत्  (यद्)pronoun, neuter accusative singularwhichwhat; which; whoअवाप्नोति  (अवाप्)verb: present 3rd person singulargetto reach; to attain; to obtain; to gain
-T	यच्चाप्युत्क्रामतीश्वरः	यत्whichचandअपिalsoउत्क्रामतिleavesईश्वरःLord	यत्  (यद्)pronoun, neuter accusative singularwhichwhat; which; whoचconjunctionandand; both; also; moreoverअपिparticlebesidesalso; moreover; besides; assuredlyउत्क्रामति  (उत्क्रम्)verb: present 3rd person singularleaveto step up; to go up; to ascend; to step outईश्वरः  (ईश्वर)noun, masculine nominative singularîshvaraa husband; God; the Supreme Being; king
-T	गृहित्वैतानि	गृहीत्वाhaving graspedएतानिthese	गृहीत्वा  (ग्रह्)absolutive (having ...)taketo seize; to take (by the hand); to grasp; to lay hold ofएतानि  (एतद्)pronoun, neuter accusative pluralthis
-T	संयाति	संयातिgoes	संयाति  (संया)verb: present 3rd person singulargoto go or proceed together; to go; to wander; to travel
-T	वायुर्गन्धानिवाशयात्	वायुःwindगन्धान्fragrancesइवlikeआशयात्from vessel	वायुः  (वायु)noun, masculine nominative singularwindwind; air (as one of the 5 elements); the god of the wind; breathingगन्धान्  (गन्ध)noun, masculine accusative pluralsmellsmell; odour; a fragrant substance; fragranceइवparticlelikelike; in the same manner as (in this sense = yathâ); as it were; as ifआशयात्  (आशय)noun, masculine ablative singularvesselresting-place; bed; seat; place
-V	bg	15.9		Enshrined in the ear, the eye, the touch, the taste and the smell, and in the mind also, He enjoyeth the objects of the senses	Manah.	श्रोत्रंचक्षुःस्पर्शनंचरसनंघ्राणमेवच~।अधिष्ठायमनश्चायंविषयानुपसेवते~॥ ९ ॥	10
-T	श्रोत्रं	श्रोत्रम्hearing	श्रोत्रम्  (श्रोत्र)noun, neuter accusative singularhearingthe organ of hearing; ear; auricle; the act of hearing or listening to
-T	चक्षुः	चक्षुःeye	चक्षुः  (चक्षुस्)noun, neuter accusative singularvisual perceptionfaculty of seeing; sight; a look; the eye
-T	स्पर्शनं	स्पर्शनम्touch	स्पर्शनम्  (स्पर्शन)noun, neuter accusative singulartouchthe act of touching; touch; contact; sensation
-T	च	चand	चconjunctionandand; both; also; moreover
-T	रसनं	रसनम्taste	रसनम्  (रसन)noun, neuter accusative singulartastetasting; taste; flavour; savour
-T	घ्राणमेव	घ्राणम्smellएवindeed	घ्राणम्  (घ्राण)noun, neuter accusative singularsmellsmelling; perception of odour; smell; odourएवparticleindeedso; just so; exactly so (in the sense of the later evam); indeed
-T	च	चand	चconjunctionandand; both; also; moreover
-T	अधिष्ठाय	अधिष्ठायhaving reposed on	अधिष्ठाय  (अधिष्ठा)absolutive (having ...)repose onto stand upon; to depend upon; to superintend; to govern
-T	मनश्चायं	मनःmindचandअयम्this	मनः  (मनस्)noun, neuter accusative singularManasmind (in its widest sense as applied to all the mental powers); intellect; intelligence; understandingचconjunctionandand; both; also; moreoverअयम्  (इदम्)pronoun, masculine nominative singularthisthis; (near deictic pronoun in Vedic)
-T	विषयानुपसेवते	विषयान्sense-objectsउपसेवतेpartakes	विषयान्  (विषय)noun, masculine accusative pluralobject of sensesphere (of influence or activity); dominion; kingdom; territoryउपसेवते  (उपसेव्)verb: present 3rd person singularpartaketo frequent; to visit; to abide or stay at (a place); to stay with a person
-V	bg	15.10		The deluded do not perceive (Him) when He departeth or stayeth or enjoyeth, swayed by the qualities; the wisdom-eyed perceive.	Gunas.	उत्क्रामन्तंस्थितंवापिभुञ्जानंवागुणान्वितम्~।विमूढानानुपश्यन्तिपश्यन्तिज्ञानचक्षुषः~॥ १० ॥	10
-T	उत्क्रामन्तं	उत्क्रामन्तम्leaving	उत्क्रामन्तम्  (उत्क्रम्)present participle, masculine accusative singularleaveto step up; to go up; to ascend; to step out
-T	स्थितं	स्थितम्stood	स्थितम्  (स्था)participle, masculine accusative singularstayto stand; to station one's self; to get upon; to stay
-T	वापि	वाorअपिalso	वाconjunctionoreither - or; on the one side - on the other side; optionallyअपिparticlebesidesalso; moreover; besides; assuredly
-T	भुञ्जानं	भुञ्जानम्enjoying	भुञ्जानम्  (भुज्)present participle, masculine accusative singularenjoyto enjoy; to use; to eat; to consume
-T	वा	वाor	वाconjunctionoreither - or; on the one side - on the other side; optionally
-T	गुणान्वितम्	गुण-अन्वितम्quality-endowed with	गुणfirst part of a compoundgunaa single thread or strand of a cord or twine; string or thread; rope; a garlandअन्वितम्  (अन्वित)adjective, masculine accusative singularendowedgone along with; joined; attended; accompanied by
-T	विमूढा	विमूढाःbewildered	विमूढाः  (विमुह्)participle, masculine nominative pluralconfuseto be confused; to become bewildered or stupefied; to faint away
-T	नानुपश्यन्ति	नnotअनुपश्यन्तिsee	नparticlenotnot; no; nor; neitherअनुपश्यन्ति  (अनुपश्)verb: present 3rd person pluralnoticeto look at; to perceive; to notice; to discover
-T	पश्यन्ति	पश्यन्तिsee	पश्यन्ति  (दृश्)verb: present 3rd person pluralobserveto behold; to look at; to regard; to consider
-T	ज्ञानचक्षुषः	ज्ञान-चक्षुषःknowledge-eyes	ज्ञानfirst part of a compoundknowledgeknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)चक्षुषः  (चक्षुस्)noun, masculine nominative pluraleyefaculty of seeing; sight; a look; the eye
-V	bg	15.11		Yogîs also, struggling, perceive Him, established in the Self; but though struggling, the unintelligent perceive Him not, their selves untrained.		यतन्तोयोगिनश्चैनंपश्यन्त्यात्मन्यवस्थितम्~।यतन्तोऽप्यकृतात्मानोनैनंपश्यन्त्यचेतसः~॥ ११ ॥	6
-T	यतन्तो	यतन्तःstriving	यतन्तः  (यत्)present participle, masculine nominative pluralstriveto place in order; to marshal; to join; to connect
-T	योगिनश्चैनं	योगिनःyogisचandएनम्him	योगिनः  (योगिन्)noun, masculine nominative pluralyogina follower of the Yoga system; a Yogin (usually called Yogî) or contemplative saint; devotee; asceticचconjunctionandand; both; also; moreoverएनम्  (एनद्)pronoun, masculine accusative singularthisthis; (anaphoric pronoun in Vedic)
-T	पश्यन्त्यात्मन्यवस्थितम्	पश्यन्तिseeआत्मनिin selfअवस्थितम्situated	पश्यन्ति  (दृश्)verb: present 3rd person pluralseeto behold; to look at; to regard; to considerआत्मनि  (आत्मन्)noun, masculine locative singularselfthe breath; the soul; principle of life and sensation; the individual soulअवस्थितम्  (अवस्था)participle, masculine accusative singularstayto reach down to; to remain standing; to be separated from; to abide
-T	यतन्तोऽप्यकृतात्मानो	यतन्तःstrivingअपिalsoअकृतात्मानःunripe	यतन्तः  (यत्)present participle, masculine nominative pluralstriveto place in order; to marshal; to join; to connectअपिparticleevenalso; moreover; besides; assuredlyअकृतात्मानः  (अकृतात्मन्)adjective, masculine nominative pluralunripehaving an unformed mind; not yet identified with the supreme spirit
-T	नैनं	नnotएनम्him	नparticlenotnot; no; nor; neitherएनम्  (एनद्)pronoun, masculine accusative singularthisthis; (anaphoric pronoun in Vedic)
-T	पश्यन्त्यचेतसः	पश्यन्तिseeअचेतसःsenseless	पश्यन्ति  (दृश्)verb: present 3rd person pluralobserveto behold; to look at; to regard; to considerअचेतसः  (अचेतस्)adjective, masculine nominative pluralimprudentimprudent; unconscious; insensible
-V	bg	15.12		That splendour issuing from the sun that enlighteneth the whole world, that which is in the moon and in fire, that splendour know as from Me.		यदादित्यगतंतेजोजगद्भासयतेऽखिलम्~।यच्चन्द्रमसियच्चाग्नौतत्तेजोविद्धिमामकम्~॥ १२ ॥	8
-T	यदादित्यगतं	यत्whichआदित्य-गतम्Aditya-gone	यत्  (यद्)pronoun, neuter nominative singularwhichwhat; which; whoआदित्यfirst part of a compoundsunname of seven deities of the heavenly sphere; name of a god in general; name of Sûrya (the sun); name of Vishnuगतम्  (गम्)participle, neuter nominative singularsituateto go; to move; to approach; to understand
-T	तेजो	तेजःsplendour	तेजः  (तेजस्)noun, neuter nominative singularlightthe sharp edge (of a knife etc.); point or top of a flame or ray; glow; glare
-T	जगद्भासयतेऽखिलम्	जगत्worldभासयतेlightsअखिलम्entire	जगत्  (जगन्त्)noun, neuter accusative singularuniversethat which is alive; men and animals; the world; peopleभासयते  (भासय्)verb: present 3rd person singularlightto make shine; to illuminate; to show; to make evidentअखिलम्  (अखिल)adjective, neuter accusative singularwholewithout a gap; complete; whole
-T	यच्चन्द्रमसि	यत्whichचन्द्रमसिin moon	यत्  (यद्)pronoun, neuter nominative singularwhichwhat; which; whoचन्द्रमसि  (चन्द्रमस्)noun, masculine locative singularmoonthe moon; the deity of the moon; name of a hero; a kind of Soma
-T	यच्चाग्नौ	यत्whichचandअग्नौin fire	यत्  (यद्)pronoun, neuter nominative singularwhichwhat; which; whoचconjunctionandand; both; also; moreoverअग्नौ  (अग्नि)noun, masculine locative singularfirefire; sacrificial fire (of three kinds); the number three; the god of fire
-T	तत्तेजो	तत्thatतेजःsplendour	तत्  (तद्)pronoun, neuter accusative singularthatthis; gleicherतेजः  (तेजस्)noun, neuter accusative singularlightthe sharp edge (of a knife etc.); point or top of a flame or ray; glow; glare
-T	विद्धि	विद्धिknow!	विद्धि  (विद्)verb: present imperative 2nd person singularknowto know; to understand; to learn; to be conscious of
-T	मामकम्	मामकम्mine	मामकम्  (मामक)adjective, neuter accusative singularminemine
+V	av	2.22		I am not the body, nor is the body mine. I am not a living being. I am consciousness. It was my thirst for living that was my bondage.		नाहम्देहोनमेदेहोजीवोनाहमहंहिचित्~।अयमेवहिमेबन्धआसीत्याजीवितेस्पृहा~॥ २२ ॥	17
+T	नाहम्	नnotअहम्I	न10अहम्212
+T	देहो	देहःbody	देहः265
+T	न	नnot	न10
+T	मे	ममmy	मम232
+T	देहो	देहःbody	देहः265
+T	जीवो	जीवःsoul	जीवः22648
+T	नाहमहं	नnotअहम्Iअहम्I	न10अहम्212अहम्212
+T	हि	हिfor	हि121
+T	चित्	चित्consciousness	चित्12166
+T	अयमेव	अयम्thisएवindeed	अयम्1016एव14
+T	हि	हिfor	हि121
+T	मे	ममmy	मम232
+T	बन्ध	बन्धःbondage	बन्धः2154
+T	आसीत्	आसीत्was	आसीत्11012
+T	या	याwho	या635
+T	जीविते	जीवितेin life	जीविते27529
+T	स्पृहा	स्पृहाlonging	स्पृहा12350
+V	av	2.23		Truly it is in the limitless ocean of myself, that stimulated by the colourful waves of the worlds everything suddenly arises in the wind of consciousness.		अहोभुवनकल्लोलैर्विचित्रैर्द्राक्समुत्थितम्~।मय्यनन्तमहाम्भोधौचित्तवातेसमुद्यते~॥ २३ ॥	6
+T	अहो	अहोoh	अहो76141
+T	भुवनकल्लोलैर्विचित्रैर्द्राक्	भुवन-कल्लोलैःwith waveses of worldsविचित्रैःvariousद्राक्quickly	भुवन01053कल्लोलैः702525विचित्रैः923129द्राक्3626
+T	समुत्थितम्	समुत्थितम्risen up together	समुत्थितम्293347
+T	मय्यनन्तमहाम्भोधौ	मयिin meअनन्त-महा-अम्भोधौin infinite great ocean	मयि612अनन्त8161महा831अम्भोधौ22307
+T	चित्तवाते	चित्त-वातेin wind of the mind	चित्त0111वाते22732
+T	समुद्यते	समुद्यतेlifted up	समुद्यते1183350
+V	av	2.24		It is in the limitless ocean of myself, that the wind of thought subsides, and the trader-like living beings' world bark is wrecked by lack of goods.		मय्यनन्तमहाम्भोधौचित्तवातेप्रशाम्यति~।अभाग्याज्जीववणिजोजगत्पोतोविनश्वरः~॥ २४ ॥	8
+T	मय्यनन्तमहाम्भोधौ	मयिin meअनन्त-महा-अम्भोधौin infinite great ocean	मयि612अनन्त8161महा831अम्भोधौ22307
+T	चित्तवाते	चित्त-वातेin wind of the mind	चित्त0111वाते22732
+T	प्रशाम्यति	प्रशाम्यतिbecoming calm	प्रशाम्यति275711
+T	अभाग्याज्	अभाग्यात्unfortunate	अभाग्यात्1492281
+T	जीववणिजो	जीव-वणिजःfrom merchant souls	जीव0478वणिजः353089
+T	जगत्	जगन्त्world	जगन्त्5264
+T	पोतो	पोतःship	पोतः21434
+T	विनश्वरः	विनश्वरःperishable	विनश्वरः63150
+V	av	2.25		How wonderful it is that in the limitless ocean of myself the waves of living beings arise, collide, play and disappear, according to their natures.		मय्यनन्तमहाम्भोधावाश्चर्यंजीववीचयः~।उद्यन्तिघ्नन्तिखेलन्तिप्रविशन्तिस्वभावतः~॥ २५ ॥	7
+T	मय्यनन्तमहाम्भोधावाश्चर्यं	मयिin meअनन्त-महा-अम्भोधौin infinite great oceanआश्चर्यम्wonder	मयि612अनन्त8161महा831अम्भोधौ22307आश्चर्यम्5309
+T	जीववीचयः	जीव-वीचयःwaveses of souls	जीव0478वीचयः20745
+T	उद्यन्ति	उद्यन्तिarise	उद्यन्ति25427
+T	घ्नन्ति	घ्नन्तिslay	घ्नन्ति2584
+T	खेलन्ति	खेलन्तिplay	खेलन्ति251327
+T	प्रविशन्ति	प्रविशन्तिenter	प्रविशन्ति25709
+T	स्वभावतः	स्वभावात्from own nature	स्वभावात्35180
+V	av	3.1	Ashtavakra:	Knowing yourself as truly one and indestructible, how could a wise man possessing self-knowledge like you feel any pleasure in acquiring wealth?		अष्टावक्रउवाच~।अविनाशिनमात्मानमेकंविज्ञायतत्त्वतः~।तवात्मज्ञस्यधीरस्यकथमर्थार्जनेरतिः~॥ १ ॥	9
+T	अष्टावक्र	अष्टावक्रःAshtavakra	अष्टावक्रः2186
+T	उवाच	उवाचsaid	उवाच4111
+T	अविनाशिनमात्मानमेकं	अविनाशिनम्not perishingआत्मानम्selfएकम्one	अ34not15विनाशिनम्331509आत्मानम्97एकम्15359
+T	विज्ञाय	विज्ञायhaving understood	विज्ञाय14213
+T	तत्त्वतः	तत्त्वात्from truth	तत्त्वात्43144
+T	तवात्मज्ञस्य	तेyourआत्म-ज्ञस्यself-knower	ते239आत्म07ज्ञस्य49435
+T	धीरस्य	धीरस्यwise	धीरस्य4966
+T	कथमर्थार्जने	कथम्howअर्थ-अर्जनेin getting wealth	कथम्3124अर्थ0115अर्जने272312
+T	रतिः	रतिःdelight	रतिः12990
+V	av	3.2		Truly, when one does not know oneself, one takes pleasure in the objects of mistaken perception, just as greed arises for the mistaken silver in one who does not know mother of pearl for what it is.		आत्माज्ञानादहोप्रीतिर्विषयभ्रमगोचरे~।शुक्तेरज्ञानतोलोभोयथारजतविभ्रमे~॥ २ ॥	6
+T	आत्माज्ञानादहो	आत्म-अज्ञानात्from ignorance of the selfअहोoh	आत्म07अज्ञानात्43167अहो76141
+T	प्रीतिर्विषयभ्रमगोचरे	प्रीतिःloveविषय-भ्रम-गोचरेin illusory realm of objects	प्रीतिः12964विषय0142भ्रम01205गोचरे222597
+T	शुक्तेरज्ञानतो	शुक्त्याःof oyster shellअज्ञानात्from ignorance	शुक्त्याः931550अज्ञानात्43167
+T	लोभो	लोभःgreed	लोभः2558
+T	यथा	यथाas	यथा149
+T	रजतविभ्रमे	रजत-विभ्रमेin mistaking for silver	रजत02018विभ्रमे221518
+V	av	3.3		All this wells up like waves in the sea. Recognizing, "I am That", why run around like someone in need?		विश्वंस्फुरतियत्रेदंतरङ्गाइवसागरे~।सोऽहमस्मीतिविज्ञायकिंदीनइवधावसि~॥ ३ ॥	12
+T	विश्वं	विश्वम्universe	विश्वम्1863
+T	स्फुरति	स्फुरतिflashes	स्फुरति71041
+T	यत्रेदं	यत्रwhereइदम्this	यत्र4151इदम्1728
+T	तरङ्गा	तरंगाःwaves	तरंगाः20910
+T	इव	इवlike	इव147
+T	सागरे	सागरेin ocean	सागरे22576
+T	सोऽहमस्मीति	सःheअहम्Iअस्मिI amइतिthus	सः103अहम्212अस्मि3912इति117
+T	विज्ञाय	विज्ञायhaving understood	विज्ञाय14213
+T	किं	किम्what	किम्3361
+T	दीन	दीनःwretched	दीनः61364
+T	इव	इवlike	इव147
+T	धावसि	धावसिyou run	धावसि511381
+V	av	3.4		After hearing of oneself as pure consciousness and the supremely beautiful, is one to go on lusting after sordid sexual objects?		श्रुत्वापिशुद्धचैतन्यमात्मानमतिसुन्दरम्~।उपस्थेत्यन्तसंसक्तोमालिन्यमधिगच्छति~॥ ४ ॥	4
+T	श्रुत्वापि	श्रुत्वाhaving heardअपिalso	श्रुत्वा1455अपि16
+T	शुद्धचैतन्यमात्मानमतिसुन्दरम्	शुद्ध-चैतन्यम्pure-consciousnessआत्मानम्selfअतिveryसुन्दरम्beautiful	शुद्ध19195चैतन्यम्91347आत्मानम्97अति100265सुन्दरम्333388
+T	उपस्थेत्यन्तसंसक्तो	उपस्थ-इतिlap-thusअन्त-संसक्तःend-adhered	उपस्थ02067इति117अन्त0606संसक्तः151563
+T	मालिन्यमधिगच्छति	मालिन्यम्impurityअधिगच्छतिattains	मालिन्यम्113028अधिगच्छति7269
+V	av	3.5		When the sage has realized that he himself is in all beings, and all beings are in him, it is astonishing that the sense of individuality should be able to continue.		सर्वभूतेषुचात्मानंसर्वभूतानिचात्मनि~।मुनेर्जानतआश्चर्यंममत्वमनुवर्तते~॥ ५ ॥	7
+T	सर्वभूतेषु	सर्व-भूतेषुin all-beings	सर्व1319भूतेषु6735
+T	चात्मानं	चandआत्मानम्self	च41आत्मानम्97
+T	सर्वभूतानि	सर्व-भूतानिall-beings	सर्व1319भूतानि5035
+T	चात्मनि	चandआत्मनिin self	च41आत्मनि227
+T	मुनेर्जानत	मुनेःof sageजानतःknowing	मुनेः32228जानतः8634
+T	आश्चर्यं	आश्चर्यम्wonder	आश्चर्यम्11309
+T	ममत्वमनुवर्तते	ममत्वम्sense of mineअनुवर्ततेfollows	ममत्वम्53011अनुवर्तते7645
+V	av	3.6		It is astonishing that a man who has reached the supreme non-dual state and is intent on the benefits of liberation should still be subject to lust and held back by sexual activity.		आस्थितःपरमाद्वैतंमोक्षार्थेऽपिव्यवस्थितः~।आश्चर्यंकामवशगोविकलःकेलिशिक्षया~॥ ६ ॥	8
+T	आस्थितः	आस्थितःresorted to	आस्थितः15135
+T	परमाद्वैतं	परम-अद्वैतम्supreme-non-dual	परम8409अद्वैतम्112182
+T	मोक्षार्थेऽपि	मोक्ष-अर्थेin for liberationअपिalso	मोक्ष0351अर्थे2244अपि16
+T	व्यवस्थितः	व्यवस्थितःestablished	व्यवस्थितः15747
+T	आश्चर्यं	आश्चर्यम्wonder	आश्चर्यम्5309
+T	कामवशगो	काम-वशगःin desire's power	काम0112वशगः63098
+T	विकलः	विकलःtroubled	विकलः61501
+T	केलिशिक्षया	केलि-शिक्षयाwith play-learning	केलि01964शिक्षया543242
+V	av	3.7		It is astonishing that one already very debilitated, and knowing very well that its arousal is the enemy of knowledge should still hanker after sensuality, even when approaching his last days.		उद्भूतंज्ञानदुर्मित्रमवधार्यातिदुर्बलः~।आश्चर्यंकाममाकाङ्क्षेत्कालमन्तमनुश्रितः~॥ ७ ॥	5
+T	उद्भूतं	उद्भूतम्arisen	उद्भूतम्722460
+T	ज्ञानदुर्मित्रमवधार्यातिदुर्बलः	ज्ञान-दुर्मित्रम्foe of knowledgeअवधार्यhaving consideredअतिveryदुर्बलःof little strength	ज्ञान056दुर्मित्रम्92705अवधार्य142323अति100265दुर्बलः62702
+T	आश्चर्यं	आश्चर्यम्wonder	आश्चर्यम्11309
+T	काममाकाङ्क्षेत्	कामम्as one likesआकाङ्क्षेत्should desire	कामम्31693आकाङ्क्षेत्532379
+T	कालमन्तमनुश्रितः	कालम्timeअन्तम्endअनुश्रितःbound up with	कालम्9106अन्तम्9133अनुश्रितः152244
+V	av	3.8		It is astonishing that one who is unattached to the things of this world or the next, who discriminates between the permanent and the impermanent, and who longs for liberation, should still feel fear for liberation.		इहामुत्रविरक्तस्यनित्यानित्यविवेकिनः~।आश्चर्यंमोक्षकामस्यमोक्षादेवविभीषिका~॥ ८ ॥	7
+T	इहामुत्र	इहhereअमुत्रin the next world	इह369अमुत्र31196
+T	विरक्तस्य	विरक्तस्यof the dispassionate	विरक्तस्य65740
+T	नित्यानित्यविवेकिनः	नित्य-अनित्य-विवेकिनःdiscerning eternal from transient	नित्य8162अनित्य81141विवेकिनः49560
+T	आश्चर्यं	आश्चर्यम्wonder	आश्चर्यम्5309
+T	मोक्षकामस्य	मोक्ष-कामस्यof desire for liberation	मोक्ष0351कामस्य3292
+T	मोक्षादेव	मोक्षात्from liberationएवindeed	मोक्षात्35128एव14
+T	विभीषिका	विभीषिकाthreat	विभीषिका122057
+V	av	3.9		Whether feted or tormented, the wise man is always aware of his supreme self-nature and is neither pleased nor disappointed.		धीरस्तुभोज्यमानोऽपिपीड्यमानोऽपिसर्वदा~।आत्मानंकेवलंपश्यन्नतुष्यतिनकुप्यति~॥ ९ ॥	12
+T	धीरस्	धीरःwise	धीरः666
+T	तु	तुbut	तु123
+T	भोज्यमानोऽपि	भोज्यमानःbeing caused to enjoyअपिalso	भोज्यमानः402997अपि16
+T	पीड्यमानोऽपि	पीड्यमानःbeing pressedअपिalso	पीड्यमानः402868अपि16
+T	सर्वदा	सर्वदाalways	सर्वदा3159
+T	आत्मानं	आत्मानम्self	आत्मानम्97
+T	केवलं	केवलम्alone	केवलम्33669
+T	पश्यन्	पश्यन्seeing	पश्यन्4018
+T	न	नnot	न10
+T	तुष्यति	तुष्यतिis pleased	तुष्यति7678
+T	न	नnot	न10
+T	कुप्यति	कुप्यतिis angry	कुप्यति7524

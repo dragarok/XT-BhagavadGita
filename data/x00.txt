@@ -1,0 +1,174 @@
+890 915 944 962 989 1057 1086 1124 1220 1276 1298 1461 1512 1565 1666 1731 1749 1803 1918 1980 2010 2068 2100 2121 2144 2186 2220 2289 2308 2350 2497 2539 2579 2698 2846 2929 3041 3104 3218 3264 3334 3380 3436 3558 3592 3636 3705 3786 3862 3987 4011 4042 4094 4230 4279 4329 4377 4509 4558 4659 4721 4783 4850 4900 4948 5068 5121 5169 5286 5344 5398 5452 5498 5523 5562 5635 5672 5775 5789 5933 5981 6041 6104 6195 6301 6354 6416 6449 6540 6598 6670 6736 6787 6834 6907 6987 7092 7145 7195 7239 7313 7410 7449 7543 7612 7672 7725 7790 7879 7979 8064 8076 8124 8163 8202 8219 8252 8317 8363 8442 8513 8587 8643 8783 8816 8826 8877 8948 9003 9112 9164 9208 9305 9391 9435 9499 9582 9656 9708 9802 9879 9940 9994 10063 10162 10249 10388 10469 10529 10655 10747 10788 10827 10890 10982 11027 11110 11185 11299 11373 11442 11535 11578 11636 11645 11722 11827 11865 11961 12008 12068 12159 12261
+0	not; no; nor; neither
+1	and; both; also; moreover
+2	मद्I; we
+3	तद्this; gleicher
+4	so; just so; exactly so (in the sense of the later evam); indeed
+5	यद्what; which; who
+6	also; moreover; besides; assuredly
+7	आत्मन्the breath; the soul; principle of life and sensation; the individual soul
+8	कर्मन्act; action; performance; business
+9	त्वद्you
+10	where? in what place? whither?(sometimes connected with particles ﾮMDBOﾯ~rîha); how is it with? what has become of? i.e. it is done with; how is it with?
+11	वच्to speak; to say; to tell; to declare
+12	अस्to be; to live; to exist; to be present
+13	कृto make like or similar; to consider equivalent; to reduce anything to; to cause to become
+14	either - or; on the one side - on the other side; optionally
+15	not; un-; in-
+16	इदम्this; (near deictic pronoun in Vedic)
+17	in this manner; thus (in its original signification iti refers to something that has been said or thought); so
+18	दृश्to behold; to look at; to regard; to consider
+19	whole; entire; all; every
+20	भूto be; to become; to come into being; to happen
+21	for; because; on account of
+22	एतद्this
+23	do; now; then; but
+24	सर्वwhole; entire; all; every
+25	in that manner; so; thus; yes
+26	विद्to know; to understand; to learn; to be conscious of
+27	कwho?; what?
+28	this; (near deictic pronoun in Vedic)
+29	ज्ञानknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)
+30	परfar; remote; opposite; previous
+31	महत्great; large; big; huge
+32	मनस्mind (in its widest sense as applied to all the mental powers); intellect; intelligence; understanding
+33	ब्रह्मन्pious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)
+34	ज्ञाto know; to have knowledge; to become acquainted with; to perceive
+35	भूतthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased person
+36	योगthe act of yoking; joining; attaching; harnessing
+37	युज्to yoke or join or fasten or harness (horses or a chariot); to make ready; to prepare; to arrange
+38	त्व(suffix creating abstract nouns)
+39	स्थाto stand; to station one's self; to get upon; to stay
+40	thus; in this way; in such a manner; such
+41	गम्to go; to move; to approach; to understand
+42	बुद्धिthe power of forming and retaining conceptions and general notions; intelligence; reason; intellect
+43	own; one's own; related; akin
+44	अर्थaim; purpose; cause; motive
+45	मुच्to loose; to let loose; to release; to liberate from
+46	ततस्from that; in consequence of that; for that reason; consequently
+47	like; in the same manner as (in this sense = yathâ); as it were; as if
+48	योगिन्a follower of the Yoga system; a Yogin (usually called Yogî) or contemplative saint; devotee; ascetic
+49	according; as; like
+50	अन्यother; another
+51	लोकfree or open space; room; place; scope
+52	patr. of Tânva; metron. of Yudhishthira; name of a king of Kashmîra (son of Pangu) and of another man; the tree Terminalia Arjuna
+53	सुखease; easiness; comfort; prosperity
+54	भावbecoming; being; existing; occurring
+55	श्रुto hear; to listen to; to study
+56	knowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)
+57	कश्चित्someone; something; any
+58	रूपany outward appearance or phenomenon or colour (often pl.); form; shape; phantom shapes
+59	एकone; alone; happening only once; single of its kind
+60	चित्तattending; observing; thinking; reflecting
+61	त्यज्to leave; to abandon; to quit; to leave a place
+62	यज्ञworship; devotion; prayer; praise
+63	विश्वall; every; every one; whole
+64	इन्द्रियpower; force; the quality which belongs especially to the mighty Indra; exhibition of power
+65	देहform; shape; mass; bulk (as of a cloud)
+66	धीरsteady; firm; resolute; courageous
+67	भगवन्त्name of Krishna; name of Shiva; name of a Buddha or a Bodhisattva or a Jina; name of Vishnu
+68	मन्to think; to believe; to imagine; to suppose
+69	in this place; here; to this place; in this world
+70	the act of yoking; joining; attaching; harnessing
+71	तपस्warmth; heat; pain; suffering
+72	(Vergleichspartikel)
+73	light; lustre; radiance; splendour
+74	प्राप्to attain to; to reach; to arrive at; to meet with
+75	ifc. abstracta; name of Lakshmî
+76	that which is or exists; any living being; a spirit (good or evil); the ghost of a deceased person
+77	therefore
+78	प्रकृतिthe original or natural form or condition of anything; original or primary substance (opp. to vi-kriti); cause; origin
+79	याto go; to move; to set out; to travel
+80	in that place; there (in comp.); thither; to that place
+81	पुरुषa man; male; human being (people); a person
+82	फलfruit (esp. of trees); the kernel or seed of a fruit; a nutmeg; the 3 myrobalans
+83	मुह्to become stupefied or unconscious; to be bewildered or perplexed; to err; to be mistaken
+84	हन्to strike; to beat; to pound; to hammer
+85	at that time; then; in that case (often used redundantly)
+86	when; at what time; whenever
+87	अर्जुनa peacock; cutaneous disease; Terminalia arjuna Bedd.; name of a man
+88	इष्to seek for; to desire; to intend; to assent
+89	शम्to toil at; to fatigue one's self; to arrange; to be quiet
+90	metron. from Kuntî; name of Yudhishthira; Bhîmasena; Arjuna
+91	एनद्this; (anaphoric pronoun in Vedic)
+92	कामwish; desire; longing; desire for
+93	a peacock; cutaneous disease; Terminalia arjuna Bedd.; name of a man
+94	अव्ययnot liable to change; imperishable; undecaying; parsimonious
+95	जifc. born or descended from; produced or caused by; born or produced in or at or upon; growing in
+96	जन्मन्birth; origin; existence; life
+97	दुःखuneasiness; pain; sorrow; trouble
+98	परमremotest; extreme; last; chief
+99	actor; fire; a descendant of Bharata; name of the author of RV, V. 27
+100	power; force; the quality which belongs especially to the mighty Indra; exhibition of power
+101	uneasiness; pain; sorrow; trouble
+102	गुणa single thread or strand of a cord or twine; string or thread; rope; a garland
+103	मात्रan element; elementary matter; measure; quantity
+104	स्थstanding; staying; abiding; being situated in
+105	everywhere; in every case; always; at all times
+106	कालtime; the proper time or season for; a spot; tense
+107	धर्मthat which is established or firm; steadfast decree; statute; ordinance
+108	सिद्धिaccomplishment; performance; fulfilment; complete attainment (of any object)
+109	a single thread or strand of a cord or twine; string or thread; rope; a garland
+110	always
+111	attending; observing; thinking; reflecting
+112	wish; desire; longing; desire for
+113	समeven; flat; level; parallel
+114	(ibc.) with
+115	aim; purpose; cause; motive
+116	आदिbeginning; commencement; a firstling; first-fruits
+117	गतिgoing; moving; gait; deportment
+118	जगन्त्that which is alive; men and animals; the world; people
+119	त्यागleaving; abandoning; forsaking; quitting (a place)
+120	पुनर्back; home; in an opposite direction; again and again
+121	लभ्to take; to seize; to catch; to meet with
+122	सञ्ज्to cling or stick or adhere to; to be attached to or engaged in or occupied with; to be attached or fastened; to adhere
+123	even; flat; level; parallel
+124	how?
+125	आस्to sit; to sit down; to rest; to lie
+126	प्रवच्to proclaim; to announce; to praise; to commend
+127	प्रियbeloved; dear to; liked; favourite
+128	मोक्षemancipation; liberation; release from; release from worldly existence or transmigration
+129	हाto leave; to abandon; to desert; to quit
+130	[ibc.] good-; [ibc.] very; quite; fein
+131	an auspicious and inceptive particle (not easily expressed in English); now; then; moreover
+132	fruit (esp. of trees); the kernel or seed of a fruit; a nutmeg; the 3 myrobalans
+133	अन्तend; limit; boundary; term
+134	आप्to reach; to overtake; to meet with; to fall upon
+135	आस्थाto stand or remain on or by; to ascend; to mount; to stay near
+136	चेतस्splendour; consciousness; intelligence; thinking soul
+137	जनliving being; man; person; name of a man
+138	तमस्darkness; gloom; the darkness of hell; hell or a particular division of hell
+139	पश्to see; to see with the spiritual eye; to compose; to consider
+140	वृत्to turn; to turn round; to revolve; to roll
+141	a particle (implying joyful or painful surprise)
+142	sphere (of influence or activity); dominion; kingdom; territory
+143	जन्to come into existence; to grow (as plants); to be born as; to be by birth or nature
+144	तत्त्वtrue or real state; truth; reality; (in phil.) a true principle
+145	बाहुthe arm; the fore-arm; the arm between the elbow and the wrist (opp. to pra-ganda); the whole upper extremity of the body
+146	विषयsphere (of influence or activity); dominion; kingdom; territory
+147	सङ्गsticking; clinging to; touch; contact with
+148	समाधिputting together; joining or combining with (instr.); a joint or a particular position of the neck; union
+149	सुखिन्possessing or causing happiness or pleasure; happy; joyful; pleasant
+150	ease; easiness; comfort; prosperity
+151	where; wherein; wherever; whither
+152	अन्तर्within; between; amongst; in the middle
+153	अवस्थाto reach down to; to remain standing; to be separated from; to abide
+154	बन्धbinding; tying; a bond; tie
+155	भक्तa worshipper; votary (esp. as name of a division of the Shâktas)
+156	मोहloss of consciousness; bewilderment; perplexity; distraction
+157	राजसbelonging or relating to the quality rajas; endowed with or influenced by the quality of passion
+158	विद्to find; to discover; to meet or fall in with; to obtain
+159	always; at all times (often joined with sarvatra and sarvathâ)
+160	any outward appearance or phenomenon or colour (often pl.); form; shape; phantom shapes
+161	endless; boundless; eternal; infinite
+162	innate; native; one's own (opp. to arana); continual
+163	not
+164	that which is established or firm; steadfast decree; statute; ordinance
+165	the power of forming and retaining conceptions and general notions; intelligence; reason; intellect
+166	thought; intellect; spirit; soul
+167	अज्ञानnon-cognizance; ignorance; (in philosophy) spiritual ignorance; Prakriti
+168	अपरthe other; another; future; next
+169	अवाप्to reach; to attain; to obtain; to gain
+170	तामसdark; appertaining to or affected by the quality tamas; ignorant; various
+171	देवa deity; god; (rarely applied to) evil demons; the gods as the heavenly or shining ones
+172	भज्to divide; to distribute; to allot or apportion to (dat. or gen.); to share with (instr.)

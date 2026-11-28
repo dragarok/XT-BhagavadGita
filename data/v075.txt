@@ -1,83 +1,151 @@
-V	bg	14.12		Greed, outgoing energy, undertaking of actions, restlessness, desire - these are born of the increase of Motion, O best of the Bhâratas.		लोभःप्रवृत्तिरारंभःकर्मणामशमःस्पृहा~।रजस्येतानिजायन्तेविवृद्धेभरतर्षभ~॥ १२ ॥	8
-T	लोभः	लोभःgreed	लोभः  (लोभ)noun, masculine nominative singularperplexity; confusion; impatience; eager desire for or longing after
-T	प्रवृत्तिरारंभः	प्रवृत्तिःactivityआरम्भःundertaking	प्रवृत्तिः  (प्रवृत्ति)noun, feminine nominative singularmoving onwards; advance; progress; coming forthआरम्भः  (आरम्भ)noun, masculine nominative singularundertaking; beginning; a thing begun; origin
-T	कर्मणामशमः	कर्मणाम्of actionsअशमःdisquietude	कर्मणाम्  (कर्मन्)noun, neuter genitive pluralact; action; performance; businessअशमः  (अशम)noun, masculine nominative singulardisquietude; uneasiness
-T	स्पृहा	स्पृहाlonging	स्पृहाnoun, feminine nominative singulareager desire; desire; covetousness; envy
-T	रजस्येतानि	रजसिin passionएतानिthese	रजसि  (रजस्)noun, neuter locative singularthe sphere of vapour or mist; region of clouds; atmosphere; airएतानि  (एतद्)pronoun, neuter nominative pluralthis
-T	जायन्ते	जायन्तेare born	जायन्ते  (जन्)verb: present 3rd person pluralto come into existence; to grow (as plants); to be born as; to be by birth or nature
-T	विवृद्धे	विवृद्धेincreased	विवृद्धे  (विवृध्)participle, neuter locative singularto grow; to increase; to swell; to become large or powerful
-T	भरतर्षभ	भरत-ऋषभO best of the Bharatas	भरतfirst part of a compoundname of Agni (kept alive by the care of men); name of a particular Agni (father of Bharata and Bharatî); a priest; an actorऋषभnoun, masculine vocative singulara bull (as impregnating the flock); any male animal in general; the best or most excellent of any kind or race; the second of the seven notes of the Hindû gamut
-V	bg	14.13		Darkness, stagnation and heedlessness and also delusion - these are born of the increase of Inertia, O joy of the Kurus.		अप्रकाशोऽप्रवृत्तिश्चप्रमादोमोहएवच~।तमस्येतानिजायन्तेविवृद्धेकुरुनन्दन~॥ १३ ॥	9
-T	अप्रकाशोऽप्रवृत्तिश्च	अप्रकाशःnot shiningअप्रवृत्तिःnot proceedingचand	अप्रकाशः  (अप्रकाश)adjective, masculine nominative singularnot shining; dark; not visible; hiddenअप्रवृत्तिः  (अप्रवृत्ति)noun, feminine nominative singularnot proceeding; no further effect or applicability of a precept; abstaining from action; inertionचconjunctionand; both; also; moreover
-T	प्रमादो	प्रमादःheedlessness	प्रमादः  (प्रमाद)noun, masculine nominative singularintoxication; madness; insanity; negligence
-T	मोह	मोहःdelusion	मोहः  (मोह)noun, masculine nominative singularloss of consciousness; bewilderment; perplexity; distraction
-T	एव	एवindeed	एवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	च	चand	चconjunctionand; both; also; moreover
-T	तमस्येतानि	तमसिin darknessएतानिthese	तमसि  (तमस्)noun, neuter locative singulardarkness; gloom; the darkness of hell; hell or a particular division of hellएतानि  (एतद्)pronoun, neuter nominative pluralthis
-T	जायन्ते	जायन्तेare born	जायन्ते  (जन्)verb: present 3rd person pluralto come into existence; to grow (as plants); to be born as; to be by birth or nature
-T	विवृद्धे	विवृद्धेincreased	विवृद्धे  (विवृध्)participle, neuter locative singularto grow; to increase; to swell; to become large or powerful
-T	कुरुनन्दन	कुरु-नन्दनO joy of the Kurus	कुरुfirst part of a compoundname of a people of India and of their country (situated near the country of the Pancâlas); = ritvijas (priests); = kartâras ("doers")नन्दनnoun, masculine vocative singulara son; a frog; a kind of poisonous plant; a particular form of temple
-V	bg	14.14		If Harmony verily prevaileth when the embodied goeth to dissolution, then he goeth forth to the spotless worlds of the great Sages.		यदासत्त्वेप्रवृद्धेतुप्रलयंयातिदेहभृत्~।तदोत्तमविदांलोकानमलान्प्रतिपद्यते~॥ १४ ॥	9
-T	यदा	यदाwhen	यदाconjunctionwhen; at what time; whenever
-T	सत्त्वे	सत्त्वेin goodness	सत्त्वे  (सत्त्व)noun, neuter locative singularbeing; existence; reality; true essence
-T	प्रवृद्धे	प्रवृद्धेgrown	प्रवृद्धे  (प्रवृध्)participle, neuter locative singularto exalt; to magnify; to grow up; to grow
-T	तु	तुbut	तुparticledo; now; then; but
-T	प्रलयं	प्रलयम्dissolution	प्रलयम्  (प्रलय)noun, masculine accusative singulardissolution; reabsorption; destruction; annihilation
-T	याति	यातिgoes	याति  (या)verb: present 3rd person singularto go; to move; to set out; to travel
-T	देहभृत्	देहभृत्embodied one	देहभृत्noun, masculine nominative singulara living creature (esp. man); name of Shiva; life; vitality
-T	तदोत्तमविदां	तदाthenउत्तम-विदाम्highest-know	तदाadverbat that time; then; in that case (often used redundantly)उत्तमfirst part of a compound (adjective)uppermost; highest; chief; most elevatedविदाम्  (विद्)adjective, masculine genitive pluralknowing; understanding; a knower
-T	लोकानमलान्प्रतिपद्यते	लोकान्worldsअमलान्spotlessप्रतिपद्यतेsets foot upon	लोकान्  (लोक)noun, masculine accusative pluralfree or open space; room; place; scopeअमलान्  (अमल)adjective, masculine accusative pluralspotless; stainless; clean; pureप्रतिपद्यते  (प्रतिपद्)verb: present 3rd person singularto set foot upon; to enter; to go or resort to; to arrive at
-V	bg	14.15		Having gone to dissolution in Motion, he is born among those attached to action; if dissolved in Inertia, he is born in the wombs of the senseless.		रजसिप्रलयंगत्वाकर्मसङ्गिषुजायते~।तथाप्रलीनस्तमसिमूढयोनिषुजायते~॥ १५ ॥	9
-T	रजसि	रजसिin passion	रजसि  (रजस्)noun, neuter locative singularthe sphere of vapour or mist; region of clouds; atmosphere; air
-T	प्रलयं	प्रलयम्dissolution	प्रलयम्  (प्रलय)noun, masculine accusative singulardissolution; reabsorption; destruction; annihilation
-T	गत्वा	गत्वाhaving gone	गत्वा  (गम्)absolutive (having ...)to go; to move; to approach; to understand
-T	कर्मसङ्गिषु	कर्म-सङ्गिषुaction-hanging on	कर्म  (कर्मन्)first part of a compoundact; action; performance; businessसङ्गिषु  (सङ्गिन्)adjective, masculine locative pluralhanging on; sticking in; clinging or adhering to (comp.); coming into contact with
-T	जायते	जायतेis born	जायते  (जन्)verb: present 3rd person singularto come into existence; to grow (as plants); to be born as; to be by birth or nature
-T	तथा	तथाlikewise	तथाadverbin that manner; so; thus; yes
-T	प्रलीनस्तमसि	प्रलीनःdissolvedतमसिin darkness	प्रलीनः  (प्रली)participle, masculine nominative singularto become dissolved or reabsorbed into; to disappear; to perishतमसि  (तमस्)noun, neuter locative singulardarkness; gloom; the darkness of hell; hell or a particular division of hell
-T	मूढयोनिषु	मूढ-योनिषुin deluded-wombs	मूढ  (मुह्)first part of a compound (verb)to become stupefied or unconscious; to be bewildered or perplexed; to err; to be mistakenयोनिषु  (योनि)noun, feminine locative pluralthe womb; uterus; vulva; vagina
-T	जायते	जायतेis born	जायते  (जन्)verb: present 3rd person singularto come into existence; to grow (as plants); to be born as; to be by birth or nature
-V	bg	14.16		It is said the fruit of a good action is harmonious and spotless; verily the fruit of Motion is pain, and the fruit of Inertia unwisdom		कर्मणःसुकृतस्याहुःसात्त्विकंनिर्मलंफलम्~।रजसस्तुफलंदुःखमज्ञानंतमसःफलम्~॥ १६ ॥	10
-T	कर्मणः	कर्मणःof action	कर्मणः  (कर्मन्)noun, neuter genitive singularact; action; performance; business
-T	सुकृतस्याहुः	सुwellकृतस्यdoneआहुःsaid	सुadverb[ibc.] good-; [ibc.] very; quite; feinकृतस्य  (कृ)participle, neuter genitive singularto make like or similar; to consider equivalent; to reduce anything to; to cause to becomeआहुः  (अह्)verb: perfect 3rd person pluralto say; to call; to consider; to declare
-T	सात्त्विकं	सात्त्विकम्pure	सात्त्विकम्  (सात्त्विक)adjective, neuter accusative singularspirited; vigorous; energetic; relating to or endowed with the quality Sattva
-T	निर्मलं	निर्मलम्spotless	निर्मलम्  (निर्मल)adjective, neuter accusative singularspotless; unsullied; clean; shining
-T	फलम्	फलम्fruit	फलम्  (फल)noun, neuter accusative singularfruit (esp. of trees); the kernel or seed of a fruit; a nutmeg; the 3 myrobalans
-T	रजसस्तु	रजसःof passionतुbut	रजसः  (रजस्)noun, neuter genitive singularthe sphere of vapour or mist; region of clouds; atmosphere; airतुparticledo; now; then; but
-T	फलं	फलम्fruit	फलम्  (फल)noun, neuter accusative singularfruit (esp. of trees); the kernel or seed of a fruit; a nutmeg; the 3 myrobalans
-T	दुःखमज्ञानं	दुःखम्painअज्ञानम्ignorance	दुःखम्  (दुःख)noun, neuter accusative singularuneasiness; pain; sorrow; troubleअज्ञानम्  (अज्ञान)noun, neuter accusative singularnon-cognizance; ignorance; (in philosophy) spiritual ignorance; Prakriti
-T	तमसः	तमसःof darkness	तमसः  (तमस्)noun, neuter genitive singulardarkness; gloom; the darkness of hell; hell or a particular division of hell
-T	फलम्	फलम्fruit	फलम्  (फल)noun, neuter accusative singularfruit (esp. of trees); the kernel or seed of a fruit; a nutmeg; the 3 myrobalans
-V	bg	14.17		From Harmony wisdom is born, and also greed from Motion; heedlessness and delusion are of Inertia and also unwisdom.		सत्त्वात्सञ्जायतेज्ञानंरजसोलोभएवच~।प्रमादमोहौतमसोभवतोऽज्ञानमेवच~॥ १७ ॥	10
-T	सत्त्वात्सञ्जायते	सत्त्वात्from goodnessसंजायतेarises	सत्त्वात्  (सत्त्व)noun, neuter ablative singularbeing; existence; reality; true essenceसंजायते  (संजन्)verb: present 3rd person singularto be born or produced together with (abl.); to be born from; to arise or come forth from (abl.); to come into existence
-T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्  (ज्ञान)noun, neuter nominative singularknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)
-T	रजसो	रजसःfrom passion	रजसः  (रजस्)noun, neuter ablative singularthe sphere of vapour or mist; region of clouds; atmosphere; air
-T	लोभ	लोभःgreed	लोभः  (लोभ)noun, masculine nominative singularperplexity; confusion; impatience; eager desire for or longing after
-T	एव	एवindeed	एवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	च	चand	चconjunctionand; both; also; moreover
-T	प्रमादमोहौ	प्रमाद-मोहौheedlessness-delusions	प्रमादfirst part of a compoundintoxication; madness; insanity; negligenceमोहौ  (मोह)noun, masculine nominative dualloss of consciousness; bewilderment; perplexity; distraction
-T	तमसो	तमसःfrom darkness	तमसः  (तमस्)noun, neuter ablative singulardarkness; gloom; the darkness of hell; hell or a particular division of hell
-T	भवतोऽज्ञानमेव	भवतःareअज्ञानम्ignoranceएवindeed	भवतः  (भू)verb: present 3rd person dualto be; to become; to come into being; to happenअज्ञानम्  (अज्ञान)noun, neuter nominative singularnon-cognizance; ignorance; (in philosophy) spiritual ignorance; Prakritiएवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	च	चand	चconjunctionand; both; also; moreover
-V	bg	14.18		They rise upwards who are settled in Harmony; the Active dwell in the mid-most place: the Inert go downwards, enveloped in the vilest		ऊर्ध्वंगच्छन्तिसत्त्वस्थामध्येतिष्ठन्तिराजसाः~।जघन्यगुणवृत्तिस्थाअधोगच्छन्तितामसाः~॥ १८ ॥	10
-T	ऊर्ध्वं	ऊर्ध्वम्upward	ऊर्ध्वम्adverbfurthermore; after; upward
-T	गच्छन्ति	गच्छन्तिgo	गच्छन्ति  (गम्)verb: present 3rd person pluralto go; to move; to approach; to understand
-T	सत्त्वस्था	सत्त्व-स्थाःgoodness-abiding	सत्त्वfirst part of a compoundbeing; existence; reality; true essenceस्थाः  (स्थ)adjective, masculine nominative pluralstanding; staying; abiding; being situated in
-T	मध्ये	मध्येin middle	मध्ये  (मध्य)noun, neuter locative singularthe middle; midst; centre; inside
-T	तिष्ठन्ति	तिष्ठन्तिstand	तिष्ठन्ति  (स्था)verb: present 3rd person pluralto stand; to station one's self; to get upon; to stay
-T	राजसाः	राजसाःpassionate	राजसाः  (राजस)adjective, masculine nominative pluralbelonging or relating to the quality rajas; endowed with or influenced by the quality of passion
-T	जघन्यगुणवृत्तिस्था	जघन्य-गुण-वृत्त-स्थाःhindmost-quality-behavior-abiding	जघन्यfirst part of a compound (adjective)hindmost; last; latest; worstगुणfirst part of a compounda single thread or strand of a cord or twine; string or thread; rope; a garlandवृत्तfirst part of a compoundbehavior; acting; act; daily routineस्थाः  (स्थ)adjective, masculine nominative pluralstanding; staying; abiding; being situated in
-T	अधो	अधःbelow	अधः  (अधस्)adverbbelow; down; in the lower region; beneath
-T	गच्छन्ति	गच्छन्तिgo	गच्छन्ति  (गम्)verb: present 3rd person pluralto go; to move; to approach; to understand
-T	तामसाः	तामसाःdull	तामसाः  (तामस)adjective, masculine nominative pluraldark; appertaining to or affected by the quality tamas; ignorant; various
-V	bg	14.19		When the Seer perceiveth no agent other than the qualities, and knoweth That which is higher than the qualities, he entereth into My Nature.	Gunas.Gunas.	नान्यंगुणेभ्यःकर्तारंयदाद्रष्टाऽनुपश्यति~।गुणेभ्यश्चपरंवेत्तिमद्भावंसोऽधिगच्छति~॥ १९ ॥	10
-T	नान्यं	नnotअन्यम्other	नparticlenot; no; nor; neitherअन्यम्  (अन्य)pronoun, masculine accusative singularother; another
-T	गुणेभ्यः	गुणेभ्यःfrom qualities	गुणेभ्यः  (गुण)noun, masculine ablative plurala single thread or strand of a cord or twine; string or thread; rope; a garland
-T	कर्तारं	कर्तारम्doer	कर्तारम्  (कर्तृ)adjective, masculine accusative singularone who makes or does or acts or effects; a doer; maker; agent
-T	यदा	यदाwhen	यदाconjunctionwhen; at what time; whenever
-T	द्रष्टाऽनुपश्यति	द्रष्टाseeingअनुपश्यतिsees	द्रष्टा  (द्रष्टृ)adjective, masculine nominative singularseeing; perceivingअनुपश्यति  (अनुपश्)verb: present 3rd person singularto look at; to perceive; to notice; to discover
-T	गुणेभ्यश्च	गुणेभ्यःfrom qualitiesचand	गुणेभ्यः  (गुण)noun, masculine ablative plurala single thread or strand of a cord or twine; string or thread; rope; a garlandचconjunctionand; both; also; moreover
-T	परं	परम्supreme	परम्  (पर)pronoun, masculine accusative singularfar; remote; opposite; previous
-T	वेत्ति	वेत्तिknows	वेत्ति  (विद्)verb: present 3rd person singularto know; to understand; to learn; to be conscious of
-T	मद्भावं	मद्-भावम्my-state	मद्first part of a compound (pronoun)I; weभावम्  (भाव)noun, masculine accusative singularbecoming; being; existing; occurring
-T	सोऽधिगच्छति	सःheअधिगच्छतिattains	सः  (तद्)pronoun, masculine nominative singularthis; gleicherअधिगच्छति  (अधिगम्)verb: present 3rd person singularto go up to; to approach; to overtake; to approach for sexual intercourse
+V	av	1.3		You are neither earth, water, fire, air or even ether. For liberation know yourself as consisting of consciousness, the witness of these.		नपृथ्वीनजलंनाग्निर्नवायुर्द्यौर्नवाभवान्~।एषांसाक्षिणमात्मानंचिद्रूपंविद्धिमुक्तये~॥ ३ ॥	13
+T	न	नnot	न10
+T	पृथ्वी	पृथ्वीearth	पृथ्वी122062
+T	न	नnot	न10
+T	जलं	जलम्water	जलम्51349
+T	नाग्निर्न	नnotअग्निःfireनnot	न10अग्निः2184न10
+T	वायुर्द्यौर्न	वायुःwindद्यौःheavenनnot	वायुः2384द्यौः2680न10
+T	वा	वाor	वा414
+T	भवान्	भवान्you, sir	भवान्6287
+T	एषां	एषाम्of these	एषाम्8016
+T	साक्षिणमात्मानं	साक्षिणम्witnessआत्मानम्self	साक्षिणम्9475आत्मानम्97
+T	चिद्रूपं	चित्-रूपम्consciousness itself	चित्0166रूपम्958
+T	विद्धि	विद्धिknow!	विद्धि2626
+T	मुक्तये	मुक्तयेfor liberation	मुक्तये130458
+V	av	1.4		If only you will remain resting in consciousness, seeing yourself as distinct from the body, then even now you will become happy, peaceful and free from bonds.		यदिदेहंपृथक्कृत्यचितिविश्राम्यतिष्ठसि~।अधुनैवसुखीशान्तोबन्धमुक्तोभविष्यसि~॥ ४ ॥	12
+T	यदि	यदिif	यदि4236
+T	देहं	देहम्body	देहम्965
+T	पृथक्	पृथक्separately	पृथक्3266
+T	कृत्य	कृत्यhaving done	कृत्य1413
+T	चिति	चितिin consciousness	चिति662622
+T	विश्राम्य	विश्राम्यhaving rested	विश्राम्य14743
+T	तिष्ठसि	तिष्ठसिyou stand	तिष्ठसि5139
+T	अधुनैव	अधुनाnowएवindeed	अधुना3794एव14
+T	सुखी	सुखीhappy	सुखी6149
+T	शान्तो	शान्तःcalm	शान्तः1589
+T	बन्धमुक्तो	बन्ध-मुक्तःfree of bondage	बन्ध0395मुक्तः1545
+T	भविष्यसि	भविष्यसिyou will be	भविष्यसि6420
+V	av	1.5		You do not belong to the brahmin or any other caste, you are not at any stage, nor are you anything that the eye can see. You are unattached and formless, the witness of everything - so be happy.		नत्वंविप्रादिकोवर्णोनाश्रमीनाक्षगोचरः~।असङ्गोऽसिनिराकारोविश्वसाक्षीसुखीभव~॥ ५ ॥	11
+T	न	नnot	न10
+T	त्वं	त्वम्you	त्वम्219
+T	विप्रादिको	विप्र-आदिकःbrahmin-and so on	विप्र01671आदिकः62394
+T	वर्णो	वर्णःcaste	वर्णः2995
+T	नाश्रमी	नnotआश्रमीin a stage of life	न10आश्रमी62418
+T	नाक्षगोचरः	नnotअक्ष-गोचरःobject of the senses	न10अक्ष0837गोचरः6903
+T	असङ्गोऽसि	असङ्गःunattachedअसिyou are	असङ्गः61267असि5112
+T	निराकारो	निराकारःformless	निराकारः6687
+T	विश्वसाक्षी	विश्व-साक्षीwitness of all	विश्व8477साक्षी2475
+T	सुखी	सुखीhappy	सुखी6149
+T	भव	भवbe!	भव2620
+V	av	1.6		Righteousness and unrighteousness, pleasure and pain are purely of the mind and are no concern of yours. You are neither the doer nor the reaper of the consequences, so you are always free.		धर्माधर्मौसुखंदुःखंमानसानिनतेविभो~।नकर्तासिनभोक्तासिमुक्तएवासिसर्वदा~॥ ६ ॥	14
+T	धर्माधर्मौ	धर्म-अधर्मौright and wrong	धर्म0164अधर्मौ94499
+T	सुखं	सुखम्happiness	सुखम्553
+T	दुःखं	दुःखम्pain	दुःखम्597
+T	मानसानि	मानसानिof the mind	मानसानि50249
+T	न	नnot	न10
+T	ते	तेyour	ते239
+T	विभो	विभोO all-pervading	विभो84739
+T	न	नnot	न10
+T	कर्तासि	कर्तासिyou are the doer	कर्तासि6413
+T	न	नnot	न10
+T	भोक्तासि	भोक्तासिyou are the enjoyer	भोक्तासि64211
+T	मुक्त	मुक्तःfreed	मुक्तः1545
+T	एवासि	एवindeedअसिyou are	एव14असि5112
+T	सर्वदा	सर्वदाalways	सर्वदा3159
+V	av	1.7		You are the one witness of everything, and are always totally free. The cause of your bondage is that you see the witness as something other than this.		एकोद्रष्टासिसर्वस्यमुक्तप्रायोऽसिसर्वदा~।अयमेवहितेबन्धोद्रष्टारंपश्यसीतरम्~॥ ७ ॥	11
+T	एको	एकःone	एकः10659
+T	द्रष्टासि	द्रष्टासिyou are the seer	द्रष्टासि6418
+T	सर्वस्य	सर्वस्यall	सर्वस्य10124
+T	मुक्तप्रायोऽसि	मुक्त-प्रायःpractically freeअसिyou are	मुक्त1945प्रायः22955असि5112
+T	सर्वदा	सर्वदाalways	सर्वदा3159
+T	अयमेव	अयम्thisएवindeed	अयम्1016एव14
+T	हि	हिfor	हि121
+T	ते	तेyour	ते239
+T	बन्धो	बन्धःbondage	बन्धः2154
+T	द्रष्टारं	द्रष्टारम्seer	द्रष्टारम्91371
+T	पश्यसीतरम्	पश्यसिyou seeइतरम्other	पश्यसि51139इतरम्46515
+V	av	1.8		Since you have been bitten by the black snake of the self-opinion that 'I am the doer', drink the nectar of faith in the fact that 'I am not the doer', and be happy.		अहंकर्तेत्यहंमानमहाकृष्णाहिदंशितः~।नाहंकर्तेतिविश्वासामृतंपीत्वासुखीभव~॥ ८ ॥	8
+T	अहं	अहम्I	अहम्212
+T	कर्तेत्यहंमानमहाकृष्णाहिदंशितः	कर्ताdoerइतिthusअहम्मान-महा-कृष्ण-अहि-दंशितःbitten by the great black snake of ego	कर्ता6894इति117अहम्मान0egotism1793महा8large31कृष्ण8black1730अहि0snake1675दंशितः15cause to bite2674
+T	नाहं	नnotअहम्I	न10अहम्212
+T	कर्तेति	कर्ताdoerइतिthus	कर्ता6894इति117
+T	विश्वासामृतं	विश्वास-अमृतम्nectar of faith	विश्वास01759अमृतम्11365
+T	पीत्वा	पीत्वाhaving drunk	पीत्वा142857
+T	सुखी	सुखीhappy	सुखी6149
+T	भव	भवbe!	भव2620
+V	av	1.9		Burn down the forest of ignorance with the fire of the understanding that 'I am the one pure awareness', and be happy and free from distress.		एकोविशुद्धबोधोऽहमितिनिश्चयवह्निना~।प्रज्वाल्याज्ञानगहनंवीतशोकःसुखीभव~॥ ९ ॥	7
+T	एको	एकःone	एकः10659
+T	विशुद्धबोधोऽहमिति	विशुद्ध-बोधःutterly pure-awarenessअहम्Iइतिthus	विशुद्ध191010बोधः2334अहम्212इति117
+T	निश्चयवह्निना	निश्चय-वह्निनाwith certainty-fire	निश्चय01119वह्निना441499
+T	प्रज्वाल्याज्ञानगहनं	प्रज्वाल्यhaving burntअज्ञान-गहनम्ignorance-thicket	प्रज्वाल्य14burn2898अज्ञान0ignorance356गहनम्11darkness2586
+T	वीतशोकः	वीत-शोकःfree of grief	वीत19disappear340शोकः2sorrow752
+T	सुखी	सुखीhappy	सुखी6happy149
+T	भव	भवbe!	भव26become20
+V	av	1.10		That in which all this appears - imagined like the snake in a rope, that joy, supreme joy and awareness is what you are, so be happy.		यत्रविश्वमिदंभातिकल्पितंरज्जुसर्पवत्~।आनन्दपरमानन्दःसबोधस्त्वंसुखंचर~॥ १० ॥	11
+T	यत्र	यत्रwhere	यत्र4151
+T	विश्वमिदं	विश्वम्universeइदम्this	विश्वम्1863इदम्1728
+T	भाति	भातिshines	भाति7716
+T	कल्पितं	कल्पितम्imagined	कल्पितम्29521
+T	रज्जुसर्पवत्	रज्जु-सर्प-वत्rope-snake-like	रज्जु0778सर्प01674वत्372
+T	आनन्दपरमानन्दः	आनन्द-परम-आनन्दःbliss, supreme bliss	आनन्द0811परम8409आनन्दः22400
+T	स	सःhe	सः103
+T	बोधस्	बोधःawareness	बोधः2334
+T	त्वं	त्वम्you	त्वम्219
+T	सुखं	सुखम्happily	सुखम्3182
+T	चर	चरmove!	चर26204
+V	av	1.11		If one thinks of oneself as free, one is free, and if one thinks of oneself as bound, one is bound. Here this saying is true, "Thinking makes it so".		मुक्ताभिमानीमुक्तोहिबद्धोबद्धाभिमान्यपि~।किंवदन्तीहसत्येयंयामतिःसागतिर्भवेत्~॥ ११ ॥	11
+T	मुक्ताभिमानी	मुक्त-अभिमानीfreed-thinking oneself	मुक्त1945अभिमानी61247
+T	मुक्तो	मुक्तःfreed	मुक्तः1545
+T	हि	हिfor	हि121
+T	बद्धो	बद्धःbound	बद्धः15331
+T	बद्धाभिमान्यपि	बद्ध-अभिमानीbound-thinking oneselfअपिalso	बद्ध19331अभिमानी61247अपि16
+T	किंवदन्तीह	किंवदन्तीsayingइहhere	किंवदन्ती12rumor1920इह369
+T	सत्येयं	सत्याtruthइयम्this	सत्या56true1569इयम्63this16
+T	या	याwho	या635
+T	मतिः	मतिःmind	मतिः12456
+T	सा	साshe	सा633
+T	गतिर्भवेत्	गतिःgoalभवेत्should be	गतिः12117भवेत्5320
+V	av	1.12		Your real nature is as the one perfect, free, and actionless consciousness, the all-pervading witness - unattached to anything, desireless and at peace. It is from illusion that you seem to be involved in samsara.		आत्मासाक्षीविभुःपूर्णएकोमुक्तश्चिदक्रियः~।असङ्गोनिस्पृहःशान्तोभ्रमात्संसारवानिव~॥ १२ ॥	12
+T	आत्मा	आत्माself	आत्मा27
+T	साक्षी	साक्षीwitness	साक्षी2475
+T	विभुः	विभुःall-pervading	विभुः6739
+T	पूर्ण	पूर्णःfull	पूर्णः15448
+T	एको	एकःone	एकः10659
+T	मुक्तश्	मुक्तःfreed	मुक्तः1545
+T	चिदक्रियः	चित्consciousnessअक्रियःactionless	चित्12166अक्रियः61213
+T	असङ्गो	असङ्गःunattached	असङ्गः61267
+T	निस्पृहः	निस्पृहःfree of longing	निस्पृहः62813
+T	शान्तो	शान्तःcalm	शान्तः1589
+T	भ्रमात्	भ्रमात्from illusion	भ्रमात्35972
+T	संसारवानिव	संसारवान्possessingइवlike	संसारवान्63305इव147
+V	av	1.13		Meditate on yourself as motionless awareness, free from any dualism, giving up the mistaken idea that you are just a derivative consciousness, or anything external or internal.		कूटस्थंबोधमद्वैतमात्मानंपरिभावय~।आभासोऽहंभ्रमंमुक्त्वाभावंबाह्यमथान्तरम्~॥ १३ ॥	8
+T	कूटस्थं	कूटस्थम्unchanging	कूटस्थम्33666
+T	बोधमद्वैतमात्मानं	बोधम्awarenessअद्वैतम्non-dualआत्मानम्self	बोधम्9334अद्वैतम्331217आत्मानम्97
+T	परिभावय	परिभावयcontemplate!	परिभावय262842
+T	आभासोऽहं	आभासःreflectionअहम्I	आभासः2651अहम्212
+T	भ्रमं	भ्रमम्illusion	भ्रमम्9972
+T	मुक्त्वा	मुक्त्वाhaving freed	मुक्त्वा1445
+T	भावं	भावम्state	भावम्954
+T	बाह्यमथान्तरम्	बाह्यम्outerअथnowअन्तरम्inner	बाह्यम्33966अथ3131अन्तरम्331236
+V	av	1.14		You have long been trapped in the snare of identification with the body. Sever it with the knife of knowledge that 'I am awareness', and be happy, my son.		देहाभिमानपाशेनचिरंबद्धोऽसिपुत्रक~।बोधोऽहंज्ञानखड्गेनतन्निष्कृत्यसुखीभव~॥ १४ ॥	10
+T	देहाभिमानपाशेन	देह-अभिमान-पाशेनwith noose of identifying with the body	देह0610अभिमान01865पाशेन442867
+T	चिरं	चिरम्for a long time	चिरम्31102
+T	बद्धोऽसि	बद्धःboundअसिyou are	बद्धः15331असि5112
+T	पुत्रक	पुत्रकO dear son	पुत्रक16male child1646
+T	बोधोऽहं	बोधःawarenessअहम्I	बोधः62970अहम्212
+T	ज्ञानखड्गेन	ज्ञान-खड्गेनwith sword of knowledge	ज्ञान056खड्गेन442580
+T	तन्	तत्that	तत्243
+T	निष्कृत्य	निष्कृत्यhaving cut off	निष्कृत्य142809
+T	सुखी	सुखीhappy	सुखी6149
+T	भव	भवbe!	भव2620
+V	av	1.15		You are really unbound and actionless, self-illuminating and spotless already. The cause of your bondage is that you are still resorting to stilling the mind.		निःसङ्गोनिष्क्रियोऽसित्वंस्वप्रकाशोनिरञ्जनः~।अयमेवहितेबन्धःसमाधिमनुतिष्ठसि~॥ १५ ॥	10
+T	निःसङ्गो	निःसङ्गःunattached	निःसङ्गः62758
+T	निष्क्रियोऽसि	निष्क्रियःactionlessअसिyou are	निष्क्रियः6945असि5112
+T	त्वं	त्वम्you	त्वम्219
+T	स्वप्रकाशो	स्व-प्रकाशःself-luminous	स्व843प्रकाशः2546
+T	निरञ्जनः	निरञ्जनःspotless	निरञ्जनः6443
+T	अयमेव	अयम्thisएवindeed	अयम्1016एव14
+T	हि	हिfor	हि121
+T	ते	तेyour	ते239
+T	बन्धः	बन्धःbondage	बन्धः2154
+T	समाधिमनुतिष्ठसि	समाधिम्samadhiअनुतिष्ठसिyou follow	समाधिम्9148अनुतिष्ठसि51502

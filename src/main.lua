@@ -1,5 +1,5 @@
--- A Sanskrit library for the X4 Pro (XT Licorice, API 2.18), offline: the Bhagavad Gita and the
--- Yoga Sutras of Patanjali so far, every book read the same way.
+-- A Sanskrit library for the X4 Pro (XT Licorice, API 2.18), offline: the Bhagavad Gita, the
+-- Yoga Sutras of Patanjali and the Ashtavakra Gita so far, every book read the same way.
 --
 -- A verse shows the Sanskrit in Devanagari, its padachheda with a short English meaning under
 -- every word (on or off), the translation, and the translator's notes or commentary. A long press
@@ -15,6 +15,9 @@
 --   index.txt      record file: verse k of the library -> its data file and byte offset
 --   vNNN.txt       a V line per verse, then one T line per printed word (small files: when the
 --                  reader cannot seek, the file is read from the top, and that stays quick)
+--   gram.txt       the grammar labels, which the words give by number
+--   xNN.txt        the lexicon (base form and dictionary meaning), which the words give by number
+--                  k: file k // X (X from books.txt), whose first line has the entries' offsets
 -- The slow work (reading a verse, laying it out) runs when a verse is opened, not while drawing,
 -- and asks the host for more time (ctx.budget:extend): a callback gets about one second.
 -- Every ctx.* function is a method: colon calls everywhere.
@@ -33,7 +36,7 @@ local UNIT_GAP = 16                   -- between the words of the padachheda
 local cfg = { pada = true, en = true, notes = true, size = 'medium', dsize = 'medium', book = '', last = {} }
 local S = { screen = 'library', back_to = 'library', b = 1, c = 1, v = 1, page = 1, tok = 1, wpage = 1, apage = 1,
             lpage = 1, err = nil, held = false, leaving = false }
-local D = { books = {}, about = {}, stride = {}, verse = nil }
+local D = { books = {}, about = {}, stride = {}, verse = nil, grams = nil, lex_per = 0 }
 local V = {}                          -- the pages of the verse (V.pages), word (V.wpages) and About (V.apages)
 local FONTS = {}                      -- fonts by name or pixel size (opening a .ttf size is slow)
 
@@ -184,6 +187,8 @@ local function load_books()
       elseif f[1] == 'A' then
         local list = byid[f[2]] and byid[f[2]].about or D.about
         list[#list + 1] = f[3] or ''
+      elseif f[1] == 'X' then
+        D.lex_per = tonumber(f[2]) or 0
       end
     end
   end)
@@ -238,7 +243,8 @@ function D.load_verse(b, c, v)
       end
       for _j, w in ipairs(split(t[4] or '', '\x1e')) do
         local q = split(w, '\x1f')
-        tok.words[#tok.words + 1] = { label = q[1] or '', gram = q[2] or '', sense = q[3] or '', mean = q[4] or '' }
+        tok.words[#tok.words + 1] = { d = q[1] or '', gram_k = tonumber(q[2]), sense = q[3] or '',
+                                      lex_k = tonumber(q[4]) }
       end
       vs.toks[#vs.toks + 1] = tok
     end
@@ -440,10 +446,95 @@ local function page_verse(d)
   else step_verse(d) end
 end
 
+-- gram.txt, read when a word page first needs it
+local function load_grams()
+  if D.grams then return end
+  D.grams = {}
+  local r = open_text('gram.txt')
+  if not r then return end
+  pcall(function()
+    while true do
+      local l = r:read_line()
+      if l == nil then break end
+      D.grams[#D.grams + 1] = l
+    end
+  end)
+  close(r)
+end
+
+-- the lexicon entries of file f: lines (n from 0 -> key k) into out[k] = { base, mean }. The file's
+-- first line has the entries' offsets, so each is one seek; when that fails, one pass from the
+-- top as far as the last entry wanted (the frequent entries are near the top)
+local function lex_file(f, lines, out)
+  local name = string.format('x%02d.txt', f)
+  local function take(k, l)
+    local pre = k .. '\t'
+    if l == nil or l:sub(1, #pre) ~= pre then return false end
+    local q = split(l:sub(#pre + 1), '\x1f')
+    out[k] = { base = q[1] or '', mean = q[2] or '' }
+    return true
+  end
+  local r = open_text(name)
+  if not r then return end
+  local ok = pcall(function()
+    local offs = split(r:read_line() or '', ' ')
+    for n, k in pairs(lines) do
+      r:seek(tonumber(offs[n + 1]) or 0)
+      if not take(k, r:read_line()) then error('missed') end
+    end
+  end)
+  close(r)
+  if ok then return end
+  r = open_text(name)
+  if not r then return end
+  local last = 0
+  for n in pairs(lines) do if n > last then last = n end end
+  pcall(function()
+    r:read_line()
+    for n = 0, last do
+      local l = r:read_line()
+      if l == nil then break end
+      if lines[n] then take(lines[n], l) end
+    end
+  end)
+  close(r)
+end
+
+-- the lexicon entries keys (numbers from 0) -> { base, mean }
+local function lexicon(keys)
+  local per, want, out = D.lex_per, {}, {}
+  if per <= 0 then return out end
+  for _i, k in ipairs(keys) do
+    local f = k // per
+    want[f] = want[f] or {}
+    want[f][k % per] = k
+  end
+  for f, lines in pairs(want) do lex_file(f, lines, out) end
+  return out
+end
+
+-- a printed word's words get their grammar and meaning (once)
+local function resolve_words(tok)
+  if tok.resolved then return end
+  load_grams()
+  local keys = {}
+  for _i, wd in ipairs(tok.words) do if wd.lex_k then keys[#keys + 1] = wd.lex_k end end
+  local lx = lexicon(keys)
+  for _i, wd in ipairs(tok.words) do
+    local e = (wd.lex_k and lx[wd.lex_k]) or { base = '', mean = '' }
+    wd.label = e.base ~= '' and (wd.d .. '  (' .. e.base .. ')') or wd.d
+    wd.gram = (wd.gram_k and D.grams[wd.gram_k + 1]) or ''
+    wd.mean = e.mean
+  end
+  tok.resolved = true
+end
+
 -- the word page: the printed word, then a row per word it is made of: the word (with its base
 -- form), its grammar and meaning
 local function layout_word()
   local tok = D.verse.toks[S.tok]
+  more_time()
+  resolve_words(tok)
   local rows = {}
   local wlh = dlh(px(3))
   for i, wd in ipairs(tok.words) do
@@ -488,11 +579,19 @@ local function back_to_verse() S.screen = 'verse' end
 
 ------------------------------------------------------------------ drawing
 
+-- the button bar; a label may be a list, longest first: the first that fits its button is drawn
 local function bar(gg, labels)
   local n = #labels
   local bw = math.floor((CW - (n - 1) * 8) / n)
   for i, l in ipairs(labels) do
-    kit.button(gg, M + (i - 1) * (bw + 8), BAR_Y + 4, bw, 48, l, { font = 'medium' })
+    local label = l
+    if type(l) == 'table' then
+      label = l[#l]
+      for _j, s in ipairs(l) do
+        if width('medium', s) <= bw - 10 then label = s; break end
+      end
+    end
+    kit.button(gg, M + (i - 1) * (bw + 8), BAR_Y + 4, bw, 48, label, { font = 'medium' })
   end
 end
 local function bar_hit(x, y, n)
@@ -523,8 +622,9 @@ local function lib_pages() return math.max(1, -((-#D.books) // lib_per_page())) 
 local function continue_label()
   local b = book_index(cfg.book)
   local bk = D.books[b or 1]
-  if b and cfg.last[bk.id] then return 'Continue ' .. bk.tag .. ' ' .. cfg.last[bk.id] end
-  return 'Start ' .. bk.tag .. ' 1.1'
+  local ref = b and cfg.last[bk.id]
+  if ref then return { 'Continue ' .. bk.tag .. ' ' .. ref, bk.tag .. ' ' .. ref, 'Read ' .. ref } end
+  return { 'Start ' .. bk.tag .. ' 1.1', bk.tag .. ' 1.1', 'Start 1.1' }
 end
 local function draw_library(gg)
   local np = lib_pages()
@@ -550,12 +650,18 @@ local function draw_library(gg)
   bar(gg, { continue_label(), 'Settings' })
 end
 
--- a book's home: its chapters; a short book has room for each chapter's Devanagari name
+-- a book's home: its chapters; a short book has room for each chapter's Devanagari name, a long
+-- one gets rows that fit the screen
 local function home_rows(bk)
-  if #bk.chapters > 8 then return 112, 34, false end
+  local n = #bk.chapters
+  if n > 8 then return 112, math.min(34, (BAR_Y - 4 - 112) // n), false end
   return 112, 84, true
 end
-local function read_label(bk) return cfg.last[bk.id] and ('Continue ' .. cfg.last[bk.id]) or 'Start at 1.1' end
+local function read_label(bk)
+  local ref = cfg.last[bk.id]
+  if ref then return { 'Continue ' .. ref, 'Read ' .. ref, ref } end
+  return { 'Start at 1.1', 'Start 1.1' }
+end
 local function draw_home(gg)
   local bk = book()
   centred(gg, bk.deva, px(4), 6)
@@ -574,10 +680,14 @@ local function draw_home(gg)
   bar(gg, { 'Books', read_label(bk), 'Settings' })
 end
 
+-- the chapter's verse buttons: columns and height so that the longest chapter (100) fits
 local function grid_geom(ch)
-  local cols = ch.count > 60 and 7 or 6
-  local cw = math.floor((CW - (cols - 1) * 6) / cols)
-  return cols, cw, 42, 6, 150
+  local cols = ch.count > 84 and 8 or ch.count > 60 and 7 or 6
+  local gap, y0 = 6, 150
+  local cw = math.floor((CW - (cols - 1) * gap) / cols)
+  local rows = math.max(1, -((-ch.count) // cols))
+  local chh = math.min(42, (BAR_Y - 4 - y0) // rows - gap)
+  return cols, cw, chh, gap, y0
 end
 local function draw_chapter(gg)
   local ch = chapter_of(S.c)

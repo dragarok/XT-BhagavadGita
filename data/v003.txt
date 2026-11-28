@@ -1,70 +1,126 @@
-V	bg	1.16		The King Yudhishthira, the son of Kuntî, blew Anantavijaya; Nakula and Sahadeva, Sughosha and Manipushpaka.	The conches of the remaining three brothers were named respectively "endless victory," "honey-tone," and "jewel-blossom."	अनन्तविजयंराजाकुन्तीपुत्रोयुधिष्ठिरः~।नकुलःसहदेवश्चसुघोषमणिपुष्पकौ~॥ १६ ॥	7
-T	अनन्तविजयं	अनन्तविजयम्Anantavijaya	अनन्तविजयम्  (अनन्तविजय)noun, masculine accusative singularAnantavijayaname of Yudhishthira's conch shell
-T	राजा	राजाking	राजा  (राजन्)noun, masculine nominative singularkinga king; sovereign; prince; chief (often applied to gods)
-T	कुन्तीपुत्रो	कुन्ती-पुत्रःPrithâ-son	कुन्तीfirst part of a compoundPrithâname of Prithâ; name of a Râkshasî; name of a river; the wife of a Brâhmanपुत्रः  (पुत्र)noun, masculine nominative singularsona son; child; a species of small venomous animal; (in astrol.) name of the fifth house
-T	युधिष्ठिरः	युधिष्ठिरःYudhishthira	युधिष्ठिरः  (युधिष्ठिर)noun, masculine nominative singularYudhishthiraname of the eldest of the 5 reputed sons of Pându; name of a son of Krishna; name of two kings of Kashmîra; name of a potter
-T	नकुलः	नकुलःNakula	नकुलः  (नकुल)noun, masculine nominative singularNakulathe Bengal mungoose or Viverra Ichneumon (enemy of mice and of serpents from whose venom it protects itself by a medic. plant); a son
-T	सहदेवश्च	सहदेवःSahadevaचand	सहदेवः  (सहदेव)noun, masculine nominative singularSahadevaname of a Rishi; name of a man; name of the youngest of the five Pândava princes; name of a son of Haryashvataचconjunctionandand; both; also; moreover
-T	सुघोषमणिपुष्पकौ	सुघोष-मणिपुष्पकौSughosha-Manipushpakas	सुघोषfirst part of a compoundSughoshaa pleasant sound or cry; name of the conch of Nakula; name of a Buddha; name of an Agrahâraमणिपुष्पकौ  (मणिपुष्पक)noun, masculine accusative dualManipushpakaname of the conch-shell of Sahadeva
-V	bg	1.17		And Kâshya, of the great bow and Shikhandî, the mighty car-warrior, Drishtadyumna and Virâta and Sâtyaki, the unconquered.	The King of Kâshi, the modern Benares.	काश्यश्चपरमेष्वासःशिखण्डीचमहारथः~।धृष्टद्युम्नोविराटश्चसात्यकिश्चापराजितः~॥ १७ ॥	8
-T	काश्यश्च	काश्यःKâshyaचand	काश्यः  (काश्य)noun, masculine nominative singularKâshyaname of a kingचconjunctionandand; both; also; moreover
-T	परमेष्वासः	परम-इष्वासःsupreme-archer	परमfirst part of a compound (adjective)excellentremotest; extreme; last; chiefइष्वासः  (इष्वास)noun, masculine nominative singulararchera bow; an archer; a warrior
-T	शिखण्डी	शिखण्डीShikhandin	शिखण्डी  (शिखण्डिन्)noun, masculine nominative singularShikhandina peacock; a peacock's tail; a cock; an arrow
-T	च	चand	चconjunctionandand; both; also; moreover
-T	महारथः	महा-रथःgreat-chariot	महा  (महत्)first part of a compound (adjective)mightygreat; large; big; hugeरथः  (रथ)noun, masculine nominative singularwarriora chariot; car; esp. a two-wheeled war-chariot (lighter and swifter than the anas)
-T	धृष्टद्युम्नो	धृष्टद्युम्नःDhrishtadyumna	धृष्टद्युम्नः  (धृष्टद्युम्न)noun, masculine nominative singularDhrishtadyumnaname of a son of Drupada (killed by Ashvatthâman)
-T	विराटश्च	विराटःVirâtaचand	विराटः  (विराट)noun, masculine nominative singularVirâtaname of one of the midland or northwest districts of India; name of an ancient king of a particular district in India; name of Buddhaचconjunctionandand; both; also; moreover
-T	सात्यकिश्चापराजितः	सात्यकिःYuyudhânaचandअपराजितःunbeaten	सात्यकिः  (सात्यकि)noun, masculine nominative singularYuyudhânapatr. of Yuyudhânaचconjunctionandand; both; also; moreoverअपराजितः  (अपराजित)adjective, masculine nominative singularunbeatenunconquered; unsurpassed; north-eastern
-V	bg	1.18		Drupada and the Draupadeyas, O Lord of earth, and Saubhadra, the mighty-armed, on all sides their several conches blew.		द्रुपदोद्रौपदेयाश्चसर्वशःपृथिवीपते~।सौभद्रश्चमहाबाहुःशङ्खान्दध्मुःपृथक्पृथक्~॥ १८ ॥	8
-T	द्रुपदो	द्रुपदःDrupada	द्रुपदः  (द्रुपद)noun, masculine nominative singularDrupadaname of a king of the Pancâlas; son of Prishata, father of Dhrishtadyumna, Shikhandin, and Draupadî
-T	द्रौपदेयाश्च	द्रौपदेयाःDraupadeyasचand	द्रौपदेयाः  (द्रौपदेय)noun, masculine nominative pluralDraupadeyametron. of the 5 sons of Draupadîचconjunctionandand; both; also; moreover
-T	सर्वशः	सर्वशःwholly	सर्वशः  (सर्वशस्)adverbeverywherewholly; completely; entirely; thoroughly
-T	पृथिवीपते	पृथिवीपतेO king	पृथिवीपते  (पृथिवीपति)noun, masculine vocative singularkinga prince; king; name of Yama; name of an author
-T	सौभद्रश्च	सौभद्रःAbhimanyuचand	सौभद्रः  (सौभद्र)noun, masculine nominative singularAbhimanyumetron. of Abhimanyuचconjunctionandand; both; also; moreover
-T	महाबाहुः	महा-बाहुःmighty-armed	महा  (महत्)first part of a compound (adjective)largegreat; large; big; hugeबाहुः  (बाहु)noun, masculine nominative singulararmthe arm; the fore-arm; the arm between the elbow and the wrist (opp. to pra-ganda); the whole upper extremity of the body
-T	शङ्खान्दध्मुः	शङ्खान्conchesदध्मुःblew	शङ्खान्  (शङ्ख)noun, masculine accusative pluralconcha shell; the conch-shell (used for making libations of water or as an ornament for the arms or for the temples of an elephant)दध्मुः  (धम्)verb: perfect 3rd person pluralblowto blow; to blow into; to breathe out; to exhale
-T	पृथक्पृथक्	पृथक्separatelyपृथक्separately	पृथक्adverbeachwidely apart; separately; differently; singlyपृथक्adverbeachwidely apart; separately; differently; singly
-V	bg	1.19		That tumultuous uproar rent the hearts of the sons of Dhritarâshtra, filling the earth and sky with sound.		सघोषोधार्तराष्ट्राणांहृदयानिव्यदारयत्~।नभश्चपृथिवींचैवतुमुलोव्यनुनादयन्~॥ १९ ॥	10
-T	स	सhe	स  (तद्)pronoun, masculine nominative singularthisthis; gleicher
-T	घोषो	घोषःsound	घोषः  (घोष)noun, masculine nominative singularsoundindistinct noise; tumult; confused cries of a multitude; battle-cry
-T	धार्तराष्ट्राणां	धार्तराष्ट्राणाम्of sons of Dhritarashtra	धार्तराष्ट्राणाम्  (धार्तराष्ट्र)noun, masculine genitive pluralDhârtarâshtraa son of Dhritarâshtra; a Kuru; patr. of Duryodhana; a kind of snake
-T	हृदयानि	हृदयानिhearts	हृदयानि  (हृदय)noun, neuter accusative pluralheartthe heart (or region of the heart as the seat of feelings and sensations); soul; mind (as the seat of mental operations); the heart or interior of the body
-T	व्यदारयत्	व्यदारयत्pierced	व्यदारयत्  (विदारय्)verb: imperfect 3rd person singularpierceto disperse; to push away; to cause to burst asunder; to lacerate
-T	नभश्च	नभःskyचand	नभः  (नभस्)noun, neuter accusative singularskymist; clouds; vapour (esp. of the Soma); the sky or atmosphereचconjunctionandand; both; also; moreover
-T	पृथिवीं	पृथिवीम्earth	पृथिवीम्  (पृथिवी)noun, feminine accusative singularEarththe earth or wide world; land; ground; soil
-T	चैव	चandएवindeed	चconjunctionandand; both; also; moreoverएवparticleindeedso; just so; exactly so (in the sense of the later evam); indeed
-T	तुमुलो	तुमुलःnoisy	तुमुलः  (तुमुल)adjective, masculine nominative singularnoisytumultuous; noisy
-T	व्यनुनादयन्	व्यनुनादयन्resounding	व्यनुनादयन्  (व्यनुनादय्)present participle, masculine nominative singularresoundto cause to resound; to fill with noise or cries
-V	bg	1.20		Then, beholding the sons of Dhritarâshtra standing arrayed, and flight of missiles about to begin, he whose crest is an ape, the son of Pându, took up his bow,		अथव्यवस्थितान्दृष्ट्वाधार्तराष्ट्रान्कपिध्वजः~।प्रवृत्तेशस्त्रसम्पातेधनुरुद्यम्यपाण्डवः~॥ २० ॥	7
-T	अथ	अथnow	अथadverbthenan auspicious and inceptive particle (not easily expressed in English); now; then; moreover
-T	व्यवस्थितान्दृष्ट्वा	व्यवस्थितान्stayedदृष्ट्वाhaving seen	व्यवस्थितान्  (व्यवस्था)participle, masculine accusative pluralstayto go apart; to separate from (abl.); to differ respectively; to haltदृष्ट्वा  (दृश्)absolutive (having ...)seeto behold; to look at; to regard; to consider
-T	धार्तराष्ट्रान्कपिध्वजः	धार्तराष्ट्रान्sons of Dhritarashtraकपिध्वजःArjuna	धार्तराष्ट्रान्  (धार्तराष्ट्र)noun, masculine accusative pluralDhârtarâshtraa son of Dhritarâshtra; a Kuru; patr. of Duryodhana; a kind of snakeकपिध्वजः  (कपिध्वज)noun, masculine nominative singularArjunaname of Arjuna
-T	प्रवृत्ते	प्रवृत्तेengaged	प्रवृत्ते  (प्रवृत्)participle, masculine locative singularbeginto roll or go onwards (as a carriage); to be set in motion or going; to set out; to depart
-T	शस्त्रसम्पाते	शस्त्र-सम्पातेin weapon-collision	शस्त्रfirst part of a compoundweaponan instrument for cutting or wounding; knife; sword; daggerसम्पाते  (सम्पात)noun, masculine locative singularcollisionflying or rushing together; collision; concussion; confluence
-T	धनुरुद्यम्य	धनुःbowउद्यम्यhaving raised	धनुः  (धनुस्)noun, neuter accusative singularbowa bow; a measure of length = 4 Hastas or 1/2000 Gavyûti; (geom.) an Arc or past of a circleउद्यम्य  (उद्यम्)absolutive (having ...)raiseto lift up; to raise; to set up; to elevate
-T	पाण्डवः	पाण्डवःson of Pandu	पाण्डवः  (पाण्डव)noun, masculine nominative singularPândavaa son or descendant of Pându; the 5 reputed sons of Pându (pl.); name of a mountain; name of a country
-V	bg	1.21	Arjuna said:	And spake this word to Hrishîkesha, O Lord of Earth: In the midst, between the two armies, stay my chariot, O Achyuta,	The changeless, the immovable.	हृषीकेशंतदावाक्यमिदमाहमहीपते~।अर्जुनउवाच~।सेनयोरुभयोर्मध्येरथंस्थापयमेऽच्युत~॥ २१ ॥	10
-T	हृषीकेशं	हृषीकेशम्Hrishikesha	हृषीकेशम्  (हृषीकेश)noun, masculine accusative singularKrishnaname of the tenth month; name of a Tîrtha; name of a poet; lord of the senses (said of Manas)
-T	तदा	तदाthen	तदाadverbthenat that time; then; in that case (often used redundantly)
-T	वाक्यमिदमाह	वाक्यम्wordइदम्thisआहsaid	वाक्यम्  (वाक्य)noun, neuter accusative singularstatementspeech; saying; assertion; statementइदम्pronoun, neuter accusative singularthisthis; (near deictic pronoun in Vedic)आह  (अह्)verb: perfect 3rd person singularsayto say; to call; to consider; to declare
-T	महीपते	महीपतेO king	महीपते  (महीपति)noun, masculine vocative singularkinga king; a kind of big lime
-T	अर्जुन	अर्जुनःArjuna	अर्जुनः  (अर्जुन)noun, masculine nominative singularArjunaa peacock; cutaneous disease; Terminalia arjuna Bedd.; name of a man
-T	उवाच	उवाचsaid	उवाच  (वच्)verb: perfect 3rd person singularsayto speak; to say; to tell; to declare
-T	सेनयोरुभयोर्मध्ये	सेनयोःof armiesउभयोःbothमध्येin middle	सेनयोः  (सेना)noun, feminine genitive dualarmya missile; dart; spear; name of Indra's wife (or his thunderbolt so personified)उभयोः  (उभय)adjective, feminine genitive dualboth(a)both; of both kinds; in both ways; in both mannersमध्ये  (मध्य)noun, neuter locative singularmidstthe middle; midst; centre; inside
-T	रथं	रथम्chariot	रथम्  (रथ)noun, masculine accusative singularchariota chariot; car; esp. a two-wheeled war-chariot (lighter and swifter than the anas)
-T	स्थापय	स्थापयput!	स्थापय  (स्थापय्)verb: present imperative 2nd person singularputto cause to stand; to place; to locate; to set
-T	मेऽच्युत	मेmyअच्युतO Achyuta	मे  (मद्)pronoun, genitive singularmineI; weअच्युतnoun, masculine vocative singularKrishnaname of Vishnu; name of Krishna; name of a physician; the plant Morinda Tinctoria
-V	bg	1.22		That I may behold these standing, longing for battle, with whom I must strive in this outbreaking war,		यावदेतान्निरीक्षेऽहंयोद्‌धुकामानवस्थितान्~।कैर्मयासहयोद्धव्यमस्मिन्रणसमुद्यमे~॥ २२ ॥	5
-T	यावदेतान्निरीक्षेऽहं	यावत्as long asएतान्theseनिरीक्षेI watchअहम्I	यावत्conjunctionsoas greatly as; as far as; as much or as many as; as often asएतान्  (एतद्)pronoun, masculine accusative pluralhe,she,it (pers. pron.)thisनिरीक्षे  (निरीक्ष्)verb: present 1st person singularwatchto look at or towards; to behold; to regard; to observeअहम्  (मद्)pronoun, nominative singularII; we
-T	योद्‌धुकामानवस्थितान्	योद्धु-कामान्fighting-desiresअवस्थितान्situated	योद्धुfirst part of a compoundfightingकामान्  (काम)noun, masculine accusative pluralwish; desire; longing; desire forअवस्थितान्  (अवस्था)participle, masculine accusative pluralto reach down to; to remain standing; to be separated from; to abide
-T	कैर्मया	कैःby whomमयाby me	कैः  (क)pronoun, masculine instrumental pluralwhowho?; what?मया  (मद्)pronoun, instrumental singularII; we
-T	सह	सहwith	सहadverbwithtogether with; along with; with
-T	योद्धव्यमस्मिन्रणसमुद्यमे	योद्धव्यम्to be foughtअस्मिन्in thisरण-समुद्यमेin battle-battle	योद्धव्यम्  (युध्)gerundive (to be ...), neuter nominative singularfightto fight; to wage war; to fight withअस्मिन्  (इदम्)pronoun, masculine locative singularthisthis; (near deictic pronoun in Vedic)रणfirst part of a compoundbattledelight; pleasure; gladness; joyसमुद्यमे  (समुद्यम)noun, masculine locative singularbattlelifting up; great effort or exertion; setting about; readiness to or for
-V	bg	1.23		And gaze on those here gathered together ready to fight, desirous of pleasing in battle the evil-minded son of Dhritarâshtra.		योत्स्यमानानवेक्षेऽहंयएतेऽत्रसमागताः~।धार्तराष्ट्रस्यदुर्बुद्धेर्युद्धेप्रियचिकीर्षवः~॥ २३ ॥	7
-T	योत्स्यमानानवेक्षेऽहं	योत्स्यमानान्about to fightअवेक्षेI seeअहम्I	योत्स्यमानान्  (युध्)future participle, masculine accusative pluralfightto fight; to wage war; to fight withअवेक्षे  (अवेक्ष्)verb: present 1st person singularseeto look towards; to look at; to behold; to perceiveअहम्  (मद्)pronoun, nominative singularII; we
-T	य	येwho	ये  (यद्)pronoun, masculine nominative pluralwhowhat; which; who
-T	एतेऽत्र	एतेtheseअत्रhere	एते  (एतद्)pronoun, masculine nominative pluralhe,she,it (pers. pron.)thisअत्रadverbherein this matter; in this respect; in this place; here
-T	समागताः	समागताःmet	समागताः  (समागम्)participle, masculine nominative pluralmeetto come together (in a friendly or hostile manner); to meet; to be united with (instr. with and without saha)
-T	धार्तराष्ट्रस्य	धार्तराष्ट्रस्यof son of Dhritarashtra	धार्तराष्ट्रस्य  (धार्तराष्ट्र)noun, masculine genitive singularDuryodhanaa son of Dhritarâshtra; a Kuru; patr. of Duryodhana; a kind of snake
-T	दुर्बुद्धेर्युद्धे	दुर्बुद्धेःstupidयुद्धेin battle	दुर्बुद्धेः  (दुर्बुद्धि)adjective, masculine genitive singularstupidsilly; foolish; ignorant; malignantयुद्धे  (युद्ध)noun, neuter locative singularbattlefight; war; (in astron.) opposition; conflict of the planets
-T	प्रियचिकीर्षवः	प्रिय-चिकीर्षवःdear-wanting	प्रियfirst part of a compound (adjective)wantedbeloved; dear to; liked; favouriteचिकीर्षवः  (चिकीर्षु)adjective, masculine nominative pluralwantingintending to make or do or perform (with acc. or ifc.); wishing to exercise one's self in the use of (acc.)
+V	bg	1.25		Over against Bhîshma, Drona and all the rulers of the world, said: "O Pârtha, behold these Kurus gathered together."		भीष्मद्रोणप्रमुखतःसर्वेषांचमहीक्षिताम्~।उवाचपार्थपश्यैतान्समवेतान्कुरूनिति~॥ २५ ॥	7
+T	भीष्मद्रोणप्रमुखतः	भीष्म-द्रोण-प्रमुखतःBhishma-Drona-in front of	भीष्म0Bhîshma1050द्रोण0Drona1643प्रमुखतः3in front of2930
+T	सर्वेषां	सर्वेषाम्all	सर्वेषाम्80all(a)24
+T	च	चand	च4and1
+T	महीक्षिताम्	महीक्षिताम्of kings	महीक्षिताम्47king3018
+T	उवाच	उवाचsaid	उवाच41say11
+T	पार्थ	पार्थO son of Pritha	पार्थ16Arjuna52
+T	पश्यैतान्समवेतान्कुरूनिति	पश्यsee!एतान्theseसमवेतान्assembledकुरून्Kurusइतिthus	पश्य26watch139एतान्68this22समवेतान्107meet1573कुरून्42Kuru2544इति1so17
+V	bg	1.26		Then saw Pârtha standing there, uncles and grandfathers, teachers, mother's brothers, cousins, sons and grandsons, comrades,		तत्रापश्यत्स्थितान्पार्थःपितॄनथपितामहान्~।आचार्यान्मातुलान्भ्रातॄन्पुत्रान्पौत्रान्सखींस्तथा~॥ २६ ॥	4
+T	तत्रापश्यत्स्थितान्पार्थः	तत्रthereअपश्यत्sawस्थितान्stoodपार्थःson of Pritha	तत्र3there80अपश्यत्110see139स्थितान्107stand39पार्थः2Arjuna695
+T	पितॄनथ	पितॄन्fathersअथnow	पितॄन्42father282अथ3then131
+T	पितामहान्	पितामहान्grandfathers	पितामहान्42paternal grandfather696
+T	आचार्यान्मातुलान्भ्रातॄन्पुत्रान्पौत्रान्सखींस्तथा	आचार्यान्teachersमातुलान्maternal unclesभ्रातॄन्brothersपुत्रान्sonsपौत्रान्grandsonsसखीन्friendsतथाlikewise	आचार्यान्42guru873मातुलान्42maternal uncle1476भ्रातॄन्42brother3000पुत्रान्42son329पौत्रान्42grandson1435सखीन्42friend473तथा3and25
+V	bg	1.27		Fathers-in-law and benefactors also in both armies; seeing all these kinsmen thus standing arrayed, Kaunteya,	The son of Kuntî, Arjuna.	श्वशुरान्सुहृदश्चैवसेनयोरुभयोरपि~।तान्समीक्ष्यसकौन्तेयःसर्वान्बन्धूनवस्थितान्~॥ २७ ॥	6
+T	श्वशुरान्सुहृदश्चैव	श्वशुरान्father-in-lawsसुहृदःwell-wishersचandएवindeed	श्वशुरान्42father-in-law1555सुहृदः42friend763च4and1एव1indeed4
+T	सेनयोरुभयोरपि	सेनयोःin armiesउभयोःbothअपिalso	सेनयोः172army765उभयोः226both(a)428अपि1surely6
+T	तान्समीक्ष्य	तान्themसमीक्ष्यhaving seen	तान्68he,she,it (pers. pron.)3समीक्ष्य14see3344
+T	स	सhe	स10he,she,it (pers. pron.)3
+T	कौन्तेयः	कौन्तेयःson of Kunti	कौन्तेयः2Arjuna2561
+T	सर्वान्बन्धूनवस्थितान्	सर्वान्allबन्धून्kinsmansअवस्थितान्situated	सर्वान्68all(a)24बन्धून्42relative713अवस्थितान्107stand153
+V	bg	1.28	Arjuna said:	Deeply moved to pity, thus uttered in sadness: Seeing these my kinsmen, O Krishna, arrayed, eager to fight,		कृपयापरयाऽऽविष्टोविषीदन्निदमब्रवीत्~।अर्जुनउवाच~।दृष्ट्वेमंस्वजनंकृष्णयुयुत्सुंसमुपस्थितम्~॥ २८ ॥	10
+T	कृपया	कृपयाwith compassion	कृपया54compassion1318
+T	परयाऽऽविष्टो	परयाsupremeआविष्टःentered	परया97extreme30आविष्टः15overwhelm513
+T	विषीदन्निदमब्रवीत्	विषीदन्being dejectedइदम्thisअब्रवीत्told	विषीदन्40despair1012इदम्24this28अब्रवीत्110say226
+T	अर्जुन	अर्जुनःArjuna	अर्जुनः2Arjuna87
+T	उवाच	उवाचsaid	उवाच41say11
+T	दृष्ट्वेमं	दृष्ट्वाhaving seenइमान्theseस्व-जनान्own-peopleकृष्णO Krishna	दृष्ट्वा14see18इमान्68this16स्व8own(a)43जनान्42relative137कृष्ण16Krishna238
+T	स्वजनं	स्व-जनम्own-person	स्व8own(a)43जनम्9relative137
+T	कृष्ण	कृष्णO Krishna	कृष्ण16Krishna238
+T	युयुत्सुं	युयुत्सुं	
+T	समुपस्थितम्	युयुत्सून्eager to fightसमवस्थितान्stayed	युयुत्सून्83pugnacious1488समवस्थितान्107stay1572
+V	bg	1.29		My limbs fail and my mouth is parched, my body quivers, and my hair stands on end,		सीदन्तिममगात्राणिमुखंचपरिशुष्यति~।वेपथुश्चशरीरेमेरोमहर्षश्चजायते~॥ २९ ॥	11
+T	सीदन्ति	सीदन्तिsink	सीदन्ति25sink3324
+T	मम	ममmy	मम23mine2
+T	गात्राणि	गात्राणिbody parts	गात्राणि50body part2591
+T	मुखं	मुखम्face	मुखम्5mouth721
+T	च	चand	च4and1
+T	परिशुष्यति	परिशुष्यतिdehydrates	परिशुष्यति7dehydrate2845
+T	वेपथुश्च	वेपथुःtremorचand	वेपथुः2tremor3204च4and1
+T	शरीरे	शरीरेin body	शरीरे27body177
+T	मे	मेmy	मे23mine2
+T	रोमहर्षश्च	रोमहर्षःthrillचand	रोमहर्षः2thrill3079च4and1
+T	जायते	जायतेis born	जायते7happen143
+V	bg	1.30		Gândîva slips from my hand, and my skin burns all over, I am not able to stand, my mind is whirling,		गाण्डीवंस्रंसतेहस्तात्त्वक्चैवपरिदह्यते~।नचशक्नोम्यवस्थातुंभ्रमतीवचमेमनः~॥ ३० ॥	11
+T	गाण्डीवं	गाण्डीवम्Gandiva	गाण्डीवम्5Gândîva2590
+T	स्रंसते	स्रंसतेfalls down	स्रंसते7fall down3417
+T	हस्तात्त्वक्चैव	हस्तात्from handत्वच्skinचandएवindeed	हस्तात्35hand1602त्वच्12skin2021च4and1एव1indeed4
+T	परिदह्यते	परिदह्यतेis burnt	परिदह्यते37burn2838
+T	न	नnot	न1not0
+T	च	चand	च4and1
+T	शक्नोम्यवस्थातुं	शक्नोमिI am ableअवस्थातुम्to be situated	शक्नोमि39can561अवस्थातुम्57stand153
+T	भ्रमतीव	भ्रमतिconfusesइवlike	भ्रमति7confuse973इव147
+T	च	चand	च4and1
+T	मे	मेmy	मे23mine2
+T	मनः	मनःmind	मनः5mind32
+V	bg	1.31		And I see adverse omens, O Keshava. Nor do I foresee any advantage from slaying kinsmen in battle.	"He who has luxurious hair," or, "He who sleeps on the waters."	निमित्तानिचपश्यामिविपरीतानिकेशव~।नचश्रेयोऽनुपश्यामिहत्वास्वजनमाहवे~॥ ३१ ॥	10
+T	निमित्तानि	निमित्तानिomens	निमित्तानि55omen1399
+T	च	चand	च4and1
+T	पश्यामि	पश्यामिI see	पश्यामि39see139
+T	विपरीतानि	विपरीतानिcontrary	विपरीतानि98inauspicious1004
+T	केशव	केशवO Keshava	केशव16Krishna402
+T	न	नnot	न1not0
+T	च	चand	च4and1
+T	श्रेयोऽनुपश्यामि	श्रेयःbetterअनुपश्यामिI see	श्रेयः11well-being754अनुपश्यामि39notice644
+T	हत्वा	हत्वाhaving slain	हत्वा14kill84
+T	स्वजनमाहवे	स्व-जनम्own-personआहवेin battle	स्व8own(a)43जनम्9relative137आहवे22battle2428
+V	bg	1.32		For I desire not victory, O Krishna, nor kingdom, nor pleasures; what is kingdom to us, O Govinda, what enjoyment or even life?		नकाङ्क्षेविजयंकृष्णनचराज्यंसुखानिच~।किंनोराज्येनगोविन्दकिंभोगैर्जीवितेनवा~॥ ३२ ॥	16
+T	न	नnot	न1not0
+T	काङ्क्षे	काङ्क्षेI desire	काङ्क्षे39desire367
+T	विजयं	विजयम्victory	विजयम्9victory1506
+T	कृष्ण	कृष्णO Krishna	कृष्ण16Krishna238
+T	न	नnot	न1not0
+T	च	चand	च4and1
+T	राज्यं	राज्यम्kingdom	राज्यम्11kingship383
+T	सुखानि	सुखानिhappiness	सुखानि55pleasure53
+T	च	चand	च4and1
+T	किं	किम्what	किम्17what27
+T	नो	नःour	नः125I2
+T	राज्येन	राज्येनwith kingdom	राज्येन52kingship383
+T	गोविन्द	गोविन्दO Govinda	गोविन्द16Krishna1617
+T	किं	किम्what	किम्17what27
+T	भोगैर्जीवितेन	भोगैःwith enjoymentsजीवितेनwith life	भोगैः70enjoyment173जीवितेन52life529
+T	वा	वाor	वा4or14
+V	bg	1.33		Those for whose sake we desire kingdom, enjoyments and pleasures, they stand here in battle, abandoning life and riches - 		येषामर्थेकाङ्क्षितंनोराज्यंभोगाःसुखानिच~।तइमेऽवस्थितायुद्धेप्राणांस्त्यक्त्वाधनानिच~॥ ३३ ॥	13
+T	येषामर्थे	येषाम्whoseअर्थेin purpose	येषाम्80which5अर्थे22for44
+T	काङ्क्षितं	काङ्क्षितम्desired	काङ्क्षितम्29desire367
+T	नो	नःour	नः125I2
+T	राज्यं	राज्यम्kingdom	राज्यम्5kingship383
+T	भोगाः	भोगाःenjoyments	भोगाः20enjoyment173
+T	सुखानि	सुखानिhappiness	सुखानि50pleasure53
+T	च	चand	च4and1
+T	त	तेthey	ते31he,she,it (pers. pron.)3
+T	इमेऽवस्थिता	इमेtheseअवस्थिताःsituated	इमे31this16अवस्थिताः48stay153
+T	युद्धे	युद्धेin battle	युद्धे27battle382
+T	प्राणांस्त्यक्त्वा	प्राणान्breathsत्यक्त्वाhaving abandoned	प्राणान्42life284त्यक्त्वा14abandon61
+T	धनानि	धनानिwealths	धनानि55wealth927
+T	च	चand	च4and1
+V	bg	1.34		Teachers, fathers, sons, as well as grandfathers, mother's brothers, fathers-in-law, grandsons, brothers-in-law, and other relatives.		आचार्याःपितरःपुत्रास्तथैवचपितामहाः~।मातुलाःश्वशुराःपौत्राःश्यालाःसम्बन्धिनस्तथा~॥ ३४ ॥	10
+T	आचार्याः	आचार्याःteachers	आचार्याः20guru873
+T	पितरः	पितरःfathers	पितरः20father282
+T	पुत्रास्तथैव	पुत्राःsonsतथाlikewiseएवindeed	पुत्राः20son329तथा3and25एव1indeed4
+T	च	चand	च4and1
+T	पितामहाः	पितामहाःgrandfathers	पितामहाः20paternal grandfather696
+T	मातुलाः	मातुलाःmaternal uncles	मातुलाः20maternal uncle1476
+T	श्वशुराः	श्वशुराःfather-in-laws	श्वशुराः20father-in-law1555
+T	पौत्राः	पौत्राःgrandsons	पौत्राः20grandson1435
+T	श्यालाः	स्यालाःbrother-in-laws	स्यालाः20brother-in-law3416
+T	सम्बन्धिनस्तथा	सम्बन्धिनःrelatedतथाlikewise	सम्बन्धिनः28related3360तथा3and25
+V	bg	1.35		These I do not wish to kill, though myself slain, O Madhusûdana, even for the sake of the kingship of the three worlds; how then for earth?	The slayer of Madhu, a demon.	एतान्नहन्तुमिच्छामिघ्नतोऽपिमधुसूदन~।अपित्रैलोक्यराज्यस्यहेतोःकिंनुमहीकृते~॥ ३५ ॥	10
+T	एतान्न	एतान्theseनnot	एतान्68this22न1not0
+T	हन्तुमिच्छामि	हन्तुम्to slayइच्छामिI desire	हन्तुम्57kill84इच्छामि39desire88
+T	घ्नतोऽपि	घ्नतःslayingअपिalso	घ्नतः212kill84अपि1even6
+T	मधुसूदन	मधुसूदनO Madhusudana	मधुसूदन16Krishna587
+T	अपि	अपिalso	अपि1even6
+T	त्रैलोक्यराज्यस्य	त्रैलोक्य-राज्यस्यof Triloka-kingdom	त्रैलोक्य0Triloka2047राज्यस्य60kingdom383
+T	हेतोः	हेतोःfrom cause	हेतोः35for215
+T	किं	किम्what	किम्17what27
+T	नु	नुnow	नु1now1144
+T	महीकृते	मही-कृतेEarth-for	मही0Earth2063कृते3for1819
+V	bg	1.36		Slaying these sons of Dhritarâshtra, what pleasure can be ours, O Janârdana? Killing these desperadoes, sin will but take hold of us.	"Destroyer of the people." Shri Krishna as the warrior conquering all forms of evil.	निहत्यधार्तराष्ट्रान्नःकाप्रीतिःस्याज्जनार्दन~।पापमेवाश्रयेदस्मान्हत्वैतानाततायिनः~॥ ३६ ॥	6
+T	निहत्य	निहत्यhaving killed	निहत्य14kill1413
+T	धार्तराष्ट्रान्नः	धार्तराष्ट्रान्sons of Dhritarashtraनःour	धार्तराष्ट्रान्42Dhârtarâshtra373नः125I2
+T	का	काwho	का63what27
+T	प्रीतिः	प्रीतिःlove	प्रीतिः12joy964
+T	स्याज्जनार्दन	स्यात्should beजनार्दनO Janardana	स्यात्53exist12जनार्दन16Krishna390
+T	पापमेवाश्रयेदस्मान्हत्वैतानाततायिनः	पापम्sinएवindeedआश्रयेत्should resort toअस्मान्usहत्वाhaving slainएतान्theseआततायिनःkilling	पापम्5sin192एव1indeed4आश्रयेत्53inhere242अस्मान्68I2हत्वा14kill84एतान्68he,she,it (pers. pron.)22आततायिनः83killing2389

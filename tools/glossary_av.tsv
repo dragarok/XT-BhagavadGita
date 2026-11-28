@@ -1,0 +1,877 @@
+# The Ashtavakra Gita's own short meanings, read on top of glossary.tsv (a line here wins).
+# lemma<TAB>meaning; lemma:form for one form; compound members joined with + give a whole pada's
+# meaning; @pronoun:gender:number sets a pronoun's seven case forms (see tools/gloss.py). After
+# editing, run tools/write_data.py.
+
+# the teaching's words
+aṣṭāvakra	Ashtavakra
+janaka	Janaka
+bodha	awareness
+cit	consciousness
+caitanya	consciousness
+sākṣin	witness
+mukti	liberation
+laya	dissolution
+bandhana	bondage
+mahiman	glory
+svarūpa	own nature
+svastha	self-abiding
+svāsthya	self-abiding
+svātantrya	freedom
+svācchandya	freedom
+svacchanda	free
+advaita	non-dual
+advaya	non-dual
+dvaita	duality
+nirvikalpa	free of distinctions
+vikalpa	distinction
+vikalpana	imagining
+kalpanā	imagining
+kalpay	imagine
+kḷp	imagine
+bhāvanā	meditation
+bhāvana	imagining
+bhāvaka	imagining
+paribhāvay	contemplate
+vāsanā	latent desire
+nirvāsana	free of desires
+niścayin	certain
+niścala	unmoving
+nirañjana	spotless
+nirvikāra	changeless
+vikāra	change
+vikṛti	change
+vikriyā	change
+niṣkriya	actionless
+akriya	actionless
+naiṣkarmya	actionlessness
+nirapekṣa	independent
+nirākāra	formless
+nirālamba	unsupported
+nirādhāra	unsupported
+nirāśraya	unsupported
+nirāśa	without expectation
+nairāśya	freedom from hope
+nirākula	untroubled
+nirāmaya	untroubled
+nirātaṅka	fearless
+nirdvaṃdva	beyond opposites
+nirvṛti	bliss
+nirvṛta	content
+anirvṛta	discontent
+niḥspṛha	free of longing
+nispṛha	free of longing
+aspṛha	free of longing
+niḥsaṅga	unattached
+asaṅga	unattached
+asaṃsakta	unattached
+niḥsaṃkalpa	free of intentions
+nirvicāra	free of reflection
+nirahaṃkāra	free of ego
+niṣprapañca	beyond the world
+prapañca	world-appearance
+niḥsvabhāva	without substance
+nirāvaraṇa	unveiled
+nistarṣa	thirstless
+abhimāna	identification
+abhimānin	thinking oneself
+ahammāna	I-thought
+mamatva	sense of mine
+mamatā	sense of mine
+bhrama	illusion
+bhrānti	illusion
+vibhrama	confusion
+vyāmoha	delusion
+indrajāla	magic show
+adhyāsa	superimposition
+ābhāsa	reflection
+upadhi	limiting adjunct
+avastu	unreality
+vastu	thing
+vāstava	real
+vastutas	in reality
+paramārtha	ultimate truth
+yathārtha	true
+saṃsṛti	worldly life
+saṃsaraṇa	worldly wandering
+saṃsārin	worldly one
+asaṃsārin	free of samsara
+jīvanmukta	liberated while living
+jīvanmukti	liberation while living
+mumukṣu	seeker of liberation
+bubhukṣu	seeker of enjoyment
+bubhukṣā	wish to enjoy
+bubhutsā	wish to know
+jijñāsu	seeker of knowledge
+jihāsā	wish to give up
+didṛkṣ	wish to see
+vikṣepa	distraction
+avikṣepa	non-distraction
+vikṣip	distract
+aikāgrya	one-pointedness
+ekāgra	one-pointed
+samādhāna	composure
+asamādhāna	distraction
+asamādhi	no samadhi
+virakti	dispassion
+virāga	dispassion
+virañj	lose attachment
+nirveda	indifference
+audāsya	indifference
+gocara	object
+dṛṣṭi	view
+adṛṣṭi	not seeing
+dhī	understanding
+cintā	worry
+niścinta	carefree
+jaḍa	inert
+jāḍya	dullness
+kṛtārtha	fulfilled
+kṛtakṛtya	one who has done all
+kṛtya	duty
+kṛtin	accomplished one
+dhanya	blessed
+dhīmat	wise
+vijña	wise one
+prājña	wise
+jña	knower
+vivekin	discerning
+kaivalya	aloneness
+viśrānti	rest
+viśram	rest
+viśvāsa	faith
+akiñcana	having nothing
+
+# everyday words whose first dictionary sense misleads here
+kva	where
+kutra	where
+kvāpi	anywhere
+kutaścid	from anywhere
+kadā	when
+kena	by what
+kati	how many
+tādṛśa	such
+yathāsukham	as it pleases
+sukham	happily
+mātra	only
+tā	-ness
+tāta	dear son
+putraka	dear son
+āśaya	mind
+gal	fall away
+āyā	come
+graha	grasping
+khid	be distressed
+śubh	shine
+sphur	flash
+sphuraṇa	flashing
+sphūrti	flashing
+spanda	vibration
+udi	arise
+udaya	rising
+kup	be angry
+upādā	accept
+daśā	state
+rūpin	having form
+nirodha	restraint
+paryanta	up to
+vai	indeed
+nind	blame
+nindā	blame
+kṣubh	be agitated
+kṣobha	agitation
+kṣobhay	disturb
+saṃkṣobha	upheaval
+taraṃga	wave
+vīci	wave
+kallola	wave
+śukti	oyster shell
+rajata	silver
+rūpya	silver
+stamba	tuft of grass
+dīna	wretched
+ceṣṭ	act
+ceṣṭā	activity
+viceṣṭ	act
+yadṛcchā	chance
+anartha	loss
+asaha	unable to bear
+vyavahāra	worldly activity
+vyavahārin	active in the world
+bhava	existence
+ārāma	delight
+nirākāṅkṣin	desireless
+vimala	stainless
+amala	stainless
+samasta	whole
+saṃkoca	contraction
+kṛtrima	artificial
+kathā	talk
+pīyūṣa	nectar
+vibhu	all-pervading
+bāhya	outer
+vicāray	examine
+vicāra	reflection
+vimṛś	reflect
+gantṛ	goer
+āgantṛ	comer
+araṇya	forest
+rati	delight
+pota	ship
+khel	play
+vikala	troubled
+tulanā	comparison
+kṣati	loss
+hāni	loss
+kṣaṇa	moment
+muhur	again and again
+āyāsa	effort
+nirāyāsa	effortless
+viṣāda	dejection
+viṣādin	dejected
+nirbandha	insistence
+saṃdeha	doubt
+vigraha	body
+lolupa	greedy
+rāgin	attached
+rāgavat	attached
+prī	delight
+udāra	noble
+nīrasa	tasteless
+vairasya	distaste
+abhyas	practise
+vṛtti	activity
+lepa	stain
+manda	dull
+vyagra	distracted
+bhūpati	king
+ārti	distress
+nivṛtti	withdrawal
+pravṛtti	activity
+sādhana	means
+vahni	fire
+akṣa	sense
+prāya	almost
+gahana	thicket
+kiṃvadantī	saying
+niṣkṛt	cut off
+nirbhara	full
+nirantara	unbroken
+nirantaram	always
+ādarśa	mirror
+vyoman	sky
+viḍambay	mock
+tanmātra	only that
+ikṣu	sugar-cane
+śarkarā	sugar
+phaṇin	snake
+vicitra	various
+upastha	lap
+keli	play
+līlā	play
+vibhīṣikā	threat
+saṃstava	acquaintance
+kaṣāya	impurity
+mālinya	impurity
+āśis	desire
+vāhīka	bearer
+samāna	same
+śakra	Indra
+hari	Vishnu
+hara	Shiva
+sāmarthya	ability
+saṃghāta	body
+vāridhi	ocean
+vyakta	manifest
+svānta	mind
+helā	ease
+avratin	free of vows
+tāpa	affliction
+asāra	worthless
+vayas	age
+parijñāna	knowledge
+yukti	method
+saṃkula	full
+anādara	disregard
+āgāra	house
+cetana	conscious
+gir	speech
+nirmātṛ	creator
+anāśrama	no stage of life
+āśramin	in a stage of life
+āśrama	stage of life
+kaupīna	loin-cloth
+kheda	weariness
+ayoga	no practice
+ullāsa	joy
+nidrita	asleep
+dasyu	robber
+chanda	wish
+bhoḥ	O
+bhagavat	blessed one
+kalpa	aeon
+aṅgada	armlet
+nūpura	anklet
+nimeṣa	closing the eyes
+unmeṣa	opening the eyes
+dhurīṇa	foremost
+viṭapa	branch
+āspada	abode
+upadeṣṭṛ	teacher
+accha	clear
+brahmāṇḍa	universe
+maṇḍala	sphere
+sallakī	sallaki tree
+ibha	elephant
+dantin	elephant
+dvīpin	tiger
+nimba	neem
+adhivāsay	scent
+virala	rare
+īh	strive for
+anīhita	unwanted
+vihvala	agitated
+kāruṇya	compassion
+auddhatya	arrogance
+anurāga	affection
+vipad	misfortune
+ahita	harmful
+āsāra	downpour
+antarātman	inner self
+rañjanā	pleasing
+viparyasta	reversed
+durgraha	obstinacy
+prākṛta	ordinary
+anurodhin	following
+śrīmat	glorious
+abhāvana	non-meditation
+alakṣya	unseen
+lālasa	longing
+hāna	giving up
+dhairya	steadiness
+kāmacāra	acting at will
+anavadhāna	inattention
+śobhana	good
+aśobhana	bad
+śikṣā	learning
+mṛd	clay
+manasa	mind
+mṛṣā	falsely
+bhuvana	world
+drāk	quickly
+kauśala	skill
+vipra	brahmin
+ādika	and so on
+daṃśay	bite
+kṣudra	petty
+agādha	fathomless
+punarbhava	rebirth
+vyāpāra	activity
+mūka	mute
+vāgmin	eloquent
+udyoga	effort
+alasa	idle
+vaiṣayika	sensual
+vināśin	perishing
+vinaśvara	perishable
+arjana	acquiring
+vaśaga	in the power of
+durmitra	false friend
+kāmam	as one likes
+amutra	in the next world
+saṃgati	contact
+kṣam	endure
+anicchā	non-desire
+pratyakṣa	visible
+mahodadhi	great ocean
+saṃnibha	like
+saṃkāśa	like
+upama	like
+itas	from here
+avalokana	watching
+upaśama	calm
+upaśam	become calm
+tāray	save
+vairin	enemy
+kāntāra	wilderness
+ādarśin	seer
+uparama	cessation
+acintya	unthinkable
+śayana	lying down
+yatnavat	striving
+bhūriśas	often
+saṃsmaraṇa	remembering
+cārin	moving
+pratibhās	appear
+svarṇa	gold
+vibhāga	division
+ācakṣ	tell
+atyartham	greatly
+rocay	please
+sakala	whole
+aṅkura	sprout
+abhukta	not enjoyed
+jīvikā	livelihood
+ājīva	livelihood
+ājīvana	livelihood
+unmīl	open the eyes
+mīl	close the eyes
+hiṃsā	violence
+upāś	worship
+mārtaṇḍa	sun
+praśama	calm
+vibhāvin	perceiving
+virāj	shine
+svārājya	self-rule
+bhaikṣa	alms
+sīmā	limit
+cheda	cutting off
+ālamba	support
+cāṭu	flattery
+kārikā	performer
+śrotriya	learned brahmin
+tīrtha	holy place
+aṅganā	woman
+dhikkṛta	scorned
+avasara	occasion
+manoratha	wish
+pralāpa	chatter
+saṃtāpa	torment
+āmarṣa	resentment
+niḥsneha	without attachment
+yatrāstamitaśāyin	sleeping where night falls
+loṣṭa	clod of earth
+granthi	knot
+bhikṣu	monk
+vinirdhū	shake off
+vitṛp	be content
+nāman	name
+hrada	lake
+manāk	a little
+sūri	sage
+akurvat	not acting
+vigal	fall away
+parigraha	possession
+duṣ	be spoiled
+nirvac	describe
+avaśiṣ	remain
+akṣaya	undecaying
+vijvara	free of fever
+alābha	not getting
+kalatra	wife
+dāra	wife
+ā	up to
+@tad:masculine:singular	he him|by him|for him|from him|his|in him
+
+# one form of a word (lemma:form, the form as the padachheda prints it): its whole meaning
+śudh:śuddha	pure
+śudh:śuddhaḥ	pure
+śudh:śuddham	pure
+viśudh:viśuddha	utterly pure
+pṛ:pūrṇaḥ	full
+pṛ:pūrṇa	full
+pṛ:pūrṇam	full
+gal:galita	fallen away
+kṣi:kṣīṇa	worn away
+kṣi:kṣīṇaḥ	worn away
+kṣi:kṣīṇam	worn away
+kḷp:kḷpta	imagined
+kḷp:kḷptam	imagined
+kḷp:kḷptā	imagined
+vyāp:vyāptam	pervaded
+vyāp:vyāptā	pervaded
+virañj:viraktaḥ	dispassionate
+virañj:viraktasya	of the dispassionate
+upādā:upādeya	to be accepted
+muh:mūḍhaḥ	the fool
+muh:mūḍhasya	of the fool
+muh:mūḍhāḥ	fools
+muh:mūḍhaiḥ	with fools
+
+# the Gita's meaning does not fit here
+amṛta	nectar
+viśva	universe
+ānanda	bliss
+kṛṣṇa	black
+adhunā	now
+draṣṭṛ	seer
+śītala	cool
+saṃskāra	impression
+kleśa	affliction
+ādi	and the rest
+gam:gata	free of
+vī:vīta	free of
+kṛ:kartāsi	you are the doer
+bhuj:bhoktāsi	you are the enjoyer
+dṛś:draṣṭāsi	you are the seer
+mānasa:mānasāni	of the mind
+
+# whole compounds (the lemmas of a pada joined by +)
+dharma+adharma	right and wrong
+puṇya+pāpa	virtue and sin
+sukha+duḥkha	pleasure and pain
+janman+mṛtyu	birth and death
+rāga+dveṣa	attraction and aversion
+harṣa+viṣāda	joy and dejection
+harṣa+āmarṣa+vinirmuc	free of joy and anger
+bandha+mokṣa	bondage and liberation
+svarga+naraka	heaven and hell
+artha+anartha	gain and loss
+lābha+alābha	gain and loss
+śubha+aśubha	good and bad
+śobhana+aśobhana	good and bad
+bhāva+abhāva	being and non-being
+bhāva+abhāva+vikāra	change of being and non-being
+bhāva+abhāva+vibhāvin	seeing being and non-being
+bhāva+abhāva+vihā	beyond being and non-being
+kṛ+akṛta	done and undone
+prāp+prāp	gained and ungained
+tyāga+ādāna	giving up and taking
+hā+upādā+kalpanā	notion of rejecting and accepting
+hā+upādā+viraha	free of rejecting and accepting
+hā+upādā+tā	rejecting and accepting
+icchā+anicchā+vivarjana	free of desire and aversion
+āśā+nairāśya	hope and despair
+nimeṣa+unmeṣa	closing and opening the eyes
+dharma+artha+kāma+mokṣa	dharma, wealth, pleasure, liberation
+āśrama+anāśrama	stage of life or none
+samādhāna+asamādhāna+hita+ahita+vikalpana	notions of composure, distraction, good, bad
+manas+prakāśa+sammoha+svapna+jāḍya+vivarjay	free of mind's light, delusion, dream, dullness
+nitya+anitya+vivekin	discerning eternal from transient
+karman+naiṣkarmya+nirbandha+bhāva	insistence on action or inaction
+saṃyoga+ayoga+viraha	free of union and separation
+ahammāna+mahat+kṛṣṇa+ahi+daṃśay	bitten by the great black snake of ego
+viśvāsa+amṛta	nectar of faith
+ānanda+parama+ānanda	bliss, supreme bliss
+deha+abhimāna+pāśa	noose of identifying with the body
+jñāna+khaḍga	sword of knowledge
+śudh+budh+sva+rūpa	pure, awake by nature
+kṣudra+citta+tā	small-mindedness
+śītala+āśaya	cool-minded
+śītala+manas	cool mind
+śītala+acchatara+ātman	cool and clear in self
+cit+mātra+vāsanā	dwelling on pure consciousness
+cit+mātra	pure consciousness
+cit+mātra+rūpin	pure consciousness itself
+cit+mātra+rūpa	pure consciousness itself
+bodha+mātra	pure awareness
+śudh+cit+mātra	pure consciousness
+punarbhava+sambhava	rebirth
+ādarśa+madhya+stha	inside a mirror
+sarva+gam	all-pervading
+sarva+bhūta+gaṇa	all beings
+phena+budbuda	foam and bubbles
+ātman+vinirgam	come out of the self
+ātman+tanmātra	only the self
+ikṣu+rasa	sugar-cane juice
+ātman+ajñāna	ignorance of the self
+ātman+jñāna	knowledge of the self
+rajju+ajñāna	not knowing the rope
+sūrya+kara	sunlight
+brahman+ādi+stamba+paryanta	from Brahma to a blade of grass
+brahman+stamba+paryanta	from Brahma to a blade of grass
+jagant+nāśa	destruction of the world
+vāc+manasa+gocara	object of speech and mind
+jana+samūha	crowd
+bhuvana+kallola	waves of worlds
+ananta+mahat+ambhodhi	infinite great ocean
+jīva+vaṇij	merchant souls
+jīva+vīci	waves of souls
+artha+arjana	getting wealth
+viṣaya+bhrama+gocara	illusory realm of objects
+rajata+vibhrama	mistaking for silver
+kāma+vaśaga	in desire's power
+jñāna+durmitra	foe of knowledge
+mokṣa+artha	for liberation
+mokṣa+kāma	desire for liberation
+anya+śarīra+vat	like another's body
+mahat+āśaya	great-souled
+māyā+mātra	mere illusion
+vigam+kautuka	free of curiosity
+ātman+jñāna+tṛp	content in self-knowledge
+tyaj+kaṣāya	rid of impurities
+bhoga+līlā	play of enjoyment
+saṃsāra+vāhīka	worldlings
+śakra+ādya	Indra and the rest
+bhūta+grāma	all beings
+saṃghāta+vilaya	dissolution of the body
+avastu+tva	unreality
+sama+duḥkha+sukha	same in pain and pleasure
+sama+jīvita+mṛtyu	same in life and death
+viśva+kalpanā	imagining of the universe
+viśva+pota	ship of the universe
+svānta+vāta	wind of the mind
+asahiṣṇu+tā	impatience
+indrajāla+upama	like a magic show
+tyāga+para	intent on renunciation
+loka+ceṣṭā+avalokana	watching people's ways
+jīvita+icchā	will to live
+tāpa+tritaya+dūṣay	spoilt by the three afflictions
+nirveda+sama+tā+yukti	dispassion, equanimity, reasoning
+bhūta+vikāra	changes of the elements
+bhūta+mātra	only the elements
+tad+kṣaṇa	at once
+sva+rūpa+stha	abiding in own nature
+svapna+indrajāla+vat	like a dream or magic show
+mitra+kṣetra+dhana+āgāra+dāra+dāya+ādi+sampad	friends, land, wealth, house, wife, gifts and riches
+tṛṣṇā+mātra+ātmaka	nothing but desire
+bhāva+saṃsakti+mātra	only attachment to things
+prāpti+tuṣṭi	content with what comes
+saṃsāra+kāntāra	wilderness of samsara
+āyāsa+da	tiring
+sarva+nirmātṛ	creator of all
+gal+sarva+āśā	with all hopes fallen away
+svastha+indriya	with senses at rest
+kāya+kṛtya+asaha	averse to bodily action
+vāc+vistara+asaha	averse to long talk
+cintā+asaha	averse to thinking
+prīti+abhāva	lack of liking
+śabda+ādi	sound and the rest
+vikṣepa+ekāgra+hṛdaya	distracted or one-pointed mind
+citta+svīkṛ+varjana	the mind's taking and leaving
+karman+anuṣṭhāna	performing actions
+akiñcana+bhava	having nothing
+kaupīna+tva	wearing a loin-cloth
+puruṣa+artha	goal of life
+parama+artha	ultimate truth
+parama+artha+tā	ultimate truth
+sukha+ādi+rūpa	pleasure and the like
+śūnya+citta	empty-minded
+viṣaya+dasyu	robbers, the senses' objects
+sākṣin+puruṣa	the witness
+vikalpa+śūnya	free of distinctions
+sva+chanda+cārin	acting at will
+viṣaya+vairasya	distaste for sense-objects
+mūka+jaḍa+alasa	mute, inert, idle
+vāgmin+prājña+mahat+udyoga	eloquent, wise, very active
+tattva+bodha	awareness of truth
+manas+dharma	properties of the mind
+cit+mūrti	embodiment of consciousness
+jñāna+sva+rūpa	knowledge itself
+kalpa+anta	end of the aeon
+viśva+vīci	waves of the universe
+cit+ākāśa	space of consciousness
+kaṭaka+aṅgada+nūpura	bracelets, armlets, anklets
+saṃkalpa+vikalpa	will and doubt
+cit+maya	pure consciousness
+ānanda+vigraha	bliss itself
+sarva+vismaraṇa	forgetting all
+niras+sarva+āśā	with all hopes gone
+ālasya+dhurīṇa	master of idleness
+graha+mokṣa+vihā	beyond grasping and letting go
+saṃsāra+viṭapa+aṅkura	sprout of the tree of samsara
+nirvicāra+daśā+āspada	ground of the thought-free state
+duḥkha+jihāsā	wish to escape pain
+duḥkha+bhāj	sharing in pain
+kamala+ja	lotus-born Brahma
+accha+indriya	with clear senses
+tattva+jña	knower of truth
+brahmāṇḍa+maṇḍala	sphere of the universe
+sva+ārāma	self-delighting
+ātman+ārāma	self-delighting
+sallakī+pallava+prī	fond of sallaki shoots
+bhava+durlabha	rare in the world
+bhoga+mokṣa+nirākāṅkṣin	wanting neither enjoyment nor liberation
+udāra+citta	noble-minded
+viśva+vilaya	dissolution of the universe
+kṣi+saṃsāra+sāgara	whose ocean of samsara is dry
+para+daśā	supreme state
+vimala+āśaya	pure-minded
+samasta+vāsanā+muc	free of all desires
+īh+anīhita	desired and undesired
+sama+darśin	seeing all alike
+kṣi+saṃsaraṇa	whose worldly wandering is spent
+asaṃsakta+manas	unattached in mind
+gal+mānasa	whose mind has fallen away
+bodha+udaya	dawn of awareness
+sukha+eka+rūpa	happiness itself
+sarva+parityāga	renouncing everything
+kṛ+duḥkha+mārtaṇḍa+jvālā+dah+antarātman	one burnt within by the sun of duty's pain
+praśama+pīyūṣa+dhārā+āsāra	downpour of the nectar of calm
+bhāvanā+mātra	mere imagining
+vyāmoha+mātra+virati	the end of delusion alone
+sva+rūpa+ādāna+mātra	just grasping own nature
+nirāvaraṇa+dṛṣṭi	with unveiled sight
+bhaikṣa+vṛtti	living on alms
+nirvikalpa+svabhāva	whose nature is free of distinctions
+vivekin+tā	discernment
+vivekin+tva	discernment
+muc+tā	liberation
+muc+prāya	practically free
+muc+ātman	the free soul
+muc+buddhi	the free in mind
+muc+cetas	the free in mind
+muc+bandhana	free of bondage
+sarva+saṃkalpa+sīmā	the end of all intentions
+ātman+vikṣepa	distraction of self
+loka+viparyasta	the world's opposite
+saṃskāra+vāta	wind of past impressions
+śuṣka+parṇa+vat	like a dry leaf
+viṣādin+tā	dejection
+avamāna+tā	dishonour
+śudh+rūpin	pure in form
+cintā+anurodhin	following thoughts
+nirahaṃkāra+dhīra	the wise without ego
+spanda+varjay	without movement
+muh+vat	like a fool
+ekāgra+tā	one-pointedness
+svap+vat	like one asleep
+sva+pada	own state
+tattva+niścaya+mātra	mere certainty of truth
+abhyāsa+para	devoted to practice
+vijñāna+mātra	mere understanding
+para+brahman+sva+rūpa+bhāj	sharing supreme Brahman's nature
+graha+vyagra	intent on grasping
+saṃsāra+poṣaka	feeding samsara
+anartha+mūla	root of evil
+mūla+cheda	cutting at the root
+śam+mānasa	calm-minded
+ubhaya+abhāvaka	imagining neither
+viṣaya+dvīpin	tigers, the senses' objects
+viṣaya+dantin	elephants, the senses' objects
+śaraṇa+arthin	seeking refuge
+nirodha+aikāgrya+siddhi	success in restraint and one-pointedness
+kṛ+cāṭu	fawning
+yuj+mānasa	with mind composed
+vastu+śravaṇa+mātra	just hearing the truth
+śuddha+buddhi	pure in mind
+kartṛ+tva	doership
+bhoktṛ+tva	enjoyership
+citta+vṛtti	activity of the mind
+giri+gahvara	mountain caves
+niras+kalpanā	free of imaginings
+gotra+ja	kinsmen
+āścarya+daśā	wondrous state
+śūnya+ākāra	empty in form
+muh+dhī	the deluded
+śam+dhī	the calm in mind
+upaśam+dhī	calm in mind
+mahat+hrada	great lake
+nivṛtti+phala+bhāgin	reaping the fruit of withdrawal
+vigal+āśā	free of hopes
+virāga+tā	dispassion
+bhāvanā+abhāvana+sañj	attached to meditating or not
+adṛṣṭi+rūpin	seeing nothing
+sarva+ārambha	all undertakings
+nistarṣa+mānasa	with mind free of thirst
+artha+saṃnyāsin	renouncing gain
+pṛ+sva+rasa+vigraha	full of his own bliss
+jñā+tattva	knowing the truth
+jagant+dvaita	world of duality
+nāman+mātra+vijṛmbh	unfolding in name only
+bhrama+bhū	born of illusion
+alakṣya+sphuraṇa	unseen shining
+śudh+sphuraṇa+rūpa	pure shining
+dṛś+bhāva	the seen world
+ananta+rūpa	of endless form
+buddhi+paryanta+saṃsāra	samsara up to the intellect
+nirodha+ādi	restraint and the rest
+jaḍa+dhī	the dull-witted
+vimuh+tā	bewilderment
+viṣaya+lālasa	longing for sense-objects
+gal+karman	whose actions have fallen away
+karman+kṛt	doer of actions
+nirātaṅka+tā	fearlessness
+nirvac+svabhāva	of indescribable nature
+yoga+dṛṣṭi	yogic vision
+putra+dāra+ādi	son, wife and the rest
+svabhāva+bhūmi+viśrānti+vismṛ+aśeṣa+saṃsṛti	resting in own nature, forgetting all samsara
+chid+saṃśaya	with doubts cut away
+sama+loṣṭa+aśman+kāñcana	to whom clod, stone and gold are alike
+bhid+hṛdaya+granthi	with the heart's knots broken
+vinirdhū+rajas+tamas	rid of passion and darkness
+tattva+viniścaya	certainty of truth
+nirvyāja+ārjava+bhū	sincere without guile
+ātman+viśrānti+tṛp	content resting in self
+sthiti+svastha	at rest in stillness
+kṛ+kṛ+nirvṛta	content with done and undone
+tattva+vijñāna+saṃdaṃśa	tongs of knowing the truth
+hṛdaya+udara	depths of the heart
+nānāvidha+parāmarśa+śalya+uddhāra	pulling out the thorns of all kinds of judgement
+trivarga+kathā	talk of the three goals
+vijñāna+kathā	talk of realization
+vitṛṣṇa+tva	freedom from thirst
+rūpin+tā	having form
+videha+kaivalya	bodiless aloneness
+kūṭastha+nirvibhāga	unchanging, undivided
+viśva+sākṣin	witness of all
+akṣa+gocara	object of the senses
+cit+rūpa	consciousness itself
+bandha+muc	free of bondage
+sva+prakāśa	self-luminous
+agādha+buddhi	of fathomless intellect
+etad+tattva+upadeśa	this teaching of truth
+tad+jñāna	knowing it
+tad+jña	who knows it
+mad+sama	like me
+dvaita+mūla	root of duality
+cit+rasa	essence of consciousness
+cit+ātman	the conscious self
+citta+vāta	wind of the mind
+vī+śoka	free of grief
+vī+tṛṣṇā	free of thirst
+vī+rāga	free of passion
+aho	oh
+akṛtika	uncontrived
+
+# chapters 2-20: senses that fit the Ashtavakra Gita
+no	not
+turīya	the fourth state
+śram:śrāntaḥ	tired
+anuśri:anuśritaḥ	bound up with
+aś:aśnan	eating
+sṛṣṭi	creation
+saṃsṛ:saṃsaran	wandering
+pralāpa	babble
+vikalp:vikalpitam	imagined
+śudh:śuddhasya	of the pure
+udbhū:udbhūtam	arisen
+kṣip:kṣiptaḥ	thrown
+hā:hīnaḥ	without
+vyavasthā:vyavasthitaḥ	established
+saṃhāra	dissolution
+avalamb	rely on
+anubhū:anubhūyeta	is experienced
+vid:vidyate	exists
+avaśiṣ:avaśiṣyate	remains
+śī:śayitaḥ	lying down
+śī:śete	lies down
+atirikta	separate
+uparam:uparamyatām	let it cease
+pramātṛ	knower
+nirvṛtti	cessation
+daiva	fate
+nirindriya	without senses
+aparokṣa	direct
+anavacchinna	unbounded
+asaṃsāra	free of samsara
+bhāvay	imagine
+saṃnidhā:saṃnihite	present
+dehavant	embodied
+kuśala	skilful
+dvitīya	second
+viśeṣa	difference
+bahis	outside
+nāma	indeed
+yathārtham	truly
+sādhaka	seeker
+guru	teacher
+sampad	riches
+kroḍa	lap
+prakāś:prakāśate	shines
+saṃsāravant	worldly
+prakṛta	natural
+mūḍha:amūḍhaḥ	not deluded
+ājīvam	all one's life
+ājīvana	livelihood
+jana+ākṛ	crowded
+sama	same
+prārabh:prārabdhāni	begun
+yat:yat	which
+bhṛtya	servant
+nirbodha	ignorance
+śraddhā:śraddhatsva	have faith!
+vicāra+su	with much reflection
+anuśri	to depend on, cling to
+vinirvṛ	to be content
+prāp+prāp+vinirvṛ	content with gained and ungained

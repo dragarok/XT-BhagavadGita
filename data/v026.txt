@@ -1,55 +1,130 @@
-V	bg	4.24		The Eternal the oblation, the Eternal the clarified butter, are offered in the Eternal thefire by the Eternal; unto the Eternal verily shall he go who in his action meditateth wholly upon the Eternal.	He who sees the Eternal beneath the transitory alone goes to the Eternal; all others remain bound in the world of forms.	ब्रह्मार्पणंब्रह्महविर्ब्रह्माग्नौब्रह्मणाहुतम्~।ब्रह्मैवतेनगन्तव्यंब्रह्मकर्मसमाधिना~॥ २४ ॥	9
-T	ब्रह्मार्पणं	ब्रह्म-अर्पणम्Brahman-inserting	ब्रह्म  (ब्रह्मन्)first part of a compoundpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)अर्पणम्  (अर्पण)noun, neuter nominative singularinserting; fixing; piercing; placing in or upon
-T	ब्रह्म	ब्रह्मBrahman	ब्रह्म  (ब्रह्मन्)noun, neuter nominative singularbrahmanpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)
-T	हविर्ब्रह्माग्नौ	ब्रह्म-हविःBrahman-oblationब्रह्म-अग्नौin Brahman-fire	ब्रह्म  (ब्रह्मन्)first part of a compoundpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)हविः  (हविस्)noun, neuter nominative singularan oblation or burnt offering; anything offered as an oblation with fire; water; fireब्रह्म  (ब्रह्मन्)first part of a compoundpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)अग्नौ  (अग्नि)noun, masculine locative singularfire; sacrificial fire (of three kinds); the number three; the god of fire
-T	ब्रह्मणा	ब्रह्मणाwith Brahman	ब्रह्मणा  (ब्रह्मन्)noun, masculine instrumental singularone who Prays; a devot or religious man; a Brâhman who is a knower of Vedic texts or spells; one versed in sacred knowledge
-T	हुतम्	हुतम्offered	हुतम्  (हु)participle, neuter nominative singularto sacrifice (esp. pour butter into the fire); to offer or present an oblation (acc. or gen.) to (dat.) or in; to sacrifice to
-T	ब्रह्मैव	ब्रह्मBrahmanएवindeed	ब्रह्म  (ब्रह्मन्)noun, neuter accusative singularpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)एवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	तेन	तेनby him	तेन  (तद्)pronoun, masculine instrumental singularthis; gleicher
-T	गन्तव्यं	गन्तव्यम्to be gone	गन्तव्यम्  (गम्)gerundive (to be ...), neuter nominative singularto go; to move; to approach; to understand
-T	ब्रह्मकर्मसमाधिना	ब्रह्म-कर्म-समाधिनाwith Brahman-action-samadhi	ब्रह्म  (ब्रह्मन्)first part of a compoundpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)कर्म  (कर्मन्)first part of a compoundact; action; performance; businessसमाधिना  (समाधि)noun, masculine instrumental singularputting together; joining or combining with (instr.); a joint or a particular position of the neck; union
-V	bg	4.25		Some Yogis offer up sacrifice to the Shining Ones; others sacrifice only by pouring sacrifice into the fire of the Eternal;	Literally, divine sacrifice.	दैवमेवापरेयज्ञंयोगिनःपर्युपासते~।ब्रह्माग्नावपरेयज्ञंयज्ञेनैवोपजुह्वति~॥ २५ ॥	7
-T	दैवमेवापरे	दैवम्divineएवindeedअपरेother	दैवम्  (दैव)adjective, masculine accusative singulardivine; sacred to the gods; royal; depending on fateएवparticleso; just so; exactly so (in the sense of the later evam); indeedअपरे  (अपर)pronoun, masculine locative singularthe other; another; future; next
-T	यज्ञं	यज्ञम्sacrifice	यज्ञम्  (यज्ञ)noun, masculine accusative singularworship; devotion; prayer; praise
-T	योगिनः	योगिनःyogis	योगिनः  (योगिन्)noun, masculine nominative plurala follower of the Yoga system; a Yogin (usually called Yogî) or contemplative saint; devotee; ascetic
-T	पर्युपासते	पर्युपासतेworship	पर्युपासते  (पर्युपास्)verb: present 3rd person pluralto sit round; to surround; to encompass; to be present at
-T	ब्रह्माग्नावपरे	ब्रह्म-अग्नौin Brahman-fireअपरेother	ब्रह्म  (ब्रह्मन्)first part of a compoundpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)अग्नौ  (अग्नि)noun, masculine locative singularfire; sacrificial fire (of three kinds); the number three; the god of fireअपरे  (अपर)pronoun, masculine nominative pluralthe other; another; future; next
-T	यज्ञं	यज्ञम्sacrifice	यज्ञम्  (यज्ञ)noun, masculine accusative singularworship; devotion; prayer; praise
-T	यज्ञेनैवोपजुह्वति	यज्ञेनwith sacrificeएवindeedउपजुह्वतिsacrifice	यज्ञेन  (यज्ञ)noun, masculine instrumental singularworship; devotion; prayer; praiseएवparticleso; just so; exactly so (in the sense of the later evam); indeedउपजुह्वति  (उपहु)verb: present 3rd person pluralto sacrifice or offer a libation in addition to
-V	bg	4.26		Some pour as sacrifice hearing and the other senses into the fires of restraint; some pour sound and the other objects of sense into the fires of the senses as sacrifice;		श्रोत्रादीनीन्द्रियाण्यन्येसंयमाग्निषुजुह्वति~।शब्दादीन्विषयानन्यइन्द्रियाग्निषुजुह्वति~॥ २६ ॥	6
-T	श्रोत्रादीनीन्द्रियाण्यन्ये	श्रोत्र-आदीनिorgan of hearing-beginningsइन्द्रियाणिsensesअन्येothers	श्रोत्रfirst part of a compoundthe organ of hearing; ear; auricle; the act of hearing or listening toआदीनि  (आदि)noun, neuter accusative pluralbeginning; commencement; a firstling; first-fruitsइन्द्रियाणि  (इन्द्रिय)noun, neuter accusative pluralpower; force; the quality which belongs especially to the mighty Indra; exhibition of powerअन्ये  (अन्य)pronoun, masculine nominative pluralother; another
-T	संयमाग्निषु	संयम-अग्निषुin holding together-fires	संयमfirst part of a compoundholding together; restraint; control; (esp.) control of the sensesअग्निषु  (अग्नि)noun, masculine locative pluralfire; sacrificial fire (of three kinds); the number three; the god of fire
-T	जुह्वति	जुह्वतिoffer	जुह्वति  (हु)verb: present 3rd person pluralto sacrifice (esp. pour butter into the fire); to offer or present an oblation (acc. or gen.) to (dat.) or in; to sacrifice to
-T	शब्दादीन्विषयानन्य	शब्द-आदीन्sound-beginningsविषयान्sense-objectsअन्येothers	शब्दfirst part of a compoundsoundnoise; voice; tone; noteआदीन्  (आदि)noun, masculine accusative pluraletc.beginning; commencement; a firstling; first-fruitsविषयान्  (विषय)noun, masculine accusative pluralobject of sensesphere (of influence or activity); dominion; kingdom; territoryअन्ये  (अन्य)pronoun, masculine nominative pluralotherother; another
-T	इन्द्रियाग्निषु	इन्द्रिय-अग्निषुin sense-fires	इन्द्रियfirst part of a compoundsense organpower; force; the quality which belongs especially to the mighty Indra; exhibition of powerअग्निषु  (अग्नि)noun, masculine locative pluralfirefire; sacrificial fire (of three kinds); the number three; the god of fire
-T	जुह्वति	जुह्वतिoffer	जुह्वति  (हु)verb: present 3rd person pluralsacrificeto sacrifice (esp. pour butter into the fire); to offer or present an oblation (acc. or gen.) to (dat.) or in; to sacrifice to
-V	bg	4.27		Others again into the wisdom-kindled fire of union attained by self-control, pour as sacrifice all the functions of the senses and the functions of life;		सर्वाणीन्द्रियकर्माणिप्राणकर्माणिचापरे~।आत्मसंयमयोगाग्नौजुह्वतिज्ञानदीपिते~॥ २७ ॥	6
-T	सर्वाणीन्द्रियकर्माणि	सर्वाणिallइन्द्रिय-कर्माणिsense-actions	सर्वाणि  (सर्व)pronoun, neuter accusative pluralwhole; entire; all; everyइन्द्रियfirst part of a compoundpower; force; the quality which belongs especially to the mighty Indra; exhibition of powerकर्माणि  (कर्मन्)noun, neuter accusative pluralact; action; performance; business
-T	प्राणकर्माणि	प्राण-कर्माणिbreath-actions	प्राणfirst part of a compoundthe breath of life; breath; respiration; lifeकर्माणि  (कर्मन्)noun, neuter accusative pluralact; action; performance; business
-T	चापरे	चandअपरेother	चconjunctionand; both; also; moreoverअपरे  (अपर)pronoun, masculine nominative pluralthe other; another; future; next
-T	आत्मसंयमयोगाग्नौ	आत्म-संयम-योग-अग्नौin self-holding together-yoga-fire	आत्म  (आत्मन्)first part of a compoundthe breath; the soul; principle of life and sensation; the individual soulसंयमfirst part of a compoundholding together; restraint; control; (esp.) control of the sensesयोगfirst part of a compoundthe act of yoking; joining; attaching; harnessingअग्नौ  (अग्नि)noun, masculine locative singularfire; sacrificial fire (of three kinds); the number three; the god of fire
-T	जुह्वति	जुह्वतिoffer	जुह्वति  (हु)verb: present 3rd person pluralto sacrifice (esp. pour butter into the fire); to offer or present an oblation (acc. or gen.) to (dat.) or in; to sacrifice to
-T	ज्ञानदीपिते	ज्ञान-दीपितेknowledge-ignited	ज्ञानfirst part of a compoundknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)दीपिते  (दीपय्)participle, masculine locative singularigniteto kindle; to set on fire; to inflame; to illuminate
-V	bg	4.28		Yet others the sacrifice of wealth, the sacrifice of austerity, the sacrifice of yoga, the sacrifice of silent reading and wisdom, men concentrated and of effectual vows;		द्रव्ययज्ञास्तपोयज्ञायोगयज्ञास्तथाऽपरे~।स्वाध्यायज्ञानयज्ञाश्चयतयःसंशितव्रताः~॥ २८ ॥	5
-T	द्रव्ययज्ञास्तपोयज्ञा	द्रव्य-यज्ञाःsubstance-sacrificesतपः-यज्ञाःausterity-sacrifices	द्रव्यfirst part of a compounda substance; thing; object; the ingredients or materials of anythingयज्ञाः  (यज्ञ)noun, masculine nominative pluralworship; devotion; prayer; praiseतपः  (तपस्)first part of a compoundwarmth; heat; pain; sufferingयज्ञाः  (यज्ञ)noun, masculine nominative pluralworship; devotion; prayer; praise
-T	योगयज्ञास्तथाऽपरे	योग-यज्ञाःyoga-sacrificesतथाlikewiseअपरेother	योगfirst part of a compoundthe act of yoking; joining; attaching; harnessingयज्ञाः  (यज्ञ)noun, masculine nominative pluralworship; devotion; prayer; praiseतथाadverbin that manner; so; thus; yesअपरे  (अपर)pronoun, masculine nominative pluralthe other; another; future; next
-T	स्वाध्यायज्ञानयज्ञाश्च	स्वाध्याय-ज्ञान-यज्ञाःscripture study-knowledge-sacrificesचand	स्वाध्यायfirst part of a compoundreciting or repeating or rehearsing to one's self; repetition or recitation of the Veda in a low voice to one's self; repeating the Veda aloudज्ञानfirst part of a compoundknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)यज्ञाः  (यज्ञ)noun, masculine nominative pluralworship; devotion; prayer; praiseचconjunctionand; both; also; moreover
-T	यतयः	यतयःascetics	यतयः  (यति)noun, masculine nominative plurala disposer; an ascetic; devotee; one who has restrained his passions and abandoned the world
-T	संशितव्रताः	संशित-व्रताःwhetted-vows	संशितfirst part of a compound (adjective)whetted; sharpened; pointed; sharpव्रताः  (व्रत)noun, masculine nominative pluralwill; command; law; ordinance
-V	bg	4.29		Yet others pour as sacrifice the outgoing breath in the incoming, and the incoming in the outgoing, restraining the flow of the outgoing andincoming breaths, solely absorbed in the control of breathing.	Prânâyâma, restraint of breath, a technical name for this practice.	अपानेजुह्वतिप्राणंप्राणेऽपानंतथाऽपरे~।प्राणापानगतीरुध्वाप्राणायामपरायणाः~॥ २९ ॥	8
-T	अपाने	अपानेin out-breath	अपाने  (अपान)noun, masculine locative singularthat of the five vital airs which goes downwards and out at the anus; the anus; name of a Sâman; ventris crepitus
-T	जुह्वति	जुह्वतिoffer	जुह्वति  (हु)verb: present 3rd person pluralto sacrifice (esp. pour butter into the fire); to offer or present an oblation (acc. or gen.) to (dat.) or in; to sacrifice to
-T	प्राणं	प्राणम्breath	प्राणम्  (प्राण)noun, masculine accusative singularthe breath of life; breath; respiration; life
-T	प्राणेऽपानं	प्राणेin breathअपानम्out-breath	प्राणे  (प्राण)noun, masculine locative singularthe breath of life; breath; respiration; lifeअपानम्  (अपान)noun, masculine accusative singularthat of the five vital airs which goes downwards and out at the anus; the anus; name of a Sâman; ventris crepitus
-T	तथाऽपरे	तथाlikewiseअपरेother	तथाadverbin that manner; so; thus; yesअपरे  (अपर)pronoun, masculine nominative pluralthe other; another; future; next
-T	प्राणापानगती	प्राण-अपान-गतीbreath-out-breath-goals	प्राणfirst part of a compoundthe breath of life; breath; respiration; lifeअपानfirst part of a compoundthat of the five vital airs which goes downwards and out at the anus; the anus; name of a Sâman; ventris crepitusगती  (गति)noun, feminine accusative dualgoing; moving; gait; deportment
-T	रुध्वा	रुद्ध्वाhaving obstructed	रुद्ध्वा  (रुध्)absolutive (having ...)to obstruct; to check; to arrest; to stop
-T	प्राणायामपरायणाः	प्राणायाम-परायणाःthree "breath-exercises"-devoted tos	प्राणायामfirst part of a compoundname of the three "breath-exercises" performed during Samdhyâपरायणाः  (परायण)noun, masculine nominative pluralfinal end or aim; last resort or refuge; principal object; chief matter
-V	bg	4.30		Others regular in food, pour as sacrifice their life-breaths in life-breaths. All these are knowers of sacrifice, and by sacrifice have destroyed their sins.		अपरेनियताहाराःप्राणान्प्राणेषुजुह्वति~।सर्वेऽप्येतेयज्ञविदोयज्ञक्षपितकल्मषाः~॥ ३० ॥	7
-T	अपरे	अपरेother	अपरे  (अपर)pronoun, masculine nominative pluralthe other; another; future; next
-T	नियताहाराः	नियत-आहाराःcontrolled-foods	नियत  (नियम्)first part of a compound (verb)to stop (trans.); to hold back; to detain with; to stop (intrans.)आहाराः  (आहार)noun, masculine nominative pluraltaking; fetching; bringing near; employing
-T	प्राणान्प्राणेषु	प्राणान्breathsप्राणेषुin breaths	प्राणान्  (प्राण)noun, masculine accusative pluralthe breath of life; breath; respiration; lifeप्राणेषु  (प्राण)noun, masculine locative pluralthe breath of life; breath; respiration; life
-T	जुह्वति	जुह्वतिoffer	जुह्वति  (हु)verb: present 3rd person pluralto sacrifice (esp. pour butter into the fire); to offer or present an oblation (acc. or gen.) to (dat.) or in; to sacrifice to
-T	सर्वेऽप्येते	सर्वेallअपिalsoएतेthese	सर्वे  (सर्व)pronoun, masculine nominative pluralwhole; entire; all; everyअपिparticlealso; moreover; besides; assuredlyएते  (एतद्)pronoun, masculine nominative pluralthis
-T	यज्ञविदो	यज्ञ-विदःsacrifice-know	यज्ञfirst part of a compoundworship; devotion; prayer; praiseविदः  (विद्)adjective, masculine nominative pluralknowing; understanding; a knower
-T	यज्ञक्षपितकल्मषाः	यज्ञ-क्षपित-कल्मषाःsacrifice-destroyed-impurities	यज्ञfirst part of a compoundworship; devotion; prayer; praiseक्षपित  (क्षपय्)first part of a compound (verb)to destroy; to ruin; to weaken; to make an end ofकल्मषाः  (कल्मष)noun, masculine nominative plurala particular hell; stain; dirt; dregs
+V	bg	7.26		I know the beings that are past, that are present, that are to come, O Arjuna, but no one knoweth Me.		वेदाहंसमतीतानिवर्तमानानिचार्जुन~।भविष्याणिचभूतानिमांतुवेदनकश्चन~॥ २६ ॥	12
+T	वेदाहं	वेदI knewअहम्I	वेद191know26अहम्21I2
+T	समतीतानि	समतीतानिelapsed	समतीतानि156elapse1570
+T	वर्तमानानि	वर्तमानानिabiding	वर्तमानानि166happen140
+T	चार्जुन	चandअर्जुनO Arjuna	च4and1अर्जुन16Arjuna93
+T	भविष्याणि	भविष्याणिfuture	भविष्याणि98future2976
+T	च	चand	च4and1
+T	भूतानि	भूतानिbeings	भूतानि55being35
+T	मां	माम्me	माम्38I2
+T	तु	तुbut	तु1but23
+T	वेद	वेदknew	वेद41know26
+T	न	नnot	न1not0
+T	कश्चन	कश्चनanyone	कश्चन10any(a)411
+V	bg	7.27		By the delusion of the pairs of opposites, sprung from attraction and repulsion, O Bhârata, all beings walk this universe wholly deluded, O Parantapa.		इच्छाद्वेषसमुत्थेनद्वन्द्वमोहेनभारत~।सर्वभूतानिसम्मोहंसर्गेयान्तिपरन्तप~॥ २७ ॥	8
+T	इच्छाद्वेषसमुत्थेन	इच्छा-द्वेष-समुत्थेनdesire-hatred-caused	इच्छा0desire495द्वेष0hate812समुत्थेन105caused3346
+T	द्वन्द्वमोहेन	द्वंद्व-मोहेनwith duality-delusion	द्वंद्व0dualism623मोहेन44delusion156
+T	भारत	भारतO Bharata	भारत16Bhârata99
+T	सर्वभूतानि	सर्व-भूतानिall-beings	सर्व13all(a)19भूतानि50being35
+T	सम्मोहं	संमोहम्bewilderment	संमोहम्9confusion573
+T	सर्गे	सर्गेin creation	सर्गे22Creation574
+T	यान्ति	यान्तिgo	यान्ति25enter (a state)79
+T	परन्तप	परंतपO scorcher of foes	परंतप84234
+V	bg	7.28		But those men of pure deeds, in whom sin is come to an end, they, freed from the delusive pairs of opposites, worship Me, steadfast in vows.		येषांत्वन्तगतंपापंजनानांपुण्यकर्मणाम्~।तेद्वन्द्वमोहनिर्मुक्ताभजन्तेमांदृढव्रताः~॥ २८ ॥	10
+T	येषां	येषाम्whose	येषाम्80who5
+T	त्वन्तगतं	तुbutअन्त-गतम्end-gone	तु1but23अन्त0end606गतम्29enter (a state)41
+T	पापं	पापम्sin	पापम्5sin192
+T	जनानां	जनानाम्of people	जनानाम्47people137
+T	पुण्यकर्मणाम्	पुण्य-कर्मणाम्of holy-actions	पुण्य8auspicious347कर्मणाम्47action8
+T	ते	तेthey	ते31he,she,it (pers. pron.)3
+T	द्वन्द्वमोहनिर्मुक्ता	द्वंद्व-मोह-निर्मुक्ताःduality-delusion-got rid of	द्वंद्व0dualism623मोह0delusion618निर्मुक्ताः48get rid of1410
+T	भजन्ते	भजन्तेworship	भजन्ते25worship172
+T	मां	माम्me	माम्38I2
+T	दृढव्रताः	दृढ-व्रताःfirm-vows	दृढ8resolute609व्रताः20vrata (vote)341
+V	bg	7.29		They who, refuged in Me, strive for liberation from birth and death, they know the Eternal, the whole Self-knowledge, and all action.		जरामरणमोक्षायमामाश्रित्ययतन्तिये~।तेब्रह्मतद्विदुःकृत्स्नमध्यात्मंकर्मचाखिलम्~॥ २९ ॥	10
+T	जरामरणमोक्षाय	जरा-मरण-मोक्षायfor old age-death-liberation	जरा0old age634मरण0death2054मोक्षाय89liberation128
+T	मामाश्रित्य	माम्meआश्रित्यhaving resorted to	माम्38I2आश्रित्य14call on242
+T	यतन्ति	यतन्तिstrive	यतन्ति25endeavor250
+T	ये	येwho	ये31who5
+T	ते	तेthey	ते31he,she,it (pers. pron.)3
+T	ब्रह्म	ब्रह्मBrahman	ब्रह्म11brahman33
+T	तद्विदुः	तत्thatविदुःknew	तत्24this3विदुः87know26
+T	कृत्स्नमध्यात्मं	कृत्स्नम्wholeअध्यात्मम्inner Self	कृत्स्नम्30whole273अध्यात्मम्11supreme spirit853
+T	कर्म	कर्मaction	कर्म11karman8
+T	चाखिलम्	चandअखिलम्entire	च4and1अखिलम्30whole638
+V	bg	7.30		They who know Me as the knowledge of the elements, as that of the Shining Ones, and as that of the Sacrifice, they harmonised in mind, know Me verily even in the time of forthgoing.	These six terms are: Brahman, Adhyâtma, Karma, Adhibhûta, Adhidaiva, Adhiyajna.Death - going forth from the body.	साधिभूताधिदैवंमांसाधियज्ञंचयेविदुः~।प्रयाणकालेऽपिचमांतेविदुर्युक्तचेतसः~॥ ३० ॥	11
+T	साधिभूताधिदैवं	सwithअधिभूत-अधिदैवम्physical being-divine being	स3with114अधिभूत0supreme spirit2076अधिदैवम्9îshvara1218
+T	मां	माम्me	माम्38I2
+T	साधियज्ञं	सwithअधियज्ञम्lord of sacrifice	स3with114अधियज्ञम्9adhiyajna852
+T	च	चand	च4and1
+T	ये	येwho	ये31who5
+T	विदुः	विदुःknew	विदुः87know26
+T	प्रयाणकालेऽपि	प्रयाण-कालेin departure-timeअपिalso	प्रयाण0death831काले22moment106अपि1even6
+T	च	चand	च4and1
+T	मां	माम्me	माम्38I2
+T	ते	तेthey	ते31he,she,it (pers. pron.)3
+T	विदुर्युक्तचेतसः	विदुःknewयुक्त-चेतसःharmonized-minds	विदुः87know26युक्त19to practice Yoga37चेतसः20mind136
+V	bg	8.1	Arjuna said:	What is that Eternal, what Self-knowledge, what Action, O Purushottama? And what is declared to be the knowledge of the Elements, what is called the knowledge of the Shining Ones?	Brahman.Adhyâtma.Karma.Adhibhûta.Adhidaiva.	अर्जुनउवाच~।किंतद्ब्रह्मकिमध्यात्मंकिंकर्मपुरुषोत्तम~।अधिभूतंचकिंप्रोक्तमधिदैवंकिमुच्यते~॥ १ ॥	13
+T	अर्जुन	अर्जुनःArjuna	अर्जुनः287
+T	उवाच	उवाचsaid	उवाच4111
+T	किं	किम्what	किम्1727
+T	तद्ब्रह्म	तत्thatब्रह्मBrahman	तत्173ब्रह्म533
+T	किमध्यात्मं	किम्whatअध्यात्मम्inner Self	किम्1727अध्यात्मम्5853
+T	किं	किम्what	किम्1727
+T	कर्म	कर्मaction	कर्म58
+T	पुरुषोत्तम	पुरुषोत्तमO Supreme Person	पुरुषोत्तम16839
+T	अधिभूतं	अधिभूतम्physical being	अधिभूतम्51219
+T	च	चand	च41
+T	किं	किम्what	किम्1727
+T	प्रोक्तमधिदैवं	प्रोक्तम्declaredअधिदैवम्divine being	प्रोक्तम्29126अधिदैवम्51218
+T	किमुच्यते	किम्whatउच्यतेis said	किम्1727उच्यते3711
+V	bg	8.2		What is the knowledge of Sacrifice in this body, and how, O, Madhusûdana? And how, at the time of forthgoing art Thou known by the Self-controlled?	Adhiyajna.	अधियज्ञःकथंकोऽत्रदेहेऽस्मिन्मधुसूदन~।प्रयाणकालेचकथंज्ञेयोऽसिनियतात्मभिः~॥ २ ॥	9
+T	अधियज्ञः	अधियज्ञःlord of sacrifice	अधियज्ञः2852
+T	कथं	कथम्how	कथम्3124
+T	कोऽत्र	कःwhoअत्रhere	कः1027अत्र3198
+T	देहेऽस्मिन्मधुसूदन	देहेin bodyअस्मिन्in thisमधुसूदनO Madhusudana	देहे2265अस्मिन्12616मधुसूदन16587
+T	प्रयाणकाले	प्रयाण-कालेin departure-time	प्रयाण0831काले22106
+T	च	चand	च41
+T	कथं	कथम्how	कथम्3124
+T	ज्ञेयोऽसि	ज्ञेयःto be knownअसिyou are	ज्ञेयः9134असि5112
+T	नियतात्मभिः	नियत-आत्मभिःwith controlled-selves	नियत19209आत्मभिः707
+V	bg	8.3	The Blessed Lord said:	The indestructible, the supreme is the Eternal; His essential nature is called Self-knowledge; the emanation that causes the birth of beings is named Action;	Brahman.Adhyâtma.Karma.	श्रीभगवानुवाच~।अक्षरंब्रह्मपरमंस्वभावोऽध्यात्ममुच्यते~।भूतभावोद्भवकरोविसर्गःकर्मसंज्ञितः~॥ ३ ॥	8
+T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री073भगवान्267उवाच4111
+T	अक्षरं	अक्षरम्imperishable	अक्षरम्18306
+T	ब्रह्म	ब्रह्मBrahman	ब्रह्म533
+T	परमं	परमम्supreme	परमम्1898
+T	स्वभावोऽध्यात्ममुच्यते	स्वभावःown natureअध्यात्मम्inner Selfउच्यतेis said	स्वभावः2180अध्यात्मम्5853उच्यते3711
+T	भूतभावोद्भवकरो	भूत-भाव-उद्भव-करःbeen-state-arising-making	भूत1920भाव0181उद्भव01807करः6661
+T	विसर्गः	विसर्गःsending forth	विसर्गः23192
+T	कर्मसंज्ञितः	कर्म-संज्ञितःaction-called	कर्म08संज्ञितः61030
+V	bg	8.4		Knowledge of the Elements concerns My perishable nature, and knowledge of the Shining Ones concerns the life-giving energy; the knowledge of Sacrifice tells of Me, as wearing the body, O best of living beings.	Adhibhûta.Adhidaiva.Purusha, the male creative energy. The supreme Pursha is the Divine Man, the manifested God.Adhiyajna.	अधिभूतंक्षरोभावःपुरुषश्चाधिदैवतम्~।अधियज्ञोऽहमेवात्रदेहेदेहभृतांवर~॥ ४ ॥	8
+T	अधिभूतं	अधिभूतम्physical being	अधिभूतम्51219
+T	क्षरो	क्षरःperishable	क्षरः6671
+T	भावः	भावःstate	भावः254
+T	पुरुषश्चाधिदैवतम्	पुरुषःpersonचandअधिदैवतम्?	पुरुषः281च41अधिदैवतम्52186
+T	अधियज्ञोऽहमेवात्र	अधियज्ञःlord of sacrificeअहम्Iएवindeedअत्रhere	अधियज्ञः2852अहम्212एव14अत्र3198
+T	देहे	देहेin body	देहे2265
+T	देहभृतां	देहभृताम्of embodied ones	देहभृताम्471369
+T	वर	वरO choicest	वर841743
+V	bg	8.5		And he who, casting off the body, goeth forth thinking upon Me only at the time of the end, he entereth into My being: there is no doubt of that.		अन्तकालेचमामेवस्मरन्मुक्त्वाकलेवरम्~।यःप्रयातिसमद्भावंयातिनास्त्यत्रसंशयः~॥ ५ ॥	12
+T	अन्तकाले	अन्त-कालेin end-time	अन्त0606काले22106
+T	च	चand	च41
+T	मामेव	माम्meएवindeed	माम्382एव14
+T	स्मरन्मुक्त्वा	स्मरन्rememberingमुक्त्वाhaving freed	स्मरन्40232मुक्त्वा1445
+T	कलेवरम्	कलेवरम्body	कलेवरम्111308
+T	यः	यःwho	यः105
+T	प्रयाति	प्रयातिdeparts	प्रयाति7708
+T	स	सhe	स103
+T	मद्भावं	मद्-भावम्my-state	मत्132भावम्954
+T	याति	यातिgoes	याति779
+T	नास्त्यत्र	नnotअस्तिisअत्रhere	न10अस्ति712अत्र3198
+T	संशयः	संशयःdoubt	संशयः2297
+V	bg	8.6		Whosoever at the end abandoneth the body, thinking upon any being, to that being only he goeth, O Kaunteya, ever to that conformed in nature.		यंयंवापिस्मरन्भावंत्यजत्यन्तेकलेवरम्~।तंतमेवैतिकौन्तेयसदातद्भावभावितः~॥ ६ ॥	11
+T	यं	यम्whom	यम्465
+T	यं	यम्whom	यम्465
+T	वापि	वाorअपिalso	वा414अपि16
+T	स्मरन्भावं	स्मरन्rememberingभावम्state	स्मरन्40232भावम्954
+T	त्यजत्यन्ते	त्यजतिabandonsअन्तेin end	त्यजति761अन्ते22133
+T	कलेवरम्	कलेवरम्body	कलेवरम्111308
+T	तं	तम्him	तम्463
+T	तमेवैति	तम्himएवindeedएतिgoes	तम्463एव14एति7272
+T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेय1690
+T	सदा	सदाalways	सदा3196
+T	तद्भावभावितः	तद्-भाव-भावितःthat-state-nourished	तत्133भाव0181भावितः15455
+V	bg	8.7		Therefore at all times think upon Me only and fight. With mind and Reason set on Me, without doubt thou shalt come to Me.	Manah.Buddhi.	तस्मात्सर्वेषुकालेषुमामनुस्मरयुध्यच~।मय्यर्पितमनोबुद्धिर्मामेवैष्यस्यसंशयम्~॥ ७ ॥	6
+T	तस्मात्सर्वेषु	तस्मात्thereforeसर्वेषुall	तस्मात्377सर्वेषु11424
+T	कालेषु	कालेषुin times	कालेषु58106
+T	मामनुस्मर	माम्meअनुस्मरremember!	माम्382अनुस्मर26856
+T	युध्य	युध्यfight!	युध्य26337
+T	च	चand	च41
+T	मय्यर्पितमनोबुद्धिर्मामेवैष्यस्यसंशयम्	मयिin meअर्पित-मनः-बुद्धिःdirected-mind-intellectमाम्meएवindeedएष्यसिyou will goअसंशयःcertain	मयि61I2अर्पित19direct1255मनः032बुद्धिः242माम्382एव14एष्यसि64272असंशयः61266

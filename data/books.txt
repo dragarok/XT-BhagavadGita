@@ -28,6 +28,31 @@ C	ys	4	33	Independence	कैवल्यपादः
 A	ys	Sanskrit text, translation and commentary: Swami Vivekananda, Raja-Yoga (1896), Patanjali's Yoga Aphorisms, public domain, as proofread on Wikisource (The Complete Works of Swami Vivekananda, volume 1).
 A	ys	Padachheda, grammar and meanings: the Digital Corpus of Sanskrit (DCS), Oliver Hellwig 2010-2024, CC BY 4.0. The corpus leaves some sutras out and analyses others only in part; those were analysed for this app in the same terms.
 A	ys	The numbering is Vivekananda's: 51, 55, 56 and 33 sutras. He counts 3.22, and gives the disputed 4.16 in a note, so his 4.16 to 4.33 are 4.17 to 4.34 in most editions.
+B	av	The Ashtavakra Gita	अष्टावक्रगीता	Ashtavakra Gita	Ashtavakra	Chapter	verse	verses	Richards translation, padachheda	notes
+C	av	1	20	Janaka: How is knowledge to be acquired?	प्रथमं प्रकरणम्
+C	av	2	25	Janaka: Truly I am spotless and at peace, the awareness beyond natural...	द्वितीयं प्रकरणम्
+C	av	3	14	Ashtavakra: Knowing yourself as truly one and indestructible, how could a wise...	तृतीयं प्रकरणम्
+C	av	4	6	Ashtavakra: Certainly the wise person of self-knowledge, playing the game of...	चतुर्थं प्रकरणम्
+C	av	5	4	Ashtavakra: You are not bound by anything.	पञ्चमं प्रकरणम्
+C	av	6	4	Ashtavakra: I am infinite like space, and the natural world is like a jar.	षष्ठं प्रकरणम्
+C	av	7	5	Janaka: It is in the infinite ocean of myself that the world bark wanders...	सप्तमं प्रकरणम्
+C	av	8	4	Ashtavakra: Bondage is when the mind longs for something, grieves about...	अष्टमं प्रकरणम्
+C	av	9	8	Ashtavakra: Knowing when the dualism of things done and undone has been put to...	नवमं प्रकरणम्
+C	av	10	8	Ashtavakra: Abandoning desire, the enemy, along with gain, itself so full of...	दशमं प्रकरणम्
+C	av	11	8	Ashtavakra: Unmoved and undistressed, realising that being, non-being and...	एकादशं प्रकरणम्
+C	av	12	8	Janaka: First of all I was averse to physical activity, then to lengthy...	द्वादशं प्रकरणम्
+C	av	13	7	Janaka: The inner freedom of having nothing is hard to achieve, even with...	त्रयोदशं प्रकरणम्
+C	av	14	4	Janaka: He who by nature is empty minded, and who thinks of things only...	चतुर्दशं प्रकरणम्
+C	av	15	20	Ashtavakra: While a man of pure intelligence may achieve the goal by the most...	पञ्चदशं प्रकरणम्
+C	av	16	11	Ashtavakra: My son, you may recite or listen to countless scriptures, but you...	षोडशं प्रकरणम्
+C	av	17	20	Ashtavakra: He who is content, with purified senses, and always enjoys solitude,...	सप्तदशं प्रकरणम्
+C	av	18	100	Ashtavakra: Praise be to that by the awareness of which delusion itself becomes...	अष्टादशं प्रकरणम्
+C	av	19	8	Janaka: Using the tweezers of the knowledge of the truth I have managed to...	एकोनविंशं प्रकरणम्
+C	av	20	14	Janaka: In my unblemished nature there are no elements, no body, no...	विंशं प्रकरणम्
+A	av	Translation: John Richards (1994), presented by him to the public domain, as on Wikisource.
+A	av	Sanskrit text, padachheda, grammar and meanings: the Digital Corpus of Sanskrit (DCS), Oliver Hellwig 2010-2024, CC BY 4.0, which has the whole text verse by verse; the Devanagari is written from it. Eight verses where the corpus has a typo or leaves words out were analysed for this app.
+A	av	The book has no chapter titles: a chapter is listed by who speaks and the first words of its translation.
 A	*	The short meaning under each word is a gloss made for this app from the word analysis. Long press a word for its full grammar and dictionary meanings.
 A	*	Devanagari: drawn by the reader with the .ttf picked in Ink App settings (Tiro Devanagari Hindi, SIL Open Font License).
 A	*	Everything is on the reader: no Wi-Fi is used.
+X	173

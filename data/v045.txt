@@ -1,76 +1,129 @@
-V	bg	8.14		He who constantly thinketh upon Me, not thinking ever of another, of him I am easily reached, O Pârtha, of this ever-harmonised Yogî.		अनन्यचेताःसततंयोमांस्मरतिनित्यशः~।तस्याहंसुलभःपार्थनित्ययुक्तस्ययोगिनः~॥ १४ ॥	11
-T	अनन्यचेताः	अनन्य-चेताःnot other-mind	अन्negative prefixnotnot; un-; in-अन्यfirst part of a compound (pronoun)other; anotherचेताः  (चेतस्)noun, masculine nominative singularsplendour; consciousness; intelligence; thinking soul
-T	सततं	सततम्always	सततम्adverbalways
-T	यो	यःwho	यः  (यद्)pronoun, masculine nominative singularwhat; which; who
-T	मां	माम्me	माम्  (मद्)pronoun, accusative singularI; we
-T	स्मरति	स्मरतिremembers	स्मरति  (स्मृ)verb: present 3rd person singularto remember; to recollect; to bear in mind; to think of
-T	नित्यशः	नित्यशःalways	नित्यशः  (नित्यशस्)adverbalways; constantly; eternally
-T	तस्याहं	तस्यhisअहम्I	तस्य  (तद्)pronoun, masculine genitive singularthis; gleicherअहम्  (मद्)pronoun, nominative singularI; we
-T	सुलभः	सुलभःeasy to be obtained	सुलभः  (सुलभ)adjective, masculine nominative singulareasy to be obtained; feasible; easy; common
-T	पार्थ	पार्थO son of Pritha	पार्थnoun, masculine vocative singularpatr. of Tânva; metron. of Yudhishthira; name of a king of Kashmîra (son of Pangu) and of another man; the tree Terminalia Arjuna
-T	नित्ययुक्तस्य	नित्य-युक्तस्यeternal-harmonized	नित्यfirst part of a compound (adjective)innate; native; one's own (opp. to arana); continualयुक्तस्य  (युज्)participle, masculine genitive singularto yoke or join or fasten or harness (horses or a chariot); to make ready; to prepare; to arrange
-T	योगिनः	योगिनःof yogi	योगिनः  (योगिन्)noun, masculine genitive singulara follower of the Yoga system; a Yogin (usually called Yogî) or contemplative saint; devotee; ascetic
-V	bg	8.15		Having come to Me, these Mahâtmâs come not again to birth, the place of pain, non-eternal; they have gone to the highest bliss.		मामुपेत्यपुनर्जन्मदुःखालयमशाश्वतम्~।नाप्नुवन्तिमहात्मानःसंसिद्धिंपरमांगताः~॥ १५ ॥	8
-T	मामुपेत्य	माम्meउपेत्यhaving come to	माम्  (मद्)pronoun, accusative singularI; weउपेत्य  (उपे)absolutive (having ...)to go or come or step near; to approach; to betake one's self to; to arrive at
-T	पुनर्जन्म	पुनर्जन्मrebirth	पुनर्जन्म  (पुनर्जन्मन्)noun, neuter accusative singularre-birth; metempsychosis; [alchemy]
-T	दुःखालयमशाश्वतम्	दुःख-आलयम्pain-houseअशाश्वतम्not permanent	दुःखfirst part of a compounduneasiness; pain; sorrow; troubleआलयम्  (आलय)noun, masculine accusative singulara house; dwelling; a receptacle; asylumअशाश्वतम्  (अशाश्वत)adjective, masculine accusative singularnot permanent or eternal; transient
-T	नाप्नुवन्ति	नnotआप्नुवन्तिobtain	नparticlenot; no; nor; neitherआप्नुवन्ति  (आप्)verb: present 3rd person pluralto reach; to overtake; to meet with; to fall upon
-T	महात्मानः	महात्मानःgreat-souled	महात्मानः  (महात्मन्)adjective, masculine nominative pluralmagnanimous; having a great or noble nature; high-minded; noble
-T	संसिद्धिं	संसिद्धिम्perfection	संसिद्धिम्  (संसिद्धि)noun, feminine accusative singularcomplete accomplishment or fulfilment; perfection; success; perfect state
-T	परमां	परमाम्supreme	परमाम्  (परम)adjective, feminine accusative singularremotest; extreme; last; chief
-T	गताः	गताःgone	गताः  (गम्)participle, masculine nominative pluralto go; to move; to approach; to understand
-V	bg	8.16		The worlds, beginning with the world of Brahmâ, they come and go, O Arjuna; but he who cometh unto Me, O Kaunteya, he knoweth birth no more.		आब्रह्मभुवनाल्लोकाःपुनरावर्तिनोऽर्जुन~।मामुपेत्यतुकौन्तेयपुनर्जन्मनविद्यते~॥ १६ ॥	8
-T	आब्रह्मभुवनाल्लोकाः	आup toब्रह्म-भुवनात्from Brahman-beingलोकाःworlds	आpreposition(prep.) up to; (prep.) until; ah!ब्रह्म  (ब्रह्मन्)first part of a compoundone who Prays; a devot or religious man; a Brâhman who is a knower of Vedic texts or spells; one versed in sacred knowledgeभुवनात्  (भुवन)noun, neuter ablative singulara being; living creature; man; mankindलोकाः  (लोक)noun, masculine nominative pluralfree or open space; room; place; scope
-T	पुनरावर्तिनोऽर्जुन	पुनरावर्तिनःreturningअर्जुनO Arjuna	पुनरावर्तिनः  (पुनरावर्तिन्)adjective, masculine genitive singularreturning (to mundane existence); leading back (to mundane existence); subject to successive birthsअर्जुनnoun, masculine vocative singulara peacock; cutaneous disease; Terminalia arjuna Bedd.; name of a man
-T	मामुपेत्य	माम्meउपेत्यhaving come to	माम्  (मद्)pronoun, accusative singularI; weउपेत्य  (उपे)absolutive (having ...)to go or come or step near; to approach; to betake one's self to; to arrive at
-T	तु	तुbut	तुparticledo; now; then; but
-T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेयnoun, masculine vocative singularmetron. from Kuntî; name of Yudhishthira; Bhîmasena; Arjuna
-T	पुनर्जन्म	पुनर्जन्मrebirth	पुनर्जन्म  (पुनर्जन्मन्)noun, neuter nominative singularre-birth; metempsychosis; [alchemy]
-T	न	नnot	नparticlenot; no; nor; neither
-T	विद्यते	विद्यतेis known	विद्यते  (विद्)verb: passive present 3rd person singularto find; to discover; to meet or fall in with; to obtain
-V	bg	8.17		The people who know the day of Brahmâ, a thousand ages in duration, and the night a thousand ages in ending, they know day and night.	Yugas.	सहस्रयुगपर्यन्तमहर्यद्ब्रह्मणोविदुः~।रात्रिंयुगसहस्रान्तांतेऽहोरात्रविदोजनाः~॥ १७ ॥	6
-T	सहस्रयुगपर्यन्तमहर्यद्ब्रह्मणो	सहस्र-युग-पर्यन्तम्thousand-age-circuitअहःdayयत्whichब्रह्मणःof Brahman	सहस्रfirst part of a compound (number)a thousandth; the thousandthयुगfirst part of a compounda yoke; a pair; couple; braceपर्यन्तम्  (पर्यन्त)noun, neuter accusative singularcircuit; edge; border; sideअहः  (अहर्)noun, neuter accusative singulara dayयत्  (यद्)pronoun, neuter accusative singularwhat; which; whoब्रह्मणः  (ब्रह्मन्)noun, masculine genitive singularone who Prays; a devot or religious man; a Brâhman who is a knower of Vedic texts or spells; one versed in sacred knowledge
-T	विदुः	विदुःknew	विदुः  (विद्)verb: perfect 3rd person pluralto know; to understand; to learn; to be conscious of
-T	रात्रिं	रात्रिम्night	रात्रिम्  (रात्रि)noun, feminine accusative singularnight; the darkness or stillness of night (often personified); turmeric; name of a river in Krauncadvîpa
-T	युगसहस्रान्तां	युग-सहस्र-अन्ताम्age-thousand-end	युगfirst part of a compounda yoke; a pair; couple; braceसहस्रfirst part of a compound (number)a thousandth; the thousandthअन्ताम्  (अन्त)noun, feminine accusative singularend; limit; boundary; term
-T	तेऽहोरात्रविदो	तेtheyअहर्-रात्र-विदःday-= râtri-know	ते  (तद्)pronoun, masculine nominative pluralthis; gleicherअहः  (अहर्)first part of a compounda dayरात्रfirst part of a compound= râtriविदः  (विद्)adjective, masculine nominative pluralknowing; understanding; a knower
-T	जनाः	जनाःpeople	जनाः  (जन)noun, masculine nominative pluralliving being; man; person; name of a man
-V	bg	8.18		From the unmanifested all the manifested stream forth at the coming of day; at the coming of night they dissolve, even in That called the unmanifested.		अव्यक्ताद्व्यक्तयःसर्वाःप्रभवन्त्यहरागमे~।रात्र्यागमेप्रलीयन्तेतत्रैवाव्यक्तसंज्ञके~॥ १८ ॥	6
-T	अव्यक्ताद्व्यक्तयः	अव्यक्तात्from unmanifestव्यक्तयःmanifestations	अव्यक्तात्  (अव्यक्त)noun, neuter ablative singular(in Sânkhya phil.) "the unevolved (Evolver of all things)"; the primary germ of natureव्यक्तयः  (व्यक्ति)noun, feminine nominative pluralvisible appearance or manifestation; becoming evident or known or public; specific appearance; distinctness
-T	सर्वाः	सर्वाःall	सर्वाः  (सर्व)pronoun, feminine nominative pluralwhole; entire; all; every
-T	प्रभवन्त्यहरागमे	प्रभवन्तिcome forthअहर्-आगमेin day-coming	प्रभवन्ति  (प्रभू)verb: present 3rd person pluralto come forth; to spring up; to arise or originate from (abl.); to appearअहः  (अहर्)first part of a compounda dayआगमे  (आगम)noun, masculine locative singulararrival; coming; approach; origin
-T	रात्र्यागमे	रात्रि-आगमेin night-coming	रात्रिfirst part of a compoundnight; the darkness or stillness of night (often personified); turmeric; name of a river in Krauncadvîpaआगमे  (आगम)noun, masculine locative singulararrival; coming; approach; origin
-T	प्रलीयन्ते	प्रलीयन्तेdissolve	प्रलीयन्ते  (प्रली)verb: present 3rd person pluralto become dissolved or reabsorbed into; to disappear; to perish
-T	तत्रैवाव्यक्तसंज्ञके	तत्रthereएवindeedअव्यक्त-संज्ञकेunmanifest-benannt nach	तत्रadverbin that place; there (in comp.); thither; to that placeएवparticleso; just so; exactly so (in the sense of the later evam); indeedअव्यक्तfirst part of a compound(in Sânkhya phil.) "the unevolved (Evolver of all things)"; the primary germ of natureसंज्ञके  (संज्ञक)adjective, masculine locative singularbenannt nach; ... Namen besitzend
-V	bg	8.19		This multitude of beings, going forth repeatedly, is dissolved at the coming of night: by ordination, O Pârtha, it streams forth at the coming of day.		भूतग्रामःसएवायंभूत्वाभूत्वाप्रलीयते~।रात्र्यागमेऽवशःपार्थप्रभवत्यहरागमे~॥ १९ ॥	9
-T	भूतग्रामः	भूत-ग्रामःbeing-multitude	भूतfirst part of a compoundthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased personग्रामः  (ग्राम)noun, masculine nominative singularan inhabited place; village; hamlet; the collective inhabitants of a place
-T	स	सःhe	सः  (तद्)pronoun, masculine nominative singularthis; gleicher
-T	एवायं	एवindeedअयम्this	एवparticleso; just so; exactly so (in the sense of the later evam); indeedअयम्  (इदम्)pronoun, masculine nominative singularthis; (near deictic pronoun in Vedic)
-T	भूत्वा	भूत्वाhaving been	भूत्वा  (भू)absolutive (having ...)to be; to become; to come into being; to happen
-T	भूत्वा	भूत्वाhaving been	भूत्वा  (भू)absolutive (having ...)to be; to become; to come into being; to happen
-T	प्रलीयते	प्रलीयतेdissolves	प्रलीयते  (प्रली)verb: present 3rd person singularto become dissolved or reabsorbed into; to disappear; to perish
-T	रात्र्यागमेऽवशः	रात्रि-आगमेin night-comingअवशःhelpless	रात्रिfirst part of a compoundnight; the darkness or stillness of night (often personified); turmeric; name of a river in Krauncadvîpaआगमे  (आगम)noun, masculine locative singulararrival; coming; approach; originअवशः  (अवश)adjective, masculine nominative singularunsubmissive to another's will; independent; unrestrained; free
-T	पार्थ	पार्थO son of Pritha	पार्थnoun, masculine vocative singularpatr. of Tânva; metron. of Yudhishthira; name of a king of Kashmîra (son of Pangu) and of another man; the tree Terminalia Arjuna
-T	प्रभवत्यहरागमे	प्रभवतिcomes forthअहर्-आगमेin day-coming	प्रभवति  (प्रभू)verb: present 3rd person singularto come forth; to spring up; to arise or originate from (abl.); to appearअहः  (अहर्)first part of a compounda dayआगमे  (आगम)noun, masculine locative singulararrival; coming; approach; origin
-V	bg	8.20		Therefore verily there existeth, higher than that unmanifested, another unmanifested, eternal, which in the destroying of all beings, is not destroyed.		परस्तस्मात्तुभावोऽन्योऽव्यक्तोऽव्यक्तात्सनातनः~।यःससर्वेषुभूतेषुनश्यत्सुनविनश्यति~॥ २० ॥	9
-T	परस्तस्मात्तु	परःsupremeतस्मात्from himतुbut	परः  (पर)pronoun, masculine nominative singularfar; remote; opposite; previousतस्मात्  (तद्)pronoun, masculine ablative singularthis; gleicherतुparticledo; now; then; but
-T	भावोऽन्योऽव्यक्तोऽव्यक्तात्सनातनः	भावःstateअन्यःotherअव्यक्तःunmanifestअव्यक्तात्unmanifestसनातनःeternal	भावः  (भाव)noun, masculine nominative singularbecoming; being; existing; occurringअन्यः  (अन्य)pronoun, masculine nominative singularother; anotherअव्यक्तः  (अव्यक्त)adjective, masculine nominative singularundeveloped; not manifest; unapparent; indistinctअव्यक्तात्  (अव्यक्त)adjective, masculine ablative singularundeveloped; not manifest; unapparent; indistinctसनातनः  (सनातन)adjective, masculine nominative singularperpetual; permanent; everlasting; primeval
-T	यः	यःwho	यः  (यद्)pronoun, masculine nominative singularwhat; which; who
-T	स	सhe	स  (तद्)pronoun, masculine nominative singularthis; gleicher
-T	सर्वेषु	सर्वेषुall	सर्वेषु  (सर्व)pronoun, masculine locative pluralwhole; entire; all; every
-T	भूतेषु	भूतेषुin beings	भूतेषु  (भूत)noun, masculine locative pluralthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased person
-T	नश्यत्सु	नश्यत्सुperishing	नश्यत्सु  (नश्)present participle, masculine locative pluralto be lost; to perish; to disappear; to be gone
-T	न	नnot	नparticlenot; no; nor; neither
-T	विनश्यति	विनश्यतिis destroyed	विनश्यति  (विनश्)verb: present 3rd person singularto be utterly lost; to perish; to disappear; to vanish
-V	bg	8.21		That unmanifested, "the Indestructible," It is called; It is named the highest Path. They who reach It return not. That is My supreme abode.		अव्यक्तोऽक्षरइत्युक्तस्तमाहुःपरमांगतिम्~।यंप्राप्यननिवर्तन्तेतद्धामपरमंमम~॥ २१ ॥	11
-T	अव्यक्तोऽक्षर	अव्यक्तःunmanifestअक्षरःimperishable	अव्यक्तः  (अव्यक्त)adjective, masculine nominative singularundeveloped; not manifest; unapparent; indistinctअक्षरः  (अक्षर)adjective, masculine nominative singularimperishable; unalterable
-T	इत्युक्तस्तमाहुः	इतिthusउक्तःsaidतम्himआहुःsaid	इतिparticlein this manner; thus (in its original signification iti refers to something that has been said or thought); soउक्तः  (वच्)participle, masculine nominative singularto speak; to say; to tell; to declareतम्  (तद्)pronoun, masculine accusative singularthis; gleicherआहुः  (अह्)verb: perfect 3rd person pluralto say; to call; to consider; to declare
-T	परमां	परमाम्supreme	परमाम्  (परम)adjective, feminine accusative singularremotest; extreme; last; chief
-T	गतिम्	गतिम्goal	गतिम्  (गति)noun, feminine accusative singulargoing; moving; gait; deportment
-T	यं	यम्whom	यम्  (यद्)pronoun, masculine accusative singularwhat; which; who
-T	प्राप्य	प्राप्यhaving attained	प्राप्य  (प्राप्)absolutive (having ...)to attain to; to reach; to arrive at; to meet with
-T	न	नnot	नparticlenot; no; nor; neither
-T	निवर्तन्ते	निवर्तन्तेturn back	निवर्तन्ते  (निवृत्)verb: present 3rd person pluralto turn back; to stop (trans. and intrans.); to return from (abl.) to; to return into life
-T	तद्धाम	तत्thatधामabode	तत्  (तद्)pronoun, neuter nominative singularthis; gleicherधाम  (धामन्)noun, neuter nominative singulardwelling-place; house; abode; domain (esp. seat of the gods)
-T	परमं	परमम्supreme	परमम्  (परम)adjective, neuter nominative singularremotest; extreme; last; chief
-T	मम	ममmy	मम  (मद्)pronoun, genitive singularI; we
+V	bg	14.9		Harmony attacheth to bliss, Motion to action O Bharata. Inertia, verily, having shrouded wisdom, attacheth on the contrary to heedlessness.		सत्त्वंसुखेसञ्जयतिरजःकर्मणिभारत~।ज्ञानमावृत्यतुतमःप्रमादेसञ्जयत्युत~॥ ९ ॥	11
+T	सत्त्वं	सत्त्वम्goodness	सत्त्वम्5178
+T	सुखे	सुखेin happiness	सुखे2753
+T	सञ्जयति	सञ्जयतिcauses to be attached	सञ्जयति71568
+T	रजः	रजःpassion	रजः5175
+T	कर्मणि	कर्मणिin action	कर्मणि278
+T	भारत	भारतO Bharata	भारत1699
+T	ज्ञानमावृत्य	ज्ञानम्knowledgeआवृत्यhaving covered	ज्ञानम्1129आवृत्य14241
+T	तु	तुbut	तु123
+T	तमः	तमःdarkness	तमः5138
+T	प्रमादे	प्रमादेin heedlessness	प्रमादे22707
+T	सञ्जयत्युत	सञ्जयतिcauses to be attachedउतalso	सञ्जयति71568उत4789
+V	bg	14.10		Now Harmony prevaileth, having overpowered Motion and Inertia, O Bhârata; now Motion, having overpowered Harmony and Inertia; and now Inertia, having overpowered Harmony and Motion.		रजस्तमश्चाभिभूयसत्त्वंभवतिभारत~।रजःसत्त्वंतमश्चैवतमःसत्त्वंरजस्तथा~॥ १० ॥	10
+T	रजस्तमश्चाभिभूय	रजःpassionतमःdarknessचandअभिभूयhaving overcome	रजः11175तमः11138च41अभिभूय141246
+T	सत्त्वं	सत्त्वम्goodness	सत्त्वम्5178
+T	भवति	भवतिis	भवति720
+T	भारत	भारतO Bharata	भारत1699
+T	रजः	रजःpassion	रजः11175
+T	सत्त्वं	सत्त्वम्goodness	सत्त्वम्11178
+T	तमश्चैव	तमःdarknessचandएवindeed	तमः5138च41एव14
+T	तमः	तमःdarkness	तमः11138
+T	सत्त्वं	सत्त्वम्goodness	सत्त्वम्11178
+T	रजस्तथा	रजःpassionतथाlikewise	रजः5175तथा325
+V	bg	14.11		When the wisdom-light streameth forth from all the gates of the body, then it may be known that Harmony is increasing.		सर्वद्वारेषुदेहेऽस्मिन्प्रकाशउपजायते~।ज्ञानंयदातदाविद्याद्विवृद्धंसत्त्वमित्युत~॥ ११ ॥	8
+T	सर्वद्वारेषु	सर्व-द्वारेषुin all-gates	सर्व1319द्वारेषु67440
+T	देहेऽस्मिन्प्रकाश	देहेin bodyअस्मिन्in thisप्रकाशःlight	देहे2765अस्मिन्13616प्रकाशः2546
+T	उपजायते	उपजायतेarises	उपजायते7517
+T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्529
+T	यदा	यदाwhen	यदा486
+T	तदा	तदाthen	तदा385
+T	विद्याद्विवृद्धं	विद्यात्should knowविवृद्धम्increased	विद्यात्5326विवृद्धम्291009
+T	सत्त्वमित्युत	सत्त्वम्goodnessइतिthusउतalso	सत्त्वम्5178इति117उत4789
+V	bg	14.12		Greed, outgoing energy, undertaking of actions, restlessness, desire - these are born of the increase of Motion, O best of the Bhâratas.		लोभःप्रवृत्तिरारंभःकर्मणामशमःस्पृहा~।रजस्येतानिजायन्तेविवृद्धेभरतर्षभ~॥ १२ ॥	8
+T	लोभः	लोभःgreed	लोभः2558
+T	प्रवृत्तिरारंभः	प्रवृत्तिःactivityआरम्भःundertaking	प्रवृत्तिः12193आरम्भः2878
+T	कर्मणामशमः	कर्मणाम्of actionsअशमःdisquietude	कर्मणाम्628अशमः22342
+T	स्पृहा	स्पृहाlonging	स्पृहा12350
+T	रजस्येतानि	रजसिin passionएतानिthese	रजसि27175एतानि13722
+T	जायन्ते	जायन्तेare born	जायन्ते25143
+T	विवृद्धे	विवृद्धेincreased	विवृद्धे1571009
+T	भरतर्षभ	भरत-ऋषभO best of the Bharatas	भरत0262ऋषभ16302
+V	bg	14.13		Darkness, stagnation and heedlessness and also delusion - these are born of the increase of Inertia, O joy of the Kurus.		अप्रकाशोऽप्रवृत्तिश्चप्रमादोमोहएवच~।तमस्येतानिजायन्तेविवृद्धेकुरुनन्दन~॥ १३ ॥	9
+T	अप्रकाशोऽप्रवृत्तिश्च	अप्रकाशःnot shiningअप्रवृत्तिःnot proceedingचand	अप्रकाशः62273अप्रवृत्तिः122278च41
+T	प्रमादो	प्रमादःheedlessness	प्रमादः2707
+T	मोह	मोहःdelusion	मोहः2156
+T	एव	एवindeed	एव14
+T	च	चand	च41
+T	तमस्येतानि	तमसिin darknessएतानिthese	तमसि27138एतानि13722
+T	जायन्ते	जायन्तेare born	जायन्ते25143
+T	विवृद्धे	विवृद्धेincreased	विवृद्धे1571009
+T	कुरुनन्दन	कुरु-नन्दनO joy of the Kurus	कुरु0621नन्दन16780
+V	bg	14.14		If Harmony verily prevaileth when the embodied goeth to dissolution, then he goeth forth to the spotless worlds of the great Sages.		यदासत्त्वेप्रवृद्धेतुप्रलयंयातिदेहभृत्~।तदोत्तमविदांलोकानमलान्प्रतिपद्यते~॥ १४ ॥	9
+T	यदा	यदाwhen	यदा486
+T	सत्त्वे	सत्त्वेin goodness	सत्त्वे27178
+T	प्रवृद्धे	प्रवृद्धेgrown	प्रवृद्धे157962
+T	तु	तुbut	तु123
+T	प्रलयं	प्रलयम्dissolution	प्रलयम्9548
+T	याति	यातिgoes	याति779
+T	देहभृत्	देहभृत्embodied one	देहभृत्21648
+T	तदोत्तमविदां	तदाthenउत्तम-विदाम्highest-know	तदा385उत्तम82119विदाम्75176
+T	लोकानमलान्प्रतिपद्यते	लोकान्worldsअमलान्spotlessप्रतिपद्यतेsets foot upon	लोकान्4251अमलान्83648प्रतिपद्यते72905
+V	bg	14.15		Having gone to dissolution in Motion, he is born among those attached to action; if dissolved in Inertia, he is born in the wombs of the senseless.		रजसिप्रलयंगत्वाकर्मसङ्गिषुजायते~।तथाप्रलीनस्तमसिमूढयोनिषुजायते~॥ १५ ॥	9
+T	रजसि	रजसिin passion	रजसि27175
+T	प्रलयं	प्रलयम्dissolution	प्रलयम्9548
+T	गत्वा	गत्वाhaving gone	गत्वा1441
+T	कर्मसङ्गिषु	कर्म-सङ्गिषुaction-hanging on	कर्म08सङ्गिषु1651566
+T	जायते	जायतेis born	जायते7143
+T	तथा	तथाlikewise	तथा325
+T	प्रलीनस्तमसि	प्रलीनःdissolvedतमसिin darkness	प्रलीनः15960तमसि27138
+T	मूढयोनिषु	मूढ-योनिषुin deluded-wombs	मूढ1983योनिषु117291
+T	जायते	जायतेis born	जायते7143
+V	bg	14.16		It is said the fruit of a good action is harmonious and spotless; verily the fruit of Motion is pain, and the fruit of Inertia unwisdom		कर्मणःसुकृतस्याहुःसात्त्विकंनिर्मलंफलम्~।रजसस्तुफलंदुःखमज्ञानंतमसःफलम्~॥ १६ ॥	10
+T	कर्मणः	कर्मणःof action	कर्मणः608
+T	सुकृतस्याहुः	सुwellकृतस्यdoneआहुःsaid	सु3130कृतस्य18013आहुः87271
+T	सात्त्विकं	सात्त्विकम्pure	सात्त्विकम्30179
+T	निर्मलं	निर्मलम्spotless	निर्मलम्302792
+T	फलम्	फलम्fruit	फलम्1182
+T	रजसस्तु	रजसःof passionतुbut	रजसः60175तु123
+T	फलं	फलम्fruit	फलम्1182
+T	दुःखमज्ञानं	दुःखम्painअज्ञानम्ignorance	दुःखम्1197अज्ञानम्11167
+T	तमसः	तमसःof darkness	तमसः60138
+T	फलम्	फलम्fruit	फलम्1182
+V	bg	14.17		From Harmony wisdom is born, and also greed from Motion; heedlessness and delusion are of Inertia and also unwisdom.		सत्त्वात्सञ्जायतेज्ञानंरजसोलोभएवच~।प्रमादमोहौतमसोभवतोऽज्ञानमेवच~॥ १७ ॥	10
+T	सत्त्वात्सञ्जायते	सत्त्वात्from goodnessसंजायतेarises	सत्त्वात्43178संजायते71029
+T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्529
+T	रजसो	रजसःfrom passion	रजसः43175
+T	लोभ	लोभःgreed	लोभः2558
+T	एव	एवindeed	एव14
+T	च	चand	च41
+T	प्रमादमोहौ	प्रमाद-मोहौheedlessness-delusions	प्रमाद0616मोहौ94156
+T	तमसो	तमसःfrom darkness	तमसः43138
+T	भवतोऽज्ञानमेव	भवतःareअज्ञानम्ignoranceएवindeed	भवतः22120अज्ञानम्5167एव14
+T	च	चand	च41
+V	bg	14.18		They rise upwards who are settled in Harmony; the Active dwell in the mid-most place: the Inert go downwards, enveloped in the vilest		ऊर्ध्वंगच्छन्तिसत्त्वस्थामध्येतिष्ठन्तिराजसाः~।जघन्यगुणवृत्तिस्थाअधोगच्छन्तितामसाः~॥ १८ ॥	10
+T	ऊर्ध्वं	ऊर्ध्वम्upward	ऊर्ध्वम्3810
+T	गच्छन्ति	गच्छन्तिgo	गच्छन्ति2541
+T	सत्त्वस्था	सत्त्व-स्थाःgoodness-abiding	सत्त्व0216स्थाः28104
+T	मध्ये	मध्येin middle	मध्ये27288
+T	तिष्ठन्ति	तिष्ठन्तिstand	तिष्ठन्ति2539
+T	राजसाः	राजसाःpassionate	राजसाः28157
+T	जघन्यगुणवृत्तिस्था	जघन्य-गुण-वृत्त-स्थाःhindmost-quality-behavior-abiding	जघन्य81844गुण0109वृत्त01726स्थाः28104
+T	अधो	अधःbelow	अधः3642
+T	गच्छन्ति	गच्छन्तिgo	गच्छन्ति2541
+T	तामसाः	तामसाःdull	तामसाः28170
+V	bg	14.19		When the Seer perceiveth no agent other than the qualities, and knoweth That which is higher than the qualities, he entereth into My Nature.	Gunas.Gunas.	नान्यंगुणेभ्यःकर्तारंयदाद्रष्टाऽनुपश्यति~।गुणेभ्यश्चपरंवेत्तिमद्भावंसोऽधिगच्छति~॥ १९ ॥	10
+T	नान्यं	नnotअन्यम्other	न10अन्यम्4650
+T	गुणेभ्यः	गुणेभ्यःfrom qualities	गुणेभ्यः135102
+T	कर्तारं	कर्तारम्doer	कर्तारम्33894
+T	यदा	यदाwhen	यदा486
+T	द्रष्टाऽनुपश्यति	द्रष्टाseeingअनुपश्यतिsees	द्रष्टा61372अनुपश्यति7644
+T	गुणेभ्यश्च	गुणेभ्यःfrom qualitiesचand	गुणेभ्यः135102च41
+T	परं	परम्supreme	परम्4630
+T	वेत्ति	वेत्तिknows	वेत्ति726
+T	मद्भावं	मद्-भावम्my-state	मत्132भावम्954
+T	सोऽधिगच्छति	सःheअधिगच्छतिattains	सः103अधिगच्छति7269
+V	bg	14.20		When the dweller in the body hath crossed over these three qualities, whence all bodies have been produced, liberated from birth, death, old age and sorrow, he drinketh the nectar of immortality.	Gunas.The Amrita.	गुणानेतानतीत्यत्रीन्देहीदेहसमुद्भवान्~।जन्ममृत्युजरादुःखैर्विमुक्तोऽमृतमश्नुते~॥ २० ॥	4
+T	गुणानेतानतीत्य	गुणान्qualitiesएतान्theseअतीत्यhaving transcended	गुणान्42102एतान्6822अतीत्य14422
+T	त्रीन्देही	त्रीन्threeदेहीembodied one	त्रीन्176321देही2222
+T	देहसमुद्भवान्	देह-समुद्भवान्body-arisings	देह0610समुद्भवान्42571
+T	जन्ममृत्युजरादुःखैर्विमुक्तोऽमृतमश्नुते	जन्म-मृत्यु-जरा-दुःखैःwith birth-death-old age-painsविमुक्तःliberatedअमृतम्immortalअश्नुतेattains	जन्म096मृत्यु0602जरा0634दुःखैः7797विमुक्तः15292अमृतम्11365अश्नुते7508
+V	bg	14.21	Arjuna said:	What are the marks of him who hath crossed over the three qualities, O Lord? How acteth he, and how doth he go beyond these three qualities?	Gunas.Gunas.	अर्जुनउवाच~।कैर्लिङ्गैस्त्रीन्गुणानेतानतीतोभवतिप्रभो~।किमाचारःकथंचैतांस्त्रीन्गुणानतिवर्तते~॥ २१ ॥	8
+T	अर्जुन	अर्जुनःArjuna	अर्जुनः287
+T	उवाच	उवाचsaid	उवाच4111
+T	कैर्लिङ्गैस्त्रीन्गुणानेतानतीतो	कैःby whatलिङ्गैःwith marksत्रीन्threeगुणान्qualitiesएतान्theseअतीतःtranscended	कैः18927लिङ्गैः773082त्रीन्176321गुणान्42102एतान्6822अतीतः15422
+T	भवति	भवतिis	भवति720
+T	प्रभो	प्रभोO lord	प्रभो16958
+T	किमाचारः	किमाचारःbeing of what conduct	किमाचारः62538
+T	कथं	कथम्how	कथम्3124
+T	चैतांस्त्रीन्गुणानतिवर्तते	चandएतान्theseत्रीन्threeगुणान्qualitiesअतिवर्ततेpasses beyond	च41एतान्6822त्रीन्176321गुणान्42102अतिवर्तते71216

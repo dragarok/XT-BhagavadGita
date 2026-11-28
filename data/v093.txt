@@ -1,76 +1,139 @@
-V	bg	18.45		Man reacheth perfection by each being intent on his own duty. Listen thou how perfection is won by him who is intent on his own duty.	Karma.Karma.	स्वेस्वेकर्मण्यभिरतःसंसिद्धिंलभतेनरः~।स्वकर्मनिरतःसिद्धिंयथाविन्दतितच्छृणु~॥ ४५ ॥	11
-T	स्वे	स्वेown	स्वे  (स्व)adjective, neuter locative singularown; one's own; related; akin
-T	स्वे	स्वेown	स्वे  (स्व)adjective, neuter locative singularown; one's own; related; akin
-T	कर्मण्यभिरतः	कर्मणिin actionअभिरतःdwelt	कर्मणि  (कर्मन्)noun, neuter locative singularact; action; performance; businessअभिरतः  (अभिरम्)participle, masculine nominative singularto dwell; to repose; to delight in; to be delighted
-T	संसिद्धिं	संसिद्धिम्perfection	संसिद्धिम्  (संसिद्धि)noun, feminine accusative singularcomplete accomplishment or fulfilment; perfection; success; perfect state
-T	लभते	लभतेobtains	लभते  (लभ्)verb: present 3rd person singularto take; to seize; to catch; to meet with
-T	नरः	नरःman	नरः  (नर)noun, masculine nominative singulara man; a male; a person; husband
-T	स्वकर्मनिरतः	स्व-कर्म-निरतःown-action-rested	स्वfirst part of a compound (adjective)own; one's own; related; akinकर्म  (कर्मन्)first part of a compoundact; action; performance; businessनिरतः  (निरम्)participle, masculine nominative singularto rest; to come to rest; to cease; to engage in
-T	सिद्धिं	सिद्धिम्success	सिद्धिम्  (सिद्धि)noun, feminine accusative singularaccomplishment; performance; fulfilment; complete attainment (of any object)
-T	यथा	यथाas	यथाparticleaccording; as; like
-T	विन्दति	विन्दतिknows	विन्दति  (विद्)verb: present 3rd person singularto find; to discover; to meet or fall in with; to obtain
-T	तच्छृणु	तत्thatशृणुhear!	तत्  (तद्)pronoun, neuter accusative singularthis; gleicherशृणु  (श्रु)verb: present imperative 2nd person singularto hear; to listen to; to study
-V	bg	18.46		He from whom is the emanation of beings, by Whom all This is pervaded, by worshipping Him in his own duty a man winneth perfection.	Karma.	यतःप्रवृत्तिर्भूतानांयेनसर्वमिदंततम्~।स्वकर्मणातमभ्यर्च्यसिद्धिंविन्दतिमानवः~॥ ४६ ॥	10
-T	यतः	यतःwhence	यतः  (यतस्)conjunctionfrom which or what; whence; whereof; wherefrom
-T	प्रवृत्तिर्भूतानां	प्रवृत्तिःactivityभूतानाम्of beings	प्रवृत्तिः  (प्रवृत्ति)noun, feminine nominative singularmoving onwards; advance; progress; coming forthभूतानाम्  (भूत)noun, neuter genitive pluralthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased person
-T	येन	येनby whom	येन  (यद्)pronoun, masculine instrumental singularwhat; which; who
-T	सर्वमिदं	सर्वम्allइदम्this	सर्वम्  (सर्व)pronoun, neuter nominative singularwhole; entire; all; everyइदम्pronoun, neuter nominative singularthis; (near deictic pronoun in Vedic)
-T	ततम्	ततम्pervaded	ततम्  (तन्)participle, neuter nominative singularto extend; to spread; to be diffused (as light) over; to shine
-T	स्वकर्मणा	स्व-कर्मणाwith own-action	स्वfirst part of a compound (adjective)own; one's own; related; akinकर्मणा  (कर्मन्)noun, neuter instrumental singularact; action; performance; business
-T	तमभ्यर्च्य	तम्himअभ्यर्च्यhaving praised	तम्  (तद्)pronoun, masculine accusative singularthis; gleicherअभ्यर्च्य  (अभ्यर्च्)absolutive (having ...)to praise; to celebrate in song (instr.); to worship; to reverence
-T	सिद्धिं	सिद्धिम्success	सिद्धिम्  (सिद्धि)noun, feminine accusative singularaccomplishment; performance; fulfilment; complete attainment (of any object)
-T	विन्दति	विन्दतिknows	विन्दति  (विद्)verb: present 3rd person singularto find; to discover; to meet or fall in with; to obtain
-T	मानवः	मानवःman	मानवः  (मानव)noun, masculine nominative singularman; patr. from manu (name of Nâbhânedishtha); name of a cosmic period; the children of men
-V	bg	18.47		Better is one's own duty though destitute of merits than the well-executed duty of another. He who doeth the duty laid down by his own nature incurreth not sin.	Dharma. There is a subtle difference in these words, here used almost interchangeably. Karma arises from the past; Dharma also so arises, but implies also the law by which the next step in evolution is made.Dharma. There is a subtle difference in these words, here used almost interchangeably. Karma arises from the past; Dharma also so arises, but implies also the law by which the next step in evolution is made.Karma.	श्रेयान्स्वधर्मोविगुणःपरधर्मात्स्वनुष्ठितात्~।स्वभावनियतंकर्मकुर्वन्नाप्नोतिकिल्बिषम्~॥ ४७ ॥	8
-T	श्रेयान्	श्रेयान्	
-T	स्वधर्मो	श्रेयान्betterस्वधर्मःown dharma	श्रेयान्  (श्रेयस्)adjective, masculine nominative singularmore splendid or beautiful; more excellent or distinguished; superior; preferableस्वधर्मः  (स्वधर्म)noun, masculine nominative singularone's own rights; one's own duty; peculiar property; peculiarity
-T	विगुणः	विगुणःwithout a string	विगुणः  (विगुण)adjective, masculine nominative singularwithout a string; deficient; imperfect; destitute of (comp.)
-T	परधर्मात्स्वनुष्ठितात्	पर-धर्मात्from supreme-dharmaसुwellअनुष्ठितात्followed	परfirst part of a compound (pronoun)far; remote; opposite; previousधर्मात्  (धर्म)noun, masculine ablative singularthat which is established or firm; steadfast decree; statute; ordinanceसुadverb[ibc.] good-; [ibc.] very; quite; feinअनुष्ठितात्  (अनुष्ठा)participle, masculine ablative singularto stand near or by; to follow out; to carry out; to attend to
-T	स्वभावनियतं	स्वभाव-नियतम्own nature-controlled	स्वभावfirst part of a compoundnative place; own condition or state of being; natural state or constitution; innate or inherent dispositionनियतम्  (नियम्)participle, neuter accusative singularto stop (trans.); to hold back; to detain with; to stop (intrans.)
-T	कर्म	कर्मaction	कर्म  (कर्मन्)noun, neuter accusative singularact; action; performance; business
-T	कुर्वन्नाप्नोति	कुर्वन्doingनnotआप्नोतिobtains	कुर्वन्  (कृ)present participle, masculine nominative singularto make like or similar; to consider equivalent; to reduce anything to; to cause to becomeनparticlenot; no; nor; neitherआप्नोति  (आप्)verb: present 3rd person singularto reach; to overtake; to meet with; to fall upon
-T	किल्बिषम्	किल्बिषम्guilt	किल्बिषम्  (किल्बिष)noun, neuter accusative singularfault; offence; sin; injustice
-V	bg	18.48		Congenital duty, O son of Kunti, though defective, ought not to be abandoned. All undertakings indeed are clouded by defects as fire by smoke.	Karma.	सहजंकर्मकौन्तेयसदोषमपिनत्यजेत्~।सर्वारम्भाहिदोषेणधूमेनाग्निरिवावृताः~॥ ४८ ॥	10
-T	सहजं	सहजम्natural	सहजम्  (सहज)adjective, neuter accusative singularnaturalalways the same as from the beginning; born together; innate (<> yuktikrita); original
-T	कर्म	कर्मaction	कर्म  (कर्मन्)noun, neuter accusative singularact; action; performance; business
-T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेयnoun, masculine vocative singularmetron. from Kuntî; name of Yudhishthira; Bhîmasena; Arjuna
-T	सदोषमपि	सwithदोषम्faultअपिalso	सadverb(ibc.) withदोषम्  (दोष)noun, neuter accusative singularfault; vice; deficiency; wantअपिparticlealso; moreover; besides; assuredly
-T	न	नnot	नparticlenot; no; nor; neither
-T	त्यजेत्	त्यजेत्should abandon	त्यजेत्  (त्यज्)verb: present optative 3rd person singularto leave; to abandon; to quit; to leave a place
-T	सर्वारम्भा	सर्व-आरम्भाःall-undertakings	सर्वfirst part of a compound (pronoun)whole; entire; all; everyआरम्भाः  (आरम्भ)noun, masculine nominative pluralundertaking; beginning; a thing begun; origin
-T	हि	हिfor	हिparticlefor; because; on account of
-T	दोषेण	दोषेणwith fault	दोषेण  (दोष)noun, masculine instrumental singularfault; vice; deficiency; want
-T	धूमेनाग्निरिवावृताः	धूमेनwith smokeअग्निःfireइवlikeआवृताःcovered	धूमेन  (धूम)noun, masculine instrumental singularsmoke; vapour; mist; smoke as a sternutatory (in 5 forms)अग्निः  (अग्नि)noun, masculine nominative singularfire; sacrificial fire (of three kinds); the number three; the god of fireइवparticlelike; in the same manner as (in this sense = yathâ); as it were; as ifआवृताः  (आवृ)participle, masculine nominative pluralto cover; to hide; to conceal; to surround
-V	bg	18.49		He whose Reason is everywhere unattached, the self-subdued, dead to desires, he goeth by renunciation to the supreme perfection of freedom from obligation.	Buddhi.Karma.	असक्तबुद्धिःसर्वत्रजितात्माविगतस्पृहः~।नैष्कर्म्यसिद्धिंपरमांसंन्यासेनाधिगच्छति~॥ ४९ ॥	7
-T	असक्तबुद्धिः	असक्त-बुद्धिःnot clung-intellect	अnegative prefixnotnot; un-; in-सक्त  (सञ्ज्)first part of a compound (verb)to cling or stick or adhere to; to be attached to or engaged in or occupied with; to be attached or fastened; to adhereबुद्धिः  (बुद्धि)noun, masculine nominative singularthe power of forming and retaining conceptions and general notions; intelligence; reason; intellect
-T	सर्वत्र	सर्वत्रeverywhere	सर्वत्रadverbeverywhere; in every case; always; at all times
-T	जितात्मा	जित-आत्माconquered-self	जित  (जि)first part of a compound (verb)to win or aquire; to conquer (in a battle); to defeat; to surpassआत्मा  (आत्मन्)noun, masculine nominative singularthe breath; the soul; principle of life and sensation; the individual soul
-T	विगतस्पृहः	विगत-स्पृहःgone away-longing	विगत  (विगम्)first part of a compound (verb)to go asunder; to sever; to separate; to go awayस्पृहः  (स्पृहा)noun, masculine nominative singulareager desire; desire; covetousness; envy
-T	नैष्कर्म्यसिद्धिं	नैष्कर्म्य-सिद्धिम्inactivity-success	नैष्कर्म्यfirst part of a compoundinactivity; abstinence or exemption from acts and their consequencesसिद्धिम्  (सिद्धि)noun, feminine accusative singularaccomplishment; performance; fulfilment; complete attainment (of any object)
-T	परमां	परमाम्supreme	परमाम्  (परम)adjective, feminine accusative singularremotest; extreme; last; chief
-T	संन्यासेनाधिगच्छति	संन्यासेनwith renunciationअधिगच्छतिattains	संन्यासेन  (संन्यास)noun, masculine instrumental singularputting or throwing down; laying aside; resignation; abandonment of (gen. or comp.)अधिगच्छति  (अधिगम्)verb: present 3rd person singularto go up to; to approach; to overtake; to approach for sexual intercourse
-V	bg	18.50		How he who hath attained perfection obtaineth the Eternal, that highest state of wisdom, learn thou from Me only succinctly, O Kaunteya.		सिद्धिंप्राप्तोयथाब्रह्मतथाऽऽप्नोतिनिबोधमे~।समासेनैवकौन्तेयनिष्ठाज्ञानस्ययापरा~॥ ५० ॥	13
-T	सिद्धिं	सिद्धिम्success	सिद्धिम्  (सिद्धि)noun, feminine accusative singularaccomplishment; performance; fulfilment; complete attainment (of any object)
-T	प्राप्तो	प्राप्तःattained	प्राप्तः  (प्राप्)participle, masculine nominative singularto attain to; to reach; to arrive at; to meet with
-T	यथा	यथाas	यथाparticleaccording; as; like
-T	ब्रह्म	ब्रह्मBrahman	ब्रह्म  (ब्रह्मन्)noun, neuter accusative singularpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)
-T	तथाऽऽप्नोति	तथाlikewiseआप्नोतिobtains	तथाadverbin that manner; so; thus; yesआप्नोति  (आप्)verb: present 3rd person singularto reach; to overtake; to meet with; to fall upon
-T	निबोध	निबोधknow!	निबोध  (निबुध्)verb: present imperative 2nd person singularto learn or hear anything (acc.) from any one; to attend or listen to; to know; to understand
-T	मे	मेmy	मे  (मद्)pronoun, genitive singularI; we
-T	समासेनैव	समासेनbrieflyएवindeed	समासेनadverbconciselycollectively; in short; brieflyएवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेयnoun, masculine vocative singularmetron. from Kuntî; name of Yudhishthira; Bhîmasena; Arjuna
-T	निष्ठा	निष्ठाpath	निष्ठाnoun, feminine nominative singularstate; condition; position; firmness
-T	ज्ञानस्य	ज्ञानस्यof knowledge	ज्ञानस्य  (ज्ञान)noun, neuter genitive singularknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)
-T	या	याwho	या  (यद्)pronoun, feminine nominative singularwhat; which; who
-T	परा	पराsupreme	परा  (पर)pronoun, feminine nominative singularfar; remote; opposite; previous
-V	bg	18.51		United to this Reason, purified, controlling the self by firmness, having abandoned sound and the other objects of the senses, having laid aside passion and malice,	Buddhi.	बुद्ध्याविशुद्धयायुक्तोधृत्याऽऽत्मानंनियस्यच~।शब्दादीन्विषयांस्त्यक्त्वारागद्वेषौव्युदस्यच~॥ ५१ ॥	10
-T	बुद्ध्या	बुद्ध्याwith intellect	बुद्ध्या  (बुद्धि)noun, feminine instrumental singularthe power of forming and retaining conceptions and general notions; intelligence; reason; intellect
-T	विशुद्धया	विशुद्धयाbecome perfectly pure	विशुद्धया  (विशुध्)participle, feminine instrumental singularto become perfectly pure (esp. in ritual sense); to become clear (said of the senses); (in alg.) to remain naught
-T	युक्तो	युक्तःharmonized	युक्तः  (युज्)participle, masculine nominative singularto yoke or join or fasten or harness (horses or a chariot); to make ready; to prepare; to arrange
-T	धृत्याऽऽत्मानं	धृत्यhaving heldआत्मानम्self	धृत्य  (धृ)absolutive (having ...)to hold; to bear; to carry; to maintainआत्मानम्  (आत्मन्)noun, masculine accusative singularthe breath; the soul; principle of life and sensation; the individual soul
-T	नियस्य	नियम्यhaving controlled	नियम्य  (नियम्)absolutive (having ...)to stop (trans.); to hold back; to detain with; to stop (intrans.)
-T	च	चand	चconjunctionand; both; also; moreover
-T	शब्दादीन्विषयांस्त्यक्त्वा	शब्द-आदीन्sound-beginningsविषयान्sense-objectsत्यक्त्वाhaving abandoned	शब्दfirst part of a compoundnoise; voice; tone; noteआदीन्  (आदि)noun, masculine accusative pluralbeginning; commencement; a firstling; first-fruitsविषयान्  (विषय)noun, masculine accusative pluralsphere (of influence or activity); dominion; kingdom; territoryत्यक्त्वा  (त्यज्)absolutive (having ...)to leave; to abandon; to quit; to leave a place
-T	रागद्वेषौ	राग-द्वेषौpassion-hatreds	रागfirst part of a compoundthe act of colouring or dyeing; colour; hue; tintद्वेषौ  (द्वेष)noun, masculine accusative dualhatred; dislike; repugnance; enmity to (comp.)
-T	व्युदस्य	व्युदस्यhaving thrown about	व्युदस्य  (व्युदस्)absolutive (having ...)to throw about; to scatter; to discharge; to emit
-T	च	चand	चconjunctionand; both; also; moreover
+V	av	18.60		He who of his very nature feels no unhappiness in his daily life like worldly people, remains undisturbed like a great lake, all sorrow gone.		स्वभावाद्यस्यनैवार्तिर्लोकवद्व्यवहारिणः~।महाह्रदइवाक्षोभ्योगतक्लेशःसुशोभते~॥ ६० ॥	8
+T	स्वभावाद्	स्वभावात्from own nature	स्वभावात्35180
+T	यस्य	यस्यwhose	यस्य455
+T	नैवार्तिर्लोकवद्	नnotएवindeedआर्तिःdistressलोक-वत्world-like	न10एव14आर्तिः121280लोक0197वत्372
+T	व्यवहारिणः	व्यवहारिणःactive in the world	व्यवहारिणः493221
+T	महाह्रद	महा-ह्रदःgreat lake	महा831ह्रदः23444
+T	इवाक्षोभ्यो	इवlikeअक्षोभ्यःnot to be agitated	इव147अ34not15क्षोभ्यः91900
+T	गतक्लेशः	गत-क्लेशःfree of affliction	गत1941क्लेशः2670
+T	सुशोभते	सुwellशोभतेshines	सु3130शोभते7468
+V	av	18.61		Even abstention from action leads to action in a fool, while even the action of the wise man brings the fruits of inaction.		निवृत्तिरपिमूढस्यप्रवृत्तिरुपजायते~।प्रवृत्तिरपिधीरस्यनिवृत्तिफलभागिनी~॥ ६१ ॥	6
+T	निवृत्तिरपि	निवृत्तिःwithdrawalअपिalso	निवृत्तिः12540अपि16
+T	मूढस्य	मूढस्यof the fool	मूढस्य6583
+T	प्रवृत्तिरुपजायते	प्रवृत्तिःactivityउपजायतेarises	प्रवृत्तिः12193उपजायते7517
+T	प्रवृत्तिरपि	प्रवृत्तिःactivityअपिalso	प्रवृत्तिः12193अपि16
+T	धीरस्य	धीरस्यwise	धीरस्य4966
+T	निवृत्तिफलभागिनी	निवृत्ति-फल-भागिनीreaping the fruit of withdrawal	निवृत्ति01988फल0132भागिनी562977
+V	av	18.62		A fool often shows aversion towards his belongings, but for him whose attachment to the body has dropped away, there is neither attachment nor aversion.		परिग्रहेषुवैराग्यंप्रायोमूढस्यदृश्यते~।देहेविगलिताशस्यक्वरागःक्वविरागता~॥ ६२ ॥	11
+T	परिग्रहेषु	परिग्रहेषुin possessions	परिग्रहेषु58947
+T	वैराग्यं	वैराग्यम्dispassion	वैराग्यम्5254
+T	प्रायो	प्रायःfor the most part	प्रायः32956
+T	मूढस्य	मूढस्यof the fool	मूढस्य6583
+T	दृश्यते	दृश्यतेis seen	दृश्यते3718
+T	देहे	देहेin body	देहे2265
+T	विगलिताशस्य	विगलित-आशस्यof free of hopes	विगलित193127आशस्य32514
+T	क्व	क्वwhere	क्व310
+T	रागः	रागःpassion	रागः2556
+T	क्व	क्वwhere	क्व310
+T	विरागता	विराग-ताdispassion	विराग01742ता1275
+V	av	18.63		The mind of the fool is always caught in an opinion about becoming or avoiding something, but the wise man's nature is to have no opinions about becoming and avoiding.		भावनाभावनासक्तादृष्टिर्मूढस्यसर्वदा~।भाव्यभावनयासातुस्वस्थस्यादृष्टिरूपिणी~॥ ६३ ॥	7
+T	भावनाभावनासक्ता	भावना-अभावन-सक्ताattached to meditating or not	भावना01184अभावन01691सक्ता85122
+T	दृष्टिर्मूढस्य	दृष्टिःviewमूढस्यof the fool	दृष्टिः12277मूढस्य6583
+T	सर्वदा	सर्वदाalways	सर्वदा3159
+T	भाव्यभावनया	भाव्य-भावनयाwith been-meditation	भाव्य1920भावनया54550
+T	सा	साshe	सा633
+T	तु	तुbut	तु123
+T	स्वस्थस्यादृष्टिरूपिणी	स्वस्थस्यself-abidingअदृष्टि-रूपिणीseeing nothing	स्वस्थस्य49476अदृष्टि01631रूपिणी56557
+V	av	18.64		For the seer who behaves like a child, without desire in all actions, there is no attachment for such a pure one even in the work he does.		सर्वारम्भेषुनिष्कामोयश्चरेद्बालवन्मुनिः~।नलेपस्तस्यशुद्धस्यक्रियमाणेऽपिकर्मणि~॥ ६४ ॥	12
+T	सर्वारम्भेषु	सर्व-आरम्भेषुin all undertakingses	सर्व1319आरम्भेषु58878
+T	निष्कामो	निष्कामःdesireless	निष्कामः6376
+T	यश्	यःwho	यः105
+T	चरेद्	चरेत्should move	चरेत्53204
+T	बालवन्	बाल-वत्child-like	बाल0588वत्372
+T	मुनिः	मुनिःsage	मुनिः2228
+T	न	नnot	न10
+T	लेपस्	लेपःstain	लेपः21495
+T	तस्य	तस्यhis	तस्य453
+T	शुद्धस्य	शुद्धस्यof the pure	शुद्धस्य65195
+T	क्रियमाणेऽपि	क्रियमाणेbeing doneअपिalso	क्रियमाणे15813अपि16
+T	कर्मणि	कर्मणिin action	कर्मणि278
+V	av	18.65		Blessed is he who knows himself and is the same in all states, with a mind free from craving whether he is seeing, hearing, feeling, smelling or tasting.		सएवधन्यआत्मज्ञःसर्वभावेषुयःसमः~।पश्यन्शृण्वन्स्पृशन्जिघ्रन्नश्नन्निस्तर्षमानसः~॥ ६५ ॥	12
+T	स	सःhe	सः103
+T	एव	एवindeed	एव14
+T	धन्य	धन्यःblessed	धन्यः6441
+T	आत्मज्ञः	आत्म-ज्ञःself-knower	आत्म07ज्ञः6435
+T	सर्वभावेषु	सर्व-भावेषुin all-states	सर्व1319भावेषु5854
+T	यः	यःwho	यः105
+T	समः	समःsame	समः10113
+T	पश्यन्	पश्यन्seeing	पश्यन्4018
+T	शृण्वन्	शृण्वन्hearing	शृण्वन्4055
+T	स्पृशन्	स्पृशन्touching	स्पृशन्40580
+T	जिघ्रन्नश्नन्	जिघ्रन्smellingअश्नन्eating	जिघ्रन्40527अश्नन्40270
+T	निस्तर्षमानसः	निस्तर्ष-मानसःwith mind free of thirst	निस्तर्ष81826मानसः2249
+V	av	18.66		There is no man subject to samsara, sense of individuality, goal or means to the goal for the wise man who is always free from imaginations, and unchanging as space.		क्वसंसारःक्वचाभासःक्वसाध्यंक्वचसाधनम्~।आकाशस्येवधीरस्यनिर्विकल्पस्यसर्वदा~॥ ६६ ॥	13
+T	क्व	क्वwhere	क्व310
+T	संसारः	संसारःworldly existence	संसारः2256
+T	क्व	क्वwhere	क्व310
+T	चाभासः	चandआभासःreflection	च41आभासः2651
+T	क्व	क्वwhere	क्व310
+T	साध्यं	साध्यम्to be straightened	साध्यम्59760
+T	क्व	क्वwhere	क्व310
+T	च	चand	च41
+T	साधनम्	साधनम्means	साधनम्51586
+T	आकाशस्येव	आकाशस्यof spaceइवlike	आकाशस्य60423इव147
+T	धीरस्य	धीरस्यwise	धीरस्य4966
+T	निर्विकल्पस्य	निर्विकल्पस्यfree of distinctions	निर्विकल्पस्य49445
+T	सर्वदा	सर्वदाalways	सर्वदा3159
+V	av	18.67		Glorious is he who has abandoned all goals and is the incarnation of satisfaction, his very nature, and whose inner focus on the Unconditioned is quite spontaneous.		सजयत्यर्थसंन्यासीपूर्णस्वरसविग्रहः~।अकृत्रिमोऽनवच्छिन्नेसमाधिर्यस्यवर्तते~॥ ६७ ॥	6
+T	स	सःhe	सः103
+T	जयत्यर्थसंन्यासी	जयतिconquersअर्थ-संन्यासीrenouncing gain	जयति7205अर्थ0115संन्यासी6567
+T	पूर्णस्वरसविग्रहः	पूर्ण-स्व-रस-विग्रहःfull of his own bliss	पूर्ण19448स्व843रस0637विग्रहः21504
+T	अकृत्रिमोऽनवच्छिन्ने	अकृत्रिमःnot artificialअनवच्छिन्नेnot refused any one	अ34not15कृत्रिमः6898अन्34not15अवच्छिन्ने1181258
+T	समाधिर्यस्य	समाधिःsamadhiयस्यwhose	समाधिः2148यस्य455
+T	वर्तते	वर्ततेabides	वर्तते7140
+V	av	18.68		In brief, the great-souled man who has come to know the Truth is without desire for either pleasure or liberation, and is always and everywhere free from attachment.		बहुनात्रकिमुक्तेनज्ञाततत्त्वोमहाशयः~।भोगमोक्षनिराकाङ्क्षीसदासर्वत्रनीरसः~॥ ६८ ॥	8
+T	बहुनात्र	बहुनाmanyअत्रhere	बहुना96225अत्र3198
+T	किमुक्तेन	किम्whatउक्तेनsaid	किम्1727उक्तेन14111
+T	ज्ञाततत्त्वो	ज्ञात-तत्त्वःknowing the truth	ज्ञात1934तत्त्वः2144
+T	महाशयः	महा-आशयःgreat-souled	महा831आशयः2219
+T	भोगमोक्षनिराकाङ्क्षी	भोग-मोक्ष-निराकाङ्क्षीwanting neither enjoyment nor liberation	भोग0352मोक्ष0351निराकाङ्क्षी6937
+T	सदा	सदाalways	सदा3196
+T	सर्वत्र	सर्वत्रeverywhere	सर्वत्र3105
+T	नीरसः	नीरसःtasteless	नीरसः61415
+V	av	18.69		What remains to be done by the man who is pure awareness and has abandoned everything that can be expressed in words from the highest heaven to the earth itself?		महदादिजगद्द्वैतंनाममात्रविजृम्भितम्~।विहायशुद्धबोधस्यकिंकृत्यमवशिष्यते~॥ ६९ ॥	7
+T	महदादि	महत्-आदिgreat-and the rest	महत्03015आदि11303
+T	जगद्द्वैतं	जगत्-द्वैतम्world of duality	जगत्0118द्वैतम्11926
+T	नाममात्रविजृम्भितम्	नाम-मात्र-विजृम्भितम्unfolding in name only	नाम01388मात्र0260विजृम्भितम्813134
+T	विहाय	विहायhaving abandoned	विहाय14253
+T	शुद्धबोधस्य	शुद्ध-बोधस्यof pure-awareness	शुद्ध19195बोधस्य32334
+T	किं	किम्what	किम्1727
+T	कृत्यमवशिष्यते	कृत्यम्dutyअवशिष्यतेremains	कृत्यम्5667अवशिष्यते371260
+V	av	18.70		The pure man who has experienced the Indescribable attains peace by his own nature, realising that all this is nothing but illusion, and that nothing is.		भ्रमभूतमिदंसर्वंकिंचिन्नास्तीतिनिश्चयी~।अलक्ष्यस्फुरणःशुद्धःस्वभावेनैवशाम्यति~॥ ७० ॥	9
+T	भ्रमभूतमिदं	भ्रम-भूतम्born of illusionइदम्this	भ्रम01205भूतम्2920इदम्1728
+T	सर्वं	सर्वम्all	सर्वम्1724
+T	किंचिन्	किंचित्someone	किंचित्1757
+T	नास्तीति	नnotअस्तिisइतिthus	न10अस्ति712इति117
+T	निश्चयी	निश्चयीcertain	निश्चयी6245
+T	अलक्ष्यस्फुरणः	अलक्ष्य-स्फुरणःunseen shining	अलक्ष्य81870स्फुरणः21598
+T	शुद्धः	शुद्धःpure	शुद्धः15195
+T	स्वभावेनैव	स्वभावेनwith own natureएवindeed	स्वभावेन44180एव14
+T	शाम्यति	शाम्यतिis calm	शाम्यति789
+V	av	18.71		There are no rules, dispassion, renunciation or meditation for one who is pure receptivity by nature, and admits no knowable form of being?		शुद्धस्फुरणरूपस्यदृश्यभावमपश्यतः~।क्वविधिःक्वचवैराग्यंक्वत्यागःक्वशमोऽपिवा~॥ ७१ ॥	12
+T	शुद्धस्फुरणरूपस्य	शुद्ध-स्फुरण-रूपस्यof pure shining	शुद्ध19195स्फुरण02058रूपस्य3258
+T	दृश्यभावमपश्यतः	दृश्य-भावम्the seen worldअपश्यतःnot seeing	दृश्य1918भावम्954अ34not15पश्यतः86139
+T	क्व	क्वwhere	क्व310
+T	विधिः	विधिःordinance	विधिः21003
+T	क्व	क्वwhere	क्व310
+T	च	चand	च41
+T	वैराग्यं	वैराग्यम्dispassion	वैराग्यम्5254
+T	क्व	क्वwhere	क्व310
+T	त्यागः	त्यागःrelinquishment	त्यागः2119
+T	क्व	क्वwhere	क्व310
+T	शमोऽपि	शमःcalmअपिalso	शमः2563अपि16
+T	वा	वाor	वा414
+V	av	18.72		For him who shines with the radiance of Infinity and is not subject to natural causality there is neither bondage, liberation, pleasure nor pain.		स्फुरतोऽनन्तरूपेणप्रकृतिंचनपश्यतः~।क्वबन्धःक्वचवामोक्षःक्वहर्षःक्वविषादिता~॥ ७२ ॥	15
+T	स्फुरतोऽनन्तरूपेण	स्फुरतःflashingअनन्त-रूपेणwith of endless form	स्फुरतः861041अनन्त8161रूपेण5258
+T	प्रकृतिं	प्रकृतिम्nature	प्रकृतिम्3678
+T	च	चand	च41
+T	न	नnot	न10
+T	पश्यतः	पश्यतःseeing	पश्यतः8618
+T	क्व	क्वwhere	क्व310
+T	बन्धः	बन्धःbondage	बन्धः2154
+T	क्व	क्वwhere	क्व310
+T	च	चand	च41
+T	वा	वाor	वा414
+T	मोक्षः	मोक्षःliberation	मोक्षः2128
+T	क्व	क्वwhere	क्व310
+T	हर्षः	हर्षःjoy	हर्षः2584
+T	क्व	क्वwhere	क्व310
+T	विषादिता	विषादि-ताdejection	विषादि81014ता1275

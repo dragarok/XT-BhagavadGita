@@ -1,77 +1,123 @@
-V	bg	9.8		Hidden in Nature, which is mine own, I emanate again and again all this multitude of beings, helpless, by the force of Nature.	Prakriti.Prakriti.	प्रकृतिंस्वामवष्टभ्यविसृजामिपुनःपुनः~।भूतग्राममिमंकृत्स्नमवशंप्रकृतेर्वशात्~॥ ८ ॥	8
-T	प्रकृतिं	प्रकृतिम्nature	प्रकृतिम्  (प्रकृति)noun, feminine accusative singularthe original or natural form or condition of anything; original or primary substance (opp. to vi-kriti); cause; origin
-T	स्वामवष्टभ्य	स्वाम्ownअवष्टभ्यhaving leaned	स्वाम्  (स्व)adjective, feminine accusative singularown; one's own; related; akinअवष्टभ्य  (अवष्टम्भ्)absolutive (having ...)to lean or rest upon; to bar; to barricade; to seize
-T	विसृजामि	विसृजामिI cast aside	विसृजामि  (विसृज्)verb: present 1st person singularto send or pour forth; to let go or run or flow; to discharge; to emit
-T	पुनः	पुनःagain	पुनः  (पुनर्)adverbback; home; in an opposite direction; again and again
-T	पुनः	पुनःagain	पुनः  (पुनर्)adverbback; home; in an opposite direction; again and again
-T	भूतग्राममिमं	भूत-ग्रामम्being-multitudeइमम्this	भूतfirst part of a compoundthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased personग्रामम्  (ग्राम)noun, masculine accusative singularan inhabited place; village; hamlet; the collective inhabitants of a placeइमम्  (इदम्)pronoun, masculine accusative singularthis; (near deictic pronoun in Vedic)
-T	कृत्स्नमवशं	कृत्स्नम्wholeअवशम्helpless	कृत्स्नम्  (कृत्स्न)adjective, masculine accusative singularall; whole; entireअवशम्  (अवश)adjective, masculine accusative singularunsubmissive to another's will; independent; unrestrained; free
-T	प्रकृतेर्वशात्	प्रकृतेःof natureवशात्from control	प्रकृतेः  (प्रकृति)noun, feminine genitive singularthe original or natural form or condition of anything; original or primary substance (opp. to vi-kriti); cause; originवशात्  (वश)noun, masculine ablative singularwill; wish; desire; authority
-V	bg	9.9		Nor do these works bind me, O Dhananjaya, enthroned on high unattached to actions.		नचमांतानिकर्माणिनिबध्नन्तिधनञ्जय~।उदासीनवदासीनमसक्तंतेषुकर्मसु~॥ ९ ॥	10
-T	न	नnot	नparticlenot; no; nor; neither
-T	च	चand	चconjunctionand; both; also; moreover
-T	मां	माम्me	माम्  (मद्)pronoun, accusative singularI; we
-T	तानि	तानिthose	तानि  (तद्)pronoun, neuter nominative pluralthis; gleicher
-T	कर्माणि	कर्माणिactions	कर्माणि  (कर्मन्)noun, neuter nominative pluralact; action; performance; business
-T	निबध्नन्ति	निबध्नन्तिbind	निबध्नन्ति  (निबन्ध्)verb: present 3rd person pluralto bind on; to tie; to fasten to; to enchain
-T	धनञ्जय	धनंजयO Dhananjaya	धनंजयnoun, masculine vocative singularArjunafire; a particular vital air supposed to nourish the body; Plumbago Zeylanica; name of Arjuna
-T	उदासीनवदासीनमसक्तं	उदासीन-वत्neutral-likeआसीनम्satअसक्तम्not clung	उदासीनfirst part of a compound (adjective)sitting apart; indifferent; free from affection; inertवत्adverb(Vergleichspartikel)आसीनम्  (आस्)participle, masculine accusative singularto sit; to sit down; to rest; to lieअnegative prefixnotnot; un-; in-सक्तम्  (सञ्ज्)participle, masculine accusative singularto cling or stick or adhere to; to be attached to or engaged in or occupied with; to be attached or fastened; to adhere
-T	तेषु	तेषुin those	तेषु  (तद्)pronoun, neuter locative pluralthis; gleicher
-T	कर्मसु	कर्मसुin actions	कर्मसु  (कर्मन्)noun, neuter locative pluralact; action; performance; business
-V	bg	9.10		Under Me as supervisor, Nature sends forththe moving and unmoving: because of this, O Kaunteya, the universe revolves.	Prakriti.	मयाऽध्यक्षेणप्रकृतिःसूयतेसचराचरम्~।हेतुनाऽनेनकौन्तेयजगद्विपरिवर्तते~॥ १० ॥	7
-T	मयाऽध्यक्षेण	मयाby meअध्यक्षेणwith eye-witness	मया  (मद्)pronoun, instrumental singularI; weअध्यक्षेण  (अध्यक्ष)noun, masculine instrumental singularan eye-witness; an inspector; superintendent; the plant Mimusops Kauki (kshîrikâ)
-T	प्रकृतिः	प्रकृतिःnature	प्रकृतिः  (प्रकृति)noun, feminine nominative singularthe original or natural form or condition of anything; original or primary substance (opp. to vi-kriti); cause; origin
-T	सूयते	सूयतेis seted in motion	सूयते  (सू)verb: passive present 3rd person singularto set in motion; to urge; to impel; to vivify
-T	सचराचरम्	सचराचरम्universe	सचराचरम्  (सचराचर)noun, neuter nominative singularthe universe
-T	हेतुनाऽनेन	हेतुनाwith causeअनेनby this	हेतुना  (हेतु)noun, masculine instrumental singularmotive; cause; cause of; reason forअनेन  (इदम्)pronoun, masculine instrumental singularthis; (near deictic pronoun in Vedic)
-T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेयnoun, masculine vocative singularmetron. from Kuntî; name of Yudhishthira; Bhîmasena; Arjuna
-T	जगद्विपरिवर्तते	जगत्worldविपरिवर्ततेturns round	जगत्  (जगन्त्)noun, neuter nominative singularthat which is alive; men and animals; the world; peopleविपरिवर्तते  (विपरिवृत्)verb: present 3rd person singularto turn round; to revolve; to roll (on the ground); to move about
-V	bg	9.11		The foolish disregard Me, when clad in human semblance, ignorant of My supreme nature, the great Lord of beings;		अवजानन्तिमांमूढामानुषींतनुमाश्रितम्~।परंभावमजानन्तोममभूतमहेश्वरम्~॥ ११ ॥	9
-T	अवजानन्ति	अवजानन्तिdisesteem	अवजानन्ति  (अवज्ञा)verb: present 3rd person pluralto disesteem; to have a low opinion of; to despise; to treat with contempt
-T	मां	माम्me	माम्  (मद्)pronoun, accusative singularI; we
-T	मूढा	मूढाःdeluded	मूढाः  (मुह्)participle, masculine nominative pluralto become stupefied or unconscious; to be bewildered or perplexed; to err; to be mistaken
-T	मानुषीं	मानुषीम्human	मानुषीम्  (मानुष)adjective, feminine accusative singularbelonging to mankind; human; favourable or propitious to men; humane
-T	तनुमाश्रितम्	तनुम्= tanûआश्रितम्resorted to	तनुम्  (तनु)noun, feminine accusative singular= tanû; the body; person; formआश्रितम्  (आश्रि)participle, masculine accusative singularto affix; to apply anything; to join; to adhere
-T	परं	परम्supreme	परम्  (पर)pronoun, masculine accusative singularfar; remote; opposite; previous
-T	भावमजानन्तो	भावम्stateअजानन्तःnot knowing	भावम्  (भाव)noun, masculine accusative singularbecoming; being; existing; occurringअnegative prefixnotnot; un-; in-जानन्तः  (ज्ञा)present participle, masculine nominative pluralto know; to have knowledge; to become acquainted with; to perceive
-T	मम	ममmy	मम  (मद्)pronoun, genitive singularI; we
-T	भूतमहेश्वरम्	भूत-महेश्वरम्being-great lord	भूतfirst part of a compoundthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased personमहेश्वरम्  (महेश्वर)noun, masculine accusative singulara great lord; sovereign; chief; name of various gods (esp. of Shiva and of Krishna)
-V	bg	9.12		Empty of hope, empty of deeds, empty of wisdom, senseless, partaking of the deceitful, brutal and demoniacal nature.	Prakriti. The Tamasic Guna, or the dark quality of Prakriti, characterises the beings here spoken of as rakshasic and asuric. Rakshasas were semi-human beings, brutal and bloodthirsty; Asuras were the opponents of the Devas.	मोघाशामोघकर्माणोमोघज्ञानाविचेतसः~।राक्षसीमासुरींचैवप्रकृतिंमोहिनींश्रिताः~॥ १२ ॥	9
-T	मोघाशा	मोघ-आशाःvain-wishes	मोघfirst part of a compound (adjective)vain; fruitless; useless; unsuccessfulआशाः  (आशा)noun, masculine nominative pluralwish; desire; hope; expectation
-T	मोघकर्माणो	मोघ-कर्माणःvain-actions	मोघfirst part of a compound (adjective)vain; fruitless; useless; unsuccessfulकर्माणः  (कर्मन्)noun, masculine nominative pluralact; action; performance; business
-T	मोघज्ञाना	मोघ-ज्ञानाःvain-knowledge	मोघfirst part of a compound (adjective)vain; fruitless; useless; unsuccessfulज्ञानाः  (ज्ञान)noun, masculine nominative pluralknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)
-T	विचेतसः	विचेतसःvisible	विचेतसः  (विचेतस्)adjective, masculine nominative pluralvisible; clearly seen; discerning; wise
-T	राक्षसीमासुरीं	राक्षसीम्demonआसुरीम्demonic	राक्षसीम्  (राक्षस)adjective, feminine accusative singularbelonging to or like a Rakshas; demoniacal; infested by demonsआसुरीम्  (आसुर)adjective, feminine accusative singularspiritual; divine; belonging or devoted to evil spirits; belonging or relating to the Asuras
-T	चैव	चandएवindeed	चconjunctionand; both; also; moreoverएवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	प्रकृतिं	प्रकृतिम्nature	प्रकृतिम्  (प्रकृति)noun, feminine accusative singularthe original or natural form or condition of anything; original or primary substance (opp. to vi-kriti); cause; origin
-T	मोहिनीं	मोहिनीम्deluding	मोहिनीम्  (मोहिन्)adjective, feminine accusative singulardeluding; confusing; perplexing; illusive
-T	श्रिताः	श्रिताःcaused to lean	श्रिताः  (श्रि)participle, masculine nominative pluralto cause to lean; to lay on; to fasten to; to spread
-V	bg	9.13		Verily the Mahâtmâs, O Partha, partaking of My divine nature, worship with unwaveringmind, having known Me, the imperishable source of beings.	Prakriti. The Tamasic Guna, or the dark quality of Prakriti, characterises the beings here spoken of as rakshasic and asuric. Rakshasas were semi-human beings, brutal and bloodthirsty; Asuras were the opponents of the Devas.Manah.	महात्मानस्तुमांपार्थदैवींप्रकृतिमाश्रिताः~।भजन्त्यनन्यमनसोज्ञात्वाभूतादिमव्ययम्~॥ १३ ॥	8
-T	महात्मानस्तु	महात्मानःgreat-souledतुbut	महात्मानः  (महात्मन्)adjective, masculine nominative pluralmagnanimous; having a great or noble nature; high-minded; nobleतुparticledo; now; then; but
-T	मां	माम्me	माम्  (मद्)pronoun, accusative singularI; we
-T	पार्थ	पार्थO son of Pritha	पार्थnoun, masculine vocative singularpatr. of Tânva; metron. of Yudhishthira; name of a king of Kashmîra (son of Pangu) and of another man; the tree Terminalia Arjuna
-T	दैवीं	दैवीम्divine	दैवीम्  (दैव)adjective, feminine accusative singulardivine; sacred to the gods; royal; depending on fate
-T	प्रकृतिमाश्रिताः	प्रकृतिम्natureआश्रिताःresorted to	प्रकृतिम्  (प्रकृति)noun, feminine accusative singularthe original or natural form or condition of anything; original or primary substance (opp. to vi-kriti); cause; originआश्रिताः  (आश्रि)participle, masculine nominative pluralto affix; to apply anything; to join; to adhere
-T	भजन्त्यनन्यमनसो	भजन्तिworshipअनन्य-मनसःnot other-minds	भजन्ति  (भज्)verb: present 3rd person pluralto divide; to distribute; to allot or apportion to (dat. or gen.); to share with (instr.)अन्negative prefixnotnot; un-; in-अन्यfirst part of a compound (pronoun)other; anotherमनसः  (मनस्)noun, masculine nominative pluralmind (in its widest sense as applied to all the mental powers); intellect; intelligence; understanding
-T	ज्ञात्वा	ज्ञात्वाhaving known	ज्ञात्वा  (ज्ञा)absolutive (having ...)to know; to have knowledge; to become acquainted with; to perceive
-T	भूतादिमव्ययम्	भूतादिम्Mahâpurushaअव्ययम्imperishable	भूतादिम्  (भूतादि)noun, masculine accusative singularname of Mahâpurusha or the Supreme spirit; [Sâmkhya] name of Ahamkâra (as the principle from which the elements are evolved); [rel.] name of Vishnuअव्ययम्  (अव्यय)adjective, masculine accusative singularnot liable to change; imperishable; undecaying; parsimonious
-V	bg	9.14		Always magnifying Me, strenuous, firm in vows, prostrating themselves before Me, they worship Me with devotion ever harmonised.		सततंकीर्तयन्तोमांयतन्तश्चदृढव्रताः~।नमस्यन्तश्चमांभक्त्यानित्ययुक्ताउपासते~॥ १४ ॥	10
-T	सततं	सततम्always	सततम्adverbalways
-T	कीर्तयन्तो	कीर्तयन्तःmentioning	कीर्तयन्तः  (कीर्तय्)present participle, masculine nominative pluralto mention; to make mention of; to tell; to name
-T	मां	माम्me	माम्  (मद्)pronoun, accusative singularI; we
-T	यतन्तश्च	यतन्तःstrivingचand	यतन्तः  (यत्)present participle, masculine nominative pluralto place in order; to marshal; to join; to connectचconjunctionand; both; also; moreover
-T	दृढव्रताः	दृढ-व्रताःfirm-vows	दृढfirst part of a compound (adjective)fixed; firm; hard; strongव्रताः  (व्रत)noun, masculine nominative pluralwill; command; law; ordinance
-T	नमस्यन्तश्च	नमस्यन्तःworshipingचand	नमस्यन्तः  (नमस्य्)present participle, masculine nominative pluralto worship; to honourचconjunctionand; both; also; moreover
-T	मां	माम्me	माम्  (मद्)pronoun, accusative singularI; we
-T	भक्त्या	भक्त्याwith devotion	भक्त्या  (भक्ति)noun, feminine instrumental singulardistribution; partition; separation; a division
-T	नित्ययुक्ता	नित्य-युक्ताःeternal-harmonized	नित्यfirst part of a compound (adjective)innate; native; one's own (opp. to arana); continualयुक्ताः  (युज्)participle, masculine nominative pluralto yoke or join or fasten or harness (horses or a chariot); to make ready; to prepare; to arrange
-T	उपासते	उपासतेworship	उपासते  (उपास्)verb: present 3rd person pluralto employ; to use; to make subservient; to sit by the side of
-V	bg	9.15		Others also, sacrificing with the sacrifice of wisdom, worship Me as the One and the Manifold everywhere present.		ज्ञानयज्ञेनचाप्यन्येयजन्तोमामुपासते~।एकत्वेनपृथक्त्वेनबहुधाविश्वतोमुखम्~॥ १५ ॥	8
-T	ज्ञानयज्ञेन	ज्ञान-यज्ञेनwith knowledge-sacrifice	ज्ञानfirst part of a compoundknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)यज्ञेन  (यज्ञ)noun, masculine instrumental singularworship; devotion; prayer; praise
-T	चाप्यन्ये	चandअपिalsoअन्येothers	चconjunctionand; both; also; moreoverअपिparticlealso; moreover; besides; assuredlyअन्ये  (अन्य)pronoun, masculine nominative pluralother; another
-T	यजन्तो	यजन्तःsacrificing	यजन्तः  (यज्)present participle, masculine nominative pluralto worship; to adore; to honour (esp. with sacrifice or oblations); to consecrate
-T	मामुपासते	माम्meउपासतेworship	माम्  (मद्)pronoun, accusative singularI; weउपासते  (उपास्)verb: present 3rd person pluralto employ; to use; to make subservient; to sit by the side of
-T	एकत्वेन	एक-त्वेनwith oneness	एकfirst part of a compound (number)one; alone; happening only once; single of its kindत्वेन  (त्व)noun, neuter instrumental singular(suffix creating abstract nouns)
-T	पृथक्त्वेन	पृथक्separatelyत्वेनwith -ness	पृथक्adverbwidely apart; separately; differently; singlyत्वेन  (त्व)noun, neuter instrumental singular(suffix creating abstract nouns)
-T	बहुधा	बहुधाin many ways	बहुधाadverbin many ways or parts or forms or directions; variously; manifoldly; much
-T	विश्वतोमुखम्	विश्वतोमुखम्facing everywhere	विश्वतोमुखम्  (विश्वतोमुख)adjective, masculine accusative singularfacing all sides; one whose face is turned everywhere
+V	bg	15.18		Since I excel the destructible, and am more excellent also than the indestructible, in the world and in the Veda I am proclaimed the Supreme Spirit.	Purushottama, the highest Purusha.	यस्मात्क्षरमतीतोऽहमक्षरादपिचोत्तमः~।अतोऽस्मिलोकेवेदेचप्रथितःपुरुषोत्तमः~॥ १८ ॥	8
+T	यस्मात्क्षरमतीतोऽहमक्षरादपि	यस्मात्becauseक्षरम्perishableअतीतःtranscendedअहम्Iअक्षरात्imperishableअपिalso	यस्मात्4because1723क्षरम्33perishable671अतीतः15transgress422अहम्21I2अक्षरात्149imperishable306अपि1besides6
+T	चोत्तमः	चandउत्तमःhighest	च4and1उत्तमः6better311
+T	अतोऽस्मि	अतःhenceअस्मिI am	अतः3therefore268अस्मि39be12
+T	लोके	लोकेin world	लोके22Earth51
+T	वेदे	वेदेin Veda	वेदे22Veda294
+T	च	चand	च4and1
+T	प्रथितः	प्रथितःknown	प्रथितः15be known2916
+T	पुरुषोत्तमः	पुरुषोत्तमःSupreme Person	पुरुषोत्तमः2supreme spirit1430
+V	bg	15.19		He who undeluded knoweth Me thus as the Supreme Spirit, he, all-knowing, worshippeth Me with his whole being, O Bhârata.	Purushottama, the highest Purusha.	योमामेवमसंमूढोजानातिपुरुषोत्तमम्~।ससर्वविद्भजतिमांसर्वभावेनभारत~॥ १९ ॥	9
+T	यो	यःwho	यः10who5
+T	मामेवमसंमूढो	माम्meएवम्thusअसंमूढःundeluded	माम्38I2एवम्3so40असंमूढः6unbaffled868
+T	जानाति	जानातिknows	जानाति7know34
+T	पुरुषोत्तमम्	पुरुषोत्तमम्Supreme Person	पुरुषोत्तमम्9supreme spirit1430
+T	स	सhe	स10that3
+T	सर्वविद्भजति	सर्व-वित्all-knowभजतिworships	सर्व13all(a)19वित्6conversant(p)176भजति7love172
+T	मां	माम्me	माम्38I2
+T	सर्वभावेन	सर्व-भावेनwith all-state	सर्व13complete19भावेन44feeling54
+T	भारत	भारतO Bharata	भारत16Bhârata99
+V	bg	15.20		Thus by Me this most secret teaching hath been told O sinless one. This known, he hath become illuminated and hath finished his work, O Bhârata.		इतिगुह्यतमंशास्त्रमिदमुक्तंमयाऽनघ~।एतद्‌बुध्वाबुद्धिमान्स्यात्कृतकृत्यश्चभारत~॥ २० ॥	8
+T	इति	इतिthus	इति1so17
+T	गुह्यतमं	गुह्यतमम्most secret	गुह्यतमम्18top-secret902
+T	शास्त्रमिदमुक्तं	शास्त्रम्scriptureइदम्thisउक्तम्said	शास्त्रम्5Shâstra467इदम्17this28उक्तम्29declare11
+T	मयाऽनघ	मयाby meअनघO sinless one	मया71I2अनघ84blameless833
+T	एतद्‌बुध्वा	एतत्thisबुद्ध्वाhaving understood	एतत्24this22बुद्ध्वा14understand333
+T	बुद्धिमान्	बुद्धिमान्	
+T	स्यात्कृतकृत्यश्च	बुद्धिमान्wiseस्यात्should beकृतकृत्यःone who has done his dutyचand	बुद्धिमान्6715स्यात्5312कृतकृत्यः61316च41
+T	भारत	भारतO Bharata	भारत16Bhârata99
+V	bg	16.1	The Blessed Lord said:	Fearlessness, cleanness of life, steadfastness in the Yoga of wisdom, almsgiving, self-restraint and sacrifice and study of the Scriptures, austerity and straightforwardness,		श्रीभगवानुवाच~।अभयंसत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः~।दानंदमश्चयज्ञश्चस्वाध्यायस्तपआर्जवम्~॥ १ ॥	8
+T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री073भगवान्267उवाच4111
+T	अभयं	अभयम्fearlessness	अभयम्5860
+T	सत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः	सत्त्व-संशुद्धिःgoodness-perfect purificationज्ञान-योग-व्यवस्थितिःknowledge-yoga-staying	सत्त्व0216संशुद्धिः121562ज्ञान056योग070व्यवस्थितिः121538
+T	दानं	दानम्giving	दानम्5190
+T	दमश्च	दमःself-controlचand	दमः2917च41
+T	यज्ञश्च	यज्ञःsacrificeचand	यज्ञः262च41
+T	स्वाध्यायस्तप	स्वाध्यायःscripture studyतपःausterity	स्वाध्यायः21601तपः571
+T	आर्जवम्	आर्जवम्uprightness	आर्जवम्5653
+V	bg	16.2		Harmlessness, truth, absence of wrath, renunciation, peacefulness, absence of crookedness, compassion to living beings, uncovetousness, mildness, modesty, absence of fickleness,		अहिंसासत्यमक्रोधस्त्यागःशान्तिरपैशुनम्~।दयाभूतेष्वलोलुप्त्वंमार्दवंह्रीरचापलम्~॥ २ ॥	7
+T	अहिंसा	अहिंसाnon-violence	अहिंसा12403
+T	सत्यमक्रोधस्त्यागः	सत्यम्truthअक्रोधःsuppression of angerत्यागःrelinquishment	सत्यम्5570अक्रोधः22155त्यागः2119
+T	शान्तिरपैशुनम्	शान्तिःpeaceअपैशुनम्not tale-bearing	शान्तिः12194अ34not15पैशुनम्52886
+T	दया	दयाsympathy	दया121177
+T	भूतेष्वलोलुप्त्वं	भूतेषुin beingsअलोलुप्त्वम्freedom from any desire	भूतेषु5835अलोलुप्त्वम्52318
+T	मार्दवं	मार्दवम्softness	मार्दवम्53027
+T	ह्रीरचापलम्	ह्रीःshameअचापलम्constancy	ह्रीः123445अचापलम्52162
+V	bg	16.3		Vigour, forgiveness, fortitude, purity, absence of envy and pride - these are his who is born with the divine properties, O Bhârata.		तेजःक्षमाधृतिःशौचमद्रोहोनातिमानिता~।भवन्तिसम्पदंदैवीमभिजातस्यभारत~॥ ३ ॥	9
+T	तेजः	तेजःsplendour	तेजः5189
+T	क्षमा	क्षमाforgiveness	क्षमा12624
+T	धृतिः	धृतिःfirmness	धृतिः12223
+T	शौचमद्रोहो	शौचम्purityअद्रोहःfreedom from malice	शौचम्5469अद्रोहः22181
+T	नातिमानिता	नnotअतिमानि-ताvery haughty-ifc. abstracta	न10अतिमानि82175ता1275
+T	भवन्ति	भवन्तिare	भवन्ति2520
+T	सम्पदं	संपदम्endowment	संपदम्36298
+T	दैवीमभिजातस्य	दैवीम्divineअभिजातस्यborn	दैवीम्79322अभिजातस्य65363
+T	भारत	भारतO Bharata	भारत1699
+V	bg	16.4		Hypocrisy, arrogance and conceit, wrath and also harshness and unwisdom are his who is born, O Pârtha, with demoniacal properties.	Asuric; the Asuras were the enemies of the Suras or Gods.	दम्भोदर्पोऽभिमानश्चक्रोधःपारुष्यमेवच~।अज्ञानंचाभिजातस्यपार्थसम्पदमासुरीम्~॥ ४ ॥	9
+T	दम्भो	दम्भःhypocrisy	दम्भः2918
+T	दर्पोऽभिमानश्च	दर्पःprideअतिमानःgreat haughtinessचand	दर्पः2919अतिमानः22174च41
+T	क्रोधः	क्रोधःanger	क्रोधः2243
+T	पारुष्यमेव	पारुष्यम्roughnessएवindeed	पारुष्यम्52865एव14
+T	च	चand	च41
+T	अज्ञानं	अज्ञानम्ignorance	अज्ञानम्5167
+T	चाभिजातस्य	चandअभिजातस्यborn	च41अभिजातस्य65363
+T	पार्थ	पार्थO son of Pritha	पार्थ1652
+T	सम्पदमासुरीम्	संपदम्endowmentआसुरीम्demonic	संपदम्36298आसुरीम्79310
+V	bg	16.5		The divine properties are deemed to be for liberation, the demoniacal for bondage. Grieve not, thou art born with divine properties, O Pândava.		दैवीसम्पद्विमोक्षायनिबन्धायासुरीमता~।माशुचःसम्पदंदैवीमभिजातोऽसिपाण्डव~॥ ५ ॥	9
+T	दैवी	दैवीdivine	दैवी56322
+T	सम्पद्विमोक्षाय	संपत्endowmentविमोक्षायfor being loosened	संपत्12298विमोक्षाय893168
+T	निबन्धायासुरी	निबन्धायfor binding onआसुरीdemonic	निबन्धाय892764आसुरी56310
+T	मता	मताthought	मता8568
+T	मा	माnot	मा1163
+T	शुचः	शुचःgrieve	शुचः148231
+T	सम्पदं	संपदम्endowment	संपदम्36298
+T	दैवीमभिजातोऽसि	दैवीम्divineअभिजातःbornअसिyou are	दैवीम्79322अभिजातः15363असि5112
+T	पाण्डव	पाण्डवO son of Pandu	पाण्डव16393
+V	bg	16.6		Twofold is the animal creation in this world, the divine and the demoniacal: the divine hath been described at length: hear from Me, O Pârtha, the demoniacal.		द्वौभूतसर्गौलोकेऽस्मिन्दैवआसुरएवच~।दैवोविस्तरशःप्रोक्तआसुरंपार्थमेशृणु~॥ ६ ॥	13
+T	द्वौ	द्वौtwo	द्वौ2041376
+T	भूतसर्गौ	भूत-सर्गौbeing-creations	भूत076सर्गौ94574
+T	लोकेऽस्मिन्दैव	लोकेin worldअस्मिन्in thisदैवःdivine	लोके2251अस्मिन्12616दैवः6322
+T	आसुर	आसुरःdemonic	आसुरः6310
+T	एव	एवindeed	एव14
+T	च	चand	च41
+T	दैवो	दैवःdivine	दैवः6322
+T	विस्तरशः	विस्तरशःextensively	विस्तरशः31097
+T	प्रोक्त	प्रोक्तःdeclared	प्रोक्तः15126
+T	आसुरं	आसुरम्demonic	आसुरम्33310
+T	पार्थ	पार्थO son of Pritha	पार्थ1652
+T	मे	मेmy	मे232
+T	शृणु	शृणुhear!	शृणु2655
+V	bg	16.7		Demoniacal men know neither right energy nor right abstinence; nor purity, nor even propriety, nor truth is in them.		प्रवृत्तिंचनिवृत्तिंचजनानविदुरासुराः~।नशौचंनापिचाचारोनसत्यंतेषुविद्यते~॥ ७ ॥	15
+T	प्रवृत्तिं	प्रवृत्तिम्activity	प्रवृत्तिम्36193
+T	च	चand	च41
+T	निवृत्तिं	निवृत्तिम्returning	निवृत्तिम्36540
+T	च	चand	च41
+T	जना	जनाःpeople	जनाः20137
+T	न	नnot	न10
+T	विदुरासुराः	विदुःknewआसुराःdemonic	विदुः8726आसुराः28310
+T	न	नnot	न10
+T	शौचं	शौचम्purity	शौचम्5469
+T	नापि	नnotअपिalso	न10अपि16
+T	चाचारो	चandआचारःconduct	च41आचारः2872
+T	न	नnot	न10
+T	सत्यं	सत्यम्truth	सत्यम्5570
+T	तेषु	तेषुin them	तेषु1143
+T	विद्यते	विद्यतेis known	विद्यते37158
+V	bg	16.8		"The universe is without truth, without basis," they say, "without a God; brought about by mutual union, and caused by lust and nothing else."	Isvara; the ruler of a universe.	असत्यमप्रतिष्ठंतेजगदाहुरनीश्वरम्~।अपरस्परसंभूतंकिमन्यत्कामहैतुकम्~॥ ८ ॥	5
+T	असत्यमप्रतिष्ठं	असत्यम्untrueअप्रतिष्ठम्having no solid ground	असत्यम्302361अप्रतिष्ठम्301242
+T	ते	तेthey	ते313
+T	जगदाहुरनीश्वरम्	जगत्worldआहुःsaidअनीश्वरम्without a superior	जगत्11118आहुः87271अनीश्वरम्302220
+T	अपरस्परसंभूतं	अपरस्पर-सम्भूतम्not mutual-come into being	अ34not15परस्पर131901सम्भूतम्81572
+T	किमन्यत्कामहैतुकम्	किम्whatअन्यत्otherकाम-हैतुकम्desire-having a cause	किम्1727अन्यत्1750काम0112हैतुकम्183443
+V	bg	16.9		Holding this view, these ruined selves of small understanding, of fierce deeds, come forth as enemies for the destruction of the world.	Buddhi.	एतवदृष्टिमवष्टभ्यनष्टात्मानोऽल्पबुद्धयः~।प्रभवन्त्युग्रकर्माणःक्षयायजगतोऽहिताः~॥ ९ ॥	6
+T	एतव	एताम्this	एताम्7422
+T	दृष्टिमवष्टभ्य	दृष्टिम्seeingअवष्टभ्यhaving leaned	दृष्टिम्36277अवष्टभ्य141261
+T	नष्टात्मानोऽल्पबुद्धयः	नष्ट-आत्मानःperished-selvesअल्पबुद्धयःweak-minded	नष्ट19280आत्मानः207अल्पबुद्धयः282319
+T	प्रभवन्त्युग्रकर्माणः	प्रभवन्तिcome forthउग्र-कर्माणःfierce-actions	प्रभवन्ति25959उग्र81154कर्माणः208
+T	क्षयाय	क्षयायfor destruction	क्षयाय89316
+T	जगतोऽहिताः	जगतःof worldअहिताःunfit	जगतः60118अहिताः281269
+V	bg	16.10		Surrendering themselves to insatiable desires, possessed with vanity, conceit and arrogance, holding evil ideas through delusion, they engage in action with impure resolves.		काममाश्रित्यदुष्पूरंदम्भमानमदान्विताः~।मोहाद्‌गृहीत्वाऽसद्ग्राहान्प्रवर्तन्तेऽशुचिव्रताः~॥ १० ॥	4
+T	काममाश्रित्य	कामम्desireआश्रित्यhaving resorted to	कामम्992आश्रित्य14242
+T	दुष्पूरं	दुष्पूरम्difficult to be filled	दुष्पूरम्331368
+T	दम्भमानमदान्विताः	दम्भ-मान-मद-अन्विताःhypocrisy-honour-arrogance-endowed with	दम्भ0805मान0arrogance404मद01108अन्विताः28362
+T	मोहाद्‌गृहीत्वाऽसद्ग्राहान्प्रवर्तन्तेऽशुचिव्रताः	मोहात्from delusionगृहीत्वाhaving graspedअसत्-ग्राहान्unreal-notionsप्रवर्तन्तेengageअशुचि-व्रताःimpure-vows	मोहात्35156गृहीत्वा14188असत्8360ग्राहान्42notion1336प्रवर्तन्ते25379अशुचि81113व्रताः20341

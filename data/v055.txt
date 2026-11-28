@@ -1,74 +1,121 @@
-V	bg	10.26		Asvattha of all tree; and of divine Rishis Nârada; of Gandharvas Chitraratha; of the perfected the Muni Kapila.	Celestial Singers.	अश्वत्थःसर्ववृक्षाणांदेवर्षीणांचनारदः~।गन्धर्वाणांचित्ररथःसिद्धानांकपिलोमुनिः~॥ २६ ॥	10
-T	अश्वत्थः	अश्वत्थःfig tree	अश्वत्थः  (अश्वत्थ)noun, masculine nominative singularname of a people; the holy fig tree; Ficus Religiosa Linn.; the plant Thespesia Populneoides
-T	सर्ववृक्षाणां	सर्व-वृक्षाणाम्of all-trees	सर्वfirst part of a compound (pronoun)whole; entire; all; everyवृक्षाणाम्  (वृक्ष)noun, masculine genitive plurala tree; any tree bearing visible flowers and fruit; the trunk of a tree; a coffin
-T	देवर्षीणां	देव-ऋषीणाम्of god-sages	देवfirst part of a compounda deity; god; (rarely applied to) evil demons; the gods as the heavenly or shining onesऋषीणाम्  (ऋषि)noun, masculine genitive plurala singer of sacred hymns; an inspired poet or sage; any person who alone or with others invokes the deities in rhythmical speech or song of a sacred character
-T	च	चand	चconjunctionand; both; also; moreover
-T	नारदः	नारदःRishi	नारदः  (नारद)noun, masculine nominative singularname of a Rishi; name of a son of Vishvâmitra; name of one of the 24 mythic. Buddhas; name of several men
-T	गन्धर्वाणां	गन्धर्वाणाम्of Gandharvas	गन्धर्वाणाम्  (गन्धर्व)noun, masculine genitive plurala Gandharva; a singer; the Koel or black cuckoo; a sage
-T	चित्ररथः	चित्ररथःsun	चित्ररथः  (चित्ररथ)noun, masculine nominative singularthe sun; the polar star (Dhruva); name of a man; the king of the Gandharvas
-T	सिद्धानां	सिद्धानाम्of perfected ones	सिद्धानाम्  (सिद्ध)noun, masculine genitive pluralany inspired sage or prophet or seer (e.g. Vyâsa); any holy personage or great saint (esp. one who has attained to one of the states of beatitude)
-T	कपिलो	कपिलःbrown	कपिलः  (कपिल)noun, masculine nominative singularbrown or tawny or reddish colour; a kind of mouse; a kind of ape; (brown) dog
-T	मुनिः	मुनिःsage	मुनिः  (मुनि)noun, masculine nominative singularimpulse; eagerness (?); any one who is moved by inward impulse; an inspired or ecstatic person
-V	bg	10.27		Uchchaishravas of horses know me, nectar-born; Airâvata of lordly elephants, and of men the Monarch.	Amrita, the nectar of immortality.	उच्चैःश्रवसमश्वानांविद्धिमाममृतोद्भवम्~।ऐरावतंगजेन्द्राणांनराणांचनराधिपम्~॥ २७ ॥	8
-T	उच्चैःश्रवसमश्वानां	उच्चैःश्रवसम्Uccaihshravasअश्वानाम्of stallions	उच्चैःश्रवसम्  (उच्चैःश्रवस्)noun, masculine accusative singularUccaihshravasname of the horse (of Indra ) produced at the churning of the ocean (regarded as the prototype and king of horses)अश्वानाम्  (अश्व)noun, masculine genitive pluralstallion; horse (in the game of chess); the number "seven" (that being the number of the horses of the sun); the archer (in the zodiac)
-T	विद्धि	विद्धिknow!	विद्धि  (विद्)verb: present imperative 2nd person singularto know; to understand; to learn; to be conscious of
-T	माममृतोद्भवम्	माम्meअमृत-उद्भवम्immortal-arising	माम्  (मद्)pronoun, accusative singularI; weअमृतfirst part of a compoundcollective body of immortals; world of immortality; heaven; eternityउद्भवम्  (उद्भव)noun, masculine accusative singularexistence; generation; origin; production
-T	ऐरावतं	ऐरावतम्descendant of Irâvat	ऐरावतम्  (ऐरावत)noun, masculine accusative singulara descendant of Irâvat; name of a Nâga or mythical serpent
-T	गजेन्द्राणां	गज-इन्द्राणाम्of elephant-gods of the atmosphere and	गजfirst part of a compoundan elephant; one of the 8 elephants of the regions; the number "eight"; a measure of length (commonly Gash)इन्द्राणाम्  (इन्द्र)noun, masculine genitive pluralthe god of the atmosphere and sky
-T	नराणां	नराणाम्of men	नराणाम्  (नर)noun, masculine genitive plurala man; a male; a person; husband
-T	च	चand	चconjunctionand; both; also; moreover
-T	नराधिपम्	नराधिपम्kind of plant	नराधिपम्  (नराधिप)noun, masculine accusative singulara kind of plant; = kritamâlaka; a king
-V	bg	10.28		Of weapons I am the thunderbolt; of cows I am Kâmadhuk; I am Kandarpa of the progenitors; of serpents Vâsuki am I.		आयुधानामहंवज्रंधेनूनामस्मिकामधुक्~।प्रजनश्चास्मिकन्दर्पःसर्पाणामस्मिवासुकिः~॥ २८ ॥	8
-T	आयुधानामहं	आयुधानाम्of weaponsअहम्I	आयुधानाम्  (आयुध)noun, neuter genitive plurala weapon; implement; gold used for ornaments; name of Shivaअहम्  (मद्)pronoun, nominative singularI; we
-T	वज्रं	वज्रम्thunderbolt	वज्रम्  (वज्र)noun, neuter nominative singulara thunderbolt (esp. that of Indra); a diamond (thought to be as hard as the thunderbolt or of the same substance with it); [min.] a kind of talc
-T	धेनूनामस्मि	धेनूनाम्of milch cowsअस्मिI am	धेनूनाम्  (धेनु)noun, feminine genitive plurala milch cow or any cow; any offering or present to Brâhmans instead or in the shape of a cow; metaph. = the earth; any beverage made of milkअस्मि  (अस्)verb: present 1st person singularto be; to live; to exist; to be present
-T	कामधुक्	कामधुक्cow of plenty	कामधुक्  (कामदुह्)noun, feminine nominative singularthe cow of plenty
-T	प्रजनश्चास्मि	प्रजनःbegettingचandअस्मिI am	प्रजनः  (प्रजन)noun, masculine nominative singularbegetting; impregnation; generation; bearingचconjunctionand; both; also; moreoverअस्मि  (अस्)verb: present 1st person singularto be; to live; to exist; to be present
-T	कन्दर्पः	कन्दर्पःKâma	कन्दर्पः  (कन्दर्प)noun, masculine nominative singularname of Kâma; love; lust; (in mus.) a particular Râga
-T	सर्पाणामस्मि	सर्पाणाम्of snakesअस्मिI am	सर्पाणाम्  (सर्प)noun, masculine genitive plurala snake; serpent; serpent-demon; tortuous motionअस्मि  (अस्)verb: present 1st person singularto be; to live; to exist; to be present
-T	वासुकिः	वासुकिःdivine being	वासुकिः  (वासुकि)noun, masculine nominative singularname of a divine being; name of a serpent-king (one of the three chief kings of the Nâgas); name of an author; name of another man
-V	bg	10.29		And I am Ananta of Nâgas, Varuna of sea-dwellers I; and of ancestors Aryaman; Yama of governors am I.	Serpents, who were Teachers of Wisdom.	अनन्तश्चास्मिनागानांवरुणोयादसामहम्~।पितॄणामर्यमाचास्मियमःसंयमतामहम्~॥ २९ ॥	8
-T	अनन्तश्चास्मि	अनन्तःendlessचandअस्मिI am	अनन्तः  (अनन्त)noun, masculine nominative singularSheshaname of Vishnu; name of Shesha (the snake-god); name of Shesha's brother; name of Krishnaचconjunctionand; both; also; moreoverअस्मि  (अस्)verb: present 1st person singularto be; to live; to exist; to be present
-T	नागानां	नागानाम्of Nâgas	नागानाम्  (नाग)noun, masculine genitive pluralNâgaa snake; Coluber Naga; a Nâga or serpent-demon (the race of Kadru or Surasâ inhabiting the waters or the city Bhogavatî under the earth)
-T	वरुणो	वरुणःÂditya	वरुणः  (वरुण)noun, masculine nominative singularname of an Âditya; the ocean; water; the sun
-T	यादसामहम्	यादसाम्of voluptuousnessअहम्I	यादसाम्  (यादस्)noun, neuter genitive pluralvoluptuousness; any large aquatic animal; sea monster; waterअहम्  (मद्)pronoun, nominative singularI; we
-T	पितॄणामर्यमा	पितॄणाम्of fathersअर्यमाAryaman	पितॄणाम्  (पितृ)noun, masculine genitive pluralPitria father; parents; the fathers; forefathersअर्यमा  (अर्यमन्)noun, masculine nominative singularAryamana bosom friend; play-fellow; companion; (especially) a friend who asks a woman in marriage for another
-T	चास्मि	चandअस्मिI am	चconjunctionand; both; also; moreoverअस्मि  (अस्)verb: present 1st person singularto be; to live; to exist; to be present
-T	यमः	यमःYama	यमः  (यम)noun, masculine nominative singularYamaa rein; curb; bridle; a driver
-T	संयमतामहम्	संयमताम्restrainingअहम्I	संयमताम्  (संयम्)present participle, masculine genitive pluralto hold together; to hold in; to hold fast; to restrainअहम्  (मद्)pronoun, nominative singularI; we
-V	bg	10.30		And I am Prahlâda of Daityas; of calculators Time am I; and of wild beasts I the imperial beast; and Vainateya of birds.	Semi-human beings.Lion.	प्रह्लादश्चास्मिदैत्यानांकालःकलयतामहम्~।मृगाणांचमृगेन्द्रोऽहंवैनतेयश्चपक्षिणाम्~॥ ३० ॥	9
-T	प्रह्लादश्चास्मि	प्रह्लादःjoyful excitementचandअस्मिI am	प्रह्लादः  (प्रह्लाद)noun, masculine nominative singularjoyful excitement; delight; joy; soundचconjunctionand; both; also; moreoverअस्मि  (अस्)verb: present 1st person singularto be; to live; to exist; to be present
-T	दैत्यानां	दैत्यानाम्of sons of Diti	दैत्यानाम्  (दैत्य)noun, masculine genitive plurala son of Diti; a demon
-T	कालः	कालःtime	कालः  (काल)noun, masculine nominative singulartime; the proper time or season for; a spot; tense
-T	कलयतामहम्	कलयताम्impelingअहम्I	कलयताम्  (कलय्)present participle, masculine genitive pluralto impel; to incite; to urge on; to bearअहम्  (मद्)pronoun, nominative singularI; we
-T	मृगाणां	मृगाणाम्of forest animals	मृगाणाम्  (मृग)noun, masculine genitive plurala forest animal or wild beast; game of any kind; a deer; fawn
-T	च	चand	चconjunctionand; both; also; moreover
-T	मृगेन्द्रोऽहं	मृगेन्द्रःlionअहम्I	मृगेन्द्रः  (मृगेन्द्र)noun, masculine nominative singulara lion; the sign Leo; a tiger; a particular metreअहम्  (मद्)pronoun, nominative singularI; we
-T	वैनतेयश्च	वैनतेयःVinatâचand	वैनतेयः  (वैनतेय)noun, masculine nominative singularmetron. from Vinatâ; name of Garuda; name of a son of Garuda; name of a poetचconjunctionand; both; also; moreover
-T	पक्षिणाम्	पक्षिणाम्of birds	पक्षिणाम्  (पक्षिन्)noun, masculine genitive pluralbirda bird or any winged animal; the bird Garuda as one of the 18 attendants of the sun; name of Shiva; a day with the 2 nights enclosing it
-V	bg	10.31		Of purifiers I am the wind; Rama of warriors I; and I am Makara of fishes; of streams the Gangâ am I.		पवनःपवतामस्मिरामःशस्त्रभृतामहम्~।झषाणांमकरश्चास्मिस्रोतसामस्मिजाह्नवी~॥ ३१ ॥	8
-T	पवनः	पवनःwind	पवनः  (पवन)noun, masculine nominative singularwind or the god of wind; breeze; air; vital air
-T	पवतामस्मि	पवताम्purifyingअस्मिI am	पवताम्  (पू)present participle, masculine genitive pluralto make clean or clear or pure or bright; to cleanse; to purify; to purgeअस्मि  (अस्)verb: present 1st person singularto be; to live; to exist; to be present
-T	रामः	रामःParashurama	रामः  (राम)noun, masculine nominative singularParashuramaa horse; a lover; pleasure; joy
-T	शस्त्रभृतामहम्	शस्त्रभृताम्of warriorsअहम्I	शस्त्रभृताम्  (शस्त्रभृत्)noun, masculine genitive pluralwarrior= -dharaअहम्  (मद्)pronoun, nominative singularI; we
-T	झषाणां	झषाणाम्of large fishes	झषाणाम्  (झष)noun, masculine genitive plurala large fish; a fish; the sign Pisces; a forest
-T	मकरश्चास्मि	मकरःkind of sea-monsterचandअस्मिI am	मकरः  (मकर)noun, masculine nominative singulara kind of sea-monster; a particular species of insect or other small animal; name of the 10th sign of the zodiac (Capricornus)चconjunctionand; both; also; moreoverअस्मि  (अस्)verb: present 1st person singularto be; to live; to exist; to be present
-T	स्रोतसामस्मि	स्रोतसाम्of currentsअस्मिI am	स्रोतसाम्  (स्रोतस्)noun, neuter genitive pluralthe current or bed of a river; a river; stream; torrentअस्मि  (अस्)verb: present 1st person singularto be; to live; to exist; to be present
-T	जाह्नवी	जाह्नवीGangâ	जाह्नवीnoun, feminine nominative singularthe Gangâ
-V	bg	10.32		Of creations the beginning and the ending, and also the middle am I, O Arjuna. Of sciences the science concerning the Self; the speech of orators I.		सर्गाणामादिरन्तश्चमध्यंचैवाहमर्जुन~।अध्यात्मविद्याविद्यानांवादःप्रवदतामहम्~॥ ३२ ॥	7
-T	सर्गाणामादिरन्तश्च	सर्गाणाम्of creationsआदिःbeginningअन्तःendचand	सर्गाणाम्  (सर्ग)noun, masculine genitive pluralletting go; discharging; voiding (as excrement); starting (a race-horse)आदिः  (आदि)noun, masculine nominative singularbeginning; commencement; a firstling; first-fruitsअन्तः  (अन्त)noun, masculine nominative singularend; limit; boundary; termचconjunctionand; both; also; moreover
-T	मध्यं	मध्यम्middle	मध्यम्  (मध्य)noun, neuter nominative singularthe middle; midst; centre; inside
-T	चैवाहमर्जुन	चandएवindeedअहम्Iअर्जुनO Arjuna	चconjunctionand; both; also; moreoverएवparticleso; just so; exactly so (in the sense of the later evam); indeedअहम्  (मद्)pronoun, nominative singularI; weअर्जुनnoun, masculine vocative singulara peacock; cutaneous disease; Terminalia arjuna Bedd.; name of a man
-T	अध्यात्मविद्या	अध्यात्म-विद्याinner Self-learning	अध्यात्मfirst part of a compoundthe Supreme spiritविद्याnoun, feminine nominative singularknowledge; science; learning; scholarship
-T	विद्यानां	विद्यानाम्of learnings	विद्यानाम्  (विद्या)noun, feminine genitive pluralknowledge; science; learning; scholarship
-T	वादः	वादःtalk	वादः  (वाद)noun, masculine nominative singularspeech; discourse; talk; utterance
-T	प्रवदतामहम्	प्रवदताम्declaringअहम्I	प्रवदताम्  (प्रवद्)present participle, masculine genitive pluralto speak out; to pronounce; to proclaim; to declareअहम्  (मद्)pronoun, nominative singularI; we
-V	bg	10.33		Of letters the letter A I am, and the duality of a compound; I also everlasting Time; I the Supporter, whose face turns everywhere.	Dvanda.	अक्षराणामकारोऽस्मिद्वन्द्वःसामासिकस्यच~।अहमेवाक्षयःकालोधाताऽहंविश्वतोमुखः~॥ ३३ ॥	8
-T	अक्षराणामकारोऽस्मि	अक्षराणाम्of imperishablesअकारःletterअस्मिI am	अक्षराणाम्  (अक्षर)noun, neuter genitive pluralthe syllable om; a vowel; a sound; a wordअकारः  (अकार)noun, masculine nominative singularthe letter or sound aअस्मि  (अस्)verb: present 1st person singularto be; to live; to exist; to be present
-T	द्वन्द्वः	द्वंद्वःduality	द्वंद्वः  (द्वंद्व)noun, masculine nominative singularDvamdvaa copulative compound (or any compound in which the members if uncompounded would be in the same case and connected by the conjunction "and")
-T	सामासिकस्य	सामासिकस्यof Sanskrit compound	सामासिकस्य  (सामासिक)noun, masculine genitive singularSanskrit compounda compound word
-T	च	चand	चconjunctionand; both; also; moreover
-T	अहमेवाक्षयः	अहम्Iएवindeedअक्षयःexempt from decay	अहम्  (मद्)pronoun, nominative singularI; weएवparticleso; just so; exactly so (in the sense of the later evam); indeedअक्षयः  (अक्षय)adjective, masculine nominative singularexempt from decay; undecaying; [alchemy] undiminished, i.e. merury undergoes no elimination of its impure matters
-T	कालो	कालःtime	कालः  (काल)noun, masculine nominative singulartime; the proper time or season for; a spot; tense
-T	धाताऽहं	धाताsupporterअहम्I	धाता  (धातृ)noun, masculine nominative singularestablisher; founder; creator; bearerअहम्  (मद्)pronoun, nominative singularI; we
-T	विश्वतोमुखः	विश्वतोमुखःfacing everywhere	विश्वतोमुखः  (विश्वतोमुख)adjective, masculine nominative singularfacing all sides; one whose face is turned everywhere
+V	bg	18.35		That by which one from stupidity doth not abandon sleep, fear, grief, despair, and also vanity, that firmness, O Pârtha, is dark.		ययास्वप्नंभयंशोकंविषादंमदमेवच~।नविमुञ्चतिदुर्मेधाधृतिःसापार्थतामसी~॥ ३५ ॥	14
+T	यया	ययाby whom	यया975
+T	स्वप्नं	स्वप्नम्dream	स्वप्नम्91042
+T	भयं	भयम्fear	भयम्11286
+T	शोकं	शोकम्grief	शोकम्9752
+T	विषादं	विषादम्drooping state	विषादम्91013
+T	मदमेव	मदम्arroganceएवindeed	मदम्93007एव14
+T	च	चand	च41
+T	न	नnot	न10
+T	विमुञ्चति	विमुञ्चतिliberates	विमुञ्चति7292
+T	दुर्मेधा	दुर्मेधाःdull-witted	दुर्मेधाः62706
+T	धृतिः	धृतिःfirmness	धृतिः12223
+T	सा	साshe	सा633
+T	पार्थ	पार्थO son of Pritha	पार्थ1652
+T	तामसी	तामसीdull	तामसी56170
+V	bg	18.36		And now the threefold kinds of pleasure hearthou from Me, O bull of the Bhâratas. That in which one by practice rejoiceth, and which putteth an end to pain;		सुखंत्विदानींत्रिविधंशृणुमेभरतर्षभ~।अभ्यासाद्रमतेयत्रदुःखान्तंचनिगच्छति~॥ ३६ ॥	11
+T	सुखं	सुखम्happiness	सुखम्1153
+T	त्विदानीं	तुbutइदानीम्now	तु123इदानीम्31145
+T	त्रिविधं	त्रिविधम्threefold	त्रिविधम्30206
+T	शृणु	शृणुhear!	शृणु2655
+T	मे	मेmy	मे232
+T	भरतर्षभ	भरत-ऋषभO best of the Bharatas	भरत0262ऋषभ16302
+T	अभ्यासाद्रमते	अभ्यासात्from practiceरमतेdelights	अभ्यासात्35364रमते7338
+T	यत्र	यत्रwhere	यत्र4151
+T	दुःखान्तं	दुःख-अन्तम्pain-end	दुःख0101अन्तम्9133
+T	च	चand	च41
+T	निगच्छति	निगच्छतिsettles down upon	निगच्छति71394
+V	bg	18.37		Which at first is as venom but in the end is as nectar; that pleasure is said to be pure, born of the blissful knowledge of the Self.		यत्तदग्रेविषमिवपरिणामेऽमृतोपमम्~।तत्सुखंसात्त्विकंप्रोक्तमात्मबुद्धिप्रसादजम्~॥ ३७ ॥	6
+T	यत्तदग्रे	यत्whichतत्thatअग्रेin tip	यत्175तत्173अग्रे27639
+T	विषमिव	विषम्poisonइवlike	विषम्5poison1527इव1like47
+T	परिणामेऽमृतोपमम्	परिणामेin digestionअमृत-उपमम्immortal-like	परिणामे22digestion377अमृत0amrita601उपमम्18like889
+T	तत्सुखं	तत्thatसुखम्happiness	तत्173सुखम्553
+T	सात्त्विकं	सात्त्विकम्pure	सात्त्विकम्18179
+T	प्रोक्तमात्मबुद्धिप्रसादजम्	प्रोक्तम्declaredआत्म-बुद्धि-प्रसाद-जम्self-intellect-serenity-born	प्रोक्तम्29126आत्म07बुद्धि0165प्रसाद01750जम्1895
+V	bg	18.38		That which from the union of the senses with their objects at first is as nectar, but in the end is like venom, that pleasure is accounted passionate.		विषयेन्द्रियसंयोगाद्यत्तदग्रेऽमृतोपमम्~।परिणामेविषमिवतत्सुखंराजसंस्मृतम्~॥ ३८ ॥	6
+T	विषयेन्द्रियसंयोगाद्यत्तदग्रेऽमृतोपमम्	विषय-इन्द्रिय-संयोगात्from sense-object-sense-contactयत्whichतत्thatअग्रेin tipअमृत-उपमम्immortal-equal	विषय0142इन्द्रिय0100संयोगात्35472यत्175तत्173अग्रे27639अमृत0601उपमम्18889
+T	परिणामे	परिणामेin change	परिणामे22377
+T	विषमिव	विषम्poisonइवlike	विषम्51527इव147
+T	तत्सुखं	तत्thatसुखम्happiness	तत्173सुखम्553
+T	राजसं	राजसम्passionate	राजसम्18157
+T	स्मृतम्	स्मृतम्remembered	स्मृतम्29232
+V	bg	18.39		That pleasure which both at first and afterwards is delusive of the self, arising from sleep, indolence and heedlessness, that is declared dark.		यदग्रेचानुबन्धेचसुखंमोहनमात्मनः~।निद्रालस्यप्रमादोत्थंतत्तामसमुदाहृतम्~॥ ३९ ॥	7
+T	यदग्रे	यत्whichअग्रेin tip	यत्175अग्रे27639
+T	चानुबन्धे	चandअनुबन्धेin consequence	च41अनुबन्धे22consequence1231
+T	च	चand	च41
+T	सुखं	सुखम्happiness	सुखम्553
+T	मोहनमात्मनः	मोहनम्confusingआत्मनःof self	मोहनम्18confusing1481आत्मनः327
+T	निद्रालस्यप्रमादोत्थं	निद्रा-आलस्य-प्रमाद-उत्थम्sleep-sloth-heedlessness-standing up	निद्रा0631आलस्य0614प्रमाद0616उत्थम्182448
+T	तत्तामसमुदाहृतम्	तत्thatतामसम्dullउदाहृतम्declared	तत्173तामसम्18170उदाहृतम्29312
+V	bg	18.40		There is not an entity, either on the earth or again in heaven among the Shining Ones, that is liberated from these three qualities, born of Matter.	Gunas.Prakriti.	नतदस्तिपृथिव्यांवादिविदेवेषुवापुनः~।सत्त्वंप्रकृतिजैर्मुक्तंयदेभिःस्यात्त्रिभिर्गुणैः~॥ ४० ॥	12
+T	न	नnot	न10
+T	तदस्ति	तत्thatअस्तिis	तत्173अस्ति712
+T	पृथिव्यां	पृथिव्याम्in earth	पृथिव्याम्66954
+T	वा	वाor	वा414
+T	दिवि	दिविin heaven	दिवि22680
+T	देवेषु	देवेषुin gods	देवेषु58171
+T	वा	वाor	वा414
+T	पुनः	पुनःagain	पुनः3120
+T	सत्त्वं	सत्त्वम्goodness	सत्त्वम्5178
+T	प्रकृतिजैर्मुक्तं	प्रकृति-जैःnature-bornमुक्तम्freed	प्रकृति0239जैः9295मुक्तम्2945
+T	यदेभिः	यत्whichएभिःby these	यत्175एभिः10816
+T	स्यात्त्रिभिर्गुणैः	स्यात्should beत्रिभिःthreeगुणैःwith qualities	स्यात्5312त्रिभिः202321गुणैः70property102
+V	bg	18.41		Of Brâhmanas, Kshattriyas, Vaishyas and Shûdras, O Parantapa, the duties have been distributed, according to the qualities born of their own natures.	Karma; it is action arising from the nature fashioned by past thoughts and desires.Gunas.	ब्राह्मणक्षत्रियविशांशूद्राणांचपरन्तप~।कर्माणिप्रविभक्तानिस्वभावप्रभवैर्गुणैः~॥ ४१ ॥	7
+T	ब्राह्मणक्षत्रियविशां	ब्राह्मण-क्षत्रिय-विशाम्of brahmin-warrior-enters	ब्राह्मण01949क्षत्रिय01652विशाम्1163183
+T	शूद्राणां	शूद्राणाम्of labourers	शूद्राणाम्471027
+T	च	चand	च41
+T	परन्तप	परंतपO scorcher of foes	परंतप84234
+T	कर्माणि	कर्माणिactions	कर्माणि508
+T	प्रविभक्तानि	प्रविभक्तानिseparated	प्रविभक्तानि1321446
+T	स्वभावप्रभवैर्गुणैः	स्वभाव-प्रभवैःwith own nature-originsगुणैःwith qualities	स्वभाव0263प्रभवैः70451गुणैः70102
+V	bg	18.42		Serenity, self-restraint, austerity, purity, forgiveness and also uprightness, wisdom, knowledge, belief in God, are the Brâhmana duty, born of his own nature.	Karma.	शमोदमस्तपःशौचंक्षान्तिरार्जवमेवच~।ज्ञानंविज्ञानमास्तिक्यंब्रह्मकर्मस्वभावजम्~॥ ४२ ॥	9
+T	शमो	शमःcalm	शमः2563
+T	दमस्तपः	दमःself-controlतपःausterity	दमः2917तपः571
+T	शौचं	शौचम्purity	शौचम्5469
+T	क्षान्तिरार्जवमेव	क्षान्तिःpatienceआर्जवम्uprightnessएवindeed	क्षान्तिः121324आर्जवम्5653एव14
+T	च	चand	च41
+T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्529
+T	विज्ञानमास्तिक्यं	विज्ञानम्realizationआस्तिक्यम्belief in God	विज्ञानम्5559आस्तिक्यम्52426
+T	ब्रह्मकर्म	ब्रह्म-कर्मBrahman-action	ब्रह्म033कर्म58
+T	स्वभावजम्	स्वभाव-जम्own nature-born	स्वभाव0263जम्1895
+V	bg	18.43		Prowess, splendour, firmness, dexterity, and also not flying from battle, generosity, the nature of a ruler, are the Kshattriya duty, born of his own nature.	Karma.	शौर्यंतेजोधृतिर्दाक्ष्यंयुद्धेचाप्यपलायनम्~।दानमीश्वरभावश्चक्षात्रंकर्मस्वभावजम्~॥ ४३ ॥	9
+T	शौर्यं	शौर्यम्heroism	शौर्यम्53254
+T	तेजो	तेजःsplendour	तेजः5189
+T	धृतिर्दाक्ष्यं	धृतिःfirmnessदाक्ष्यम्cleverness	धृतिः12223दाक्ष्यम्52682
+T	युद्धे	युद्धेin battle	युद्धे27382
+T	चाप्यपलायनम्	चandअपिalsoअपलायनम्courage	च41अपि16अपलायनम्5courage2263
+T	दानमीश्वरभावश्च	दानम्givingईश्वर-भावःLord-stateचand	दानम्5190ईश्वर0392भावः254च41
+T	क्षात्रं	क्षत्र-कर्मdominion-action	क्षत्र01781कर्म58
+T	कर्म	कर्मaction	कर्म58
+T	स्वभावजम्	स्वभाव-जम्own nature-born	स्वभाव0263जम्1895
+V	bg	18.44		Ploughing, protection of kine, and trade are the Vaishya duty, born of his own nature. Action of the nature of service is the Shûdra duty, born of his own nature.	Karma.Karma.	कृषिगौरक्ष्यवाणिज्यंवैश्यकर्मस्वभावजम्~।परिचर्यात्मकंकर्मशूद्रस्यापिस्वभावजम्~॥ ४४ ॥	7
+T	कृषिगौरक्ष्यवाणिज्यं	कृषि-गोरक्ष्य-वाणिज्यम्ploughing-ûkshyâtta-business	कृषि01965गोरक्ष्य02142वाणिज्यम्53108
+T	वैश्यकर्म	वैश्य-कर्मmerchant-action	वैश्य01660कर्म58
+T	स्वभावजम्	स्वभाव-जम्own nature-born	स्वभाव0263जम्1895
+T	परिचर्यात्मकं	परिचर्या-आत्मकम्circumanibulation-of the nature of	परिचर्या01745आत्मकम्18425
+T	कर्म	कर्मaction	कर्म58
+T	शूद्रस्यापि	शूद्रस्यof labourerअपिalso	शूद्रस्य321027अपि16
+T	स्वभावजम्	स्वभाव-जम्own nature-born	स्वभाव0263जम्1895
+V	bg	18.45		Man reacheth perfection by each being intent on his own duty. Listen thou how perfection is won by him who is intent on his own duty.	Karma.Karma.	स्वेस्वेकर्मण्यभिरतःसंसिद्धिंलभतेनरः~।स्वकर्मनिरतःसिद्धिंयथाविन्दतितच्छृणु~॥ ४५ ॥	11
+T	स्वे	स्वेown	स्वे112257
+T	स्वे	स्वेown	स्वे112257
+T	कर्मण्यभिरतः	कर्मणिin actionअभिरतःdwelt	कर्मणि278अभिरतः152292
+T	संसिद्धिं	संसिद्धिम्perfection	संसिद्धिम्36568
+T	लभते	लभतेobtains	लभते7121
+T	नरः	नरःman	नरः2224
+T	स्वकर्मनिरतः	स्व-कर्म-निरतःown-action-rested	स्व843कर्म08निरतः152772
+T	सिद्धिं	सिद्धिम्success	सिद्धिम्36108
+T	यथा	यथाas	यथा149
+T	विन्दति	विन्दतिknows	विन्दति7158
+T	तच्छृणु	तत्thatशृणुhear!	तत्243शृणु2655
+V	bg	18.46		He from whom is the emanation of beings, by Whom all This is pervaded, by worshipping Him in his own duty a man winneth perfection.	Karma.	यतःप्रवृत्तिर्भूतानांयेनसर्वमिदंततम्~।स्वकर्मणातमभ्यर्च्यसिद्धिंविन्दतिमानवः~॥ ४६ ॥	10
+T	यतः	यतःwhence	यतः4336
+T	प्रवृत्तिर्भूतानां	प्रवृत्तिःactivityभूतानाम्of beings	प्रवृत्तिः12193भूतानाम्6235
+T	येन	येनby whom	येन785
+T	सर्वमिदं	सर्वम्allइदम्this	सर्वम्1724इदम्1728
+T	ततम्	ततम्pervaded	ततम्29530
+T	स्वकर्मणा	स्व-कर्मणाwith own-action	स्व843कर्मणा528
+T	तमभ्यर्च्य	तम्himअभ्यर्च्यhaving praised	तम्463अभ्यर्च्य142299
+T	सिद्धिं	सिद्धिम्success	सिद्धिम्36108
+T	विन्दति	विन्दतिknows	विन्दति7158
+T	मानवः	मानवःman	मानवः2719

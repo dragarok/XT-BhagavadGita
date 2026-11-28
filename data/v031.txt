@@ -1,76 +1,163 @@
-V	bg	5.18		Sages look equally on a Brâhmana adornedwith learning and humility, a cow, an elephant, and even a dog and an outcaste.	Shvapâka, the lowest class of outcastes.	विद्याविनयसम्पन्नेब्राह्मणेगविहस्तिनि~।शुनिचैवश्वपाकेचपण्डिताःसमदर्शिनः~॥ १८ ॥	10
-T	विद्याविनयसम्पन्ने	विद्या-विनय-सम्पन्नेlearning-discipline-endowmented	विद्याfirst part of a compounderuditenessknowledge; science; learning; scholarshipविनयfirst part of a compounddisciplinetaking away; removal; withdrawal; leadingसम्पन्ने  (सम्पद्)participle, masculine locative singularendowto turn out well; to accrue to; to amount to; to meet with
-T	ब्राह्मणे	ब्राह्मणेin brahmin	ब्राह्मणे  (ब्राह्मण)noun, masculine locative singularBrahminone who has divine knowledge (sometimes applied to Agni); a Brâhman
-T	गवि	गविin cow	गवि  (गो)noun, locative singularcowan ox; cattle; a herd of cattle; milk
-T	हस्तिनि	हस्तिनिin elephant	हस्तिनि  (हस्तिन्)noun, masculine locative singularelephantan elephant (four kinds of elephant are enumerated); the chief or best of its kind; a kind of plant; name of a son of Dhritarâshtra
-T	शुनि	शुनिin dog	शुनि  (श्वन्)noun, masculine locative singulardoga dog
-T	चैव	चandएवindeed	चconjunctionandand; both; also; moreoverएवparticleindeedso; just so; exactly so (in the sense of the later evam); indeed
-T	श्वपाके	श्वपाकेin Shvapâka	श्वपाके  (श्वपाक)noun, masculine locative singularShvapâkaone who cooks dogs; a man of an outcaste tribe
-T	च	चand	चconjunctionandand; both; also; moreover
-T	पण्डिताः	पण्डिताःlearned ones	पण्डिताः  (पण्डित)noun, masculine nominative pluralinitiatea scholar; a learned man; teacher; philosopher
-T	समदर्शिनः	सम-दर्शिनःequal-seer	समfirst part of a compound (pronoun)sameeven; flat; level; parallelदर्शिनः  (दर्शिन्)adjective, masculine nominative pluralseeingifc. seeing; looking at; observing; examining
-V	bg	5.19		Even here on earth everything is overcome by those whose mind remains balanced; the Eternal is incorruptible and balanced; therefore they are established in the Eternal.	Manah.	इहैवतैर्जितःसर्गोयेषांसाम्येस्थितंमनः~।निर्दोषंहिसमंब्रह्मतस्माद्ब्रह्मणितेस्थिताः~॥ १९ ॥	14
-T	इहैव	इहhereएवindeed	इहadverbin this worldin this place; here; to this place; in this worldएवparticleindeedso; just so; exactly so (in the sense of the later evam); indeed
-T	तैर्जितः	तैःby themजितःconquered	तैः  (तद्)pronoun, masculine instrumental pluralhe,she,it (pers. pron.)this; gleicherजितः  (जि)participle, masculine nominative singularovercometo win or aquire; to conquer (in a battle); to defeat; to surpass
-T	सर्गो	सर्गःcreation	सर्गः  (सर्ग)noun, masculine nominative singularmetempsychosisletting go; discharging; voiding (as excrement); starting (a race-horse)
-T	येषां	येषाम्whose	येषाम्  (यद्)pronoun, masculine genitive pluralwhowhat; which; who
-T	साम्ये	साम्येin equilibrium	साम्ये  (साम्य)noun, neuter locative singularequilibriumequality; evenness; equilibrium; equipoise
-T	स्थितं	स्थितम्stood	स्थितम्  (स्था)participle, neuter nominative singularstayto stand; to station one's self; to get upon; to stay
-T	मनः	मनःmind	मनः  (मनस्)noun, neuter nominative singularmindmind (in its widest sense as applied to all the mental powers); intellect; intelligence; understanding
-T	निर्दोषं	निर्दोषम्flawless	निर्दोषम्  (निर्दोष)adjective, neuter nominative singularflawlessfaultless; defectless; guiltless; innocent
-T	हि	हिfor	हिparticlebecausefor; because; on account of
-T	समं	समम्equal	समम्  (सम)pronoun, neuter nominative singularbalancedeven; flat; level; parallel
-T	ब्रह्म	ब्रह्मBrahman	ब्रह्म  (ब्रह्मन्)noun, neuter nominative singularbrahmanpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)
-T	तस्माद्ब्रह्मणि	तस्मात्thereforeब्रह्मणिin Brahman	तस्मात्adverbthereforethereforeब्रह्मणि  (ब्रह्मन्)noun, neuter locative singularbrahmanpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)
-T	ते	तेthey	ते  (तद्)pronoun, masculine nominative pluralhe,she,it (pers. pron.)this; gleicher
-T	स्थिताः	स्थिताःstood	स्थिताः  (स्था)participle, masculine nominative pluralstayto stand; to station one's self; to get upon; to stay
-V	bg	5.20		With Reason firm, unperplexed, the knower of the Eternal established in the Eternal, neither rejoiceth on obtaining what is pleasant, nor sorroweth on obtaining what is unpleasant.	Buddhi.	नप्रहृष्येत्प्रियंप्राप्यनोद्विजेत्प्राप्यचाप्रियम्~।स्थिरबुद्धिरसंमूढोब्रह्मविद्ब्रह्मणिस्थितः~॥ २० ॥	8
-T	न	नnot	नparticlenotnot; no; nor; neither
-T	प्रहृष्येत्प्रियं	प्रहृष्येत्should rejoiceप्रियम्dear	प्रहृष्येत्  (प्रहृष्)verb: present optative 3rd person singularrejoiceto rejoice; to be glad or cheerful; to exultप्रियम्  (प्रिय)adjective, neuter accusative singularpleasantbeloved; dear to; liked; favourite
-T	प्राप्य	प्राप्यhaving attained	प्राप्य  (प्राप्)absolutive (having ...)getto attain to; to reach; to arrive at; to meet with
-T	नोद्विजेत्प्राप्य	नnotउद्विजेत्should be agitatedप्राप्यhaving attained	नparticlenotnot; no; nor; neitherउद्विजेत्  (उद्विज्)verb: present optative 3rd person singulargrieveto gush or spring upwards; to be agitated; to grieved or afflicted; to shudderप्राप्य  (प्राप्)absolutive (having ...)getto attain to; to reach; to arrive at; to meet with
-T	चाप्रियम्	चandअप्रियम्disagreeable	चconjunctionandand; both; also; moreoverअप्रियम्  (अप्रिय)adjective, neuter nominative singulardisagreeabledisagreeable; disliked; unkind; unfriendly
-T	स्थिरबुद्धिरसंमूढो	स्थिर-बुद्धिःsteady-intellectअसंमूढःundeluded	स्थिरfirst part of a compound (adjective)calmfirm; hard; solid; compactबुद्धिः  (बुद्धि)noun, masculine nominative singularmindthe power of forming and retaining conceptions and general notions; intelligence; reason; intellectअसंमूढः  (असंमूढ)adjective, masculine nominative singularunbafflednot confused; deliberate
-T	ब्रह्मविद्ब्रह्मणि	ब्रह्म-विद्Brahman-knowब्रह्मणिin Brahman	ब्रह्म  (ब्रह्मन्)first part of a compoundbrahmanpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)विद्adjective, masculine nominative singularconversant(p)knowing; understanding; a knowerब्रह्मणि  (ब्रह्मन्)noun, neuter locative singularbrahmanpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)
-T	स्थितः	स्थितःstood	स्थितः  (स्था)participle, masculine nominative singularstayto stand; to station one's self; to get upon; to stay
-V	bg	5.21		He, whose self is unattached to external contacts and findeth joy in the Self, having the self harmonised with the Eternal by yoga, enjoys imperishable bliss.		बाह्यस्पर्शेष्वसक्तात्माविन्दत्यात्मनियत्सुखम्~।सब्रह्मयोगयुक्तात्मासुखमक्षयमश्नुते~॥ २१ ॥	6
-T	बाह्यस्पर्शेष्वसक्तात्मा	बाह्य-स्पर्शेषुin being outside-contactsअसक्त-आत्माnot clung-self	बाह्यfirst part of a compound (adjective)being outside (a door); situated without (abl. or comp.); outer; exteriorस्पर्शेषु  (स्पर्श)noun, masculine locative pluraltouch; contact (fig. applied to the beginning of an eclipse or to any astron. contact)अnegative prefixnotnot; un-; in-सक्त  (सञ्ज्)first part of a compound (verb)to cling or stick or adhere to; to be attached to or engaged in or occupied with; to be attached or fastened; to adhereआत्मा  (आत्मन्)noun, masculine nominative singularthe breath; the soul; principle of life and sensation; the individual soul
-T	विन्दत्यात्मनि	विन्दतिknowsआत्मनिin self	विन्दति  (विद्)verb: present 3rd person singularfindto find; to discover; to meet or fall in with; to obtainआत्मनि  (आत्मन्)noun, masculine locative singularselfthe breath; the soul; principle of life and sensation; the individual soul
-T	यत्सुखम्	यत्whichसुखम्happiness	यत्  (यद्)pronoun, neuter accusative singularwhichwhat; which; whoसुखम्  (सुख)noun, neuter accusative singularjoyease; easiness; comfort; prosperity
-T	स	सhe	स  (तद्)pronoun, masculine nominative singularhe,she,it (pers. pron.)this; gleicher
-T	ब्रह्मयोगयुक्तात्मा	ब्रह्म-योग-युक्त-आत्माBrahman-yoga-harmonized-self	ब्रह्म  (ब्रह्मन्)first part of a compoundbrahmanpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)योगfirst part of a compoundyogathe act of yoking; joining; attaching; harnessingयुक्त  (युज्)first part of a compound (verb)uniteto yoke or join or fasten or harness (horses or a chariot); to make ready; to prepare; to arrangeआत्मा  (आत्मन्)noun, masculine nominative singularselfthe breath; the soul; principle of life and sensation; the individual soul
-T	सुखमक्षयमश्नुते	सुखम्happinessअक्षयम्undecayingअश्नुतेattains	सुखम्  (सुख)noun, neuter accusative singularjoyease; easiness; comfort; prosperityअक्षयम्  (अक्षय)adjective, neuter accusative singularundecayingexempt from decay; undecaying; [alchemy] undiminished, i.e. merury undergoes no elimination of its impure mattersअश्नुते  (अश्)verb: present 3rd person singularreachto come to; to reach; to arrive at; to get
-V	bg	5.22		The delights that are contact-born, they are verily wombs of pain, for they have beginning and ending, O Kaunteya; not in them may rejoice the wise.		येहिसंस्पर्शजाभोगादुःखयोनयएवते~।आद्यन्तवन्तःकौन्तेयनतेषुरमतेबुधः~॥ २२ ॥	13
-T	ये	येwho	ये  (यद्)pronoun, masculine nominative pluralwhowhat; which; who
-T	हि	हिfor	हिparticlebecausefor; because; on account of
-T	संस्पर्शजा	संस्पर्श-जाःcontact-born	संस्पर्शfirst part of a compoundcontactclose or mutual contact; touch; conjunction; mixtureजाः  (ज)adjective, masculine nominative pluralproducedifc. born or descended from; produced or caused by; born or produced in or at or upon; growing in
-T	भोगा	भोगाःenjoyments	भोगाः  (भोग)noun, masculine nominative pluralenjoymentenjoyment; eating; feeding on; possession
-T	दुःखयोनय	दुःख-योनयःpain-wombs	दुःखfirst part of a compoundtroubleuneasiness; pain; sorrow; troubleयोनयः  (योनि)noun, masculine nominative pluraloriginthe womb; uterus; vulva; vagina
-T	एव	एवindeed	एवparticleindeedso; just so; exactly so (in the sense of the later evam); indeed
-T	ते	तेthey	ते  (तद्)pronoun, masculine nominative pluralhe,she,it (pers. pron.)this; gleicher
-T	आद्यन्तवन्तः	आदि-अन्तवन्तःbeginning-perishable	आदिfirst part of a compoundbeginningbeginning; commencement; a firstling; first-fruitsअन्तवन्तः  (अन्तवत्)adjective, masculine nominative plurallimitedhaving an end or term; limited; perishable; containing a word which has the meaning of anta
-T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेयnoun, masculine vocative singularArjunametron. from Kuntî; name of Yudhishthira; Bhîmasena; Arjuna
-T	न	नnot	नparticlenotnot; no; nor; neither
-T	तेषु	तेषुin them	तेषु  (तद्)pronoun, masculine locative pluralthisthis; gleicher
-T	रमते	रमतेdelights	रमते  (रम्)verb: present 3rd person singulardelightto stop; to calm; to set at rest; to delight
-T	बुधः	बुधःwise one	बुधः  (बुध)adjective, masculine nominative singularwiseawaking; intelligent; clever; wise
-V	bg	5.23		He who is able to endure here on earth, ere he be liberated from the body, the force born from desire and passion, he is harmonised, he is a happy man.		शक्नोतीहैवयःसोढुंप्राक्शरीरविमोक्षणात्~।कामक्रोधोद्भवंवेगंसयुक्तःससुखीनरः~॥ २३ ॥	12
-T	शक्नोतीहैव	शक्नोतिis ableइहhereएवindeed	शक्नोति  (शक्)verb: present 3rd person singularcanto be strong or powerful; to be able to or capable of or competent for; to be overcome or subdued; to succumbइहadverbin this worldin this place; here; to this place; in this worldएवparticleevenso; just so; exactly so (in the sense of the later evam); indeed
-T	यः	यःwho	यः  (यद्)pronoun, masculine nominative singularwhowhat; which; who
-T	सोढुं	सोढुम्to endure	सोढुम्  (सह्)infinitiveendureto be victorious; to defeat; to win; to be able
-T	प्राक्	प्राक्	
-T	शरीरविमोक्षणात्	प्राक्earlierशरीरविमोक्षणात्from death	प्राक्adverbearlierbefore; im Ostenशरीरविमोक्षणात्  (शरीरविमोक्षण)noun, neuter ablative singulardeathliberation from body; death
-T	कामक्रोधोद्भवं	काम-क्रोध-उद्भवम्desire-anger-arising	कामfirst part of a compounddesirewish; desire; longing; desire forक्रोधfirst part of a compoundangeranger; wrath; passion; Anger (personified as a child of Lobha and Nikriti)उद्भवम्  (उद्भव)adjective, masculine accusative singularproducedproduced or coming from
-T	वेगं	वेगम्impulse	वेगम्  (वेग)noun, masculine accusative singularrushviolent agitation; shock; jerk; a stream
-T	स	सhe	स  (तद्)pronoun, masculine nominative singularhe,she,it (pers. pron.)this; gleicher
-T	युक्तः	युक्तःharmonized	युक्तः  (युज्)participle, masculine nominative singularto practice Yogato yoke or join or fasten or harness (horses or a chariot); to make ready; to prepare; to arrange
-T	स	सhe	स  (तद्)pronoun, masculine nominative singularhe,she,it (pers. pron.)this; gleicher
-T	सुखी	सुखीhappy	सुखी  (सुखिन्)adjective, masculine nominative singularhappypossessing or causing happiness or pleasure; happy; joyful; pleasant
-T	नरः	नरःman	नरः  (नर)noun, masculine nominative singularmana man; a male; a person; husband
-V	bg	5.24		He who is happy within, who rejoiceth within, who is illuminated within, that Yogî, becoming the Eternal, goeth to the Peace of the Eternal.	Nirvâna.	योऽन्तःसुखोऽन्तरारामस्तथान्तर्ज्योतिरेवयः~।सयोगीब्रह्मनिर्वाणंब्रह्मभूतोऽधिगच्छति~॥ २४ ॥	6
-T	योऽन्तःसुखोऽन्तरारामस्तथान्तर्ज्योतिरेव	यःwhoअन्तःwithinसुखःhappinessअन्तर-आरामःinner-delightतथाlikewiseअन्तःwithinज्योतिःlightएवindeed	यः  (यद्)pronoun, masculine nominative singularwhowhat; which; whoअन्तः  (अन्तर्)adverbinsidewithin; between; amongst; in the middleसुखः  (सुख)adjective, masculine nominative singularcontent(p)running swiftly or easily (only applied to cars or chariots); easy; pleasant (rarely with this meaning in Veda); agreeableअन्तरfirst part of a compound (adjective)interiorbeing in the interior; interior; near; proximateआरामः  (आराम)noun, masculine nominative singulardelightdelight; pleasure; place of pleasure; a gardenतथाadverbandin that manner; so; thus; yesअन्तः  (अन्तर्)adverbinsidewithin; between; amongst; in the middleज्योतिः  (ज्योतिस्)noun, masculine nominative singularlightlight; brightness (of the sky); fire; flash of lightningएवparticleindeedso; just so; exactly so (in the sense of the later evam); indeed
-T	यः	यःwho	यः  (यद्)pronoun, masculine nominative singularwhowhat; which; who
-T	स	सhe	स  (तद्)pronoun, masculine nominative singularhe,she,it (pers. pron.)this; gleicher
-T	योगी	योगीyogi	योगी  (योगिन्)noun, masculine nominative singularyogina follower of the Yoga system; a Yogin (usually called Yogî) or contemplative saint; devotee; ascetic
-T	ब्रह्मनिर्वाणं	ब्रह्म-निर्वाणम्Brahman-nirvana	ब्रह्म  (ब्रह्मन्)first part of a compoundbrahmanpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)निर्वाणम्  (निर्वाण)noun, neuter accusative singularNirvânablowing out; extinction; cessation; setting
-T	ब्रह्मभूतोऽधिगच्छति	ब्रह्म-भूतःBrahman-beenअधिगच्छतिattains	ब्रह्म  (ब्रह्मन्)first part of a compoundbrahmanpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)भूतः  (भू)participle, masculine nominative singularbecometo be; to become; to come into being; to happenअधिगच्छति  (अधिगम्)verb: present 3rd person singularreachto go up to; to approach; to overtake; to approach for sexual intercourse
+V	bg	9.29		The same am I to all beings; there is none hateful to Me nor dear. They verily who worship Me with devotion, they are in Me, and I also in them.		समोऽहंसर्वभूतेषुनमेद्वेष्योऽस्तिनप्रियः~।येभजन्तितुमांभक्त्यामयितेतेषुचाप्यहम्~॥ २९ ॥	16
+T	समोऽहं	समःequalअहम्I	समः10113अहम्212
+T	सर्वभूतेषु	सर्व-भूतेषुin all-beings	सर्व1319भूतेषु6735
+T	न	नnot	न10
+T	मे	मेmy	मे232
+T	द्वेष्योऽस्ति	द्वेष्यःto be hatedअस्तिis	द्वेष्यः91278अस्ति712
+T	न	नnot	न10
+T	प्रियः	प्रियःdear	प्रियः6127
+T	ये	येwho	ये315
+T	भजन्ति	भजन्तिworship	भजन्ति25172
+T	तु	तुbut	तु123
+T	मां	माम्me	माम्382
+T	भक्त्या	भक्त्याwith devotion	भक्त्या54227
+T	मयि	मयिin me	मयि612
+T	ते	तेthey	ते313
+T	तेषु	तेषुin them	तेषु1143
+T	चाप्यहम्	चandअपिalsoअहम्I	च41अपि16अहम्212
+V	bg	9.30		Even if the most sinful worship Me, with undivided heart, he too must be accounted righteous, for he hath rightly resolved;		अपिचेत्सुदुराचारोभजतेमामनन्यभाक्~।साधुरेवसमन्तव्यःसम्यग्व्यवसितोहिसः~॥ ३० ॥	10
+T	अपि	अपिalso	अपि16
+T	चेत्सुदुराचारो	चेत्ifसुwellदुराचारःill-conducted	चेत्4371सु3130दुराचारः62694
+T	भजते	भजतेworships	भजते7172
+T	मामनन्यभाक्	माम्meअनन्य-भाज्not other-sharing	माम्382अन्34not15अन्य13217भाज्6832
+T	साधुरेव	साधुःrighteousएवindeed	साधुः6761एव14
+T	स	सhe	स103
+T	मन्तव्यः	मन्तव्यःto be thought	मन्तव्यः9168
+T	सम्यग्व्यवसितो	सम्यक्rightlyव्यवसितःsettled down	सम्यक्3628व्यवसितः151536
+T	हि	हिfor	हि121
+T	सः	सःhe	सः103
+V	bg	9.31		Speedily he becometh dutiful and goeth to eternal peace; O Kaunteya, know thou for certain that My devotee perisheth never.		क्षिप्रंभवतिधर्मात्माशश्वच्छान्तिंनिगच्छति~।कौन्तेयप्रतिजानीहिनमेभक्तःप्रणश्यति~॥ ३१ ॥	11
+T	क्षिप्रं	क्षिप्रम्quickly	क्षिप्रम्3626
+T	भवति	भवतिis	भवति720
+T	धर्मात्मा	धर्म-आत्माdharma-self	धर्म0164आत्मा27
+T	शश्वच्छान्तिं	शश्वत्perpetuallyशान्तिम्peace	शश्वत्31958शान्तिम्36194
+T	निगच्छति	निगच्छतिsettles down upon	निगच्छति71394
+T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेय1690
+T	प्रतिजानीहि	प्रतिजानीहिadmit!	प्रतिजानीहि261440
+T	न	नnot	न10
+T	मे	मेmy	मे232
+T	भक्तः	भक्तःdevotee	भक्तः2155
+T	प्रणश्यति	प्रणश्यतिperishes	प्रणश्यति7449
+V	bg	9.32		They who take refuge with Me, O Partha, though of the womb of sin, women, Vaishyas, even Shûdras, they also tread the highest path.	The third, the merchant caste.The fourth, the manual labouring class.	मांहिपार्थव्यपाश्रित्ययेऽपिस्युःपापयोनयः~।स्त्रियोवैश्यास्तथाशूद्रास्तेऽपियान्तिपरांगतिम्~॥ ३२ ॥	13
+T	मां	माम्me	माम्382
+T	हि	हिfor	हि121
+T	पार्थ	पार्थO son of Pritha	पार्थ1652
+T	व्यपाश्रित्य	व्यपाश्रित्यhaving gone to for refuge	व्यपाश्रित्य143218
+T	येऽपि	येwhoअपिalso	ये315अपि16
+T	स्युः	स्युःshould be	स्युः16312
+T	पापयोनयः	पाप-योनयःsin-wombs	पाप81719योनयः20291
+T	स्त्रियो	स्त्रियःwomen	स्त्रियः69766
+T	वैश्यास्तथा	वैश्याःwomen of the Vaishya casteतथाlikewise	वैश्याः693208तथा325
+T	शूद्रास्तेऽपि	शूद्राःlabourersतेtheyअपिalso	शूद्राः201027ते313अपि16
+T	यान्ति	यान्तिgo	यान्ति2579
+T	परां	पराम्supreme	पराम्7430
+T	गतिम्	गतिम्goal	गतिम्36117
+V	bg	9.33		How much rather then holy Brâhmanas anddevoted royal saints; having obtained this transient joyless world, worship thou Me.		किंपुनर्ब्राह्मणाःपुण्याभक्ताराजर्षयस्तथा~।अनित्यमसुखंलोकमिमंप्राप्यभजस्वमाम्~॥ ३३ ॥	10
+T	किं	किम्what	किम्3361
+T	पुनर्ब्राह्मणाः	पुनःagainब्राह्मणाःbrahmins	पुनः3120ब्राह्मणाः20967
+T	पुण्या	पुण्याःholy	पुण्याः28697
+T	भक्ता	भक्ताःdevotees	भक्ताः20155
+T	राजर्षयस्तथा	राजर्षयःroyal Rishisतथाlikewise	राजर्षयः201491तथा325
+T	अनित्यमसुखं	अनित्यम्not everlastingअसुखम्unhappy	अनित्यम्33854असुखम्332368
+T	लोकमिमं	लोकम्worldइमम्this	लोकम्951इमम्4616
+T	प्राप्य	प्राप्यhaving attained	प्राप्य1474
+T	भजस्व	भजस्वworship!	भजस्व26172
+T	माम्	माम्me	माम्382
+V	bg	9.34		On Me fix thy mind, be devoted to Me; sacrifice to Me; prostrate thyself before Me; harmonised thus in the Self, thou shalt come unto Me, having Me as thy supreme goal.	Manah.	मन्मनाभवमद्भक्तोमद्याजीमांनमस्कुरु~।मामेवैष्यसियुक्त्वैवमात्मानंमत्परायणः~॥ ३४ ॥	9
+T	मन्मना	मद्-मनाःmy-mind	मत्132मनाः232
+T	भव	भवbe!	भव2620
+T	मद्भक्तो	मद्-भक्तःmy-devotee	मत्132भक्तः2155
+T	मद्याजी	मद्-याजीmy-worshipper	मत्132याजी6987
+T	मां	माम्me	माम्382
+T	नमस्कुरु	नमस्कुरुbow to!	नमस्कुरु26932
+T	मामेवैष्यसि	माम्meएवindeedएष्यसिyou will go	माम्382एव14एष्यसि64272
+T	युक्त्वैवमात्मानं	युक्त्वाhaving harmonizedएवम्thusआत्मानम्self	युक्त्वा1437एवम्340आत्मानम्97
+T	मत्परायणः	मद्-परायणःmy-devoted to	मत्132परायणः2447
+V	bg	10.1	The Blessed Lord said:	Again, O mighty-armed, hear thou My supreme word, that, desiring thy welfare, I will declare to thee who art beloved.		श्रीभगवानुवाच~।भूयएवमहाबाहोशृणुमेपरमंवचः~।यत्तेऽहंप्रीयमाणायवक्ष्यामिहितकाम्यया~॥ १ ॥	12
+T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री073भगवान्267उवाच4111
+T	भूय	भूयःagain	भूयः3212
+T	एव	एवindeed	एव14
+T	महाबाहो	महा-बाहोO mighty-armed	महा831बाहो16145
+T	शृणु	शृणुhear!	शृणु2655
+T	मे	मेmy	मे232
+T	परमं	परमम्supreme	परमम्3098
+T	वचः	वचःword	वचः11729
+T	यत्तेऽहं	यत्whichतेfor youअहम्I	यत्245ते739अहम्212
+T	प्रीयमाणाय	प्रीयमाणायbeing liked	प्रीयमाणाय272712
+T	वक्ष्यामि	वक्ष्यामिI will say	वक्ष्यामि8811
+T	हितकाम्यया	हित-काम्ययाwith welfare-wish	हित01712काम्यया542532
+V	bg	10.2		The multitude of the Shining Ones, or the great Rishis, know not my forthcoming, for I am the beginning of all the Shining Ones and the great Rishis.	A Rishi is a man who has completed his human evolution, but who remains in the super-physical regions in touch with the earth, in order to help humanity.	नमेविदुःसुरगणाःप्रभवंनमहर्षयः~।अहमादिर्हिदेवानांमहर्षीणांचसर्वशः~॥ २ ॥	12
+T	न	नnot	न10
+T	मे	मेmy	मे232
+T	विदुः	विदुःknew	विदुः8726
+T	सुरगणाः	सुर-गणाःgod-hosts	सुर0776गणाः20673
+T	प्रभवं	प्रभवम्origin	प्रभवम्9451
+T	न	नnot	न10
+T	महर्षयः	महा-ऋषयःgreat-sages	महा831ऋषयः20220
+T	अहमादिर्हि	अहम्Iआदिःbeginningहिfor	अहम्212आदिः2116हि121
+T	देवानां	देवानाम्of gods	देवानाम्47171
+T	महर्षीणां	महा-ऋषीणाम्of great-sages	महा831ऋषीणाम्47220
+T	च	चand	च41
+T	सर्वशः	सर्वशःwholly	सर्वशः3344
+V	bg	10.3		He who knoweth Me, unborn, beginningless, the great Lord of the world, he among mortals without delusion, is liberated from all sin.		योमामजमनादिंचवेत्तिलोकमहेश्वरम्~।असम्मूढःसमर्त्येषुसर्वपापैःप्रमुच्यते~॥ ३ ॥	10
+T	यो	यःwho	यः105
+T	मामजमनादिं	माम्meअजम्unbornअनादिम्beginningless	माम्382अजम्33498अनादिम्331227
+T	च	चand	च41
+T	वेत्ति	वेत्तिknows	वेत्ति726
+T	लोकमहेश्वरम्	लोक-महा-ईश्वरम्world-great-Lord	लोक0197महा831ईश्वरम्9187
+T	असम्मूढः	असंमूढःundeluded	असंमूढः6868
+T	स	सhe	स103
+T	मर्त्येषु	मर्त्येषुin mortals	मर्त्येषु583013
+T	सर्वपापैः	सर्व-पापैःwith all-sins	सर्व1319पापैः77192
+T	प्रमुच्यते	प्रमुच्यतेis set free	प्रमुच्यते371442
+V	bg	10.4		Reason, wisdom, non-illusion, forgiveness, truth, self-restraint, calmness, pleasure, pain, existence, non-existence, fear, and also courage	Buddhi.	बुद्धिर्ज्ञानमसम्मोहःक्षमासत्यंदमःशमः~।सुखंदुःखंभवोऽभावोभयंचाभयमेवच~॥ ४ ॥	11
+T	बुद्धिर्ज्ञानमसम्मोहः	बुद्धिःintellectज्ञानम्knowledgeअसंमोहःcalmness	बुद्धिः1242ज्ञानम्529असंमोहः22355
+T	क्षमा	क्षमाforgiveness	क्षमा12624
+T	सत्यं	सत्यम्truth	सत्यम्5570
+T	दमः	दमःself-control	दमः2917
+T	शमः	शमःcalm	शमः2563
+T	सुखं	सुखम्happiness	सुखम्553
+T	दुःखं	दुःखम्pain	दुःखम्597
+T	भवोऽभावो	भवःcoming info existenceअभावःnon-existence	भवः2968अभावः2203
+T	भयं	भयम्fear	भयम्5286
+T	चाभयमेव	चandअभयम्fearlessnessएवindeed	च41अभयम्5860एव14
+T	च	चand	च41
+V	bg	10.5		Harmlessness, equanimity, content, austerity, almsgiving, fame and obloquy are the various characteristics of beings issuing from Me.		अहिंसासमतातुष्टिस्तपोदानंयशोऽयशः~।भवन्तिभावाभूतानांमत्तएवपृथग्विधाः~॥ ५ ॥	11
+T	अहिंसा	अहिंसाnon-violence	अहिंसा12403
+T	समता	सम-ताequal-ifc. abstracta	सम13123ता1275
+T	तुष्टिस्तपो	तुष्टिःsatisfactionतपःausterity	तुष्टिः12679तपः571
+T	दानं	दानम्giving	दानम्5190
+T	यशोऽयशः	यशःfameअयशःnot fame	यशः5986अ34not15यशः5986
+T	भवन्ति	भवन्तिare	भवन्ति2520
+T	भावा	भावाःstates	भावाः2054
+T	भूतानां	भूतानाम्of beings	भूतानाम्4735
+T	मत्त	मत्तःfrom me	मत्तः1192
+T	एव	एवindeed	एव14
+T	पृथग्विधाः	पृथग्विधाःdiverse	पृथग्विधाः28953
+V	bg	10.6		The seven great Rishis, the ancient Four, and also the Manus, were born of My nature, and mind; of them this race was generated.	The four Kumaras, or Virgin Youths, the highest in the occult Hierarchy of this earth.The heads and legislators of a race.	महर्षयःसप्तपूर्वेचत्वारोमनवस्तथा~।मद्भावामानसाजातायेषांलोकइमाःप्रजाः~॥ ६ ॥	12
+T	महर्षयः	महा-ऋषयःgreat-sages	महा831ऋषयः20220
+T	सप्त	सप्तseven	सप्त1773327
+T	पूर्वे	पूर्वेformer	पूर्वे31330
+T	चत्वारो	चत्वारःfour	चत्वारः1771340
+T	मनवस्तथा	मनवःManusतथाlikewise	मनवः20975तथा325
+T	मद्भावा	मद्-भावाःmy-states	मत्132भावाः2054
+T	मानसा	मानसाःmind	मानसाः281477
+T	जाता	जाताःborn	जाताः48143
+T	येषां	येषाम्whose	येषाम्805
+T	लोक	लोकेin world	लोके2251
+T	इमाः	इमाःthese	इमाः16016
+T	प्रजाः	प्रजाःcreatures	प्रजाः69955
+V	bg	10.7		He who knows in essence that sovereignty and yoga of Mine, he is harmonised by unfaltering yoga; there is no doubt thereof.		एतांविभूतिंयोगंचममयोवेत्तितत्त्वतः~।सोऽविकम्पेनयोगेनयुज्यतेनात्रसंशयः~॥ ७ ॥	13
+T	एतां	एताम्this	एताम्7422
+T	विभूतिं	विभूतिम्glory	विभूतिम्36385
+T	योगं	योगम्yoga	योगम्936
+T	च	चand	च41
+T	मम	ममmy	मम232
+T	यो	यःwho	यः105
+T	वेत्ति	वेत्तिknows	वेत्ति726
+T	तत्त्वतः	तत्त्वतःfrom truth	तत्त्वतः43144
+T	सोऽविकम्पेन	सःheअविकम्पेनnot trembling	सः103अविकम्पेन1052331
+T	योगेन	योगेनwith yoga	योगेन4436
+T	युज्यते	युज्यतेis harmonized	युज्यते3737
+T	नात्र	नnotअत्रhere	न10अत्र3198
+T	संशयः	संशयःdoubt	संशयः2297

@@ -1,82 +1,118 @@
-V	bg	8.22		He, the highest Spirit, O Pârtha, may be reached by unswerving devotion to Him alone, in whom all beings abide, by whom all This is pervaded.	Purusha.This, the universe, in opposition to that, the source of all.	पुरुषःसपरःपार्थभक्त्यालभ्यस्त्वनन्यया~।यस्यान्तःस्थानिभूतानियेनसर्वमिदंततम्~॥ २२ ॥	11
-T	पुरुषः	पुरुषःperson	पुरुषः  (पुरुष)noun, masculine nominative singulara man; male; human being (people); a person
-T	स	सhe	स  (तद्)pronoun, masculine nominative singularthis; gleicher
-T	परः	परःsupreme	परः  (पर)pronoun, masculine nominative singularfar; remote; opposite; previous
-T	पार्थ	पार्थO son of Pritha	पार्थnoun, masculine vocative singularArjunapatr. of Tânva; metron. of Yudhishthira; name of a king of Kashmîra (son of Pangu) and of another man; the tree Terminalia Arjuna
-T	भक्त्या	भक्त्याwith devotion	भक्त्या  (भक्ति)noun, feminine instrumental singulardistribution; partition; separation; a division
-T	लभ्यस्त्वनन्यया	लभ्यःto be obtainedतुbutअनन्ययाnot other	लभ्यः  (लभ्)gerundive (to be ...), masculine nominative singularto take; to seize; to catch; to meet withतुparticledo; now; then; butअन्negative prefixnotnot; un-; in-अन्यया  (अन्य)pronoun, feminine instrumental singularother; another
-T	यस्यान्तःस्थानि	यस्यwhoseअन्तःwithinस्थानिabiding	यस्य  (यद्)pronoun, masculine genitive singularwhat; which; whoअन्तः  (अन्तर्)adverbwithin; between; amongst; in the middleस्थानि  (स्थ)adjective, neuter nominative pluralstanding; staying; abiding; being situated in
-T	भूतानि	भूतानिbeings	भूतानि  (भूत)noun, neuter nominative pluralthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased person
-T	येन	येनby whom	येन  (यद्)pronoun, masculine instrumental singularwhat; which; who
-T	सर्वमिदं	सर्वम्allइदम्this	सर्वम्  (सर्व)pronoun, neuter nominative singularwhole; entire; all; everyइदम्pronoun, neuter nominative singularthis; (near deictic pronoun in Vedic)
-T	ततम्	ततम्pervaded	ततम्  (तन्)participle, neuter nominative singularto extend; to spread; to be diffused (as light) over; to shine
-V	bg	8.23		That time wherein going forth Yogîs returnnot, and also that wherein going forth they return, that time shall I declare to thee, O prince of the Bhâratas.		यत्रकालेत्वनावृत्तिमावृत्तिंचैवयोगिनः~।प्रयातायान्तितंकालंवक्ष्यामिभरतर्षभ~॥ २३ ॥	11
-T	यत्र	यत्रwhere	यत्रconjunctionwhere; wherein; wherever; whither
-T	काले	कालेin time	काले  (काल)noun, masculine locative singulartime; the proper time or season for; a spot; tense
-T	त्वनावृत्तिमावृत्तिं	तुbutअनावृत्तिम्non-return to a bodyआवृत्तिम्turning towards	तुparticledo; now; then; butअनावृत्तिम्  (अनावृत्ति)noun, feminine accusative singularnon-return to a body; final emancipationआवृत्तिम्  (आवृत्ति)noun, feminine accusative singularturning towards; entering; turning back or from; reversion
-T	चैव	चandएवindeed	चconjunctionand; both; also; moreoverएवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	योगिनः	योगिनःyogis	योगिनः  (योगिन्)noun, masculine nominative plurala follower of the Yoga system; a Yogin (usually called Yogî) or contemplative saint; devotee; ascetic
-T	प्रयाता	प्रयाताःdeparted	प्रयाताः  (प्रया)participle, masculine nominative pluralto go forth; to set out; to progress; to advance towards or against
-T	यान्ति	यान्तिgo	यान्ति  (या)verb: present 3rd person pluralto go; to move; to set out; to travel
-T	तं	तम्him	तम्  (तद्)pronoun, masculine accusative singularthis; gleicher
-T	कालं	कालम्time	कालम्  (काल)noun, masculine accusative singulartime; the proper time or season for; a spot; tense
-T	वक्ष्यामि	वक्ष्यामिI will say	वक्ष्यामि  (वच्)verb: future 1st person singularto speak; to say; to tell; to declare
-T	भरतर्षभ	भरत-ऋषभO best of the Bharatas	भरतfirst part of a compoundname of Agni (kept alive by the care of men); name of a particular Agni (father of Bharata and Bharatî); a priest; an actorऋषभnoun, masculine vocative singulara bull (as impregnating the flock); any male animal in general; the best or most excellent of any kind or race; the second of the seven notes of the Hindû gamut
-V	bg	8.24		Fire, light, day-time, the bright fortnight, the six months of the northern path - then, going forth, the men who know the Eternal go to the Eternal.	Of the sun.	अग्निर्ज्योतिरहःशुक्लःषण्मासाउत्तरायणम्~।तत्रप्रयातागच्छन्तिब्रह्मब्रह्मविदोजनाः~॥ २४ ॥	10
-T	अग्निर्ज्योतिरहः	अग्निःfireज्योतिःlightअहःday	अग्निः  (अग्नि)noun, masculine nominative singularfire; sacrificial fire (of three kinds); the number three; the god of fireज्योतिः  (ज्योतिस्)noun, neuter nominative singularlight; brightness (of the sky); fire; flash of lightningअहः  (अहर्)noun, neuter nominative singulara day
-T	शुक्लः	शुक्लःbright half of a lunar	शुक्लः  (शुक्ल)noun, masculine nominative singularthe bright half of a lunar month or any day in it; the month Vaishâkha; white colour; mucus
-T	षण्मासा	षष्-मासाःsix-months	षष्first part of a compound (number)six; (in gram) a tech. name for numerals ending in sh and n and words like katiमासाः  (मास)noun, masculine nominative pluralthe moon; a month or the 12th part of the Hindû year
-T	उत्तरायणम्	उत्तरायणम्progress to the north	उत्तरायणम्  (उत्तरायण)noun, neuter nominative singularthe progress (of the sun) to the north; the period of the sun's progress to the north of the equator; the summer solstice
-T	तत्र	तत्रthere	तत्रadverbin that place; there (in comp.); thither; to that place
-T	प्रयाता	प्रयाताःdeparted	प्रयाताः  (प्रया)participle, masculine nominative pluralto go forth; to set out; to progress; to advance towards or against
-T	गच्छन्ति	गच्छन्तिgo	गच्छन्ति  (गम्)verb: present 3rd person pluralto go; to move; to approach; to understand
-T	ब्रह्म	ब्रह्मBrahman	ब्रह्म  (ब्रह्मन्)noun, neuter accusative singularpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)
-T	ब्रह्मविदो	ब्रह्म-विदःBrahman-know	ब्रह्म  (ब्रह्मन्)first part of a compoundpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)विदः  (विद्)adjective, masculine nominative pluralknowing; understanding; a knower
-T	जनाः	जनाःpeople	जनाः  (जन)noun, masculine nominative pluralliving being; man; person; name of a man
-V	bg	8.25		Smoke, night-time, the dark fortnight also, the six months of the southern path - then the Yogî, obtaining the moonlight, returneth.	Of the sun.The Lunar, or astral body. Until this is slain the soul returns to birth.	धूमोरात्रिस्तथाकृष्णःषण्मासादक्षिणायनम्~।तत्रचान्द्रमसंज्योतिर्योगीप्राप्यनिवर्तते~॥ २५ ॥	10
-T	धूमो	धूमःsmoke	धूमः  (धूम)noun, masculine nominative singularsmoke; vapour; mist; smoke as a sternutatory (in 5 forms)
-T	रात्रिस्तथा	रात्रिःnightतथाlikewise	रात्रिः  (रात्रि)noun, feminine nominative singularnight; the darkness or stillness of night (often personified); turmeric; name of a river in Krauncadvîpaतथाadverbin that manner; so; thus; yes
-T	कृष्णः	कृष्णःKrishna	कृष्णः  (कृष्ण)noun, masculine nominative singularKrishnathe dark half of the lunar month from full to new moon; fourth or Kaliyuga; black; antelope
-T	षण्मासा	षष्-मासाःsix-months	षष्first part of a compound (number)six; (in gram) a tech. name for numerals ending in sh and n and words like katiमासाः  (मास)noun, masculine nominative pluralthe moon; a month or the 12th part of the Hindû year
-T	दक्षिणायनम्	दक्षिणायनम्way to Yama's quarter	दक्षिणायनम्  (दक्षिणायन)noun, neuter nominative singularway to Yama's quarter; the winter half-year
-T	तत्र	तत्रthere	तत्रadverbin that place; there (in comp.); thither; to that place
-T	चान्द्रमसं	चान्द्रमसम्lunar	चान्द्रमसम्  (चान्द्रमस)adjective, neuter accusative singularlunar; relating to the moon
-T	ज्योतिर्योगी	ज्योतिःlightयोगीyogi	ज्योतिः  (ज्योतिस्)noun, neuter accusative singularlight; brightness (of the sky); fire; flash of lightningयोगी  (योगिन्)noun, masculine nominative singulara follower of the Yoga system; a Yogin (usually called Yogî) or contemplative saint; devotee; ascetic
-T	प्राप्य	प्राप्यhaving attained	प्राप्य  (प्राप्)absolutive (having ...)to attain to; to reach; to arrive at; to meet with
-T	निवर्तते	निवर्ततेturns back	निवर्तते  (निवृत्)verb: present 3rd person singularto turn back; to stop (trans. and intrans.); to return from (abl.) to; to return into life
-V	bg	8.26		Light and darkness, these are thought to be the world's everlasting paths; by the one he goeth who returneth not, by the other he who returneth again.		शुक्लकृष्णेगतीह्येतेजगतःशाश्वतेमते~।एकयायात्यनावृत्तिमन्ययाऽऽवर्ततेपुनः~॥ २६ ॥	9
-T	शुक्लकृष्णे	शुक्ल-कृष्णेbright-Krishna	शुक्लfirst part of a compound (adjective)bright; light; whitish; pureकृष्णे  (कृष्ण)adjective, feminine nominative dualblack; dark; dark-blue; wicked
-T	गती	गतीgoals	गती  (गति)noun, feminine nominative dualgoing; moving; gait; deportment
-T	ह्येते	हिforएतेthese	हिparticlefor; because; on account ofएते  (एतद्)pronoun, feminine nominative dualthis
-T	जगतः	जगतःof world	जगतः  (जगन्त्)noun, neuter genitive singularthat which is alive; men and animals; the world; people
-T	शाश्वते	शाश्वतेeverlasting	शाश्वते  (शाश्वत)adjective, feminine nominative dualeternal; constant; perpetual; all
-T	मते	मतेthought	मते  (मन्)participle, feminine nominative dualto think; to believe; to imagine; to suppose
-T	एकया	एकयाone	एकया  (एक)number, feminine instrumental singularone; alone; happening only once; single of its kind
-T	यात्यनावृत्तिमन्ययाऽऽवर्तते	यातिgoesअनावृत्तिम्non-return to a bodyअन्ययाotherआवर्ततेturns	याति  (या)verb: present 3rd person singularto go; to move; to set out; to travelअनावृत्तिम्  (अनावृत्ति)noun, feminine accusative singularnon-return to a body; final emancipationअन्यया  (अन्य)pronoun, feminine instrumental singularother; anotherआवर्तते  (आवृत्)verb: present 3rd person singularto turn or draw round or back or near; to turn or go towards; to turn round or back; to return
-T	पुनः	पुनःagain	पुनः  (पुनर्)adverbback; home; in an opposite direction; again and again
-V	bg	8.27		Knowing these paths, O Pârtha, the Yogi is nowise perplexed. Therefore in all times be firm in yoga, O Arjuna.		नैतेसृतीपार्थजानन्योगीमुह्यतिकश्चन~।तस्मात्सर्वेषुकालेषुयोगयुक्तोभवार्जुन~॥ २७ ॥	10
-T	नैते	नnotएतेthese	नparticlenot; no; nor; neitherएते  (एतद्)pronoun, feminine accusative dualthis
-T	सृती	सृतीroads	सृती  (सृति)noun, feminine accusative duala road; path; wandering; transmigration
-T	पार्थ	पार्थO son of Pritha	पार्थnoun, masculine vocative singularpatr. of Tânva; metron. of Yudhishthira; name of a king of Kashmîra (son of Pangu) and of another man; the tree Terminalia Arjuna
-T	जानन्योगी	जानन्knowingयोगीyogi	जानन्  (ज्ञा)present participle, masculine nominative singularto know; to have knowledge; to become acquainted with; to perceiveयोगी  (योगिन्)noun, masculine nominative singulara follower of the Yoga system; a Yogin (usually called Yogî) or contemplative saint; devotee; ascetic
-T	मुह्यति	मुह्यतिis deluded	मुह्यति  (मुह्)verb: present 3rd person singularto become stupefied or unconscious; to be bewildered or perplexed; to err; to be mistaken
-T	कश्चन	कश्चनanyone	कश्चनpronoun, masculine nominative singularsomething; anything
-T	तस्मात्सर्वेषु	तस्मात्thereforeसर्वेषुall	तस्मात्adverbthereforeसर्वेषु  (सर्व)pronoun, masculine locative pluralwhole; entire; all; every
-T	कालेषु	कालेषुin times	कालेषु  (काल)noun, masculine locative pluraltime; the proper time or season for; a spot; tense
-T	योगयुक्तो	योग-युक्तःyoga-harmonized	योगfirst part of a compoundthe act of yoking; joining; attaching; harnessingयुक्तः  (युज्)participle, masculine nominative singularto yoke or join or fasten or harness (horses or a chariot); to make ready; to prepare; to arrange
-T	भवार्जुन	भवbe!अर्जुनO Arjuna	भव  (भू)verb: present imperative 2nd person singularto be; to become; to come into being; to happenअर्जुनnoun, masculine vocative singulara peacock; cutaneous disease; Terminalia arjuna Bedd.; name of a man
-V	bg	8.28		The fruit of meritorious deeds, attached in the Vedas to sacrifices, to austerities, and also to almsgiving, the Yogî passeth all these by having known this, and goeth to the supreme and ancient Seat.		वेदेषुयज्ञेषुतपःसुचैवदानेषुयत्पुण्यफलंप्रदिष्टम्~।अत्येतितत्सर्वमिदंविदित्वायोगीपरंस्थानमुपैतिचाद्यम्~॥ २८ ॥	14
-T	वेदेषु	वेदेषुin Vedas	वेदेषु  (वेद)noun, masculine locative pluralknowledge; true or sacred knowledge or lore; knowledge of ritual
-T	यज्ञेषु	यज्ञेषुin sacrifices	यज्ञेषु  (यज्ञ)noun, masculine locative pluralworship; devotion; prayer; praise
-T	तपःसु	तपःसुin austerities	तपःसु  (तपस्)noun, neuter locative pluralwarmth; heat; pain; suffering
-T	चैव	चandएवindeed	चconjunctionand; both; also; moreoverएवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	दानेषु	दानेषुin givings	दानेषु  (दान)noun, neuter locative pluralthe act of giving; giving in marriage; giving up; communicating
-T	यत्पुण्यफलं	यत्whichपुण्य-फलम्holy-fruit	यत्  (यद्)pronoun, neuter nominative singularwhat; which; whoपुण्यfirst part of a compound (adjective)auspicious; propitious; fair; pleasantफलम्  (फल)noun, neuter nominative singularfruit (esp. of trees); the kernel or seed of a fruit; a nutmeg; the 3 myrobalans
-T	प्रदिष्टम्	प्रदिष्टम्indicated	प्रदिष्टम्  (प्रदिश्)participle, neuter nominative singularto indicate; to point out; to ordain; to describe
-T	अत्येति	अत्येतिtranscends	अत्येति  (अती)verb: present 3rd person singularto pass by; to elapse; to pass over; to overflow
-T	तत्सर्वमिदं	तत्thatसर्वम्allइदम्this	तत्  (तद्)pronoun, neuter accusative singularthis; gleicherसर्वम्  (सर्व)pronoun, neuter accusative singularwhole; entire; all; everyइदम्pronoun, neuter accusative singularthis; (near deictic pronoun in Vedic)
-T	विदित्वा	विदित्वाhaving known	विदित्वा  (विद्)absolutive (having ...)to know; to understand; to learn; to be conscious of
-T	योगी	योगीyogi	योगी  (योगिन्)noun, masculine nominative singulara follower of the Yoga system; a Yogin (usually called Yogî) or contemplative saint; devotee; ascetic
-T	परं	परम्supreme	परम्  (पर)pronoun, neuter accusative singularfar; remote; opposite; previous
-T	स्थानमुपैति	स्थानम्placeउपैतिcomes to	स्थानम्  (स्थान)noun, neuter accusative singularthe act of standing; standing firmly; being fixed or stationary; position or posture of the body (in shooting etc.)उपैति  (उपे)verb: present 3rd person singularto go or come or step near; to approach; to betake one's self to; to arrive at
-T	चाद्यम्	चandआद्यम्primal	चconjunctionand; both; also; moreoverआद्यम्  (आद्य)adjective, neuter accusative singularimmediately preceding (e.g. ekâdashâdya); earlier; older; being at the head
+V	bg	14.22	The Blessed Lord said:	He, O Pândava, who hateth not radiance, nor outgoing energy, nor even delusion, when present, nor longeth after them, absent;		श्रीभगवानुवाच~।प्रकाशंचप्रवृत्तिंचमोहमेवचपाण्डव~।नद्वेष्टिसंप्रवृत्तानिननिवृत्तानिकाङ्क्षति~॥ २२ ॥	14
+T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री073भगवान्267उवाच4111
+T	प्रकाशं	प्रकाशम्light	प्रकाशम्9546
+T	च	चand	च41
+T	प्रवृत्तिं	प्रवृत्तिम्activity	प्रवृत्तिम्36193
+T	च	चand	च41
+T	मोहमेव	मोहम्delusionएवindeed	मोहम्9156एव14
+T	च	चand	च41
+T	पाण्डव	पाण्डवO son of Pandu	पाण्डव16393
+T	न	नnot	न10
+T	द्वेष्टि	द्वेष्टिhates	द्वेष्टि7278
+T	संप्रवृत्तानि	सम्प्रवृत्तानिcome forth	सम्प्रवृत्तानि1563357
+T	न	नnot	न10
+T	निवृत्तानि	निवृत्तानिturned back	निवृत्तानि156328
+T	काङ्क्षति	काङ्क्षतिdesires	काङ्क्षति7367
+V	bg	14.23		He who, seated as a neutral, is unshaken by the qualities; who, saying, "The qualities revolve," standeth apart immovable.	Gunas.Gunas.	उदासीनवदासीनोगुणैर्योनविचाल्यते~।गुणावर्तन्तइत्येवयोऽवतिष्ठतिनेङ्गते~॥ २३ ॥	9
+T	उदासीनवदासीनो	उदासीन-वत्neutral-likeआसीनःsat	उदासीन01063वत्372आसीनः15125
+T	गुणैर्यो	गुणैःwith qualitiesयःwho	गुणैः70102यः105
+T	न	नnot	न10
+T	विचाल्यते	विचाल्यतेis unsettled	विचाल्यते371002
+T	गुणा	गुणाःqualities	गुणाः20102
+T	वर्तन्त	वर्तन्तेabide	वर्तन्ते25140
+T	इत्येव	इतिthusएवindeed	इति117एव14
+T	योऽवतिष्ठति	यःwhoअवतिष्ठतिis situated	यः105अवतिष्ठति7153
+T	नेङ्गते	नnotइङ्गतेtravels	न10इङ्गते7travel1284
+V	bg	14.24		Balanced in pleasure and pain, self-reliant, to whom a lump of earth, a rock and gold are alike, the same to loved and unloved, firm, the same in censure and in praise,		समदुःखसुखःस्वस्थःसमलोष्टाश्मकाञ्चनः~।तुल्यप्रियाप्रियोधीरस्तुल्यनिन्दात्मसंस्तुतिः~॥ २४ ॥	5
+T	समदुःखसुखः	सम-दुःख-सुखःequal-pain-happiness	सम13123दुःख0101सुखः253
+T	स्वस्थः	स्वस्थःself-abiding	स्वस्थः6476
+T	समलोष्टाश्मकाञ्चनः	सम-लोष्ट-अश्म-काञ्चनःequal-lump of earth-stone-gold	सम13123लोष्ट0777अश्म0866काञ्चनः2895
+T	तुल्यप्रियाप्रियो	तुल्य-प्रिय-अप्रियःequal-dear-disagreeable	तुल्य8608प्रिय8598अप्रियः61243
+T	धीरस्तुल्यनिन्दात्मसंस्तुतिः	धीरःwiseतुल्य-निन्दा-आत्म-संस्तुतिःequal-blame-self-praise	धीरः666तुल्य8608निन्दा01079आत्म07संस्तुतिः23310
+V	bg	14.25		The same in honour and ignominy, the same to friend and foe, abandoning all undertakings - he is said to have crossed over the qualities.	Gunas.	मानापमानयोस्तुल्यस्तुल्योमित्रारिपक्षयोः~।सर्वारंभपरित्यागीगुणातीतःसउच्यते~॥ २५ ॥	6
+T	मानापमानयोस्तुल्यस्तुल्यो	मान-अवमानयोःin honour-dishonoursतुल्यःequalतुल्यःequal	मान0404अवमानयोः139865तुल्यः6913तुल्यः6913
+T	मित्रारिपक्षयोः	मित्र-अरि-पक्षयोःin friend-foe-wings	मित्र0589अरि0786पक्षयोः1392823
+T	सर्वारंभपरित्यागी	सर्व-आरम्भ-परित्यागीall-undertaking-relinquisher	सर्व1319आरम्भ01200परित्यागी6948
+T	गुणातीतः	गुण-अतीतःquality-transcended	गुण0109अतीतः15422
+T	स	सःhe	सः103
+T	उच्यते	उच्यतेis said	उच्यते3711
+V	bg	14.26		And he who serveth Me exclusively by the Yoga of devotion, he, crossing beyond the qualities, he is fit to become the Eternal.	Gunas.	मांचयोऽव्यभिचारेणभक्तियोगेनसेवते~।सगुणान्समतीत्यैतान्ब्रह्मभूयायकल्पते~॥ २६ ॥	9
+T	मां	माम्me	माम्382
+T	च	चand	च41
+T	योऽव्यभिचारेण	यःwhoअव्यभिचारेणwith non-failure	यः105अव्यभिचारेण442337
+T	भक्तियोगेन	भक्ति-योगेनwith devotion-yoga	भक्ति01093योगेन4436
+T	सेवते	सेवतेserves	सेवते71037
+T	स	सhe	स103
+T	गुणान्समतीत्यैतान्	गुणान्qualitiesसमतीत्यhaving goneएतान्theseब्रह्म-भूयायfor Brahman-more	गुणान्42102समतीत्य141570एतान्6822ब्रह्म033भूयाय122970
+T	ब्रह्मभूयाय	ब्रह्म-भूयायfor Brahman-more	ब्रह्म033भूयाय122970
+T	कल्पते	कल्पतेis fitting	कल्पते7430
+V	bg	14.27		For I am the abode of the Eternal, and of the indestructible nectar of immortality, of immemorial righteousness, and of unending bliss.	Dharma.	ब्रह्मणोहिप्रतिष्ठाऽहममृतस्याव्ययस्यच~।शाश्वतस्यचधर्मस्यसुखस्यैकान्तिकस्यच~॥ २७ ॥	9
+T	ब्रह्मणो	ब्रह्मणःof Brahman	ब्रह्मणः6033
+T	हि	हिfor	हि121
+T	प्रतिष्ठाऽहममृतस्याव्ययस्य	प्रतिष्ठाbe establishedअहम्Iअमृतस्यimmortalअव्ययस्यimperishable	प्रतिष्ठा121171अहम्212अमृतस्य1282304अव्ययस्य12894
+T	च	चand	च41
+T	शाश्वतस्य	शाश्वतस्यeverlasting	शाश्वतस्य49342
+T	च	चand	च41
+T	धर्मस्य	धर्मस्यof dharma	धर्मस्य32107
+T	सुखस्यैकान्तिकस्य	सुखस्यof happinessऐकान्तिकस्यabsolute	सुखस्य6053ऐकान्तिकस्य1282503
+T	च	चand	च41
+V	bg	15.1	The Blessed Lord said:	With roots above, branches below, the Asvattha is said to be indestructible; the leaves of it are hymns; he who knoweth it is a Veda-knower.		श्रीभगवानुवाच~।ऊर्ध्वमूलमधःशाखमश्वत्थंप्राहुरव्ययम्~।छन्दांसियस्यपर्णानियस्तंवेदसवेदवित्~॥ १ ॥	10
+T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री0mister73भगवान्2Krishna67उवाच41say11
+T	ऊर्ध्वमूलमधःशाखमश्वत्थं	ऊर्ध्व-मूलम्upward-rootअधःbelowशाखम्branchअश्वत्थम्fig tree	ऊर्ध्व8upward1989मूलम्9root381अधः3down642शाखम्9branch1546अश्वत्थम्9pipal867
+T	प्राहुरव्ययम्	प्राहुःcalledअव्ययम्imperishable	प्राहुः87call453अव्ययम्33imperishable94
+T	छन्दांसि	छन्दांसिhymns	छन्दांसि50Veda907
+T	यस्य	यस्यwhose	यस्य45which5
+T	पर्णानि	पर्णानिleafs	पर्णानि50leaf2848
+T	यस्तं	यःwhoतम्him	यः105तम्46this3
+T	वेद	वेदknew	वेद41know26
+T	स	सhe	स10this3
+T	वेदवित्	वेद-वित्Veda-know	वेद0Veda489वित्6conversant(p)176
+V	bg	15.2		Downwards and upwards spread the branches of it, nourished by the qualities; the objects of the senses its buds; and its roots growdownwards, the bonds of action in the world of men.	Gunas.	अधश्चोर्ध्वंप्रसृतास्तस्यशाखाःगुणप्रवृद्धाविषयप्रवालाः~।अधश्चमूलान्यनुसन्ततानिकर्मानुबन्धीनिमनुष्यलोके~॥ २ ॥	9
+T	अधश्चोर्ध्वं	अधःbelowचandऊर्ध्वम्upward	अधः3down642च4and1ऊर्ध्वम्3up810
+T	प्रसृतास्तस्य	प्रसृताःspreadतस्यhis	प्रसृताः140spread1451तस्य45this3
+T	शाखाः	शाखाःbranches	शाखाः69branch1546
+T	गुणप्रवृद्धा	गुण-प्रवृद्धाःquality-grown	गुण0guna109प्रवृद्धाः140increase962
+T	विषयप्रवालाः	विषय-प्रवालाःsense-object-branchlets	विषय0object of sense142प्रवालाः69branchlet2935
+T	अधश्च	अधःbelowचand	अधः3down642च4and1
+T	मूलान्यनुसन्ततानि	मूलानिrootsअनुसंततानिextended	मूलानि50root381अनुसंततानि132extend2246
+T	कर्मानुबन्धीनि	कर्म-अनुबन्धीनिaction-connected	कर्म0action8अनुबन्धीनि115connected2231
+T	मनुष्यलोके	मनुष्य-लोकेin human-world	मनुष्य0man1651लोके22world51
+V	bg	15.3		Nor here may be acquired knowledge of its form, nor its end, nor its origin, nor its rooting-place; this strongly rooted Asvattha having been cut down by the unswerving weapon of non-attachment,		नरूपमस्येहतथोपलभ्यतेनान्तोनचादिर्नचसंप्रतिष्ठा~।अश्वत्थमेनंसुविरूढमूलमसङ्गशस्त्रेणदृढेनछित्त्वा~॥ ३ ॥	12
+T	न	नnot	न1not0
+T	रूपमस्येह	रूपम्formअस्यof thisइहhere	रूपम्5form58अस्य45this16इह3in this world69
+T	तथोपलभ्यते	तथाlikewiseउपलभ्यतेis perceived	तथा3so25उपलभ्यते37perceive2476
+T	नान्तो	नnotअन्तःend	न1not0अन्तः2end133
+T	न	नnot	न1not0
+T	चादिर्न	चandआदिःbeginningनnot	च4and1आदिः2beginning116न1not0
+T	च	चand	च4and1
+T	संप्रतिष्ठा	संप्रतिष्ठाfoundation	संप्रतिष्ठा12foundation3356
+T	अश्वत्थमेनं	अश्वत्थम्fig treeएनम्him	अश्वत्थम्9pipal867एनम्46this91
+T	सुविरूढमूलमसङ्गशस्त्रेण	सुwellविरूढ-मूलम्grown-rootअसङ्ग-शस्त्रेणwith non-attachment-weapon	सु3well130विरूढ19grow3174मूलम्9root381असङ्ग0non-attachment1922शस्त्रेण52knife1545
+T	दृढेन	दृढेनfirm	दृढेन96firm2717
+T	छित्त्वा	छित्त्वाhaving cut	छित्त्वा14cut off276
+V	bg	15.4		That path beyond may be sought, treading which there is no return. I go indeed to that Primal Man, whence the ancient energy forth-streamed.	Purusha.	ततःपदंतत्परिमार्गितव्यम्यस्मिन्गताननिवर्तन्तिभूयः~।तमेवचाद्यंपुरुषंप्रपद्येयतःप्रवृत्तिःप्रसृतापुराणी~॥ ४ ॥	15
+T	ततः	ततःthen	ततः3then46
+T	पदं	पदम्abode	पदम्5location210
+T	तत्परिमार्गितव्यम्	तत्thatपरिमार्गितव्यम्to be searched	तत्17this3परिमार्गितव्यम्59search2843
+T	यस्मिन्गता	यस्मिन्in whichगताःgone	यस्मिन्136which5गताः48go41
+T	न	नnot	न1not0
+T	निवर्तन्ति	निवर्तन्तिturn back	निवर्तन्ति25return328
+T	भूयः	भूयःagain	भूयः3again212
+T	तमेव	तम्himएवindeed	तम्46this3एव1indeed4
+T	चाद्यं	चandआद्यम्primal	च4and1आद्यम्33first511
+T	पुरुषं	पुरुषम्person	पुरुषम्9man81
+T	प्रपद्ये	प्रपद्येI take refuge in	प्रपद्ये39approach378
+T	यतः	यतःwhence	यतः4from which336
+T	प्रवृत्तिः	प्रवृत्तिःactivity	प्रवृत्तिः12activity193
+T	प्रसृता	प्रसृताissued	प्रसृता85issue1451
+T	पुराणी	पुराणीancient	पुराणी56age-old698
+V	bg	15.5		Without pride and delusion, victorious over the vice of attachment, dwelling constantly in the Self, desire pacified, liberated from the pairs of opposites known as pleasure and pain, they tread, undeluded, that indestructible path.		निर्मानमोहाजितसङ्गदोषाःअध्यात्मनित्याविनिवृत्तकामाः~।द्वन्द्वैर्विमुक्ताःसुखदुःखसंज्ञै-र्गच्छन्त्यमूढाःपदमव्ययंतत्~॥ ५ ॥	9
+T	निर्मानमोहा	निर्मान-मोहाःprideless-delusions	निर्मान8prideless2137मोहाः20confusion156
+T	जितसङ्गदोषाः	जित-सङ्ग-दोषाःconquered-attachment-faults	जित19overcome205सङ्ग0attachment413दोषाः20fault438
+T	अध्यात्मनित्या	अध्यात्म-नित्याःinner Self-eternal	अध्यात्म0supreme spirit414नित्याः28devoted(p)326
+T	विनिवृत्तकामाः	विनिवृत्त-कामाःaverted-desires	विनिवृत्त19avert1514कामाः20desire92
+T	द्वन्द्वैर्विमुक्ताः	द्वंद्वैःwith dualitiesविमुक्ताःliberated	द्वंद्वैः77inverse439विमुक्ताः48get rid of292
+T	सुखदुःखसंज्ञै-	सुख-दुःख-संज्ञैःwith happiness-pain-agreements	सुख0150दुःख0101संज्ञैः773280
+T	र्गच्छन्त्यमूढाः	गच्छन्तिgoअमूढाःnot deluded	गच्छन्ति2541अ34not15मूढाः4883
+T	पदमव्ययं	पदम्abodeअव्ययम्imperishable	पदम्11location210अव्ययम्30imperishable94
+T	तत्	तत्that	तत्24that3

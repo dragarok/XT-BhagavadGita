@@ -1,80 +1,123 @@
-V	bg	6.33		This yoga which Thou hast declared to be by equanimity, O Madhusûdana, I see not a stable foundation for it, owing to restlessness;		अर्जुनउवाच~।योऽयंयोगस्त्वयाप्रोक्तःसाम्येनमधुसूदन~।एतस्याहंनपश्यामिचञ्चलत्वात्स्थितिंस्थिराम्~॥ ३३ ॥	12
-T	अर्जुन	अर्जुनःArjuna	अर्जुनः  (अर्जुन)noun, masculine nominative singulara peacock; cutaneous disease; Terminalia arjuna Bedd.; name of a man
-T	उवाच	उवाचsaid	उवाच  (वच्)verb: perfect 3rd person singularto speak; to say; to tell; to declare
-T	योऽयं	यःwhoअयम्this	यः  (यद्)pronoun, masculine nominative singularwhat; which; whoअयम्  (इदम्)pronoun, masculine nominative singularthis; (near deictic pronoun in Vedic)
-T	योगस्त्वया	योगःyogaत्वयाby you	योगः  (योग)noun, masculine nominative singularthe act of yoking; joining; attaching; harnessingत्वया  (त्वद्)pronoun, instrumental singularyou
-T	प्रोक्तः	प्रोक्तःdeclared	प्रोक्तः  (प्रवच्)participle, masculine nominative singularto proclaim; to announce; to praise; to commend
-T	साम्येन	साम्येनwith equality	साम्येन  (साम्य)noun, neuter instrumental singularequality; evenness; equilibrium; equipoise
-T	मधुसूदन	मधुसूदनO Madhusudana	मधुसूदनnoun, masculine vocative singulara bee; name of Vishnu-Krishna; name of various scholars
-T	एतस्याहं	एतस्यof thisअहम्I	एतस्य  (एतद्)pronoun, masculine genitive singularthisअहम्  (मद्)pronoun, nominative singularI; we
-T	न	नnot	नparticlenot; no; nor; neither
-T	पश्यामि	पश्यामिI see	पश्यामि  (दृश्)verb: present 1st person singularto behold; to look at; to regard; to consider
-T	चञ्चलत्वात्स्थितिं	चञ्चल-त्वात्from restlessnessस्थितिम्steadiness	चञ्चलfirst part of a compound (adjective)moving to and fro; unsteady; flickering; inconstantत्वात्  (त्व)noun, neuter ablative singular(suffix creating abstract nouns)स्थितिम्  (स्थिति)noun, feminine accusative singularstanding upright or firmly; not falling; standing; staying
-T	स्थिराम्	स्थिराम्steady	स्थिराम्  (स्थिर)adjective, feminine accusative singularfirm; hard; solid; compact
-V	bg	6.34		For the mind is verily restless, O Krishna; it is impetuous, strong and difficult to bend. I deem it as hard to curb as the wind.	Manah.	चञ्चलंहिमनःकृष्णप्रमाथिबलवद्‌दृढम्~।तस्याऽहंनिग्रहंमन्येवायोरिवसुदुष्करम्~॥ ३४ ॥	12
-T	चञ्चलं	चञ्चलम्restless	चञ्चलम्  (चञ्चल)adjective, neuter nominative singularmoving to and fro; unsteady; flickering; inconstant
-T	हि	हिfor	हिparticlefor; because; on account of
-T	मनः	मनःmind	मनः  (मनस्)noun, neuter nominative singularmind (in its widest sense as applied to all the mental powers); intellect; intelligence; understanding
-T	कृष्ण	कृष्णO Krishna	कृष्णnoun, masculine vocative singularKrishnathe dark half of the lunar month from full to new moon; fourth or Kaliyuga; black; antelope
-T	प्रमाथि	प्रमाथिstirring about	प्रमाथि  (प्रमाथिन्)adjective, neuter nominative singularstirring about; tearing; rending; troubling
-T	बलवद्‌	बलवत्strongदृढम्intensively	बलवत्adjective, neuter nominative singularpossessing power; powerful; mighty; strongदृढम्adverbintensively
-T	दृढम्	दृढम्	
-T	तस्याऽहं	तस्यof thatअहम्I	तस्य  (तद्)pronoun, neuter genitive singularthis; gleicherअहम्  (मद्)pronoun, nominative singularI; we
-T	निग्रहं	निग्रहम्keeping down	निग्रहम्  (निग्रह)noun, masculine accusative singularkeeping down or back; restraining; binding; coercion
-T	मन्ये	मन्येI think	मन्ये  (मन्)verb: present 1st person singularto think; to believe; to imagine; to suppose
-T	वायोरिव	वायोःof windइवlike	वायोः  (वायु)noun, masculine genitive singularwind; air (as one of the 5 elements); the god of the wind; breathingइवparticlelike; in the same manner as (in this sense = yathâ); as it were; as if
-T	सुदुष्करम्	सुwellदुष्करम्hard to be done	सुadverb[ibc.] good-; [ibc.] very; quite; feinदुष्करम्  (दुष्कर)adjective, neuter accusative singularhard to be done or borne; difficult; arduous; rare
-V	bg	6.35	The Blessed Lord said:	Without doubt, O mighty-armed, the mind is hard to curb and restless; but it may be curbed by constant practice and by dispassion.	Manah.	श्रीभगवानुवाच~।असंशयंमहाबाहोमनोदुर्निग्रहंचलम्~।अभ्यासेनतुकौन्तेयवैराग्येणचगृह्यते~॥ ३५ ॥	12
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्रीfirst part of a compoundlight; lustre; radiance; splendourभगवान्  (भगवन्त्)noun, masculine nominative singularname of Krishna; name of Shiva; name of a Buddha or a Bodhisattva or a Jina; name of Vishnuउवाच  (वच्)verb: perfect 3rd person singularto speak; to say; to tell; to declare
-T	असंशयं	असंशयम्certainly	असंशयम्adverbcertainly
-T	महाबाहो	महा-बाहोO mighty-armed	महा  (महत्)first part of a compound (adjective)great; large; big; hugeबाहो  (बाहु)noun, masculine vocative singularthe arm; the fore-arm; the arm between the elbow and the wrist (opp. to pra-ganda); the whole upper extremity of the body
-T	मनो	मनःmind	मनः  (मनस्)noun, neuter nominative singularmind (in its widest sense as applied to all the mental powers); intellect; intelligence; understanding
-T	दुर्निग्रहं	दुर्निग्रहम्difficult to be restrained	दुर्निग्रहम्  (दुर्निग्रह)adjective, neuter nominative singulardifficult to be restrained or conquered
-T	चलम्	चलम्moving	चलम्  (चल)adjective, neuter nominative singularmoving; trembling; shaking; loose
-T	अभ्यासेन	अभ्यासेनwith practice	अभ्यासेन  (अभ्यास)noun, masculine instrumental singularthe act of adding anything; (in Gr.) "what is prefixed"; the first syllable of a reduplicated radical; reduplication
-T	तु	तुbut	तुparticledo; now; then; but
-T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेयnoun, masculine vocative singularmetron. from Kuntî; name of Yudhishthira; Bhîmasena; Arjuna
-T	वैराग्येण	वैराग्येणwith dispassion	वैराग्येण  (वैराग्य)noun, neuter instrumental singularchange or loss of colour; growing pale; disgust; aversion
-T	च	चand	चconjunctionand; both; also; moreover
-T	गृह्यते	गृह्यतेis grasped	गृह्यते  (ग्रह्)verb: passive present 3rd person singularto seize; to take (by the hand); to grasp; to lay hold of
-V	bg	6.36		Yoga is hard to attain, methinks, by a self that is uncontrolled; but by the Self-controlled it is attainable by properly directed energy.		असंयतात्मनायोगोदुष्प्रापइतिमेमतिः~।वश्यात्मनातुयतताशक्योऽवाप्तुमुपायतः~॥ ३६ ॥	10
-T	असंयतात्मना	असंयत-आत्मनाwith not kept together-self	असंयतfirst part of a compound (adjective)not kept together; not shut (as a door); unbridled; recited inattentivelyआत्मना  (आत्मन्)noun, masculine instrumental singularthe breath; the soul; principle of life and sensation; the individual soul
-T	योगो	योगःyoga	योगः  (योग)noun, masculine nominative singularthe act of yoking; joining; attaching; harnessing
-T	दुष्प्राप	दुष्प्रापःhard to attain	दुष्प्रापः  (दुष्प्राप)adjective, masculine nominative singularhard to attain; inaccessible; remote
-T	इति	इतिthus	इतिparticlein this manner; thus (in its original signification iti refers to something that has been said or thought); so
-T	मे	मेmy	मे  (मद्)pronoun, genitive singularI; we
-T	मतिः	मतिःmind	मतिः  (मति)noun, feminine nominative singulardevotion; prayer; worship; hymn
-T	वश्यात्मना	वश्य-आत्मनाwith be subjected-self	वश्यfirst part of a compound (adjective)to be subjected; subdued; tamed; humbledआत्मना  (आत्मन्)noun, masculine instrumental singularthe breath; the soul; principle of life and sensation; the individual soul
-T	तु	तुbut	तुparticledo; now; then; but
-T	यतता	यतताstriving	यतता  (यत्)present participle, masculine instrumental singularto place in order; to marshal; to join; to connect
-T	शक्योऽवाप्तुमुपायतः	शक्यःpossibleअवाप्तुम्to attainउपायतःfrom coming near	शक्यः  (शक्य)adjective, masculine nominative singularable; possible; practicable; capable of beingअवाप्तुम्  (अवाप्)infinitiveto reach; to attain; to obtain; to gainउपायतः  (उपाय)noun, masculine ablative singularcoming near; approach; arrival; that by which one reaches one's aim
-V	bg	6.37	Arjuna said:	He who is unsubdued but who possesseth faith, with the mind wandering away from yoga, failing to attain perfection in yoga, what path doth he tread, O Krishna?	Manah.	अर्जुनउवाच~।अयतिःश्रद्धयोपेतोयोगाच्चलितमानसः~।अप्राप्ययोगसंसिद्धिंकांगतिंकृष्णगच्छति~॥ ३७ ॥	11
-T	अर्जुन	अर्जुनःArjuna	अर्जुनः  (अर्जुन)noun, masculine nominative singularArjunaa peacock; cutaneous disease; Terminalia arjuna Bedd.; name of a man
-T	उवाच	उवाचsaid	उवाच  (वच्)verb: perfect 3rd person singularsayto speak; to say; to tell; to declare
-T	अयतिः	अयतिःno ascetic	अयतिः  (अयति)noun, masculine nominative singularno ascetic; name of one of the six sons of Nahusha
-T	श्रद्धयोपेतो	श्रद्धयाwith faithउपेतःcome to	श्रद्धया  (श्रद्धा)noun, feminine instrumental singularfaith; confidence; trustfulness; faithfulnessउपेतः  (उपे)participle, masculine nominative singularto go or come or step near; to approach; to betake one's self to; to arrive at
-T	योगाच्चलितमानसः	योगात्from yogaचलित-मानसःmoved-mind	योगात्  (योग)noun, masculine ablative singularthe act of yoking; joining; attaching; harnessingचलित  (चल्)first part of a compound (verb)to be moved; to stir; to tremble; to shakeमानसः  (मानस)noun, masculine nominative singularthe mental powers; mind; spirit; heart
-T	अप्राप्य	अप्राप्यnot having attained	अnegative prefixnotnot; un-; in-प्राप्य  (प्राप्)absolutive (having ...)to attain to; to reach; to arrive at; to meet with
-T	योगसंसिद्धिं	योग-संसिद्धिम्yoga-perfection	योगfirst part of a compoundthe act of yoking; joining; attaching; harnessingसंसिद्धिम्  (संसिद्धि)noun, feminine accusative singularcomplete accomplishment or fulfilment; perfection; success; perfect state
-T	कां	काम्whom	काम्  (क)pronoun, feminine accusative singularwho?; what?
-T	गतिं	गतिम्goal	गतिम्  (गति)noun, feminine accusative singulargoing; moving; gait; deportment
-T	कृष्ण	कृष्णO Krishna	कृष्णnoun, masculine vocative singularKrishnathe dark half of the lunar month from full to new moon; fourth or Kaliyuga; black; antelope
-T	गच्छति	गच्छतिgoes	गच्छति  (गम्)verb: present 3rd person singularto go; to move; to approach; to understand
-V	bg	6.38		Fallen from both, is he destroyed like a rent cloud, unsteadfast, O mighty-armed, deluded in the path of the Eternal?		कच्चिन्नोभयविभ्रष्टश्छिन्नाभ्रमिवनश्यति~।अप्रतिष्ठोमहाबाहोविमूढोब्रह्मणःपथि~॥ ३८ ॥	7
-T	कच्चिन्नोभयविभ्रष्टश्छिन्नाभ्रमिव	कच्चित्is it thatनnotउभय-विभ्रष्टःboth-unfortunateछिन्न-अभ्रम्cut-cloudइवlike	कच्चित्adverb(interrogative particle)नparticlenot; no; nor; neitherउभयfirst part of a compound (adjective)both; of both kinds; in both ways; in both mannersविभ्रष्टः  (विभ्रंश्)participle, masculine nominative singularto be unfortunate; to fail or be unsuccessful in; to be separated from; to desert (abl.)छिन्न  (छिद्)first part of a compound (verb)to cut off; to amputate; to hew; to chopअभ्रम्  (अभ्र)noun, neuter nominative singularcloud; thunder-cloud; rainy weather; skyइवparticlelike; in the same manner as (in this sense = yathâ); as it were; as if
-T	नश्यति	नश्यतिperishes	नश्यति  (नश्)verb: present 3rd person singularto be lost; to perish; to disappear; to be gone
-T	अप्रतिष्ठो	अप्रतिष्ठःhaving no solid ground	अप्रतिष्ठः  (अप्रतिष्ठ)adjective, masculine nominative singularhaving no solid ground; no value; fluctuating; unsafe
-T	महाबाहो	महा-बाहोO mighty-armed	महा  (महत्)first part of a compound (adjective)great; large; big; hugeबाहो  (बाहु)noun, masculine vocative singularthe arm; the fore-arm; the arm between the elbow and the wrist (opp. to pra-ganda); the whole upper extremity of the body
-T	विमूढो	विमूढःbewildered	विमूढः  (विमुह्)participle, masculine nominative singularto be confused; to become bewildered or stupefied; to faint away
-T	ब्रह्मणः	ब्रह्मणःof Brahman	ब्रह्मणः  (ब्रह्मन्)noun, neuter genitive singularpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)
-T	पथि	पथिin road	पथि  (पथिन्)noun, masculine locative singulara road; a way
-V	bg	6.39		Deign, O Krishna, to completely dispel thisdoubt of mine; for there is none to be found save Thyself able to destroy this doubt.		एतंमेसंशयंकृष्णछेत्तुमर्हस्यशेषतः~।त्वदन्यःसंशयस्यास्यछेत्तानह्युपपद्यते~॥ ३९ ॥	9
-T	एतं	एतत्thisमेmy	एतत्  (एतद्)pronoun, neuter accusative singularthisमे  (मद्)pronoun, genitive singularI; we
-T	मे	मेmy	मे  (मद्)pronoun, genitive singularmineI; we
-T	संशयं	संशयम्doubt	संशयम्  (संशय)noun, masculine accusative singularlying down to rest or sleep; uncertainty; irresolution; hesitation
-T	कृष्ण	कृष्णO Krishna	कृष्णnoun, masculine vocative singularKrishnathe dark half of the lunar month from full to new moon; fourth or Kaliyuga; black; antelope
-T	छेत्तुमर्हस्यशेषतः	छेत्तुम्to cutअर्हसिyou oughtअशेषतःfully	छेत्तुम्  (छिद्)infinitiveto cut off; to amputate; to hew; to chopअर्हसि  (अर्ह्)verb: present 2nd person singularto deserve; to merit; to be worthy of; to be allowed toअशेषतः  (अशेषतस्)adverbtotally; without remainder
-T	त्वदन्यः	त्वत्from youअन्यःother	त्वत्  (त्वद्)pronoun, ablative singularyouअन्यः  (अन्य)pronoun, masculine nominative singularother; another
-T	संशयस्यास्य	संशयस्यof doubtअस्यof this	संशयस्य  (संशय)noun, masculine genitive singularlying down to rest or sleep; uncertainty; irresolution; hesitationअस्य  (इदम्)pronoun, masculine genitive singularthis; (near deictic pronoun in Vedic)
-T	छेत्ता	छेत्ताone who cuts off	छेत्ता  (छेत्तृ)adjective, masculine nominative singularone who cuts off; cutter; woodcutter; a remover (of doubts)
-T	नह्युपपद्यते	नnotहिforउपपद्यतेis fitting	नparticlenot; no; nor; neitherहिparticlefor; because; on account ofउपपद्यते  (उपपद्)verb: present 3rd person singularto go towards or against; to attack; to approach; to come to
+V	bg	11.26		The sons of Dhriitarâshtra, and with them The multitude of all these kings of earth, Bhîshma, and Drona, Sûta's royal son, And all the noblest warriors of our hosts,		अमीचत्वांधृतराष्ट्रस्यपुत्राःसर्वेसहैवावनिपालसङ्घैः~।भीष्मोद्रोणःसूतपुत्रस्तथाऽसौसहास्मदीयैरपियोधमुख्यैः~॥ २६ ॥	12
+T	अमी	अमीthose	अमी31185
+T	च	चand	च41
+T	त्वां	त्वाम्you	त्वाम्389
+T	धृतराष्ट्रस्य	धृतराष्ट्रस्यof Dhritarashtra	धृतराष्ट्रस्य321383
+T	पुत्राः	पुत्राःsons	पुत्राः20329
+T	सर्वे	सर्वेall	सर्वे3124
+T	सहैवावनिपालसङ्घैः	सहwithएवindeedअवनिपाल-संघैःwith king-hosts	सह3418एव14अवनिपाल01642संघैः70470
+T	भीष्मो	भीष्मःBhishma	भीष्मः2553
+T	द्रोणः	द्रोणःDrona	द्रोणः2924
+T	सूतपुत्रस्तथाऽसौ	सूतपुत्रःson of a chiefतथाlikewiseअसौthat	सूतपुत्रः23392तथा325असौ10185
+T	सहास्मदीयैरपि	सहwithअस्मदीयैःourअपिalso	सह3418अस्मदीयैः922373अपि16
+T	योधमुख्यैः	योध-मुख्यैःfighter-being in	योध01055मुख्यैः921479
+V	bg	11.27		Into Thy gaping mouths they hurrying rush, Tremendous-toothed and terrible to see; Some caught within the gaps between Thy teeth Are seen, their heads to powder crushed and ground.		वक्त्राणितेत्वरमाणाविशन्तिदंष्ट्राकरालानिभयानकानि~।केचिद्विलग्नादशनान्तरेषुसंदृश्यन्तेचूर्णितैरुत्तमाङ्गैः~॥ २७ ॥	10
+T	वक्त्राणि	वक्त्राणिmouths	वक्त्राणि55728
+T	ते	तेyour	ते239
+T	त्वरमाणा	त्वरमाणाःhurrying	त्वरमाणाः822673
+T	विशन्ति	विशन्तिenter	विशन्ति25252
+T	दंष्ट्राकरालानि	दंष्ट्रा-करालानिtusk-dreadful	दंष्ट्रा0916करालानि98893
+T	भयानकानि	भयानकानिfearful	भयानकानि982975
+T	केचिद्विलग्ना	केचित्someoneविलग्नाःhanged to	केचित्3157विलग्नाः483175
+T	दशनान्तरेषु	दशन-अन्तरेषुin tooth-inners	दशन0tooth1683अन्तरेषु67646
+T	संदृश्यन्ते	संदृश्यन्तेare seen together	संदृश्यन्ते1473286
+T	चूर्णितैरुत्तमाङ्गैः	चूर्णितैःreduced to powderउत्तमाङ्गैःwith heads	चूर्णितैः1812625उत्तमाङ्गैः77head2443
+V	bg	11.28		As river-floods impetuously rush, Hurling their waters into ocean's lap, So fling themselves into Thy flaming mouths, In haste, these mighty men, these lords of earth.		यथानदीनांबहवोऽम्बुवेगाःसमुद्रमेवाभिमुखाद्रवन्ति~।तथातवामीनरलोकवीराःविशन्तिवक्त्राण्यभिविज्वलन्ति~॥ २८ ॥	10
+T	यथा	यथाas	यथा149
+T	नदीनां	नदीनाम्of flowing waters	नदीनाम्1162746
+T	बहवोऽम्बुवेगाः	बहवःmanyअम्बु-वेगाःwater-impulses	बहवः28225अम्बु02123वेगाः20746
+T	समुद्रमेवाभिमुखा	समुद्रम्seaएवindeedअभिमुखाःwith the face directed	समुद्रम्91576एव14अभिमुखाः282290
+T	द्रवन्ति	द्रवन्तिrun	द्रवन्ति251373
+T	तथा	तथाlikewise	तथा325
+T	तवामी	तवyourअमीthose	तव239अमी31185
+T	नरलोकवीराः	नर-लोक-वीराःman-world-men	नर0591लोक0197वीराः201529
+T	विशन्ति	विशन्तिenter	विशन्ति25252
+T	वक्त्राण्यभिविज्वलन्ति	वक्त्राणिmouthsअभिविज्वलन्तिflaming	वक्त्राणि55728अभिविज्वलन्ति1662293
+V	bg	11.29		As moths with quickened speed will headlong fly Into a flaming light, to fall destroyed, So also these, in haste precipitate, Enter within Thy mouths destroyed to fall.		यथाप्रदीप्तंज्वलनंपतङ्गाःविशन्तिनाशायसमृद्धवेगाः~।तथैवनाशायविशन्तिलोका-स्तवापिवक्त्राणिसमृद्धवेगाः~॥ २९ ॥	14
+T	यथा	यथाas	यथा149
+T	प्रदीप्तं	प्रदीप्तम्flamed forth	प्रदीप्तम्722920
+T	ज्वलनं	ज्वलनम्fire	ज्वलनम्92655
+T	पतङ्गाः	पतंगाःflyings	पतंगाः202828
+T	विशन्ति	विशन्तिenter	विशन्ति25252
+T	नाशाय	नाशायfor loss	नाशाय89325
+T	समृद्धवेगाः	समृद्ध-वेगाःprospered-impulses	समृद्ध191035वेगाः20746
+T	तथैव	तथाlikewiseएवindeed	तथा325एव14
+T	नाशाय	नाशायfor loss	नाशाय89325
+T	विशन्ति	विशन्तिenter	विशन्ति25252
+T	लोका-	लोका-	
+T	स्तवापि	लोकाःworldsतवyourअपिalso	लोकाः2051तव239अपि16
+T	वक्त्राणि	वक्त्राणिmouths	वक्त्राणि55728
+T	समृद्धवेगाः	समृद्ध-वेगाःprospered-impulses	समृद्ध191035वेगाः20746
+V	bg	11.30		On every side, all-swallowing, fiery-tongued, Thou lickest up mankind, devouring all; The glory filleth space: the universe Is burning, Vishnu, with Thy blazing rays.		लेलिह्यसेग्रसमानःसमन्ता-ल्लोकान्समग्रान्वदनैर्ज्वलद्भिः~।तेजोभिरापूर्यजगत्समग्रम्भासस्तवोग्राःप्रतपन्तिविष्णो~॥ ३० ॥	9
+T	लेलिह्यसे	लेलिह्यसेyou are licked frequently	लेलिह्यसे2183086
+T	ग्रसमानः	ग्रसमानःseizing with the mouth	ग्रसमानः402602
+T	समन्ता-	समन्ता-	
+T	ल्लोकान्समग्रान्वदनैर्ज्वलद्भिः	समन्तात्all aroundलोकान्worldsसमग्रान्entireवदनैःwith acts of speakingज्वलद्भिःburning brightly	समन्तात्3784लोकान्4251समग्रान्83758वदनैः773090ज्वलद्भिः2792656
+T	तेजोभिरापूर्य	तेजोभिःwith splendoursआपूर्यhaving filled	तेजोभिः77189आपूर्य142404
+T	जगत्समग्रम्	जगत्worldसमग्रम्entire	जगत्11118समग्रम्30758
+T	भासस्तवोग्राः	भासःlightsतवyourउग्राःfierce	भासः69969तव239उग्राः111884
+T	प्रतपन्ति	प्रतपन्तिgive forth heat	प्रतपन्ति252902
+T	विष्णो	विष्णोO Vishnu	विष्णो161015
+V	bg	11.31		Reveal Thy Self; what awful Form art Thou? I worship Thee! Have mercy, God supreme! Thine inner Being I am fain to know; This Thy forth-streaming Life bewilders me.		आख्याहिमेकोभवानुग्ररूपोनमोऽस्तुतेदेववरप्रसीद~।विज्ञातुमिच्छामिभवन्तमाद्यम्नहिप्रजानामितवप्रवृत्तिम्~॥ ३१ ॥	15
+T	आख्याहि	आख्याहिbehold!	आख्याहि261271
+T	मे	मेfor me	मे732
+T	को	कःwho	कः1027
+T	भवानुग्ररूपो	भवान्you, sirउग्र-रूपःfierce-form	भवान्6287उग्र81154रूपः258
+T	नमोऽस्तु	नमःsalutationअस्तुlet it be	नमः5208अस्तु10412
+T	ते	तेfor you	ते739
+T	देववर	देव-वरO best of gods	देव0233वर161795
+T	प्रसीद	प्रसीदbe gracious!	प्रसीद26452
+T	विज्ञातुमिच्छामि	विज्ञातुम्to understandइच्छामिI desire	विज्ञातुम्57213इच्छामि3988
+T	भवन्तमाद्यम्	भवन्तम्you, sirआद्यम्primal	भवन्तम्33287आद्यम्33511
+T	न	नnot	न10
+T	हि	हिfor	हि121
+T	प्रजानामि	प्रजानामिI wisdom	प्रजानामि391438
+T	तव	तवyour	तव239
+T	प्रवृत्तिम्	प्रवृत्तिम्activity	प्रवृत्तिम्36193
+V	bg	11.32		Time am I, laying desolate the world, Made manifest on earth to slay mankind! Not one of all these warriors ranged for strife Escapeth death; thou shalt alone survive.		श्रीभगवानुवाच~।कालोऽस्मिलोकक्षयकृत्प्रवृद्धोलोकान्समाहर्तुमिहप्रवृत्तः~।ऋतेऽपित्वांनभविष्यन्तिसर्वेयेऽवस्थिताःप्रत्यनीकेषुयोधाः~॥ ३२ ॥	13
+T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री073भगवान्267उवाच4111
+T	कालोऽस्मि	कालःtimeअस्मिI am	कालः2106अस्मि3912
+T	लोकक्षयकृत्प्रवृद्धो	लोक-क्षय-कृत्world-destruction-makingप्रवृद्धःgrown	लोक0197क्षय0619कृत्6354प्रवृद्धः15962
+T	लोकान्समाहर्तुमिह	लोकान्worldsसमाहर्तुम्to bring togetherइहhere	लोकान्4251समाहर्तुम्573341इह369
+T	प्रवृत्तः	प्रवृत्तःengaged	प्रवृत्तः15379
+T	ऋतेऽपि	ऋतेwithoutअपिalso	ऋते3494अपि16
+T	त्वां	त्वाyou	त्वा389
+T	न	नnot	न10
+T	भविष्यन्ति	भविष्यन्तिwill be	भविष्यन्ति14620
+T	सर्वे	सर्वेall	सर्वे3124
+T	येऽवस्थिताः	येwhoअवस्थिताःsituated	ये315अवस्थिताः48153
+T	प्रत्यनीकेषु	प्रत्यनीकेषुin hostile armies	प्रत्यनीकेषु672913
+T	योधाः	योधाःfighters	योधाः203059
+V	bg	11.33		Therefore stand up! win for thyself renown, Conquer thy foes, enjoy the wealth filled realm, By Me they are already overcome, Be thou the outward cause, left-handed one.		तस्मात्त्वमुत्तिष्ठयशोलभस्वजित्वाशत्रून्भुङ्क्ष्वराज्यंसमृद्धम्~।मयैवैतेनिहताःपूर्वमेवनिमित्तमात्रंभवसव्यसाचिन्~॥ ३३ ॥	13
+T	तस्मात्त्वमुत्तिष्ठ	तस्मात्thereforeत्वम्youउत्तिष्ठstand up!	तस्मात्377त्वम्219उत्तिष्ठ26426
+T	यशो	यशःfame	यशः11986
+T	लभस्व	लभस्वobtain!	लभस्व26121
+T	जित्वा	जित्वाhaving conquered	जित्वा14205
+T	शत्रून्भुङ्क्ष्व	शत्रून्enemiesभुङ्क्ष्वenjoy!	शत्रून्42749भुङ्क्ष्व26211
+T	राज्यं	राज्यम्kingdom	राज्यम्11383
+T	समृद्धम्	समृद्धम्prospered	समृद्धम्811035
+T	मयैवैते	मयाby meएवindeedएतेthese	मया712एव14एते3122
+T	निहताः	निहताःstruck	निहताः481413
+T	पूर्वमेव	पूर्वम्beforeएवindeed	पूर्वम्3795एव14
+T	निमित्तमात्रं	निमित्त-मात्रम्butt-element	निमित्त01624मात्रम्5103
+T	भव	भवbe!	भव2620
+T	सव्यसाचिन्	सव्यसाचिन्O Arjuna	सव्यसाचिन्161902
+V	bg	11.34		Drona and Bhîshma and Jayadratha, Karna, and all the other warriors here, Are slain by Me. Destroy them fearlessly. Fight! thou shalt crush thy rivals in the field.		द्रोणंचभीष्मंचजयद्रथंचकर्णंतथाऽन्यानपियोधवीरान्~।मयाहतांस्त्वंजहिमाव्यथिष्ठाःयुद्ध्यस्वजेतासिरणेसपत्नान्~॥ ३४ ॥	18
+T	द्रोणं	द्रोणम्Drona	द्रोणम्9924
+T	च	चand	च41
+T	भीष्मं	भीष्मम्Bhishma	भीष्मम्9553
+T	च	चand	च41
+T	जयद्रथं	जयद्रथम्Sindhushauvira king	जयद्रथम्92640
+T	च	चand	च41
+T	कर्णं	कर्णम्Karna	कर्णम्91305
+T	तथाऽन्यानपि	तथाlikewiseअन्यान्othersअपिalso	तथा325अन्यान्6850अपि16
+T	योधवीरान्	योध-वीरान्fighter-men	योध01055वीरान्421529
+T	मया	मयाby me	मया712
+T	हतांस्त्वं	हतान्slainत्वम्you	हतान्10784त्वम्219
+T	जहि	जहिslay!	जहि2684
+T	मा	माnot	मा1163
+T	व्यथिष्ठाः	व्यथिष्ठाःbe troubled	व्यथिष्ठाः1481533
+T	युद्ध्यस्व	युध्यस्वfight!	युध्यस्व26337
+T	जेतासि	जेतासिyou will conquer	जेतासि64205
+T	रणे	रणेin battle	रणे22989
+T	सपत्नान्	सपत्नान्rivals	सपत्नान्423326

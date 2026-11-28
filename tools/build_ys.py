@@ -146,7 +146,7 @@ FEATS = {'Nom': 'Case=Nom', 'Acc': 'Case=Acc', 'Ins': 'Case=Ins', 'Dat': 'Case=D
          'Past': 'Tense=Past', 'Pres': 'Tense=Pres', 'Fut': 'Tense=Fut', 'Impf': 'Tense=Impf', 'Aor': 'Tense=Aor',
          'Pass': 'Voice=Pass', 'Ind': 'Mood=Ind', 'Opt': 'Mood=Opt', 'Imp': 'Mood=Imp',
          '1': 'Person=1', '2': 'Person=2', '3': 'Person=3'}
-UPOS = {'NOUN', 'ADJ', 'PRON', 'VERB', 'ADV', 'PART', 'CONJ', 'NUM'}
+UPOS = {'NOUN', 'ADJ', 'PRON', 'VERB', 'ADV', 'PART', 'CONJ', 'NUM', 'ADP', 'INTJ'}
 
 
 def load_words(path=WORDS):
@@ -163,19 +163,19 @@ def load_words(path=WORDS):
             continue
         surface, _, rest = line.partition('\t')
         if cur is None or not rest:
-            errors.append(f'ys_words.txt:{no}: {line!r}')
+            errors.append(f'{os.path.basename(path)}:{no}: {line!r}')
             continue
         tok = {'form': surface.strip(), 'words': []}
         for part in rest.split(';'):
             bits = part.split()
             if len(bits) != 4 or bits[2] not in UPOS:
-                errors.append(f'ys_words.txt:{no}: bad word {part.strip()!r}')
+                errors.append(f'{os.path.basename(path)}:{no}: bad word {part.strip()!r}')
                 continue
             un, lemma, upos, feats = bits
             lemma, _, lid = lemma.partition('#')
             bad = [f for f in feats.split(',') if f != '-' and f not in FEATS]
             if bad:
-                errors.append(f'ys_words.txt:{no}: unknown feature {bad}')
+                errors.append(f'{os.path.basename(path)}:{no}: unknown feature {bad}')
             tok['words'].append({'form': un, 'lemma': lemma, 'upos': upos, 'lemma_id': lid, 'sem': '',
                                  'feats': '|'.join(FEATS[f] for f in feats.split(',') if f in FEATS),
                                  'unsandhied': un})
@@ -186,12 +186,12 @@ def load_words(path=WORDS):
     return out
 
 
-def lemma_ids():
-    """lemma -> the LemmaId the corpus uses most for it (Gita and Yogasutra); and the dictionary's
-    entries per lemma, for a lemma the corpus never uses here"""
+def lemma_ids(extra=()):
+    """lemma -> the LemmaId the corpus uses most for it (Gita, Yogasutra and extra files); and the
+    dictionary's entries per lemma, for a lemma the corpus never uses here"""
     used = collections.defaultdict(collections.Counter)
     files = [os.path.join(CACHE, 'dcs', f) for f in os.listdir(os.path.join(CACHE, 'dcs')) if f.endswith('.conllu')]
-    files += [os.path.join(CACHE, 'ys', 'ys%d.conllu' % n) for n in range(1, 5)]
+    files += [os.path.join(CACHE, 'ys', 'ys%d.conllu' % n) for n in range(1, 5)] + list(extra)
     for f in files:
         for line in open(f, encoding='utf-8'):
             p = line.rstrip('\n').split('\t')

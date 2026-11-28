@@ -1,82 +1,118 @@
-V	bg	16.23		He who, having cast aside the ordinances of the Scriptures, followeth the promptings of desire, attaineth not to perfection, nor happiness, nor the highest goal.		यःशास्त्रविधिमुत्सृज्यवर्ततेकामकारतः~।नससिद्धिमवाप्नोतिनसुखंनपरांगतिम्~॥ २३ ॥	12
-T	यः	यःwho	यः  (यद्)pronoun, masculine nominative singularwhat; which; who
-T	शास्त्रविधिमुत्सृज्य	शास्त्र-विधिम्scripture-ordinanceउत्सृज्यhaving given up	शास्त्रfirst part of a compoundan order; command; precept; ruleविधिम्  (विधि)noun, masculine accusative singulara rule; formula; injunction; ordinanceउत्सृज्य  (उत्सृज्)absolutive (having ...)to let loose; to let off or go; to set free; to open
-T	वर्तते	वर्ततेabides	वर्तते  (वृत्)verb: present 3rd person singularto turn; to turn round; to revolve; to roll
-T	कामकारतः	कामकारतःfrom act of following one's	कामकारतः  (कामकार)noun, masculine ablative singularthe act of following one's own inclinations; spontaneous deed; voluntary action; acting of one's own free will
-T	न	नnot	नparticlenot; no; nor; neither
-T	स	सhe	स  (तद्)pronoun, masculine nominative singularthis; gleicher
-T	सिद्धिमवाप्नोति	सिद्धिम्successअवाप्नोतिattains	सिद्धिम्  (सिद्धि)noun, feminine accusative singularaccomplishment; performance; fulfilment; complete attainment (of any object)अवाप्नोति  (अवाप्)verb: present 3rd person singularto reach; to attain; to obtain; to gain
-T	न	नnot	नparticlenot; no; nor; neither
-T	सुखं	सुखम्happiness	सुखम्  (सुख)noun, neuter accusative singularease; easiness; comfort; prosperity
-T	न	नnot	नparticlenot; no; nor; neither
-T	परां	पराम्supreme	पराम्  (पर)pronoun, feminine accusative singularfar; remote; opposite; previous
-T	गतिम्	गतिम्goal	गतिम्  (गति)noun, feminine accusative singulargoing; moving; gait; deportment
-V	bg	16.24		Therefore let the Scriptures be thy authority, in determining what ought to be done, or what ought not to be done. Knowing what hath beendeclared by the ordinances of the Scriptures, thou oughtest to work in this world.		तस्माच्छास्त्रंप्रमाणंतेकार्याकार्यव्यवस्थितौ~।ज्ञात्वाशास्त्रविधानोक्तंकर्मकर्तुमिहार्हसि~॥ २४ ॥	8
-T	तस्माच्छास्त्रं	तस्मात्thereforeशास्त्रम्scripture	तस्मात्adverbthereforeशास्त्रम्  (शास्त्र)noun, neuter nominative singularan order; command; precept; rule
-T	प्रमाणं	प्रमाणम्measure	प्रमाणम्  (प्रमाण)noun, neuter nominative singularmeasure; scale; standard; measure of any kind (as size)
-T	ते	तेyour	ते  (त्वद्)pronoun, genitive singularyou
-T	कार्याकार्यव्यवस्थितौ	कार्य-अकार्य-व्यवस्थितौin duty-wrong action-staying	कार्यfirst part of a compoundwork or business to be done; duty; affair; a religious action or performanceअकार्यfirst part of a compoundcriminal actionव्यवस्थितौ  (व्यवस्थिति)noun, feminine locative singularstaying; stay; position
-T	ज्ञात्वा	ज्ञात्वाhaving known	ज्ञात्वा  (ज्ञा)absolutive (having ...)to know; to have knowledge; to become acquainted with; to perceive
-T	शास्त्रविधानोक्तं	शास्त्र-विधान-उक्तम्scripture-order-said	शास्त्रfirst part of a compoundan order; command; precept; ruleविधानfirst part of a compoundorder; measure; disposition; arrangementउक्तम्  (वच्)participle, neuter accusative singularto speak; to say; to tell; to declare
-T	कर्म	कर्मaction	कर्म  (कर्मन्)noun, neuter accusative singularact; action; performance; business
-T	कर्तुमिहार्हसि	कर्तुम्to doइहhereअर्हसिyou ought	कर्तुम्  (कृ)infinitiveto make like or similar; to consider equivalent; to reduce anything to; to cause to becomeइहadverbin this place; here; to this place; in this worldअर्हसि  (अर्ह्)verb: present 2nd person singularto deserve; to merit; to be worthy of; to be allowed to
-V	bg	17.1	Arjuna said:	Those that sacrifice full of faith, but casting aside the ordinances of the Scriptures, what is verily their condition, O Krishna? Is it one of Purity, Passion, or Darkness?	Shraddhâ.The three qualities, Sattva, Rajah, Tamah, are here used in their moral correspondences, and are therefore translated as Purity, Passion, and Darkness	अर्जुनउवाच~।येशास्त्रविधिमुत्सृज्ययजन्तेश्रद्धयाऽन्विताः~।तेषांनिष्ठातुकाकृष्णसत्त्वमाहोरजस्तमः~॥ १ ॥	13
-T	अर्जुन	अर्जुनःArjuna	अर्जुनः  (अर्जुन)noun, masculine nominative singularArjunaa peacock; cutaneous disease; Terminalia arjuna Bedd.; name of a man
-T	उवाच	उवाचsaid	उवाच  (वच्)verb: perfect 3rd person singularsayto speak; to say; to tell; to declare
-T	ये	येwho	ये  (यद्)pronoun, masculine nominative pluralwhat; which; who
-T	शास्त्रविधिमुत्सृज्य	शास्त्र-विधिम्scripture-ordinanceउत्सृज्यhaving given up	शास्त्रfirst part of a compoundan order; command; precept; ruleविधिम्  (विधि)noun, masculine accusative singulara rule; formula; injunction; ordinanceउत्सृज्य  (उत्सृज्)absolutive (having ...)to let loose; to let off or go; to set free; to open
-T	यजन्ते	यजन्तेsacrifice	यजन्ते  (यज्)verb: present 3rd person pluralto worship; to adore; to honour (esp. with sacrifice or oblations); to consecrate
-T	श्रद्धयाऽन्विताः	श्रद्धयाwith faithअन्विताःendowed with	श्रद्धया  (श्रद्धा)noun, feminine instrumental singularfaith; confidence; trustfulness; faithfulnessअन्विताः  (अन्वित)adjective, masculine nominative pluralgone along with; joined; attended; accompanied by
-T	तेषां	तेषाम्their	तेषाम्  (तद्)pronoun, masculine genitive pluralthis; gleicher
-T	निष्ठा	निष्ठाpath	निष्ठाnoun, feminine nominative singularstate; condition; position; firmness
-T	तु	तुbut	तुparticledo; now; then; but
-T	का	काwho	का  (क)pronoun, feminine nominative singularwho?; what?
-T	कृष्ण	कृष्णO Krishna	कृष्णnoun, masculine vocative singularKrishnathe dark half of the lunar month from full to new moon; fourth or Kaliyuga; black; antelope
-T	सत्त्वमाहो	सत्त्वम्goodnessआहोuve!	सत्त्वम्  (सत्त्व)noun, neuter nominative singularbeing; existence; reality; true essenceआहोinterjectionuve!
-T	रजस्तमः	रजःpassionतमःdarkness	रजः  (रजस्)noun, neuter nominative singularthe sphere of vapour or mist; region of clouds; atmosphere; airतमः  (तमस्)noun, neuter nominative singulardarkness; gloom; the darkness of hell; hell or a particular division of hell
-V	bg	17.2	The Blessed Lord said:	Threefold is by nature the inborn faith of theembodied - pure, passionate, and dark. Hear thou of these.		श्रीभगवानुवाच~।त्रिविधाभवतिश्रद्धादेहिनांसास्वभावजा~।सात्त्विकीराजसीचैवतामसीचेतितांशृणु~॥ २ ॥	14
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्रीfirst part of a compoundlight; lustre; radiance; splendourभगवान्  (भगवन्त्)noun, masculine nominative singularname of Krishna; name of Shiva; name of a Buddha or a Bodhisattva or a Jina; name of Vishnuउवाच  (वच्)verb: perfect 3rd person singularto speak; to say; to tell; to declare
-T	त्रिविधा	त्रिविधाthreefold	त्रिविधा  (त्रिविध)adjective, feminine nominative singularof 3 kinds; triple; threefold
-T	भवति	भवतिis	भवति  (भू)verb: present 3rd person singularto be; to become; to come into being; to happen
-T	श्रद्धा	श्रद्धाfaith	श्रद्धाnoun, feminine nominative singularfaith; confidence; trustfulness; faithfulness
-T	देहिनां	देहिनाम्of embodied ones	देहिनाम्  (देहिन्)noun, masculine genitive plurala living creature; man; the spirit; soul (enveloped in the body)
-T	सा	साshe	सा  (तद्)pronoun, feminine nominative singularthis; gleicher
-T	स्वभावजा	स्वभाव-जाown nature-born	स्वभावfirst part of a compoundnative place; own condition or state of being; natural state or constitution; innate or inherent dispositionजा  (ज)adjective, feminine nominative singularifc. born or descended from; produced or caused by; born or produced in or at or upon; growing in
-T	सात्त्विकी	सात्त्विकीpure	सात्त्विकी  (सात्त्विक)adjective, feminine nominative singularspirited; vigorous; energetic; relating to or endowed with the quality Sattva
-T	राजसी	राजसीpassionate	राजसी  (राजस)adjective, feminine nominative singularbelonging or relating to the quality rajas; endowed with or influenced by the quality of passion
-T	चैव	चandएवindeed	चconjunctionand; both; also; moreoverएवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	तामसी	तामसीdull	तामसी  (तामस)adjective, feminine nominative singulardark; appertaining to or affected by the quality tamas; ignorant; various
-T	चेति	चandइतिthus	चconjunctionand; both; also; moreoverइतिparticlein this manner; thus (in its original signification iti refers to something that has been said or thought); so
-T	तां	ताम्her	ताम्  (तद्)pronoun, feminine accusative singularthis; gleicher
-T	शृणु	शृणुhear!	शृणु  (श्रु)verb: present imperative 2nd person singularto hear; to listen to; to study
-V	bg	17.3		The faith of each is shaped to his own nature, O Bhârata. The man consists of his faith; that which his faith is, he is even that.	That is, the man's faith shows what is the man's character.	सत्त्वानुरूपासर्वस्यश्रद्धाभवतिभारत~।श्रद्धामयोऽयंपुरुषोयोयच्छ्रद्धःसएवसः~॥ ३ ॥	12
-T	सत्त्वानुरूपा	सत्त्व-अनुरूपाgoodness-following the form	सत्त्वfirst part of a compoundbeing; existence; reality; true essenceअनुरूपा  (अनुरूप)adjective, feminine nominative singularfollowing the form; conformable; corresponding; like
-T	सर्वस्य	सर्वस्यall	सर्वस्य  (सर्व)pronoun, masculine genitive singularwhole; entire; all; every
-T	श्रद्धा	श्रद्धाfaith	श्रद्धाnoun, feminine nominative singularfaith; confidence; trustfulness; faithfulness
-T	भवति	भवतिis	भवति  (भू)verb: present 3rd person singularto be; to become; to come into being; to happen
-T	भारत	भारतO Bharata	भारतnoun, masculine vocative singularactor; fire; a descendant of Bharata; name of the author of RV, V. 27
-T	श्रद्धामयोऽयं	श्रद्धा-मयःfaith-made ofअयम्this	श्रद्धाfirst part of a compoundfaith; confidence; trustfulness; faithfulnessमयः  (मय)adjective, masculine nominative singularconsisting or made ofअयम्  (इदम्)pronoun, masculine nominative singularthis; (near deictic pronoun in Vedic)
-T	पुरुषो	पुरुषःperson	पुरुषः  (पुरुष)noun, masculine nominative singulara man; male; human being (people); a person
-T	यो	यःwho	यः  (यद्)pronoun, masculine nominative singularwhat; which; who
-T	यच्छ्रद्धः	यद्-श्रद्धःwhich-faith	यद्first part of a compound (pronoun)what; which; whoश्रद्धः  (श्रद्धा)noun, masculine nominative singularfaith; confidence; trustfulness; faithfulness
-T	स	सःhe	सः  (तद्)pronoun, masculine nominative singularthis; gleicher
-T	एव	एवindeed	एवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	सः	सःhe	सः  (तद्)pronoun, masculine nominative singularthis; gleicher
-V	bg	17.4		Pure men worship the Gods; the passionate the gnomes and giants; the others, the dark folk, worship ghosts and troops of nature-spirits.	Yakshas, gnomes, are the servants of the Lord of Wealth, i. e., are connected with metals; Râkshasas, giants, or Titans, are the gigantic inhabitants of Atlantis versed in magic and sorcery.Pretas, ghosts, are departed men; while Bhûtas, nature-spirits, are of a somewhat goblin-like type.	यजन्तेसात्त्विकादेवान्यक्षरक्षांसिराजसाः~।प्रेतान्भूतगणांश्चान्येयजन्तेतामसाजनाः~॥ ४ ॥	8
-T	यजन्ते	यजन्तेsacrifice	यजन्ते  (यज्)verb: present 3rd person pluralto worship; to adore; to honour (esp. with sacrifice or oblations); to consecrate
-T	सात्त्विका	सात्त्विकाःpure	सात्त्विकाः  (सात्त्विक)adjective, masculine nominative pluralspirited; vigorous; energetic; relating to or endowed with the quality Sattva
-T	देवान्यक्षरक्षांसि	देवान्godsयक्ष-रक्षांसिYaksha-demons	देवान्  (देव)noun, masculine accusative plurala deity; god; (rarely applied to) evil demons; the gods as the heavenly or shining onesयक्षfirst part of a compoundname of a class of semi-divine beings (attendants of Kubera); a kind of plant; = yakshataru; thirteenरक्षांसि  (रक्षस्)noun, neuter accusative pluralharm; injury; damage; an evil being or demon
-T	राजसाः	राजसाःpassionate	राजसाः  (राजस)adjective, masculine nominative pluralbelonging or relating to the quality rajas; endowed with or influenced by the quality of passion
-T	प्रेतान्भूतगणांश्चान्ये	प्रेतान्spirits of a dead personभूत-गणान्being-hostsचandअन्येothers	प्रेतान्  (प्रेत)noun, masculine accusative pluralthe spirit of a dead person (esp. before obsequial rites are performed); a ghost; an evil beingभूतfirst part of a compoundthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased personगणान्  (गण)noun, masculine accusative plurala flock; troop; multitude; numberचconjunctionand; both; also; moreoverअन्ये  (अन्य)pronoun, masculine nominative pluralother; another
-T	यजन्ते	यजन्तेsacrifice	यजन्ते  (यज्)verb: present 3rd person pluralto worship; to adore; to honour (esp. with sacrifice or oblations); to consecrate
-T	तामसा	तामसाःdull	तामसाः  (तामस)adjective, masculine nominative pluraldark; appertaining to or affected by the quality tamas; ignorant; various
-T	जनाः	जनाःpeople	जनाः  (जन)noun, masculine nominative pluralliving being; man; person; name of a man
-V	bg	17.5		The men who perform severe austerities, unenjoined by the Scriptures, wedded to vanity and egoism, impelled by the force of their desires and passions,		अशास्त्रविहितंघोरंतप्यन्तेयेतपोजनाः~।दम्भाहङ्कारसंयुक्ताःकामरागबलान्विताः~॥ ५ ॥	8
-T	अशास्त्रविहितं	अशास्त्र-विहितम्not scripture-ordained	अnegative prefixnotnot; un-; in-शास्त्रfirst part of a compoundan order; command; precept; ruleविहितम्  (विधा)participle, neuter accusative singularto distribute; to apportion; to grant; to bestow
-T	घोरं	घोरम्terrible	घोरम्  (घोर)adjective, neuter accusative singularvenerable; awful; terrific; dreadful
-T	तप्यन्ते	तप्यन्तेare heated	तप्यन्ते  (तप्)verb: passive present 3rd person pluralto give out heat; to be hot; to shine (as the sun); to make hot or warm
-T	ये	येwho	ये  (यद्)pronoun, masculine nominative pluralwhat; which; who
-T	तपो	तपःausterity	तपः  (तपस्)noun, neuter accusative singularwarmth; heat; pain; suffering
-T	जनाः	जनाःpeople	जनाः  (जन)noun, masculine nominative pluralliving being; man; person; name of a man
-T	दम्भाहङ्कारसंयुक्ताः	दम्भ-अहंकार-संयुक्ताःhypocrisy-egoism-joined	दम्भfirst part of a compounddeceit; fraud; feigning; hypocrisyअहंकारfirst part of a compoundconception of one's individuality; self-consciousness; the making of self; thinking of selfसंयुक्ताः  (संयुज्)participle, masculine nominative pluralto join or attach together; to conjoin; to connect; to combine
-T	कामरागबलान्विताः	काम-राग-बल-अन्विताःdesire-passion-strength-endowed with	कामfirst part of a compoundwish; desire; longing; desire forरागfirst part of a compoundthe act of colouring or dyeing; colour; hue; tintबलfirst part of a compoundpower; strength; might; vigourअन्विताः  (अन्वित)adjective, masculine nominative pluralgone along with; joined; attended; accompanied by
+V	av	11.8		Realising that all this varied and wonderful world is nothing, one becomes pure receptivity, free from inclinations, and as if nothing existed, one finds peace.		नानाश्चर्यमिदंविश्वंनकिंचिदितिनिश्चयी~।निर्वासनःस्फूर्तिमात्रोनकिंचिदिवशाम्यति~॥ ८ ॥	10
+T	नानाश्चर्यमिदं	नानाvariousआश्चर्यम्wonderइदम्this	नाना3349आश्चर्यम्5309इदम्1728
+T	विश्वं	विश्वम्universe	विश्वम्1863
+T	न	नnot	न10
+T	किंचिदिति	किंचित्someoneइतिthus	किंचित्1757इति117
+T	निश्चयी	निश्चयीcertain	निश्चयी6245
+T	निर्वासनः	निर्वासनःfree of desires	निर्वासनः6444
+T	स्फूर्तिमात्रो	स्फूर्ति-मात्रःflashing-only	स्फूर्ति01155मात्रः2103
+T	न	नnot	न10
+T	किंचिदिव	किंचित्someoneइवlike	किंचित्2457इव147
+T	शाम्यति	शाम्यतिis calm	शाम्यति789
+V	av	12.1	Janaka:	First of all I was averse to physical activity, then to lengthy speech, and finally to thinking itself, which is why I am now established.		जनकउवाच~।कायकृत्यासहःपूर्वंततोवाग्विस्तरासहः~।अथचिन्तासहस्तस्मादेवमेवाहमास्थितः~॥ १ ॥	9
+T	जनक	जनकःJanaka	जनकः2319
+T	उवाच	उवाचsaid	उवाच4111
+T	कायकृत्यासहः	काय-कृत्य-असहःaverse to bodily action	काय0237कृत्य01943असहः6869
+T	पूर्वं	पूर्वम्before	पूर्वम्3795
+T	ततो	ततःthen	ततः346
+T	वाग्विस्तरासहः	वाच्-विस्तर-असहःaverse to long talk	वाच्0412विस्तर02032असहः6869
+T	अथ	अथnow	अथ3131
+T	चिन्तासहस्	चिन्ता-असहःaverse to thinking	चिन्ता0417असहः6869
+T	तस्मादेवमेवाहमास्थितः	तस्मात्thereforeएवम्thusएवindeedअहम्Iआस्थितःresorted to	तस्मात्377एवम्340एव14अहम्212आस्थितः15135
+V	av	12.2		In the absence of delight in sound and the other senses, and by the fact that I am myself not an object of the senses, my mind is focused and free from distraction - which is why I am now established.		प्रीत्यभावेनशब्दादेरदृश्यत्वेनचात्मनः~।विक्षेपैकाग्रहृदयएवमेवाहंआस्थितः~॥ २ ॥	6
+T	प्रीत्यभावेन	प्रीति-अभावेनwith lack of liking	प्रीति0790अभावेन44203
+T	शब्दादेरदृश्यत्वेन	शब्द-आदेःof sound and the restअदृश्य-त्वेनwith invisibleness	शब्द0355आदेः32116अदृश्य81869त्वेन5238
+T	चात्मनः	चandआत्मनःof self	च41आत्मनः327
+T	विक्षेपैकाग्रहृदय	विक्षेप-एकाग्र-हृदयःdistracted or one-pointed mind	विक्षेप01185एकाग्र8828हृदयः21046
+T	एवमेवाहं	एवम्thusएवindeedअहम्I	एवम्340एव14अहम्212
+T	आस्थितः	आस्थितःresorted to	आस्थितः15135
+V	av	12.3		Owing to the distraction of such things as wrong identification, one is driven to strive for mental stillness. Recognising this pattern I am now established.		समाध्यासादिविक्षिप्तौव्यवहारःसमाधये~।एवंविलोक्यनियममेवमेवाहमास्थितः~॥ ३ ॥	6
+T	समाध्यासादिविक्षिप्तौ	सम-अध्यास-आदि-विक्षिप्तौsame-superimposition-and the rest-distracted	सम81835अध्यास01850आदि0303विक्षिप्तौ1551001
+T	व्यवहारः	व्यवहारःworldly activity	व्यवहारः21021
+T	समाधये	समाधयेfor samadhi	समाधये89148
+T	एवं	एवम्thus	एवम्340
+T	विलोक्य	विलोक्यhaving looked at	विलोक्य141526
+T	नियममेवमेवाहमास्थितः	नियमम्restrainingएवम्thusएवindeedअहम्Iआस्थितःresorted to	नियमम्9686एवम्340एव14अहम्212आस्थितः15135
+V	av	12.4		By relinquishing the sense of rejection and acceptance, and with pleasure and disappointment ceasing today, Brahmin, I am now established.		हेयोपादेयविरहादेवंहर्षविषादयोः~।अभावादद्यहेब्रह्मन्नेवमेवाहमास्थितः~॥ ४ ॥	5
+T	हेयोपादेयविरहादेवं	हेय-उपादेय-विरहात्from free of rejecting and acceptingएवम्thus	हेय19129उपादेय19519विरहात्351523एवम्340
+T	हर्षविषादयोः	हर्ष-विषादयोःof joy and dejection	हर्ष0599विषादयोः1131013
+T	अभावादद्य	अभावात्from non-existenceअद्यtoday	अभावात्35203अद्य3359
+T	हे	हेO	हे76613
+T	ब्रह्मन्नेवमेवाहमास्थितः	ब्रह्मन्O Brahmanएवम्thusएवindeedअहम्Iआस्थितःresorted to	ब्रह्मन्161947एवम्340एव14अहम्212आस्थितः15135
+V	av	12.5		Life in a community, then going beyond such a state, meditation and the elimination of mind-made objects - by means of these I have seen my error, and I am now established.		आश्रमानाश्रमंध्यानंचित्तस्वीकृतवर्जनम्~।विकल्पंममवीक्ष्यैतैरेवमेवाहमास्थितः~॥ ५ ॥	6
+T	आश्रमानाश्रमं	आश्रम-अनाश्रमम्stage of life or none	आश्रम01638अनाश्रमम्92214
+T	ध्यानं	ध्यानम्meditation	ध्यानम्11324
+T	चित्तस्वीकृतवर्जनम्	चित्त-स्वीकृत-वर्जनम्the mind's taking and leaving	चित्त0111स्वीकृत193427वर्जनम्113096
+T	विकल्पं	विकल्पम्distinction	विकल्पम्9735
+T	मम	ममmy	मम232
+T	वीक्ष्यैतैरेवमेवाहमास्थितः	वीक्ष्यhaving looked atएतैःby theseएवम्thusएवindeedअहम्Iआस्थितःresorted to	वीक्ष्य141017एतैः10822एवम्340एव14अहम्212आस्थितः15135
+V	av	12.6		Just as the performance of actions is due to ignorance, so their abandonment is too. By fully recognising this truth, I am now established.		कर्मानुष्ठानमज्ञानाद्यथैवोपरमस्तथा~।बुद्ध्वासम्यगिदंतत्त्वमेवमेवाहमास्थितः~॥ ६ ॥	6
+T	कर्मानुष्ठानमज्ञानाद्	कर्म-अनुष्ठानम्performing actionsअज्ञानात्from ignorance	कर्म08अनुष्ठानम्51235अज्ञानात्43167
+T	यथैवोपरमस्	यथाasएवindeedउपरमःcessation	यथा149एव14उपरमः22475
+T	तथा	तथाlikewise	तथा325
+T	बुद्ध्वा	बुद्ध्वाhaving understood	बुद्ध्वा14333
+T	सम्यगिदं	सम्यक्rightlyइदम्this	सम्यक्3628इदम्2428
+T	तत्त्वमेवमेवाहमास्थितः	तत्त्वम्truthएवम्thusएवindeedअहम्Iआस्थितःresorted to	तत्त्वम्11144एवम्340एव14अहम्212आस्थितः15135
+V	av	12.7		Trying to think the unthinkable, is doing something unnatural to thought. Abandoning such a practice therefore, I am now established.		अचिन्त्यंचिन्त्यमानोऽपिचिन्तारूपंभजत्यसौ~।त्यक्त्वातद्भावनंतस्मादेवमेवाहमास्थितः~॥ ७ ॥	7
+T	अचिन्त्यं	अचिन्त्यम्unthinkable	अचिन्त्यम्302163
+T	चिन्त्यमानोऽपि	चिन्त्यमानःbeing thought ofअपिalso	चिन्त्यमानः40318अपि16
+T	चिन्तारूपं	चिन्ता-रूपम्worry-form	चिन्ता0417रूपम्1158
+T	भजत्यसौ	भजतिworshipsअसौthat	भजति7172असौ10185
+T	त्यक्त्वा	त्यक्त्वाhaving abandoned	त्यक्त्वा1461
+T	तद्भावनं	तद्-भावनम्that-meditation	तत्133भावनम्11550
+T	तस्मादेवमेवाहमास्थितः	तस्मात्thereforeएवम्thusएवindeedअहम्Iआस्थितःresorted to	तस्मात्377एवम्340एव14अहम्212आस्थितः15135
+V	av	12.8		He who has achieved this has achieved the goal of life. He who is of such a nature has done what has to be done.		एवमेवकृतंयेनसकृतार्थोभवेदसौ~।एवमेवस्वभावोयःसकृतार्थोभवेदसौ~॥ ८ ॥	12
+T	एवमेव	एवम्thusएवindeed	एवम्340एव14
+T	कृतं	कृतम्done	कृतम्2913
+T	येन	येनby whom	येन785
+T	स	सःhe	सः103
+T	कृतार्थो	कृतार्थःfulfilled	कृतार्थः6525
+T	भवेदसौ	भवेत्should beअसौthat	भवेत्5320असौ10185
+T	एवमेव	एवम्thusएवindeed	एवम्340एव14
+T	स्वभावो	स्वभावःown nature	स्वभावः2180
+T	यः	यःwho	यः105
+T	स	सःhe	सः103
+T	कृतार्थो	कृतार्थःfulfilled	कृतार्थः6525
+T	भवेदसौ	भवेत्should beअसौthat	भवेत्5320असौ10185
+V	av	13.1	Janaka:	The inner freedom of having nothing is hard to achieve, even with just a loin-cloth, but I live as I please abandoning both renunciation and acquisition.		जनकउवाच~।अकिंचनभवंस्वास्थ्यंकौपीनत्वेऽपिदुर्लभम्~।त्यागादानेविहायास्मादहमासेयथासुखम्~॥ १ ॥	9
+T	जनक	जनकःJanaka	जनकः2319
+T	उवाच	उवाचsaid	उवाच4111
+T	अकिंचनभवं	अकिञ्चन-भवम्having nothing	अकिञ्चन82135भवम्5968
+T	स्वास्थ्यं	स्वास्थ्यम्self-abiding	स्वास्थ्यम्51043
+T	कौपीनत्वेऽपि	कौपीन-त्वेin wearing a loin-clothअपिalso	कौपीन02074त्वे2738अपि16
+T	दुर्लभम्	दुर्लभम्hard to find	दुर्लभम्18922
+T	त्यागादाने	त्याग-आदानेgiving up and taking	त्याग0818आदाने1522393
+T	विहायास्मादहमासे	विहायhaving abandonedअस्मात्from thisअहम्IआसेI sit	विहाय14253अस्मात्16216अहम्212आसे39125
+T	यथासुखम्	यथासुखम्as it pleases	यथासुखम्3261
+V	av	13.2		Sometimes one experiences distress because of one's body, sometimes because of one's tongue, and sometimes because of one's mind. Abandoning all of these, I live as I please in the goal of human existence.		कुत्रापिखेदःकायस्यजिह्वाकुत्रापिखिद्यते~।मनःकुत्रापितत्त्यक्त्वापुरुषार्थेस्थितःसुखम्~॥ २ ॥	13
+T	कुत्रापि	कुत्रwhereअपिalso	कुत्र3419अपि16
+T	खेदः	खेदःweariness	खेदः22581
+T	कायस्य	कायस्यof body	कायस्य32663
+T	जिह्वा	जिह्वाtongue	जिह्वा122085
+T	कुत्रापि	कुत्रwhereअपिalso	कुत्र3419अपि16
+T	खिद्यते	खिद्यतेis distressed	खिद्यते37431
+T	मनः	मनःmind	मनः532
+T	कुत्रापि	कुत्रwhereअपिalso	कुत्र3419अपि16
+T	तत्	तत्that	तत्243
+T	त्यक्त्वा	त्यक्त्वाhaving abandoned	त्यक्त्वा1461
+T	पुरुषार्थे	पुरुष-अर्थेin goal of life	पुरुष0259अर्थे2244
+T	स्थितः	स्थितःstood	स्थितः1539
+T	सुखम्	सुखम्happily	सुखम्3182
+V	av	13.3		Recognising that in reality no action is ever committed, I live as I please, just doing what presents itself to be done.		कृतंकिमपिनैवस्यादितिसंचिन्त्यतत्त्वतः~।यदायत्कर्तुमायातितत्कृत्वासेयथासुखम्~॥ ३ ॥	12
+T	कृतं	कृतम्done	कृतम्2913
+T	किमपि	किम्whatअपिalso	किम्1727अपि16
+T	नैव	नnotएवindeed	न10एव14
+T	स्यादिति	स्यात्should beइतिthus	स्यात्5312इति117
+T	संचिन्त्य	संचिन्त्यhaving thought about	संचिन्त्य143276
+T	तत्त्वतः	तत्त्वात्from truth	तत्त्वात्43144
+T	यदा	यदाwhen	यदा486
+T	यत्	यत्which	यत्245
+T	कर्तुमायाति	कर्तुम्to doआयातिcomes	कर्तुम्5713आयाति7308
+T	तत्	तत्that	तत्243
+T	कृत्वासे	कृत्वाhaving doneआसेI sit	कृत्वा1413आसे39125
+T	यथासुखम्	यथासुखम्as it pleases	यथासुखम्3261
+V	av	13.4		Yogis who identify themselves with their bodies are insistent on fulfilling and avoiding certain actions, but I live as I please abandoning attachment and rejection.		कर्मनैष्कर्म्यनिर्बन्धभावादेहस्थयोगिनः~।संयोगायोगविरहादहमासेयथासुखम्~॥ ४ ॥	4
+T	कर्मनैष्कर्म्यनिर्बन्धभावा	कर्म-नैष्कर्म्य-निर्बन्ध-भावाःinsistence on action or inactions	कर्म08नैष्कर्म्य01118निर्बन्ध01939भावाः2054
+T	देहस्थयोगिनः	देह-स्थ-योगिनःbody-abiding-yogis	देह0610स्थ81172योगिनः2048
+T	संयोगायोगविरहादहमासे	संयोग-अयोग-विरहात्from free of union and separationअहम्IआसेI sit	संयोग0803अयोग01774विरहात्351523अहम्212आसे39125
+T	यथासुखम्	यथासुखम्as it pleases	यथासुखम्3261

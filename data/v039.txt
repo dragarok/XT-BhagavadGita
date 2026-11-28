@@ -1,73 +1,151 @@
-V	bg	7.1	The Blessed Lord said:	With the mind clinging to me, O Pârtha, performing yoga, refuged in Me, how thou shalt without doubt know Me to the uttermost, that hear thou.	Manah.	श्रीभगवानुवाच~।मय्यासक्तमनाःपार्थयोगंयुञ्जन्मदाश्रयः~।असंशयंसमग्रंमांयथाज्ञास्यसितच्छृणु~॥ १ ॥	11
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्रीfirst part of a compoundmisterlight; lustre; radiance; splendourभगवान्  (भगवन्त्)noun, masculine nominative singularKrishnaname of Krishna; name of Shiva; name of a Buddha or a Bodhisattva or a Jina; name of Vishnuउवाच  (वच्)verb: perfect 3rd person singularsayto speak; to say; to tell; to declare
-T	मय्यासक्तमनाः	मयिin meआसक्त-मनाःattached-mind	मयि  (मद्)pronoun, locative singularII; weआसक्त  (आसञ्ज्)first part of a compound (verb)attachto fasten on; to attach; to fix; to fasten on one's selfमनाः  (मनस्)noun, masculine nominative singularmindmind (in its widest sense as applied to all the mental powers); intellect; intelligence; understanding
-T	पार्थ	पार्थO son of Pritha	पार्थnoun, masculine vocative singularArjunapatr. of Tânva; metron. of Yudhishthira; name of a king of Kashmîra (son of Pangu) and of another man; the tree Terminalia Arjuna
-T	योगं	योगम्yoga	योगम्  (योग)noun, masculine accusative singularyogathe act of yoking; joining; attaching; harnessing
-T	युञ्जन्मदाश्रयः	युञ्जन्harmonizingमद्-आश्रयःmy-shelter	युञ्जन्  (युज्)present participle, masculine nominative singularto practice Yogato yoke or join or fasten or harness (horses or a chariot); to make ready; to prepare; to arrangeमद्first part of a compound (pronoun)II; weआश्रयः  (आश्रय)noun, masculine nominative singularshelterthat to which anything is annexed or with which anything is closely connected or on which anything depends or rests; a recipient
-T	असंशयं	असंशयम्surely	असंशयम्adverbsurelycertainly
-T	समग्रं	समग्रम्entire	समग्रम्  (समग्र)adjective, masculine accusative singularwholeentire; whole; complete; each
-T	मां	माम्me	माम्  (मद्)pronoun, accusative singularII; we
-T	यथा	यथाas	यथाparticlehowaccording; as; like
-T	ज्ञास्यसि	ज्ञास्यसिyou will know	ज्ञास्यसि  (ज्ञा)verb: future 2nd person singularknowto know; to have knowledge; to become acquainted with; to perceive
-T	तच्छृणु	तत्thatशृणुhear!	तत्  (तद्)pronoun, neuter accusative singularthisthis; gleicherशृणु  (श्रु)verb: present imperative 2nd person singularlistento hear; to listen to; to study
-V	bg	7.2		I will declare to thee this knowledge and wisdom in its completeness, which, having known, there is nothing more here needeth to be known.		ज्ञानंतेऽहंसविज्ञानमिदंवक्ष्याम्यशेषतः~।यज्ज्ञात्वानेहभूयोऽन्यज्ज्ञातव्यमवशिष्यते~॥ २ ॥	7
-T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्  (ज्ञान)noun, neuter accusative singularknowledgeknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)
-T	तेऽहं	तेfor youअहम्I	ते  (त्वद्)pronoun, dative singularyouyouअहम्  (मद्)pronoun, nominative singularII; we
-T	सविज्ञानमिदं	सwithविज्ञानम्realizationइदम्this	सadverbwith(ibc.) withविज्ञानम्  (विज्ञान)noun, neuter accusative singularcomprehensionthe act of distinguishing or discerning; understanding; comprehending; recognizingइदम्pronoun, neuter accusative singularthisthis; (near deictic pronoun in Vedic)
-T	वक्ष्याम्यशेषतः	वक्ष्यामिI will sayअशेषतःfully	वक्ष्यामि  (वच्)verb: future 1st person singularteachto speak; to say; to tell; to declareअशेषतः  (अशेषतस्)adverbwhollytotally; without remainder
-T	यज्ज्ञात्वा	यत्whichज्ञात्वाhaving known	यत्  (यद्)pronoun, neuter accusative singularwhichwhat; which; whoज्ञात्वा  (ज्ञा)absolutive (having ...)knowto know; to have knowledge; to become acquainted with; to perceive
-T	नेह	नnotइहhere	नparticlenotnot; no; nor; neitherइहadverbin this worldin this place; here; to this place; in this world
-T	भूयोऽन्यज्ज्ञातव्यमवशिष्यते	भूयःagainअन्यत्otherज्ञातव्यम्to be knownअवशिष्यतेis remained	भूयः  (भूयस्)adverbfurtheragain; further; furthermore; in additionअन्यत्  (अन्य)pronoun, neuter nominative singularotherother; anotherज्ञातव्यम्  (ज्ञा)gerundive (to be ...), neuter nominative singularknowto know; to have knowledge; to become acquainted with; to perceiveअवशिष्यते  (अवशिष्)verb: passive present 3rd person singularremainto be left as a remnant; to remain; to retain; to retain some portion
-V	bg	7.3		Among thousands of men scarce one striveth for perfection; of the successful strivers scarce one knoweth Me in essence.		मनुष्याणांसहस्रेषुकश्चिद्यततिसिद्धये~।यततामपिसिद्धानांकश्चिन्मांवेत्तितत्त्वतः~॥ ३ ॥	9
-T	मनुष्याणां	मनुष्याणाम्of humans	मनुष्याणाम्  (मनुष्य)noun, masculine genitive pluralmana man; human being; a man (as opp. to woman); a husband
-T	सहस्रेषु	सहस्रेषुthousand	सहस्रेषु  (सहस्र)number, neuter locative pluralthousanda thousandth; the thousandth
-T	कश्चिद्यतति	कश्चिद्someoneयततिstrives	कश्चिद्  (कश्चित्)pronoun, masculine nominative singularany(a)someone; something; anyयतति  (यत्)verb: present 3rd person singularstriveto place in order; to marshal; to join; to connect
-T	सिद्धये	सिद्धयेfor success	सिद्धये  (सिद्धि)noun, feminine dative singularperfectionaccomplishment; performance; fulfilment; complete attainment (of any object)
-T	यततामपि	यतताम्strivingअपिalso	यतताम्  (यत्)present participle, masculine genitive pluralstriveto place in order; to marshal; to join; to connectअपिparticleevenalso; moreover; besides; assuredly
-T	सिद्धानां	सिद्धानाम्succeeded	सिद्धानाम्  (सिध्)participle, masculine genitive pluralsucceedto be accomplished or fulfilled or effected or settled; to be successful; to succeed; to hit a mark
-T	कश्चिन्मां	कश्चिद्someoneमाम्me	कश्चिद्  (कश्चित्)pronoun, masculine nominative singularany(a)someone; something; anyमाम्  (मद्)pronoun, accusative singularII; we
-T	वेत्ति	वेत्तिknows	वेत्ति  (विद्)verb: present 3rd person singularknowto know; to understand; to learn; to be conscious of
-T	तत्त्वतः	तत्त्वतःfrom truth	तत्त्वतः  (तत्त्व)noun, neuter ablative singulartruthtrue or real state; truth; reality; (in phil.) a true principle
-V	bg	7.4		Earth, water, fire, air, ether, Mind, and Reason also and Egoism - these are the eightfold division of My nature.	Manah.Buddhi.Ahankâra.Prakriti, matter in the widest sense of the term, including all that has extension. The "Higher Prakriti," of the next verse, is sometimes called Daivîprakriti, the Light of the Logos.	भूमिरापोऽनलोवायुःखंमनोबुद्धिरेवच~।अहङ्कारइतीयंमेभिन्नाप्रकृतिरष्टधा~॥ ४ ॥	11
-T	भूमिरापोऽनलो	भूमिःearthआपःwatersअनलःfire	भूमिः  (भूमि)noun, feminine nominative singularearthearth; territory; country; positionआपः  (अप्)noun, feminine nominative pluralwaterwaterअनलः  (अनल)noun, masculine nominative singularfirefire; the god of fire; digestive power; gastric juice
-T	वायुः	वायुःwind	वायुः  (वायु)noun, masculine nominative singularwindwind; air (as one of the 5 elements); the god of the wind; breathing
-T	खं	खम्âkâsha	खम्  (ख)noun, neuter nominative singularâkâshaa cavity; hollow; cave; cavern
-T	मनो	मनःmind	मनः  (मनस्)noun, neuter nominative singularmindmind (in its widest sense as applied to all the mental powers); intellect; intelligence; understanding
-T	बुद्धिरेव	बुद्धिःintellectएवindeed	बुद्धिः  (बुद्धि)noun, feminine nominative singularBuddhithe power of forming and retaining conceptions and general notions; intelligence; reason; intellectएवparticleindeedso; just so; exactly so (in the sense of the later evam); indeed
-T	च	चand	चconjunctionandand; both; also; moreover
-T	अहङ्कार	अहंकारःegoism	अहंकारः  (अहंकार)noun, masculine nominative singularAhamkâraconception of one's individuality; self-consciousness; the making of self; thinking of self
-T	इतीयं	इतिthusइयम्this	इतिparticlesoin this manner; thus (in its original signification iti refers to something that has been said or thought); soइयम्  (इदम्)pronoun, feminine nominative singularthisthis; (near deictic pronoun in Vedic)
-T	मे	मेmy	मे  (मद्)pronoun, genitive singularII; we
-T	भिन्ना	भिन्नाdivided	भिन्ना  (भिद्)participle, feminine nominative singulardivideto split; to cleave; to break; to cut or rend asunder
-T	प्रकृतिरष्टधा	प्रकृतिःnatureअष्टधाeightfold	प्रकृतिः  (प्रकृति)noun, feminine nominative singularnaturethe original or natural form or condition of anything; original or primary substance (opp. to vi-kriti); cause; originअष्टधाadverbeightfoldeight-fold; in eight parts or sections
-V	bg	7.5		This the inferior. Know My other nature, the higher, the life-element, O mighty-armed, by which the universe is upheld.	Prakriti, matter in the widest sense of the term, including all that has extension. The "Higher Prakriti," of the next verse, is sometimes called Daivîprakriti, the Light of the Logos.	अपरेयमितस्त्वन्यांप्रकृतिंविद्धिमेपराम्~।जीवभूतांमहाबाहोययेदंधार्यतेजगत्~॥ ५ ॥	10
-T	अपरेयमितस्त्वन्यां	अपराotherइयम्thisइतःfrom henceतुbutअन्याम्other	अपरा  (अपर)pronoun, feminine nominative singularthe other; another; future; nextइयम्  (इदम्)pronoun, feminine nominative singularthis; (near deictic pronoun in Vedic)इतः  (इतस्)adverbfrom hence; hence; hereतुparticledo; now; then; butअन्याम्  (अन्य)pronoun, feminine accusative singularother; another
-T	प्रकृतिं	प्रकृतिम्nature	प्रकृतिम्  (प्रकृति)noun, feminine accusative singularnaturethe original or natural form or condition of anything; original or primary substance (opp. to vi-kriti); cause; origin
-T	विद्धि	विद्धिknow!	विद्धि  (विद्)verb: present imperative 2nd person singularknowto know; to understand; to learn; to be conscious of
-T	मे	मेmy	मे  (मद्)pronoun, genitive singularII; we
-T	पराम्	पराम्supreme	पराम्  (पर)pronoun, feminine accusative singularhighestfar; remote; opposite; previous
-T	जीवभूतां	जीव-भूताम्soul-been	जीवfirst part of a compoundlifeanything living; life; existence; any living beingभूताम्  (भू)participle, feminine accusative singularbecometo be; to become; to come into being; to happen
-T	महाबाहो	महा-बाहोO mighty-armed	महा  (महत्)first part of a compound (adjective)largegreat; large; big; hugeबाहो  (बाहु)noun, masculine vocative singulararmthe arm; the fore-arm; the arm between the elbow and the wrist (opp. to pra-ganda); the whole upper extremity of the body
-T	ययेदं	ययाby whomइदम्this	यया  (यद्)pronoun, feminine instrumental singularwhichwhat; which; whoइदम्pronoun, neuter nominative singularthisthis; (near deictic pronoun in Vedic)
-T	धार्यते	धार्यतेis held	धार्यते  (धारय्)verb: passive present 3rd person singularsustainto hold; to keep; to possess; to maintain
-T	जगत्	जगत्world	जगत्  (जगन्त्)noun, neuter nominative singularuniversethat which is alive; men and animals; the world; people
-V	bg	7.6		Know this to be the womb of all beings. I am the source of the forthgoing of the whole universe and likewise the place of its dissolving.		एतद्योनीनिभूतानिसर्वाणीत्युपधारय~।अहंकृत्स्नस्यजगतःप्रभवःप्रलयस्तथा~॥ ६ ॥	8
-T	एतद्योनीनि	एतद्-योनीनिthis-wombs	एतद्first part of a compound (pronoun)thisthisयोनीनि  (योनि)noun, neuter nominative pluralbirthplacethe womb; uterus; vulva; vagina
-T	भूतानि	भूतानिbeings	भूतानि  (भूत)noun, neuter nominative pluralbeingthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased person
-T	सर्वाणीत्युपधारय	सर्वाणिallइतिthusउपधारयlearn!	सर्वाणि  (सर्व)pronoun, neuter nominative pluralall(a)whole; entire; all; everyइतिparticlesoin this manner; thus (in its original signification iti refers to something that has been said or thought); soउपधारय  (उपधारय्)verb: present imperative 2nd person singularlearnto hold up; to support; to bear; to hold as
-T	अहं	अहम्I	अहम्  (मद्)pronoun, nominative singularII; we
-T	कृत्स्नस्य	कृत्स्नस्यwhole	कृत्स्नस्य  (कृत्स्न)adjective, neuter genitive singularentireall; whole; entire
-T	जगतः	जगतःof world	जगतः  (जगन्त्)noun, neuter genitive singularuniversethat which is alive; men and animals; the world; people
-T	प्रभवः	प्रभवःorigin	प्रभवः  (प्रभव)noun, masculine nominative singularoriginproduction; source; origin; cause of existence (as father or mother)
-T	प्रलयस्तथा	प्रलयःdissolutionतथाlikewise	प्रलयः  (प्रलय)noun, masculine nominative singularannihilationdissolution; reabsorption; destruction; annihilationतथाadverbandin that manner; so; thus; yes
-V	bg	7.7		There is naught whatsoever higher than I, O Dhananjaya. All this is threaded on Me, as rows of pearls on a string.		मत्तःपरतरंनान्यत्किञ्चिदस्तिधनञ्जय~।मयिसर्वमिदंप्रोतंसूत्रेमणिगणाइव~॥ ७ ॥	10
-T	मत्तः	मत्तःfrom me	मत्तः  (मद्)pronoun, masculine ablative singularII; we
-T	परतरं	परतरम्higher	परतरम्  (परतर)adjective, neuter nominative singularhigherhigher; better
-T	नान्यत्किञ्चिदस्ति	नnotअन्यत्otherकिंचिद्someoneअस्तिis	नparticlenotnot; no; nor; neitherअन्यत्  (अन्य)pronoun, neuter nominative singularotherother; anotherकिंचिद्  (कश्चित्)pronoun, neuter nominative singularany(a)someone; something; anyअस्ति  (अस्)verb: present 3rd person singularexistto be; to live; to exist; to be present
-T	धनञ्जय	धनंजयO Dhananjaya	धनंजयnoun, masculine vocative singularArjunafire; a particular vital air supposed to nourish the body; Plumbago Zeylanica; name of Arjuna
-T	मयि	मयिin me	मयि  (मद्)pronoun, locative singularII; we
-T	सर्वमिदं	सर्वम्allइदम्this	सर्वम्  (सर्व)pronoun, neuter nominative singularall(a)whole; entire; all; everyइदम्pronoun, neuter nominative singularthisthis; (near deictic pronoun in Vedic)
-T	प्रोतं	प्रोतम्weaved	प्रोतम्  (प्रवे)participle, neuter nominative singularweaveto weave on; to attach to; to hitch
-T	सूत्रे	सूत्रेin thread	सूत्रे  (सूत्र)noun, neuter locative singularthreada thread; yarn; string; line
-T	मणिगणा	मणि-गणाःjewel-hosts	मणिfirst part of a compoundjewela jewel; gem; pearl; any ornament or amuletगणाः  (गण)noun, masculine nominative pluralseta flock; troop; multitude; number
-T	इव	इवlike	इवparticlelikelike; in the same manner as (in this sense = yathâ); as it were; as if
+V	bg	11.45		I have seen that which none hath seen before, My heart is glad, yet faileth me for fear; Show me, O God, Thine other Form again -  Mercy, O God of Gods, home of all worlds - 		अदृष्टपूर्वंहृषितोऽस्मिदृष्ट्वाभयेनचप्रव्यथितंमनोमे~।तदेवमेदर्शयदेवरूपम्प्रसीददेवेशजगन्निवास~॥ ४५ ॥	16
+T	अदृष्टपूर्वं	अदृष्ट-पूर्वम्unseen-before	अदृष्ट8844पूर्वम्3795
+T	हृषितोऽस्मि	हृषितःrejoicedअस्मिI am	हृषितः15346अस्मि3912
+T	दृष्ट्वा	दृष्ट्वाhaving seen	दृष्ट्वा1418
+T	भयेन	भयेनwith fear	भयेन52286
+T	च	चand	च41
+T	प्रव्यथितं	प्रव्यथितम्shaken	प्रव्यथितम्29710
+T	मनो	मनःmind	मनः532
+T	मे	मेmy	मे232
+T	तदेव	तत्thatएवindeed	तत्243एव14
+T	मे	मेfor me	मे732
+T	दर्शय	दर्शयshow!	दर्शय26533
+T	देव	देवO god	देव16233
+T	रूपम्	रूपम्form	रूपम्1158
+T	प्रसीद	प्रसीदbe gracious!	प्रसीद26452
+T	देवेश	देवेशO lord of gods	देवेश16824
+T	जगन्निवास	जगन्निवासO abode of the universe	जगन्निवास16774
+V	bg	11.46		Diademed, mace and discus in Thy hand. Again I fain would see Thee as before; Put on again Thy four-armed shape, O Lord, O thousand-armed, of forms innumerate.		किरीटिनंगदिनंचक्रहस्तमिच्छामित्वांद्रष्टुमहंतथैव~।तेनैवरूपेणचतुर्भुजेनसहस्रबाहोभवविश्वमूर्ते~॥ ४६ ॥	12
+T	किरीटिनं	किरीटिनम्crowned	किरीटिनम्331312
+T	गदिनं	गदिनम्sick	गदिनम्332583
+T	चक्रहस्तमिच्छामि	चक्र-हस्तम्wheel-handइच्छामिI desire	चक्र01687हस्तम्91602इच्छामि3988
+T	त्वां	त्वाम्you	त्वाम्389
+T	द्रष्टुमहं	द्रष्टुम्to seeअहम्I	द्रष्टुम्5718अहम्212
+T	तथैव	तथाlikewiseएवindeed	तथा325एव14
+T	तेनैव	तेनby thatएवindeed	तेन1023एव14
+T	रूपेण	रूपेणwith form	रूपेण5258
+T	चतुर्भुजेन	चतुर्-भुजेनwith four-arm	चतुः901340भुजेन522982
+T	सहस्रबाहो	सहस्रबाहोO Shiva	सहस्रबाहो163368
+T	भव	भवbe!	भव2620
+T	विश्वमूर्ते	विश्वमूर्तेO kind of mixture	विश्वमूर्ते163185
+V	bg	11.47	The Blessed Lord said:	Arjuna, by My favour thou hast seen, This loftiest Form by yoga's self revealed! Radiant, all-penetrating, endless, first, That none except thyself hath ever seen.		श्रीभगवानुवाच~।मयाप्रसन्नेनतवार्जुनेदम्रूपंपरंदर्शितमात्मयोगात्~।तेजोमयंविश्वमनन्तमाद्यम्यन्मेत्वदन्येननदृष्टपूर्वम्~॥ ४७ ॥	13
+T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री073भगवान्267उवाच4111
+T	मया	मयाby me	मया712
+T	प्रसन्नेन	प्रसन्नेनgracious	प्रसन्नेन179452
+T	तवार्जुनेदम्	तवyourअर्जुनO Arjunaइदम्this	तव239अर्जुन1693इदम्1728
+T	रूपं	रूपम्form	रूपम्558
+T	परं	परम्supreme	परम्1730
+T	दर्शितमात्मयोगात्	दर्शितम्showedआत्म-योगात्from self-yoga	दर्शितम्29533आत्म07योगात्3536
+T	तेजोमयं	तेजः-मयम्splendour-made of	तेजः0189मयम्18289
+T	विश्वमनन्तमाद्यम्	विश्वम्allअनन्तम्endlessआद्यम्primal	विश्वम्1863अनन्तम्18500आद्यम्18511
+T	यन्मे	यत्whichमेmy	यत्175मे232
+T	त्वदन्येन	त्वद्-अन्येनyour-other	त्वत्139अन्येन7850
+T	न	नnot	न10
+T	दृष्टपूर्वम्	दृष्ट-पूर्वम्seen-former	दृष्ट1918पूर्वम्17330
+V	bg	11.48		Nor sacrifice, nor Vedas, alms, nor works, Nor sharp austerity, nor study deep, Can win the vision of this Form for man, Foremost of Kurus, thou alone hast seen.		नवेदयज्ञाध्ययनैर्नदानैर्नचक्रियाभिर्नतपोभिरुग्रैः~।एवंरूपःशक्यअहंनृलोकेद्रष्टुंत्वदन्येनकुरुप्रवीर~॥ ४८ ॥	13
+T	न	नnot	न10
+T	वेदयज्ञाध्ययनैर्न	वेद-यज्ञ-अध्ययनैःwith Veda-sacrifice-readingsनnot	वेद0489यज्ञ0202अध्ययनैः772191न10
+T	दानैर्न	दानैःwith givingsनnot	दानैः77190न10
+T	च	चand	च41
+T	क्रियाभिर्न	क्रियाभिःwith activitiesनnot	क्रियाभिः138369न10
+T	तपोभिरुग्रैः	तपोभिःwith austeritiesउग्रैःfierce	तपोभिः7771उग्रैः150884
+T	एवंरूपः	एवंरूपःof such a form	एवंरूपः62502
+T	शक्य	शक्यpossible	शक्य61067
+T	अहं	अहम्I	अहम्212
+T	नृलोके	नृ-लोकेin man-world	नृ01887लोके2251
+T	द्रष्टुं	द्रष्टुम्to see	द्रष्टुम्5718
+T	त्वदन्येन	त्वद्-अन्येनyour-other	त्वत्139अन्येन7850
+T	कुरुप्रवीर	कुरु-प्रवीरO hero of the Kurus	कुरु0621प्रवीर161639
+V	bg	11.49		Be not bewildered, be thou not afraid, Because thou hast beheld this awful Form; Cast fear away, and let thy heart rejoice; Behold again Mine own familiar shape.		मातेव्यथामाचविमूढभावोदृष्ट्वारूपंघोरमीदृङ्ममेदम्~।व्यपेतभीःप्रीतमनाःपुनस्त्वम्तदेवमेरूपमिदंप्रपश्य~॥ ४९ ॥	16
+T	मा	माnot	मा1163
+T	ते	तेyour	ते239
+T	व्यथा	व्यथाagitation	व्यथा121700
+T	मा	माnot	मा1163
+T	च	चand	च41
+T	विमूढभावो	विमूढ-भावःbewildered-state	विमूढ19230भावः254
+T	दृष्ट्वा	दृष्ट्वाhaving seen	दृष्ट्वा1418
+T	रूपं	रूपम्form	रूपम्1158
+T	घोरमीदृङ्ममेदम्	घोरम्terribleईदृश्endowed with suchममmyइदम्this	घोरम्30904ईदृश्301800मम232इदम्2428
+T	व्यपेतभीः	व्यपेत-भीःgone apart-fear	व्यपेत193219भीः21469
+T	प्रीतमनाः	प्रीत-मनाःliked-mind	प्रीत19712मनाः232
+T	पुनस्त्वम्	पुनःagainत्वम्you	पुनः3120त्वम्219
+T	तदेव	तत्thatएवindeed	तत्243एव14
+T	मे	मेmy	मे232
+T	रूपमिदं	रूपम्formइदम्this	रूपम्1158इदम्2428
+T	प्रपश्य	प्रपश्यbehold!	प्रपश्य26703
+V	bg	11.50	Sanjaya said:	Vâsudeva, having thus spoken to Arjuna, again manifested His own Form, and consoled the terrified one, the Mahâtman again assuming a gentle form.		सञ्जयउवाच~।इत्यर्जुनंवासुदेवस्तथोक्त्वास्वकंरूपंदर्शयामासभूयः~।आश्वासयामासचभीतमेनम्भूत्वापुनःसौम्यवपुर्महात्मा~॥ ५० ॥	14
+T	सञ्जय	संजयःSanjaya	संजयः2388
+T	उवाच	उवाचsaid	उवाच4111
+T	इत्यर्जुनं	इतिthusअर्जुनम्Arjuna	इति117अर्जुनम्987
+T	वासुदेवस्तथोक्त्वा	वासुदेवःVasudevaतथाlikewiseउक्त्वाhaving said	वासुदेवः2734तथा325उक्त्वा1411
+T	स्वकं	स्वकम्one's own	स्वकम्303419
+T	रूपं	रूपम्form	रूपम्1158
+T	दर्शयामास	दर्शयामासshowed	दर्शयामास41533
+T	भूयः	भूयःagain	भूयः3212
+T	आश्वासयामास	आश्वासयामासencouraged	आश्वासयामास412420
+T	च	चand	च41
+T	भीतमेनम्	भीतम्fearedएनम्him	भीतम्72552एनम्4691
+T	भूत्वा	भूत्वाhaving been	भूत्वा1420
+T	पुनः	पुनःagain	पुनः3120
+T	सौम्यवपुर्महात्मा	सौम्य-वपुःgentle-formमहात्माgreat-souled	सौम्य81157वपुः23094महात्मा6248
+V	bg	11.51	Arjuna said:	Beholding again Thy gentle human Form, O Janârdana, I am now collected, and am restored to my own nature.		अर्जुनउवाच~।दृष्ट्वेदंमानुषंरूपंतवसौम्यंजनार्दन~।इदानीमस्मिसंवृत्तःसचेताःप्रकृतिंगतः~॥ ५१ ॥	13
+T	अर्जुन	अर्जुनःArjuna	अर्जुनः2Arjuna87
+T	उवाच	उवाचsaid	उवाच41say11
+T	दृष्ट्वेदं	दृष्ट्वाhaving seenइदम्this	दृष्ट्वा14see18इदम्24this28
+T	मानुषं	मानुषम्human	मानुषम्30human979
+T	रूपं	रूपम्form	रूपम्11appearance58
+T	तव	तवyour	तव23you9
+T	सौम्यं	सौम्यम्gentle	सौम्यम्30mild3403
+T	जनार्दन	जनार्दनO Janardana	जनार्दन16Krishna390
+T	इदानीमस्मि	इदानीम्nowअस्मिI am	इदानीम्3now1145अस्मि39be12
+T	संवृत्तः	संवृत्तःbecome	संवृत्तः15become1560
+T	सचेताः	सwithचेताःmind	स3114चेताः2136
+T	प्रकृतिं	प्रकृतिम्nature	प्रकृतिम्3678
+T	गतः	गतःgone	गतः1541
+V	bg	11.52	The Blessed Lord said:	This Form of Mine beholden by thee is very hard to see. Verily the Shining Ones ever long to behold this form.		श्रीभगवानुवाच~।सुदुर्दर्शमिदंरूपंदृष्टवानसियन्मम~।देवाअप्यस्यरूपस्यनित्यंदर्शनकाङ्क्षिणः~॥ ५२ ॥	10
+T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री0mister73भगवान्2Krishna67उवाच41say11
+T	सुदुर्दर्शमिदं	सुwellदुर्दर्शम्unobservableइदम्this	सु3very130दुर्दर्शम्30unobservable2699इदम्24this28
+T	रूपं	रूपम्form	रूपम्11appearance58
+T	दृष्टवानसि	दृष्टवान्seenअसिyou are	दृष्टवान्1518असि5112
+T	यन्मम	यत्whichममmy	यत्245मम232
+T	देवा	देवाःgods	देवाः20171
+T	अप्यस्य	अपिalsoअस्यof this	अपि16अस्य10116
+T	रूपस्य	रूपस्यof form	रूपस्य6058
+T	नित्यं	नित्यम्always	नित्यम्3110
+T	दर्शनकाङ्क्षिणः	दर्शन-काङ्क्षिणःvision-desiring	दर्शन0629काङ्क्षिणः281309
+V	bg	11.53		Nor can I be seen as thou hast seen Me by the Vedas, nor by austerities, nor by alms, or by offerings;		नाहंवेदैर्नतपसानदानेननचेज्यया~।शक्यएवंविधोद्रष्टुंदृष्टवानसिमांयथा~॥ ५३ ॥	13
+T	नाहं	नnotअहम्I	न10अहम्212
+T	वेदैर्न	वेदैःwith Vedasनnot	वेदैः70294न10
+T	तपसा	तपसाwith austerity	तपसा5271
+T	न	नnot	न10
+T	दानेन	दानेनwith giving	दानेन52190
+T	न	नnot	न10
+T	चेज्यया	चandइज्ययाwith sacrifice	च41इज्यया541285
+T	शक्य	शक्यःpossible	शक्यः6748
+T	एवंविधो	एवंविधःof such a kind	एवंविधः61301
+T	द्रष्टुं	द्रष्टुम्to see	द्रष्टुम्5718
+T	दृष्टवानसि	दृष्टवान्seenअसिyou are	दृष्टवान्1518असि5112
+T	मां	माम्me	माम्382
+T	यथा	यथाas	यथा149
+V	bg	11.54		But by devotion to Me alone I may thus be perceived, Arjuna, and known and seen in essence, and entered, O Parantapa.		भक्त्यात्वनन्ययाशक्यअहमेवंविधोऽर्जुन~।ज्ञातुंद्रष्टुंचतत्त्वेनप्रवेष्टुंचपरन्तप~॥ ५४ ॥	11
+T	भक्त्या	भक्त्याwith devotion	भक्त्या54227
+T	त्वनन्यया	तुbutअनन्ययाnot other	तु123अन्34not15अन्यया9750
+T	शक्य	शक्यpossible	शक्य61067
+T	अहमेवंविधोऽर्जुन	अहम्Iएवंविधःof such a kindअर्जुनO Arjuna	अहम्212एवंविधः61301अर्जुन1693
+T	ज्ञातुं	ज्ञातुम्to know	ज्ञातुम्5734
+T	द्रष्टुं	द्रष्टुम्to see	द्रष्टुम्5718
+T	च	चand	च41
+T	तत्त्वेन	तत्त्वेनwith truth	तत्त्वेन52144
+T	प्रवेष्टुं	प्रवेष्टुम्to enter	प्रवेष्टुम्57709
+T	च	चand	च41
+T	परन्तप	परंतपO scorcher of foes	परंतप84234
+V	bg	11.55		He who doeth actions for Me, whose supreme good I am, My devotee, freed from attachment without hatred of any being, he cometh unto Me, O Pândava.		मत्कर्मकृन्मत्परमोमद्भक्तःसङ्गवर्जितः~।निर्वैरःसर्वभूतेषुयःसमामेतिपाण्डव~॥ ५५ ॥	9
+T	मत्कर्मकृन्मत्परमो	मद्-कर्म-कृत्my-action-makingमद्-परमःmy-supreme	मत्132कर्म08कृत्6354मत्132परमः698
+T	मद्भक्तः	मद्-भक्तःmy-devotee	मत्132भक्तः2155
+T	सङ्गवर्जितः	सङ्ग-वर्जितःattachment-avoided	सङ्ग0413वर्जितः15994
+T	निर्वैरः	निर्वैरःfree from enmity	निर्वैरः62803
+T	सर्वभूतेषु	सर्व-भूतेषुin all-beings	सर्व1319भूतेषु6735
+T	यः	यःwho	यः105
+T	स	सhe	स103
+T	मामेति	माम्meएतिgoes	माम्382एति7272
+T	पाण्डव	पाण्डवO son of Pandu	पाण्डव16393

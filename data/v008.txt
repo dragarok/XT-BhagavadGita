@@ -1,72 +1,115 @@
-V	bg	2.6		Nor know I which for us be the better, that we conquer them or they conquer us - these, whom having slain we should not care to live, even these arrayed against us, the sons of Dhritarâshtra.		नचैतद्विद्मःकतरन्नोगरीयोयद्वाजयेमयदिवानोजयेयुः~।यानेवहत्वानजिजीविषाम:तेऽवस्थिताःप्रमुखेधार्तराष्ट्राः~॥ ६ ॥	17
-T	न	नnot	नparticlenotnot; no; nor; neither
-T	चैतद्विद्मः	चandएतत्thisविद्मःwe know	चconjunctionandand; both; also; moreoverएतत्  (एतद्)pronoun, neuter accusative singularthisthisविद्मः  (विद्)verb: present 1st person pluralknowto know; to understand; to learn; to be conscious of
-T	कतरन्नो	कतरत्?नःour	कतरत्noun, neuter nominative singularwhich of both?on which of the two sides?नः  (मद्)pronoun, genitive pluralII; we
-T	गरीयो	गरीयःgreater	गरीयः  (गरीयस्)adjective, neuter nominative singularheavierheavier; extremely heavy; greater than (abl.); more precious or valuable
-T	यद्वा	यत्striveवाor	यत्conjunctionthatas often; how many or often; as many as (= Lat. quot); becauseवाconjunctionoreither - or; on the one side - on the other side; optionally
-T	जयेम	जयेमwe should conquer	जयेम  (जि)verb: present optative 1st person pluralwinto win or aquire; to conquer (in a battle); to defeat; to surpass
-T	यदि	यदिif	यदिconjunctionifin case that; if; whether
-T	वा	वाor	वाconjunctionoreither - or; on the one side - on the other side; optionally
-T	नो	नोnot	नोparticlenot= na + u
-T	जयेयुः	जयेयुःshould conquer	जयेयुः  (जि)verb: present optative 3rd person pluralwinto win or aquire; to conquer (in a battle); to defeat; to surpass
-T	यानेव	यान्whomएवindeed	यान्  (यद्)pronoun, masculine accusative pluralwhowhat; which; whoएवparticleindeedso; just so; exactly so (in the sense of the later evam); indeed
-T	हत्वा	हत्वाhaving slain	हत्वा  (हन्)absolutive (having ...)killto strike; to beat; to pound; to hammer
-T	न	नnot	नparticlenotnot; no; nor; neither
-T	जिजीविषाम:	जिजीविषामःwe wish to liveतेthey	जिजीविषामः  (जिजीविष्)verb: present 1st person pluralwish to liveto wish to live; seinen Lebensunterhalt suchenते  (तद्)pronoun, masculine nominative pluralhe,she,it (pers. pron.)this; gleicher
-T	तेऽवस्थिताः	अवस्थिताःsituated	अवस्थिताः  (अवस्था)participle, masculine nominative pluralstandto reach down to; to remain standing; to be separated from; to abide
-T	प्रमुखे	प्रमुखेfacing	प्रमुखे  (प्रमुख)adjective, neuter locative singularfacingturning the face towards; facing (acc.); first; foremost
-T	धार्तराष्ट्राः	धार्तराष्ट्राःsons of Dhritarashtra	धार्तराष्ट्राः  (धार्तराष्ट्र)noun, masculine nominative pluralDhârtarâshtraa son of Dhritarâshtra; a Kuru; patr. of Duryodhana; a kind of snake
-V	bg	2.7		My heart is weighed down with the vice of faintness; my mind is confused as to duty. I ask thee which may be the better - that tell me decisively. I am thy disciple, suppliant to Thee; teach me.	Dharma.	कार्पण्यदोषोपहतस्वभावःपृच्छामित्वांधर्मसम्मूढचेताः~।यच्छ्रेयःस्यान्निश्चितंब्रूहितन्मेशिष्यस्तेऽहंशाधिमांत्वांप्रपन्नम्~॥ ७ ॥	13
-T	कार्पण्यदोषोपहतस्वभावः	कार्पण्य-दोष-उपहत-स्वभावःmisery-fault-ruined-own nature	कार्पण्यfirst part of a compoundmiserylowness; miserable state; depressionदोषfirst part of a compoundcalamityfault; vice; deficiency; wantउपहत  (उपहन्)first part of a compound (verb)afflictto beat; to hit at; to strike; to touchस्वभावः  (स्वभाव)noun, masculine nominative singularnaturenative place; own condition or state of being; natural state or constitution; innate or inherent disposition
-T	पृच्छामि	पृच्छामिI ask	पृच्छामि  (प्रच्छ्)verb: present 1st person singularaskto question; to interrogate (acc.); to ask after inquire about (acc.); to ask or interrogate any one (acc.) about anything
-T	त्वां	त्वाम्you	त्वाम्  (त्वद्)pronoun, accusative singularyouyou
-T	धर्मसम्मूढचेताः	धर्म-संमूढ-चेताःdharma-confused-mind	धर्मfirst part of a compoundDharmathat which is established or firm; steadfast decree; statute; ordinanceसंमूढ  (सम्मुह्)first part of a compound (verb)confuseto become quite stupefied or bewildered or unconscious; to become confused or unrecognizable (as the quarters of the sky)चेताः  (चेतस्)noun, masculine nominative singularmindsplendour; consciousness; intelligence; thinking soul
-T	यच्छ्रेयः	यत्whichश्रेयःbetter	यत्  (यद्)pronoun, neuter nominative singularwhichwhat; which; whoश्रेयः  (श्रेयस्)adjective, neuter nominative singularbettermore splendid or beautiful; more excellent or distinguished; superior; preferable
-T	स्यान्निश्चितं	स्यात्should beनिश्चितम्surely	स्यात्  (अस्)verb: present optative 3rd person singularbeto be; to live; to exist; to be presentनिश्चितम्adverbsurelycertainly
-T	ब्रूहि	ब्रूहिtell!	ब्रूहि  (ब्रू)verb: present imperative 2nd person singulartellto speak; to say; to tell; to speak about any person or thing (acc. with or without prati)
-T	तन्मे	तत्thatमेmy	तत्  (तद्)pronoun, neuter accusative singularthisthis; gleicherमे  (मद्)pronoun, genitive singularII; we
-T	शिष्यस्तेऽहं	शिष्यःShishyaतेyourअहम्I	शिष्यः  (शिष्य)noun, masculine nominative singularShishyaa pupil; scholar; passion; angerते  (त्वद्)pronoun, genitive singularyouyouअहम्  (मद्)pronoun, nominative singularII; we
-T	शाधि	शाधिteach!	शाधि  (शास्)verb: present imperative 2nd person singularteachto chastise; to correct; to censure; to punish
-T	मां	माम्me	माम्  (मद्)pronoun, accusative singularII; we
-T	त्वां	त्वाम्you	त्वाम्  (त्वद्)pronoun, accusative singularyouyou
-T	प्रपन्नम्	प्रपन्नम्taken refuge in	प्रपन्नम्  (प्रपद्)participle, masculine accusative singularapproachto fall or drop down from (abl.); to throw one's self down (at a person's feet); to go forwards; to resort to
-V	bg	2.8		For I see not that it would drive away this anguish that withers up my senses, if I should attain unrivalled monarchy on earth, or even the sovereignty of the Shining Ones.		नहिप्रपश्यामिममापनुद्याद्यच्छोकमुच्छोषणमिन्द्रियाणाम्~।अवाप्यभूमावसपत्नमृद्धंराज्यंसुराणामपिचाधिपत्यम्~॥ ८ ॥	9
-T	न	नnot	नparticlenotnot; no; nor; neither
-T	हि	हिfor	हिparticlebecausefor; because; on account of
-T	प्रपश्यामि	प्रपश्यामिI behold	प्रपश्यामि  (प्रपश्)verb: present 1st person singularseeto see before one's eyes; to look at; to observe; to behold
-T	ममापनुद्याद्यच्छोकमुच्छोषणमिन्द्रियाणाम्	ममmyअपनुद्यात्should removeयत्whichशोकम्griefउच्छोषणम्dryingइन्द्रियाणाम्of senses	मम  (मद्)pronoun, genitive singularII; weअपनुद्यात्  (अपनुद्)verb: present optative 3rd person singularremoveto remove; to send away; to drive awayयत्  (यद्)pronoun, neuter nominative singularwhichwhat; which; whoशोकम्  (शोक)noun, masculine accusative singulargriefflame; glow; heat; sorrowउच्छोषणम्  (उच्छोषण)adjective, masculine accusative singulardryingmaking dry; parchingइन्द्रियाणाम्  (इन्द्रिय)noun, neuter genitive pluralsensepower; force; the quality which belongs especially to the mighty Indra; exhibition of power
-T	अवाप्य	अवाप्यhaving attained	अवाप्य  (अवाप्)absolutive (having ...)getto reach; to attain; to obtain; to gain
-T	भूमावसपत्नमृद्धं	भूमौin Earthअसपत्नम्unrivaledऋद्धम्boomed	भूमौ  (भूमि)noun, feminine locative singularEarthearth; territory; country; positionअसपत्नम्  (असपत्न)adjective, neuter accusative singularunrivaledwithout a rivalऋद्धम्  (ऋध्)participle, neuter accusative singularboomto grow; to increase; to prosper; to succeed
-T	राज्यं	राज्यम्kingdom	राज्यम्  (राज्य)noun, neuter accusative singularkingdomroyalty; kingship; sovereignty; empire
-T	सुराणामपि	सुराणाम्of godsअपिalso	सुराणाम्  (सुर)noun, masculine genitive pluralDevaa god; divinity; the image of a god; an idolअपिparticleevenalso; moreover; besides; assuredly
-T	चाधिपत्यम्	चandआधिपत्यम्reign	चconjunctionandand; both; also; moreoverआधिपत्यम्  (आधिपत्य)noun, neuter accusative singularreignsupremacy; sovereignty; power
-V	bg	2.9	Sanjaya said:	Gudâkesha, conqueror of his foes, having thus addressed Hrishîkesha and said to Govinda, "I will not fight!", became silent.		सञ्जयउवाच~।एवमुक्त्वाहृषीकेशंगुडाकेशःपरन्तपः~।नयोत्स्यइतिगोविन्दमुक्त्वातूष्णींबभूवह~॥ ९ ॥	13
-T	सञ्जय	संजयःSanjaya	संजयः  (संजय)noun, masculine nominative singularSamjayaconquest; victory; a kind of military array; name of a chief of the Yakshas
-T	उवाच	उवाचsaid	उवाच  (वच्)verb: perfect 3rd person singularsayto speak; to say; to tell; to declare
-T	एवमुक्त्वा	एवम्thusउक्त्वाhaving said	एवम्adverbsothus; in this way; in such a manner; suchउक्त्वा  (वच्)absolutive (having ...)sayto speak; to say; to tell; to declare
-T	हृषीकेशं	हृषीकेशम्Hrishikesha	हृषीकेशम्  (हृषीकेश)noun, masculine accusative singularKrishnaname of the tenth month; name of a Tîrtha; name of a poet; lord of the senses (said of Manas)
-T	गुडाकेशः	गुडाकेशःGudakesha	गुडाकेशः  (गुडाकेश)noun, masculine nominative singularArjunathe hero Arjuna; Shiva
-T	परन्तपः	परंतपO scorcher of foes	परंतपadjective, masculine vocative singulardestroying foes (said of heroes)
-T	न	नnot	नparticlenotnot; no; nor; neither
-T	योत्स्य	योत्स्येI will fight	योत्स्ये  (युध्)verb: future 1st person singularfightto fight; to wage war; to fight with
-T	इति	इतिthus	इतिparticlesoin this manner; thus (in its original signification iti refers to something that has been said or thought); so
-T	गोविन्दमुक्त्वा	गोविन्दम्Govindaउक्त्वाhaving said	गोविन्दम्  (गोविन्द)noun, masculine accusative singularKrishnaKrishna (or Vishnu); name of the 4th month; a chief herdsman; name of a princeउक्त्वा  (वच्)absolutive (having ...)sayto speak; to say; to tell; to declare
-T	तूष्णीं	तूष्णीम्mutely	तूष्णीम्adverbmutelysilently; quietly
-T	बभूव	बभूवwas	बभूव  (भू)verb: perfect 3rd person singularbecometo be; to become; to come into being; to happen
-T	ह	हindeed	हparticleindeed; a kind of bîja; thus
-V	bg	2.10		Then Hrishîkesha, smiling, as it were, O Bhârata, spake these words to him, despondent, in the midst of the two armies:		तमुवाचहृषीकेशःप्रहसन्निवभारत~।सेनयोरुभयोर्मध्येविषीदन्तमिदंवचः~॥ १० ॥	7
-T	तमुवाच	तम्himउवाचsaid	तम्  (तद्)pronoun, masculine accusative singularhe,she,it (pers. pron.)this; gleicherउवाच  (वच्)verb: perfect 3rd person singularsayto speak; to say; to tell; to declare
-T	हृषीकेशः	हृषीकेशःHrishikesha	हृषीकेशः  (हृषीकेश)noun, masculine nominative singularKrishnaname of the tenth month; name of a Tîrtha; name of a poet; lord of the senses (said of Manas)
-T	प्रहसन्निव	प्रहसन्laughingइवlike	प्रहसन्  (प्रहस्)present participle, masculine nominative singularlaughto burst into laughter; to laugh with (acc.); to laugh at; to mockइवparticleas it werelike; in the same manner as (in this sense = yathâ); as it were; as if
-T	भारत	भारतO Bharata	भारतnoun, masculine vocative singularBhârataactor; fire; a descendant of Bharata; name of the author of RV, V. 27
-T	सेनयोरुभयोर्मध्ये	सेनयोःof armiesउभयोःbothमध्येin middle	सेनयोः  (सेना)noun, feminine genitive dualarmya missile; dart; spear; name of Indra's wife (or his thunderbolt so personified)उभयोः  (उभय)adjective, feminine genitive dualboth(a)both; of both kinds; in both ways; in both mannersमध्ये  (मध्य)noun, neuter locative singularmidstthe middle; midst; centre; inside
-T	विषीदन्तमिदं	विषीदन्तम्being dejectedइदम्this	विषीदन्तम्  (विषद्)present participle, masculine accusative singulardespairto be exhausted or dejected; to despond; to despair; to sink downइदम्pronoun, neuter accusative singularthisthis; (near deictic pronoun in Vedic)
-T	वचः	वचःword	वचः  (वचस्)noun, neuter accusative singularstatementspeech; voice; word; singing
-V	bg	2.11	The Blessed Lord said:	Thou grievest for those that should not be grieved for, yet speakest words of wisdom. The wise grieve neither for the living nor for the dead.	Words that sound wise, but miss the deeper sense of wisdom.	श्रीभगवानुवाच~।अशोच्यानन्वशोचस्त्वंप्रज्ञावादांश्चभाषसे~।गतासूनगतासूंश्चनानुशोचन्तिपण्डिताः~॥ ११ ॥	7
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्रीfirst part of a compoundmisterlight; lustre; radiance; splendourभगवान्  (भगवन्त्)noun, masculine nominative singularKrishnaname of Krishna; name of Shiva; name of a Buddha or a Bodhisattva or a Jina; name of Vishnuउवाच  (वच्)verb: perfect 3rd person singularsayto speak; to say; to tell; to declare
-T	अशोच्यानन्वशोचस्त्वं	अशोच्यान्not to be grievedअन्वशोचःyou grievedत्वम्you	अnegative prefixnotnot; un-; in-शोच्यान्  (शुच्)gerundive (to be ...), masculine accusative pluralmournto shine; to gleam; to glow; to burnअन्वशोचः  (अनुशुच्)verb: imperfect 2nd person singularmournto mourn over; to regret; to bewailत्वम्  (त्वद्)pronoun, nominative singularyouyou
-T	प्रज्ञावादांश्च	प्रज्ञा-वादान्wisdom-talksचand	प्रज्ञाfirst part of a compoundwisdomwisdom; intelligence; knowledge; discriminationवादान्  (वाद)noun, masculine accusative pluralwordsspeech; discourse; talk; utteranceचconjunctionandand; both; also; moreover
-T	भाषसे	भाषसेyou speak	भाषसे  (भाष्)verb: present 2nd person singularspeakto speak; to talk; to say; to tell
-T	गतासूनगतासूंश्च	गतासून्deadअगतासून्not deadचand	गतासून्  (गतासु)adjective, masculine accusative pluraldeadone whose breath has gone; expired; deadअnegative prefixnotnot; un-; in-गतासून्  (गतासु)adjective, masculine accusative pluraldeadone whose breath has gone; expired; deadचconjunctionandand; both; also; moreover
-T	नानुशोचन्ति	नnotअनुशोचन्तिgrieve	नparticlenotnot; no; nor; neitherअनुशोचन्ति  (अनुशुच्)verb: present 3rd person pluralgrieveto mourn over; to regret; to bewail
-T	पण्डिताः	पण्डिताःlearned ones	पण्डिताः  (पण्डित)noun, masculine nominative pluralintellectuala scholar; a learned man; teacher; philosopher
+V	bg	2.36		Many unseemly words will be spoken by thine enemies, slandering thy strength; what more painful than that?		अवाच्यवादांश्चबहून्वदिष्यन्तितवाहिताः~।निन्दन्तस्तवसामर्थ्यंततोदुःखतरंनुकिम्~॥ ३६ ॥	9
+T	अवाच्यवादांश्च	अवाच्य-वादान्not to be addressed-talksचand	अवाच्य81935वादान्42999च41
+T	बहून्वदिष्यन्ति	बहून्manyवदिष्यन्तिwill speak	बहून्83225वदिष्यन्ति146462
+T	तवाहिताः	तवyourअहिताःunfit	तव239अहिताः281269
+T	निन्दन्तस्तव	निन्दन्तःblamingतवyour	निन्दन्तः82537तव239
+T	सामर्थ्यं	सामर्थ्यम्sameness of aim	सामर्थ्यम्111588
+T	ततो	ततःthen	ततः346
+T	दुःखतरं	दुःखतरम्more difficult	दुःखतरम्182692
+T	नु	नुnow	नु11144
+T	किम्	किम्what	किम्1727
+V	bg	2.37		Slain, thou wilt obtain heaven; victorious, thou wilt enjoy the earth; therefore stand up, O son of Kuntî, resolute to fight.		हतोवाप्राप्स्यसिस्वर्गंजित्वावाभोक्ष्यसेमहीम्~।तस्मादुत्तिष्ठकौन्तेययुद्धायकृतनिश्चयः~॥ ३७ ॥	12
+T	हतो	हतःslain	हतः1584
+T	वा	वाor	वा414
+T	प्राप्स्यसि	प्राप्स्यसिyou will attain	प्राप्स्यसि6474
+T	स्वर्गं	स्वर्गम्heaven	स्वर्गम्91600
+T	जित्वा	जित्वाhaving conquered	जित्वा14205
+T	वा	वाor	वा414
+T	भोक्ष्यसे	भोक्ष्यसेyou will enjoy	भोक्ष्यसे64211
+T	महीम्	महीम्earth	महीम्363017
+T	तस्मादुत्तिष्ठ	तस्मात्thereforeउत्तिष्ठstand up!	तस्मात्377उत्तिष्ठ26426
+T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेय1690
+T	युद्धाय	युद्धायfor battle	युद्धाय122382
+T	कृतनिश्चयः	कृत-निश्चयःdone-certainty	कृत1913निश्चयः2541
+V	bg	2.38		Taking as equal pleasure and pain, gain and loss, victory and defeat, gird thee for the battle; thus thou shalt not incur sin.		सुखदुःखेसमेकृत्वालाभालाभौजयाजयौ~।ततोयुद्धाययुज्यस्वनैवंपापमवाप्स्यसि~॥ ३८ ॥	10
+T	सुखदुःखे	सुख-दुःखेhappiness-pains	सुख0150दुःखे15297
+T	समे	समेequal	समे187113
+T	कृत्वा	कृत्वाhaving done	कृत्वा1413
+T	लाभालाभौ	लाभ-अलाभौgain-non-acquirements	लाभ0822अलाभौ121863
+T	जयाजयौ	जय-अजयौconquest-non-victories	जय01087अजयौ1212164
+T	ततो	ततःthen	ततः346
+T	युद्धाय	युद्धायfor battle	युद्धाय122382
+T	युज्यस्व	युज्यस्वlet it be harmonized	युज्यस्व21937
+T	नैवं	नnotएवम्thus	न10एवम्340
+T	पापमवाप्स्यसि	पापम्sinअवाप्स्यसिyou will attain	पापम्11192अवाप्स्यसि64169
+V	bg	2.39		This teaching set forth to thee is in accordance with the Sânkhya; hear it now according to the Yoga, imbued with which teaching, O Pârtha, thou shalt cast away the bonds of action.	One of the six systems of Indian philosophy dealing with evolution.Another of the same systems, dealing with meditation.	एषातेऽभिहितासाङ्ख्येबुद्धिर्योगेत्विमांशृणु~।बुद्ध्यायुक्तोययापार्थकर्मबन्धंप्रहास्यसि~॥ ३९ ॥	12
+T	एषा	एषाthis	एषा6322
+T	तेऽभिहिता	तेyourअभिहिताcalled	ते239अभिहिता85504
+T	साङ्ख्ये	सांख्येin Sankhya	सांख्ये27575
+T	बुद्धिर्योगे	बुद्धिःintellectयोगेin yoga	बुद्धिः1242योगे2236
+T	त्विमां	तुbutइमाम्this	तु123इमाम्7416
+T	शृणु	शृणुhear!	शृणु2655
+T	बुद्ध्या	बुद्ध्याwith intellect	बुद्ध्या5442
+T	युक्तो	युक्तःharmonized	युक्तः1537
+T	यया	ययाby whom	यया975
+T	पार्थ	पार्थO son of Pritha	पार्थ1652
+T	कर्मबन्धं	कर्म-बन्धम्action-bondage	कर्म08बन्धम्9154
+T	प्रहास्यसि	प्रहास्यसिyou will cast off	प्रहास्यसि64963
+V	bg	2.40		In this there is no loss of effort, nor is there transgression. Even a little of this knowledge protects from great fear.	Dharma.	नेहाभिक्रमनाशोऽस्तिप्रत्यवायोनविद्यते~।स्वल्पमप्यस्यधर्मस्यत्रायतेमहतोभयात्~॥ ४० ॥	9
+T	नेहाभिक्रमनाशोऽस्ति	नnotइहhereअभिक्रम-नाशःstepping near-lossअस्तिis	न10इह369अभिक्रम02036नाशः2325अस्ति712
+T	प्रत्यवायो	प्रत्यवायःdecrease	प्रत्यवायः22914
+T	न	नnot	न10
+T	विद्यते	विद्यतेis known	विद्यते37158
+T	स्वल्पमप्यस्य	सुwellअल्पम्smallअपिalsoअस्यof this	सु3130अल्पम्18864अपि16अस्य4516
+T	धर्मस्य	धर्मस्यof dharma	धर्मस्य32107
+T	त्रायते	त्रायतेprotects	त्रायते72670
+T	महतो	महतःgreat	महतः13431
+T	भयात्	भयात्from fear	भयात्43286
+V	bg	2.41		The determinate Reason is but one-pointed, O joy of the Kurus; many-branched and endless are the thoughts of the irresolute.	Buddhi.	व्ययसायात्मिकाबुद्धिरेकेहकुरुनन्दन~।बहुशाखाह्यनन्ताश्चबुद्धयोऽव्यवसायिनाम्~॥ ४१ ॥	6
+T	व्ययसायात्मिका	व्यवसाय-आत्मिकाresolve-of the nature of	व्यवसाय01175आत्मिका561273
+T	बुद्धिरेकेह	बुद्धिःintellectएकाoneइहhere	बुद्धिः1242एका25259इह369
+T	कुरुनन्दन	कुरु-नन्दनO joy of the Kurus	कुरु0621नन्दन16780
+T	बहुशाखा	बहु-शाखाmany-branch	बहु8401शाखा121623
+T	ह्यनन्ताश्च	हिforअनन्ताःendlessचand	हि121अनन्ताः111500च41
+T	बुद्धयोऽव्यवसायिनाम्	बुद्धयःintellectsअव्यवसायिनाम्inactive	बुद्धयः6942अव्यवसायिनाम्752338
+V	bg	2.42		Flowery speech is uttered by the foolish, rejoicing in the letter of the Vedas, O Pârtha, saying: "There is naught but this";	The Hindu Scriptures.	यामिमांपुष्पितांवाचंप्रवदन्त्यविपश्चितः~।वेदवादरताःपार्थनान्यदस्तीतिवादिनः~॥ ४२ ॥	8
+T	यामिमां	याम्whomइमाम्this	याम्745इमाम्7416
+T	पुष्पितां	पुष्पिताम्flowered	पुष्पिताम्792878
+T	वाचं	वाचम्speech	वाचम्363107
+T	प्रवदन्त्यविपश्चितः	प्रवदन्तिdeclareअविपश्चितःnot inspired	प्रवदन्ति25961अ34not15विपश्चितः281516
+T	वेदवादरताः	वेद-वाद-रताःVeda-talk-delighted	वेद0489वाद02027रताः48338
+T	पार्थ	पार्थO son of Pritha	पार्थ1652
+T	नान्यदस्तीति	नnotअन्यत्otherअस्तिisइतिthus	न10अन्यत्1750अस्ति712इति117
+T	वादिनः	वादिनःsaying	वादिनः281500
+V	bg	2.43		With desire for self, with heaven for goal, they offer birth as the fruit of action, and prescribe many and various ceremonies for the attainment of pleasure and lordship.	Those whose very self is desire, Kâma, and who therefore act with a view to win heaven and also rebirth to wealth and rank.	कामात्मानःस्वर्गपराजन्मकर्मफलप्रदाम्~।क्रियाविशेषबहुलांभोगैश्वर्यगतिंप्रति~॥ ४३ ॥	6
+T	कामात्मानः	काम-आत्मानःdesire-selves	काम0112आत्मानः207
+T	स्वर्गपरा	स्वर्ग-पराःheaven-supreme	स्वर्ग0612पराः3130
+T	जन्मकर्मफलप्रदाम्	जन्म-कर्म-फल-प्रदाम्birth-action-fruit-giving	जन्म096कर्म08फल0132प्रदाम्79957
+T	क्रियाविशेषबहुलां	क्रिया-विशेष-बहुलाम्activity-difference between-thick	क्रिया0604विशेष0484बहुलाम्792962
+T	भोगैश्वर्यगतिं	भोग-ऐश्वर्य-गतिम्enjoyment-state of being a mighty-goal	भोग0352ऐश्वर्य01195गतिम्36117
+T	प्रति	प्रतिnear to	प्रति1001136
+V	bg	2.44		For them who cling to pleasure and lordship, whose minds are captivated by such teaching, is not designed this determinate Reason, on contemplation steadily bent.	Buddhi.Samadhi, the third state of consciousness in meditation.The following alternative translation of Slokas 42, 43, and 44 is offered: "The flowery speech that the unwise utter, O Pârtha, clinging to the word of the Veda, saying there is nothing else, ensouled by desire and longing after heaven, (the speech) that offereth only rebirth as the (ultimate) fruit of action, that is full of (recommendations to) various rites for the sake of (gaining) enjoyments and sovereignty - the thought of those misled by that (speech), cleaving to pleasures and lordship, not being inspired with resolution, is not engaged in contemplation." This is closer to the original, which is all in one sentence.	भोगैश्वर्यप्रसक्तानांतयाऽपहृतचेतसाम्~।व्यवसायात्मिकाबुद्धिःसमाधौनविधीयते~॥ ४४ ॥	7
+T	भोगैश्वर्यप्रसक्तानां	भोग-ऐश्वर्य-प्रसक्तानाम्enjoyment-state of being a mighty-hanged on	भोग0352ऐश्वर्य01195प्रसक्तानाम्1541450
+T	तयाऽपहृतचेतसाम्	तयाby herअपहृत-चेतसाम्of snatched away-minds	तया973अपहृत191241चेतसाम्47136
+T	व्यवसायात्मिका	व्यवसाय-आत्मिकाresolve-of the nature of	व्यवसाय01175आत्मिका561273
+T	बुद्धिः	बुद्धिःintellect	बुद्धिः1242
+T	समाधौ	समाधौin samadhi	समाधौ22148
+T	न	नnot	न10
+T	विधीयते	विधीयतेis ordained	विधीयते37464
+V	bg	2.45		The Vedas deal with the three attributes; bethou above these three attributes, O Arjuna; beyond the pairs of opposites, ever steadfast in purity, careless of possessions, full of the Self.	Gunas = attributes, or forms of energy. They are sattva, rhythm, harmony, or purity; rajas, motion, activity, or passion; tamas, inertia, darkness, or stupidity.Sattva.	त्रैगुण्यविषयावेदानिस्त्रैगुण्योभवार्जुन~।निर्द्वन्द्वोनित्यसत्त्वस्थोनिर्योगक्षेमआत्मवान्~॥ ४५ ॥	8
+T	त्रैगुण्यविषया	त्रैगुण्य-विषयाःstate of consisting of 3-sense-objects	त्रैगुण्य02078विषयाः20146
+T	वेदा	वेदाःVedas	वेदाः20294
+T	निस्त्रैगुण्यो	निस्त्रैगुण्यःdestitute of the three	निस्त्रैगुण्यः62812
+T	भवार्जुन	भवbe!अर्जुनO Arjuna	भव26be20अर्जुन16Arjuna93
+T	निर्द्वन्द्वो	निर्द्वंद्वःindifferent to the	निर्द्वंद्वः6539
+T	नित्यसत्त्वस्थो	नित्य-सत्त्व-स्थःeternal-goodness-abiding	नित्य8162सत्त्व0216स्थः6104
+T	निर्योगक्षेम	निर्योगक्षेमःfree from care	निर्योगक्षेमः62794
+T	आत्मवान्	आत्मवान्self-possessed	आत्मवान्6874
+V	bg	2.46		All the Vedas are as useful to an enlightened Brâhmana as is a tank in a place covered all over with water.	A person of the highest, the priestly and teaching caste.	यावानर्थउदपानेसर्वतःसम्प्लुतोदके~।तावान्सर्वेषुवेदेषुब्राह्मणस्यविजानतः~॥ ४६ ॥	8
+T	यावानर्थ	यावान्as long asअर्थःpurpose	यावान्61485अर्थः244
+T	उदपाने	उदपानेin well	उदपाने272452
+T	सर्वतः	सर्वतःeverywhere	सर्वतः3299
+T	सम्प्लुतोदके	संप्लुत-उदकेin flowed-water	संप्लुत193359उदके272451
+T	तावान्सर्वेषु	तावान्so longसर्वेषुall	तावान्62663सर्वेषु11424
+T	वेदेषु	वेदेषुin Vedas	वेदेषु58294
+T	ब्राह्मणस्य	ब्राह्मणस्यof brahmin	ब्राह्मणस्य32967
+T	विजानतः	विजानतःunderstanding	विजानतः86213
+V	bg	2.47		Thy business is with the action only, never with its fruits; so let not the fruit of action be thy motive, nor be thou to inaction attached.		कर्मण्येवाधिकारस्तेमाफलेषुकदाचन~।माकर्मफलहेतुर्भूर्मातेसङ्गोऽस्त्वकर्मणि~॥ ४७ ॥	8
+T	कर्मण्येवाधिकारस्ते	कर्मणिin actionएवindeedअधिकारःrightतेyour	कर्मणि278एव14अधिकारः22184ते239
+T	मा	माnot	मा1163
+T	फलेषु	फलेषुin fruits	फलेषु6782
+T	कदाचन	कदाचनever	कदाचन3806
+T	मा	माnot	मा1163
+T	कर्मफलहेतुर्भूर्मा	कर्म-फल-हेतुःaction-fruit-causeभूःbeमाnot	कर्म08फल0132हेतुः2215भूः14820मा1163
+T	ते	तेyour	ते239
+T	सङ्गोऽस्त्वकर्मणि	सङ्गःattachmentअस्तुlet it beअकर्मणिin inaction	सङ्गः2147अस्तु10412अकर्मणि27420

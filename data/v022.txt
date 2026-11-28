@@ -1,65 +1,140 @@
-V	bg	3.37	The Blessed Lord said:	It is desire, it is wrath, begotten by the quality of motion; all-consuming, all-polluting, know thou this as our foe here on earth.	Rajah.	श्रीभगवानुवाच~।कामएषक्रोधएषरजोगुणसमुद्भवः~।महाशनोमहापाप्माविद्ध्येनमिहवैरिणम्~॥ ३७ ॥	10
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्रीfirst part of a compoundlight; lustre; radiance; splendourभगवान्  (भगवन्त्)noun, masculine nominative singularname of Krishna; name of Shiva; name of a Buddha or a Bodhisattva or a Jina; name of Vishnuउवाच  (वच्)verb: perfect 3rd person singularto speak; to say; to tell; to declare
-T	काम	कामःdesire	कामः  (काम)noun, masculine nominative singularwish; desire; longing; desire for
-T	एष	एषthis	एष  (एतद्)pronoun, masculine nominative singularthis
-T	क्रोध	क्रोधःanger	क्रोधः  (क्रोध)noun, masculine nominative singularanger; wrath; passion; Anger (personified as a child of Lobha and Nikriti)
-T	एष	एषthis	एष  (एतद्)pronoun, masculine nominative singularthis
-T	रजोगुणसमुद्भवः	रजः-गुण-समुद्भवःpassion-quality-arising	रजः  (रजस्)first part of a compoundthe sphere of vapour or mist; region of clouds; atmosphere; airगुणfirst part of a compounda single thread or strand of a cord or twine; string or thread; rope; a garlandसमुद्भवः  (समुद्भव)noun, masculine nominative singularexistence; production; origin; coming to life again
-T	महाशनो	महा-अशनःgreat-eating	महा  (महत्)first part of a compound (adjective)great; large; big; hugeअशनः  (अशन)noun, masculine nominative singulareating; food; meal
-T	महापाप्मा	महा-पाप्माgreat-evil	महा  (महत्)first part of a compound (adjective)great; large; big; hugeपाप्मा  (पाप्मन्)noun, masculine nominative singularevil; unhappiness; misfortune; calamity
-T	विद्ध्येनमिह	विद्धिknow!एनम्himइहhere	विद्धि  (विद्)verb: present imperative 2nd person singularto know; to understand; to learn; to be conscious ofएनम्  (एनद्)pronoun, masculine accusative singularthis; (anaphoric pronoun in Vedic)इहadverbin this place; here; to this place; in this world
-T	वैरिणम्	वैरिणम्hostile	वैरिणम्  (वैरिन्)adjective, masculine accusative singularhostile; inimical
-V	bg	3.38		As a flame is enveloped by smoke, as a mirror by dust, as an embryo is wrapped by the amnion, so This is enveloped by it.	The universe: "This" as opposed to "That" the Eternal. Some say "This" stands for knowledge.	धूमेनाऽव्रियतेवह्निर्यथाऽऽदर्शोमलेनच~।यथोल्बेनावृतोगर्भस्तथातेनेदमावृतम्~॥ ३८ ॥	7
-T	धूमेनाऽव्रियते	धूमेनwith smokeआव्रियतेis covered	धूमेन  (धूम)noun, masculine instrumental singularsmokesmoke; vapour; mist; smoke as a sternutatory (in 5 forms)आव्रियते  (आवृ)verb: passive present 3rd person singularenvelopto cover; to hide; to conceal; to surround
-T	वह्निर्यथाऽऽदर्शो	वह्निःfireयथाasआदर्शःmirror	वह्निः  (वह्नि)noun, masculine nominative singularfireany animal that draws or bears along; a draught animal; horse; teamयथाparticleaccording; as; likeआदर्शः  (आदर्श)noun, masculine nominative singularmirrorthe act of perceiving by the eyes; a looking-glass; mirror; a commentary
-T	मलेन	मलेनwith dust	मलेन  (मल)noun, masculine instrumental singulardustdirt; filth; dust; impurity (physical and moral)
-T	च	चand	चconjunctionand; both; also; moreover
-T	यथोल्बेनावृतो	यथाasउल्बेनwith chorionआवृतःcovered	यथाparticleaccording; as; likeउल्बेन  (उल्ब)noun, masculine instrumental singularchoriona cover; envelope; the membrane surrounding the embryo; the vulvaआवृतः  (आवृ)participle, masculine nominative singularto cover; to hide; to conceal; to surround
-T	गर्भस्तथा	गर्भःfetusतथाlikewise	गर्भः  (गर्भ)noun, masculine nominative singularfetusthe womb; the inside; middle; interior of anythingतथाadverbin that manner; so; thus; yes
-T	तेनेदमावृतम्	तेनby himइदम्thisआवृतम्covered	तेन  (तद्)pronoun, masculine instrumental singularthis; gleicherइदम्pronoun, neuter nominative singularthis; (near deictic pronoun in Vedic)आवृतम्  (आवृ)participle, neuter nominative singularto cover; to hide; to conceal; to surround
-V	bg	3.39		Enveloped is wisdom by this constant enemy of the wise in the form of desire, which is insatiable as a flame.		आवृतंज्ञानमेतेनज्ञानिनोनित्यवैरिणा~।कामरूपेणकौन्तेयदुष्पूरेणानलेनच~॥ ३९ ॥	8
-T	आवृतं	आवृतम्covered	आवृतम्  (आवृ)participle, neuter nominative singularto cover; to hide; to conceal; to surround
-T	ज्ञानमेतेन	ज्ञानम्knowledgeएतेनby this	ज्ञानम्  (ज्ञान)noun, neuter nominative singularknowledgeknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)एतेन  (एतद्)pronoun, masculine instrumental singularthisthis
-T	ज्ञानिनो	ज्ञानिनःwise	ज्ञानिनः  (ज्ञानिन्)adjective, masculine nominative pluralknowing; endowed with knowledge or intelligence; wise; knowing the higher knowledge or knowledge of spirit
-T	नित्यवैरिणा	नित्य-वैरिणाeternal-hostile	नित्यfirst part of a compound (adjective)continualinnate; native; one's own (opp. to arana); continualवैरिणा  (वैरिन्)adjective, masculine instrumental singularhostilehostile; inimical
-T	कामरूपेण	काम-रूपेणwith desire-form	कामfirst part of a compoundwish; desire; longing; desire forरूपेण  (रूप)noun, masculine instrumental singularany outward appearance or phenomenon or colour (often pl.); form; shape; phantom shapes
-T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेयnoun, masculine vocative singularArjunametron. from Kuntî; name of Yudhishthira; Bhîmasena; Arjuna
-T	दुष्पूरेणानलेन	दुष्पूरेणdifficult to be filledअनलेनwith fire	दुष्पूरेण  (दुष्पूर)adjective, masculine instrumental singulardifficult to be filled or satisfiedअनलेन  (अनल)noun, masculine instrumental singularfirefire; the god of fire; digestive power; gastric juice
-T	च	चand	चconjunctionandand; both; also; moreover
-V	bg	3.40		The senses, the mind and the Reason are said to be its seat; by these enveloping wisdom, it bewilders the dweller in the body.	Manah.Buddhi.	इन्द्रियाणिमनोबुद्धिरस्याधिष्ठानमुच्यते~।एतैर्विमोहयत्येषज्ञानमावृत्यदेहिनम्~॥ ४० ॥	6
-T	इन्द्रियाणि	इन्द्रियाणिsenses	इन्द्रियाणि  (इन्द्रिय)noun, neuter nominative pluralIndriyapower; force; the quality which belongs especially to the mighty Indra; exhibition of power
-T	मनो	मनःmind	मनः  (मनस्)noun, neuter nominative singularManasmind (in its widest sense as applied to all the mental powers); intellect; intelligence; understanding
-T	बुद्धिरस्याधिष्ठानमुच्यते	बुद्धिःintellectअस्यof thisअधिष्ठानम्standing byउच्यतेis said	बुद्धिः  (बुद्धि)noun, feminine nominative singularBuddhithe power of forming and retaining conceptions and general notions; intelligence; reason; intellectअस्य  (इदम्)pronoun, masculine genitive singularthis; (near deictic pronoun in Vedic)अधिष्ठानम्  (अधिष्ठान)noun, neuter nominative singularstanding by; being at hand; approach; standing or resting uponउच्यते  (वच्)verb: passive present 3rd person singularto speak; to say; to tell; to declare
-T	एतैर्विमोहयत्येष	एतैःby theseविमोहयतिconfoundsएषthis	एतैः  (एतद्)pronoun, neuter instrumental pluralthisविमोहयति  (विमोहय्)verb: present 3rd person singularto confound; to efface; to confuseएष  (एतद्)pronoun, masculine nominative singularthis
-T	ज्ञानमावृत्य	ज्ञानम्knowledgeआवृत्यhaving covered	ज्ञानम्  (ज्ञान)noun, neuter accusative singularknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)आवृत्य  (आवृ)absolutive (having ...)to cover; to hide; to conceal; to surround
-T	देहिनम्	देहिनम्embodied one	देहिनम्  (देहिन्)noun, masculine accusative singulara living creature; man; the spirit; soul (enveloped in the body)
-V	bg	3.41		Therefore, O best of the Bhâratas, mastering first the senses, do thou slay this thing of sin, destructive of wisdom and knowledge.		तस्मात्त्वमिन्द्रियाण्यादौनियम्यभरतर्षभ~।पाप्मानंप्रजहिह्येनंज्ञानविज्ञाननाशनम्~॥ ४१ ॥	7
-T	तस्मात्त्वमिन्द्रियाण्यादौ	तस्मात्thereforeत्वम्youइन्द्रियाणिsensesआदौfirst	तस्मात्adverbthereforeत्वम्  (त्वद्)pronoun, nominative singularyouइन्द्रियाणि  (इन्द्रिय)noun, neuter accusative pluralpower; force; the quality which belongs especially to the mighty Indra; exhibition of powerआदौadverbfirst
-T	नियम्य	नियम्यhaving controlled	नियम्य  (नियम्)absolutive (having ...)to stop (trans.); to hold back; to detain with; to stop (intrans.)
-T	भरतर्षभ	भरत-ऋषभO best of the Bharatas	भरतfirst part of a compoundname of Agni (kept alive by the care of men); name of a particular Agni (father of Bharata and Bharatî); a priest; an actorऋषभnoun, masculine vocative singulara bull (as impregnating the flock); any male animal in general; the best or most excellent of any kind or race; the second of the seven notes of the Hindû gamut
-T	पाप्मानं	पाप्मानम्hurtful	पाप्मानम्  (पाप्मन्)adjective, masculine accusative singularhurtful; injurious; evil
-T	प्रजहि	प्रजहिहिcast off!एनम्him	प्रजहिहि  (प्रहा)verb: present imperative 2nd person singularto leave; to desert; to quit; to abandonएनम्  (एनद्)pronoun, masculine accusative singularthis; (anaphoric pronoun in Vedic)
-T	ह्येनं	हिforएनम्him	हिparticlefor; because; on account ofएनम्  (एनद्)pronoun, masculine accusative singularthis; (anaphoric pronoun in Vedic)
-T	ज्ञानविज्ञाननाशनम्	ज्ञान-विज्ञान-नाशनम्knowledge-realization-destroying	ज्ञानfirst part of a compoundknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)विज्ञानfirst part of a compoundthe act of distinguishing or discerning; understanding; comprehending; recognizingनाशनम्  (नाशन)adjective, masculine accusative singulardestroying; destructive
-V	bg	3.42		It is said that the senses are great; greater than the senses is the mind: greater than the mind is the Reason; but what is greater than the Reason, is He.	Manah.Manah.Buddhi.Buddhi.The Supreme.	इन्द्रियाणिपराण्याहुरिन्द्रियेभ्यःपरंमनः~।मनसस्तुपराबुद्धिर्योबुद्धेःपरतस्तुसः~॥ ४२ ॥	10
-T	इन्द्रियाणि	इन्द्रियाणिsenses	इन्द्रियाणि  (इन्द्रिय)noun, neuter accusative pluralIndriyapower; force; the quality which belongs especially to the mighty Indra; exhibition of power
-T	पराण्याहुरिन्द्रियेभ्यः	पराणिsupremeआहुःsaidइन्द्रियेभ्यःfrom senses	पराणि  (पर)pronoun, neuter accusative pluralfar; remote; opposite; previousआहुः  (अह्)verb: perfect 3rd person pluralto say; to call; to consider; to declareइन्द्रियेभ्यः  (इन्द्रिय)noun, neuter ablative pluralpower; force; the quality which belongs especially to the mighty Indra; exhibition of power
-T	परं	परम्supreme	परम्  (पर)pronoun, neuter nominative singularfar; remote; opposite; previous
-T	मनः	मनःmind	मनः  (मनस्)noun, neuter nominative singularManasmind (in its widest sense as applied to all the mental powers); intellect; intelligence; understanding
-T	मनसस्तु	मनसःfrom mindतुbut	मनसः  (मनस्)noun, neuter ablative singularManasmind (in its widest sense as applied to all the mental powers); intellect; intelligence; understandingतुparticledo; now; then; but
-T	परा	पराsupreme	परा  (पर)pronoun, feminine nominative singularfar; remote; opposite; previous
-T	बुद्धिर्यो	बुद्धिःintellectयःwho	बुद्धिः  (बुद्धि)noun, feminine nominative singularBuddhithe power of forming and retaining conceptions and general notions; intelligence; reason; intellectयः  (यद्)pronoun, masculine nominative singularwhat; which; who
-T	बुद्धेः	बुद्धेःfrom intellect	बुद्धेः  (बुद्धि)noun, feminine ablative singularBuddhithe power of forming and retaining conceptions and general notions; intelligence; reason; intellect
-T	परतस्तु	परतःfartherतुbut	परतः  (परतस्)adverbfarther; far off; afterwards; behindतुparticledo; now; then; but
-T	सः	सःhe	सः  (तद्)pronoun, masculine nominative singularthis; gleicher
-V	bg	3.43		Thus understanding Him as greater than the Reason, restraining the self by the Self, slay thou, O mighty-armed, the enemy in the form of desire, difficult to overcome.	Buddhi.	एवंबुद्धेःपरंबुध्वासंस्तभ्यात्मानमात्मना~।जहिशत्रुंमहाबाहोकामरूपंदुरासदम्~॥ ४३ ॥	10
-T	एवं	एवम्thus	एवम्adverbthus; in this way; in such a manner; such
-T	बुद्धेः	बुद्धेःfrom intellect	बुद्धेः  (बुद्धि)noun, feminine ablative singularBuddhithe power of forming and retaining conceptions and general notions; intelligence; reason; intellect
-T	परं	परम्supreme	परम्  (पर)pronoun, masculine accusative singularfar; remote; opposite; previous
-T	बुध्वा	बुद्ध्वाhaving understood	बुद्ध्वा  (बुध्)absolutive (having ...)to wake; to wake up; to be awake; to recover consciousness (after a swoon)
-T	संस्तभ्यात्मानमात्मना	संस्तभ्यhaving made firmआत्मानम्selfआत्मनाwith self	संस्तभ्य  (संस्तम्भ्)absolutive (having ...)to make firm; to support; to sustain; to encourageआत्मानम्  (आत्मन्)noun, masculine accusative singularthe breath; the soul; principle of life and sensation; the individual soulआत्मना  (आत्मन्)noun, masculine instrumental singularthe breath; the soul; principle of life and sensation; the individual soul
-T	जहि	जहिslay!	जहि  (हन्)verb: present imperative 2nd person singularto strike; to beat; to pound; to hammer
-T	शत्रुं	शत्रुम्enemy	शत्रुम्  (शत्रु)noun, masculine accusative singularenemyan enemy; foe; rival; a hostile king (esp. a neighbouring king as a natural enemy)
-T	महाबाहो	महा-बाहोO mighty-armed	महा  (महत्)first part of a compound (adjective)great; large; big; hugeबाहो  (बाहु)noun, masculine vocative singularthe arm; the fore-arm; the arm between the elbow and the wrist (opp. to pra-ganda); the whole upper extremity of the body
-T	कामरूपं	काम-रूपम्desire-form	कामfirst part of a compounddesirewish; desire; longing; desire forरूपम्  (रूप)noun, masculine accusative singularappearanceany outward appearance or phenomenon or colour (often pl.); form; shape; phantom shapes
-T	दुरासदम्	दुरासदम्invincible	दुरासदम्  (दुरासद)adjective, masculine accusative singularinvincibledifficult or dangerous to be approached; difficult to be found or met with; unheard of; unparalleled
+V	bg	6.23		That should be known by the name of yoga, this disconnection from the union with pain. This yoga must be clung to with a firm conviction and with undesponding mind.	Chetah.	तंविद्याद्‌दुःखसंयोगवियोगंयोगसंज्ञितम्~।सनिश्चयेनयोक्तव्योयोगोऽनिर्विण्णचेतसा~॥ २३ ॥	8
+T	तं	तम्him	तम्463
+T	विद्याद्‌	विद्याद्‌	
+T	दुःखसंयोगवियोगं	विद्यात्should knowदुःख-संयोग-वियोगम्pain-contact-disjunction	विद्यात्5326दुःख0101संयोग0803वियोगम्93169
+T	योगसंज्ञितम्	योग-संज्ञितम्yoga-called	योग070संज्ञितम्331030
+T	स	सhe	स103
+T	निश्चयेन	निश्चयेनwith certainty	निश्चयेन44541
+T	योक्तव्यो	योक्तव्यःto be harmonized	योक्तव्यः9137
+T	योगोऽनिर्विण्णचेतसा	योगःyogaअनिर्विण्ण-चेतसाwith not downcast-mind	योगः236अनिर्विण्ण81928चेतसा44136
+V	bg	6.24		Abandoning without reserve all desires born of the imagination, by the mind curbing in the aggregate of the senses on every side,	Sankalpa.Manah.	सङ्कल्पप्रभावान्कामांस्त्यक्त्वासर्वानशेषतः~।मनसैवेन्द्रियग्रामंविनियम्यसमन्ततः~॥ २४ ॥	5
+T	सङ्कल्पप्रभावान्कामांस्त्यक्त्वा	संकल्प-प्रभवान्intention-originsकामान्desiresत्यक्त्वाhaving abandoned	संकल्प0482प्रभवान्42451कामान्4292त्यक्त्वा1461
+T	सर्वानशेषतः	सर्वान्allअशेषतःfully	सर्वान्6824अशेषतः3649
+T	मनसैवेन्द्रियग्रामं	मनसाwith mindएवindeedइन्द्रिय-ग्रामम्sense-multitude	मनसा5232एव14इन्द्रिय0100ग्रामम्9433
+T	विनियम्य	विनियम्यhaving restrained	विनियम्य141511
+T	समन्ततः	समन्ततःall around	समन्ततः3784
+V	bg	6.25		Little by little let him gain tranquillity, by means of Reason controlled by steadiness; having made the mind abide in the Self, let him not think of anything.	Buddhi.Manah.	शनैःशनैरुपरमेद्‌बुद्ध्याधृतिगृहीतया~।आत्मसंस्थंमनःकृत्वानकिञ्चिदपिचिन्तयेत्~॥ २५ ॥	9
+T	शनैःशनैरुपरमेद्‌	शनैःquietlyशनैःquietlyउपरमेत्should ceaseबुद्ध्याwith intellect	शनैः31543शनैः31543उपरमेत्53656बुद्ध्या5442
+T	बुद्ध्या	बुद्ध्याwith intellect	बुद्ध्या5442
+T	धृतिगृहीतया	धृति-गृहीतयाfirmness-grasped	धृति01111गृहीतया208188
+T	आत्मसंस्थं	आत्म-संस्थम्self-standing together	आत्म07संस्थम्303311
+T	मनः	मनःmind	मनः1132
+T	कृत्वा	कृत्वाhaving done	कृत्वा1413
+T	न	नnot	न10
+T	किञ्चिदपि	किंचित्someoneअपिalso	किंचित्2457अपि16
+T	चिन्तयेत्	चिन्तयेत्should think of	चिन्तयेत्53318
+V	bg	6.26		As often as the wavering and unsteady mind goeth forth, so often reining it in, let him bring it under the control of the Self.	Manah.	यतोयतोनिश्चरतिमनश्चञ्चलमस्थिरम्~।ततस्ततोनियम्यैतदात्मन्येववशंनयेत्~॥ २६ ॥	8
+T	यतो	यतःwhence	यतः4336
+T	यतो	यतःwhence	यतः4336
+T	निश्चरति	निश्चरतिcomes forth	निश्चरति72807
+T	मनश्चञ्चलमस्थिरम्	मनःmindचञ्चलम्restlessअस्थिरम्unsteady	मनः532चञ्चलम्181339अस्थिरम्182371
+T	ततस्ततो	ततःthenततःthen	ततः346ततः346
+T	नियम्यैतदात्मन्येव	नियम्यhaving controlledएतत्thisआत्मनिin selfएवindeed	नियम्य14209एतत्2422आत्मनि227एव14
+T	वशं	वशम्control	वशम्9730
+T	नयेत्	नयेत्should lead	नयेत्532815
+V	bg	6.27		Supreme joy is for this Yogi whose mind ispeaceful, whose passion-nature is calmed, who is sinless and of the nature of the Eternal.	Manah.	प्रशान्तमनसंह्येनंयोगिनंसुखमुत्तमम्~।उपैतिशान्तरजसंब्रह्मभूतमकल्मषम्~॥ २७ ॥	7
+T	प्रशान्तमनसं	प्रशान्त-मनसम्become calm-mind	प्रशान्त19711मनसम्932
+T	ह्येनं	हिforएनम्him	हि121एनम्4691
+T	योगिनं	योगिनम्yogi	योगिनम्948
+T	सुखमुत्तमम्	सुखम्happinessउत्तमम्highest	सुखम्553उत्तमम्18311
+T	उपैति	उपैतिcomes to	उपैति7313
+T	शान्तरजसं	शान्त-रजसम्calm-passion	शान्त1989रजसम्9175
+T	ब्रह्मभूतमकल्मषम्	ब्रह्म-भूतम्Brahman-beenअकल्मषम्spotless	ब्रह्म033भूतम्7220अकल्मषम्332145
+V	bg	6.28		The Yogî who thus, ever harmonising the self, hath put away sin, he easily enjoyeth the infinite bliss of contact with the Eternal.		युञ्जन्नेवंसदाऽऽत्मानंयोगीविगतकल्मषः~।सुखेनब्रह्मसंस्पर्शमत्यन्तंसुखमश्नुते~॥ २८ ॥	7
+T	युञ्जन्नेवं	युञ्जन्harmonizingएवम्thus	युञ्जन्4037एवम्340
+T	सदाऽऽत्मानं	सदाalwaysआत्मानम्self	सदा3196आत्मानम्97
+T	योगी	योगीyogi	योगी248
+T	विगतकल्मषः	विगत-कल्मषःgone away-impurity	विगत19339कल्मषः2662
+T	सुखेन	सुखेनeasily	सुखेन31789
+T	ब्रह्मसंस्पर्शमत्यन्तं	ब्रह्म-संस्पर्शम्Brahman-contactअत्यन्तम्absolute	ब्रह्म0brahman33संस्पर्शम्9contact3314अत्यन्तम्30absolute2177
+T	सुखमश्नुते	सुखम्happinessअश्नुतेattains	सुखम्11joy53अश्नुते7reach508
+V	bg	6.29		The self, harmonised by yoga, seeth the Self abiding in all beings, all beings in the Self; everywhere he seeth the same.		सर्वभूतस्थमात्मानंसर्वभूतानिचात्मनि~।ईक्षतेयोगयुक्तात्मासर्वत्रसमदर्शनः~॥ २९ ॥	7
+T	सर्वभूतस्थमात्मानं	सर्व-भूत-स्थम्all-being-abidingआत्मानम्self	सर्व1319भूत076स्थम्33104आत्मानम्97
+T	सर्वभूतानि	सर्व-भूतानिall-beings	सर्व1319भूतानि5535
+T	चात्मनि	चandआत्मनिin self	च41आत्मनि227
+T	ईक्षते	ईक्षतेsees	ईक्षते71287
+T	योगयुक्तात्मा	योग-युक्त-आत्माyoga-harmonized-self	योग070युक्त1937आत्मा27
+T	सर्वत्र	सर्वत्रeverywhere	सर्वत्र3105
+T	समदर्शनः	सम-दर्शनःequal-vision	सम13123दर्शनः2532
+V	bg	6.30		He who seeth Me everywhere, and seeth everything in Me, of him will I never lose hold, and he shall never lose hold of Me.		योमांपश्यतिसर्वत्रसर्वंचमयिपश्यति~।तस्याहंनप्रणश्यामिसचमेनप्रणश्यति~॥ ३० ॥	16
+T	यो	यःwho	यः105
+T	मां	माम्me	माम्382
+T	पश्यति	पश्यतिsees	पश्यति718
+T	सर्वत्र	सर्वत्रeverywhere	सर्वत्र3105
+T	सर्वं	सर्वम्all	सर्वम्2424
+T	च	चand	च41
+T	मयि	मयिin me	मयि612
+T	पश्यति	पश्यतिsees	पश्यति718
+T	तस्याहं	तस्यhisअहम्I	तस्य453अहम्212
+T	न	नnot	न10
+T	प्रणश्यामि	प्रणश्यामिI perish	प्रणश्यामि39449
+T	स	सhe	स103
+T	च	चand	च41
+T	मे	मेmy	मे232
+T	न	नnot	न10
+T	प्रणश्यति	प्रणश्यतिperishes	प्रणश्यति7449
+V	bg	6.31		He who, established in unity, worshippeth Me abiding in all beings, that Yogi liveth in Me, whatever his mode of living.		सर्वभूतस्थितंयोमांभजत्येकत्वमास्थितः~।सर्वथावर्त्तमानोऽपिसयोगीमयिवर्तते~॥ ३१ ॥	10
+T	सर्वभूतस्थितं	सर्व-भूत-स्थितम्all-being-stood	सर्व1319भूत076स्थितम्7239
+T	यो	यःwho	यः105
+T	मां	माम्me	माम्382
+T	भजत्येकत्वमास्थितः	भजतिworshipsएक-त्वम्onenessआस्थितःresorted to	भजति7172एक90199त्वम्1138आस्थितः15135
+T	सर्वथा	सर्वथाin everyway	सर्वथा3615
+T	वर्त्तमानोऽपि	वर्तमानःabidingअपिalso	वर्तमानः40140अपि16
+T	स	सhe	स103
+T	योगी	योगीyogi	योगी248
+T	मयि	मयिin me	मयि612
+T	वर्तते	वर्ततेabides	वर्तते7140
+V	bg	6.32		He who, through the likeness of the Self, O Arjuna, seeth equality in everything, whether pleasant or painful, he is considered a perfect Yogî.	The same Self shining in the heart of each.	आत्मौपम्येनसर्वत्रसमंपश्यतियोऽर्जुन~।सुखंवायदिवादुःखंसयोगीपरमोमतः~॥ ३२ ॥	14
+T	आत्मौपम्येन	आत्म-औपम्येनwith self-state	आत्म07औपम्येन522510
+T	सर्वत्र	सर्वत्रeverywhere	सर्वत्र3105
+T	समं	समम्equal	समम्24113
+T	पश्यति	पश्यतिsees	पश्यति718
+T	योऽर्जुन	यःwhoअर्जुनO Arjuna	यः105अर्जुन1693
+T	सुखं	सुखम्happiness	सुखम्1153
+T	वा	वाor	वा414
+T	यदि	यदिif	यदि4236
+T	वा	वाor	वा414
+T	दुःखं	दुःखम्pain	दुःखम्1197
+T	स	सhe	स103
+T	योगी	योगीyogi	योगी248
+T	परमो	परमःsupreme	परमः698
+T	मतः	मतःthought	मतः1568
+V	bg	6.33		This yoga which Thou hast declared to be by equanimity, O Madhusûdana, I see not a stable foundation for it, owing to restlessness;		अर्जुनउवाच~।योऽयंयोगस्त्वयाप्रोक्तःसाम्येनमधुसूदन~।एतस्याहंनपश्यामिचञ्चलत्वात्स्थितिंस्थिराम्~॥ ३३ ॥	12
+T	अर्जुन	अर्जुनःArjuna	अर्जुनः287
+T	उवाच	उवाचsaid	उवाच4111
+T	योऽयं	यःwhoअयम्this	यः105अयम्1016
+T	योगस्त्वया	योगःyogaत्वयाby you	योगः236त्वया719
+T	प्रोक्तः	प्रोक्तःdeclared	प्रोक्तः15126
+T	साम्येन	साम्येनwith equality	साम्येन52762
+T	मधुसूदन	मधुसूदनO Madhusudana	मधुसूदन16587
+T	एतस्याहं	एतस्यof thisअहम्I	एतस्य4522अहम्212
+T	न	नnot	न10
+T	पश्यामि	पश्यामिI see	पश्यामि3918
+T	चञ्चलत्वात्स्थितिं	चञ्चल-त्वात्from restlessnessस्थितिम्steadiness	चञ्चल81898त्वात्4338स्थितिम्36300
+T	स्थिराम्	स्थिराम्steady	स्थिराम्79579
+V	bg	6.34		For the mind is verily restless, O Krishna; it is impetuous, strong and difficult to bend. I deem it as hard to curb as the wind.	Manah.	चञ्चलंहिमनःकृष्णप्रमाथिबलवद्‌दृढम्~।तस्याऽहंनिग्रहंमन्येवायोरिवसुदुष्करम्~॥ ३४ ॥	12
+T	चञ्चलं	चञ्चलम्restless	चञ्चलम्181339
+T	हि	हिfor	हि121
+T	मनः	मनःmind	मनः532
+T	कृष्ण	कृष्णO Krishna	कृष्ण16Krishna238
+T	प्रमाथि	प्रमाथिstirring about	प्रमाथि181441
+T	बलवद्‌	बलवत्strongदृढम्intensively	बलवत्181967दृढम्31121
+T	दृढम्	दृढम्	
+T	तस्याऽहं	तस्यof thatअहम्I	तस्य1013अहम्212
+T	निग्रहं	निग्रहम्keeping down	निग्रहम्91395
+T	मन्ये	मन्येI think	मन्ये3968
+T	वायोरिव	वायोःof windइवlike	वायोः32384इव147
+T	सुदुष्करम्	सुwellदुष्करम्hard to be done	सु3130दुष्करम्302709
+V	bg	6.35	The Blessed Lord said:	Without doubt, O mighty-armed, the mind is hard to curb and restless; but it may be curbed by constant practice and by dispassion.	Manah.	श्रीभगवानुवाच~।असंशयंमहाबाहोमनोदुर्निग्रहंचलम्~।अभ्यासेनतुकौन्तेयवैराग्येणचगृह्यते~॥ ३५ ॥	12
+T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री073भगवान्267उवाच4111
+T	असंशयं	असंशयम्certainly	असंशयम्3600
+T	महाबाहो	महा-बाहोO mighty-armed	महा831बाहो16145
+T	मनो	मनःmind	मनः532
+T	दुर्निग्रहं	दुर्निग्रहम्difficult to be restrained	दुर्निग्रहम्182700
+T	चलम्	चलम्moving	चलम्181342
+T	अभ्यासेन	अभ्यासेनwith practice	अभ्यासेन44364
+T	तु	तुbut	तु123
+T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेय1690
+T	वैराग्येण	वैराग्येणwith dispassion	वैराग्येण52254
+T	च	चand	च41
+T	गृह्यते	गृह्यतेis grasped	गृह्यते37188

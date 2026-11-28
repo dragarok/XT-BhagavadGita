@@ -1,61 +1,128 @@
-V	bg	6.10		Let the Yogî constantly engage himself in yoga, remaining in a secret place by himself, with thought and self subdued, free from hope and greed.		योगीयुञ्जीतसततमात्मानंरहसिस्थितः~।एकाकीयतचित्तात्मानिराशीरपरिग्रहः~॥ १० ॥	8
-T	योगी	योगीyogi	योगी  (योगिन्)noun, masculine nominative singulara follower of the Yoga system; a Yogin (usually called Yogî) or contemplative saint; devotee; ascetic
-T	युञ्जीत	युञ्जीतshould harmonize	युञ्जीत  (युज्)verb: present optative 3rd person singularto yoke or join or fasten or harness (horses or a chariot); to make ready; to prepare; to arrange
-T	सततमात्मानं	सततम्alwaysआत्मानम्self	सततम्adverbalwaysआत्मानम्  (आत्मन्)noun, masculine accusative singularthe breath; the soul; principle of life and sensation; the individual soul
-T	रहसि	रहसिin lonely	रहसि  (रहस्)noun, neuter locative singulara lonely or deserted place; loneliness; solitude; privacy
-T	स्थितः	स्थितःstood	स्थितः  (स्था)participle, masculine nominative singularto stand; to station one's self; to get upon; to stay
-T	एकाकी	एकाकीalone	एकाकी  (एकाकिन्)adjective, masculine nominative singularalone; solitary
-T	यतचित्तात्मा	यत-चित्त-आत्माcontrolled-mind-self	यत  (यम्)first part of a compound (verb)to sustain; to hold; to support; to raiseचित्तfirst part of a compoundattending; observing; thinking; reflectingआत्मा  (आत्मन्)noun, masculine nominative singularthe breath; the soul; principle of life and sensation; the individual soul
-T	निराशीरपरिग्रहः	निराशीःdesirelessअपरिग्रहःnot including	निराशीः  (निराशी)adjective, masculine nominative singularhopeless; despairing; free from desire; indifferentअपरिग्रहः  (अपरिग्रह)noun, masculine nominative singularnot including; non-acceptance; renouncing (of any possession besides the necessary utensils of ascetics); deprivation
-V	bg	6.11		In a pure place, established on a fixed seat of his own, neither very much raised nor very low, made of a cloth, a black antelope skin, and kusha grass, one over the other;		शुचौदेशेप्रतिष्ठाप्यस्थिरमासनमात्मनः~।नात्युच्छ्रितंनातिनीचंचेलाजिनकुशोत्तरम्~॥ ११ ॥	7
-T	शुचौ	शुचौpure	शुचौ  (शुचि)adjective, masculine locative singularshining; glowing; gleaming; radiant
-T	देशे	देशेin place	देशे  (देश)noun, masculine locative singularpoint; region; spot; place
-T	प्रतिष्ठाप्य	प्रतिष्ठाप्यhaving seted up	प्रतिष्ठाप्य  (प्रतिष्ठापय्)absolutive (having ...)to set up; to erect (as an image); to bring or lead into; to establish in
-T	स्थिरमासनमात्मनः	स्थिरम्steadyआसनम्seatआत्मनःof self	स्थिरम्  (स्थिर)adjective, neuter accusative singularfirm; hard; solid; compactआसनम्  (आसन)noun, neuter accusative singularsitting; sitting down; sitting in peculiar posture according to the custom of devotees; haltingआत्मनः  (आत्मन्)noun, masculine genitive singularthe breath; the soul; principle of life and sensation; the individual soul
-T	नात्युच्छ्रितं	नnotअतिveryउच्छ्रितम्raised	नparticlenot; no; nor; neitherअतिprepositionvery; extremelyउच्छ्रितम्  (उच्छ्रि)participle, neuter accusative singularto raise; to erect; to extol; to stand erect
-T	नातिनीचं	नnotअतिveryनीचम्low	नparticlenot; no; nor; neitherअतिprepositionvery; extremelyनीचम्  (नीच)adjective, neuter accusative singularlow; short; dwarfish; deep
-T	चेलाजिनकुशोत्तरम्	चैल-अजिन-कुश-उत्तरम्= cela-hairy skin of an antelope-grass-upper surface	चैलfirst part of a compound= cela; clothes; garment; a piece of clothअजिनfirst part of a compoundthe hairy skin of an antelope; the hairy skin of a tiger; the hairy skin of any animalकुशfirst part of a compoundgrass; sacred grass used at certain religious ceremonies; rope; name of a son of Vasu Uparicaraउत्तरम्  (उत्तर)noun, neuter nominative singularupper surface or cover; the north; the following member; the last part of a compound
-V	bg	6.12		There, having made the mind one-pointed, with thought and the functions of the senses subdued, steady on his seat, he should practise yoga for the purification of the self.	Manah.	तत्रैकाग्रंमनःकृत्वायतचित्तेन्द्रियक्रियः~।उपविश्यासनेयुञ्ज्याद्योगमात्मविशुद्धये~॥ १२ ॥	6
-T	तत्रैकाग्रं	तत्रthereएकाग्रम्one-pointed	तत्रadverbin that place; there (in comp.); thither; to that placeएकाग्रम्  (एकाग्र)adjective, neuter accusative singularone-pointed; having one point; fixing one's attention upon one point or object; closely attentive
-T	मनः	मनःmind	मनः  (मनस्)noun, neuter accusative singularmind (in its widest sense as applied to all the mental powers); intellect; intelligence; understanding
-T	कृत्वा	कृत्वाhaving done	कृत्वा  (कृ)absolutive (having ...)to make like or similar; to consider equivalent; to reduce anything to; to cause to become
-T	यतचित्तेन्द्रियक्रियः	यत-चित्त-इन्द्रिय-क्रियःcontrolled-mind-sense-activity	यत  (यम्)first part of a compound (verb)to sustain; to hold; to support; to raiseचित्तfirst part of a compoundattending; observing; thinking; reflectingइन्द्रियfirst part of a compoundpower; force; the quality which belongs especially to the mighty Indra; exhibition of powerक्रियः  (क्रिया)noun, masculine nominative singulardoing; performing; performance; occupation with (in comp.)
-T	उपविश्यासने	उपविश्यhaving goneआसनेin seat	उपविश्य  (उपविश्)absolutive (having ...)to go or come near; to approach; to sit down; to take a seat (as men)आसने  (आसन)noun, neuter locative singularsitting; sitting down; sitting in peculiar posture according to the custom of devotees; halting
-T	युञ्ज्याद्योगमात्मविशुद्धये	युञ्ज्यात्should harmonizeयोगम्yogaआत्म-विशुद्धयेfor self-complete purification	युञ्ज्यात्  (युज्)verb: present optative 3rd person singularto yoke or join or fasten or harness (horses or a chariot); to make ready; to prepare; to arrangeयोगम्  (योग)noun, masculine accusative singularthe act of yoking; joining; attaching; harnessingआत्म  (आत्मन्)first part of a compoundthe breath; the soul; principle of life and sensation; the individual soulविशुद्धये  (विशुद्धि)noun, feminine dative singularcomplete purification; purity; virtue; rectification
-V	bg	6.13		Holding the body, head and neck erect, immovably steady, looking fixedly at the point of the nose, with unseeing gaze,		समंकायशिरोग्रीवंधारयन्नचलंस्थिरः~।संप्रेक्ष्यनासिकाग्रंस्वंदिशश्चानवलोकयन्~॥ १३ ॥	8
-T	समं	समम्equal	समम्  (सम)pronoun, masculine accusative singulareven; flat; level; parallel
-T	कायशिरोग्रीवं	काय-शिरः-ग्रीवम्body-head-neck	कायfirst part of a compoundthe body; the trunk of a tree; the body of a lute (the whole except the wires); assemblageशिरः  (शिरस्)first part of a compoundthe head; skull; the upper end or highest part of anything; topग्रीवम्  (ग्रीव)noun, masculine accusative singularthe neck; a corridor (?)
-T	धारयन्नचलं	धारयन्holdingअचलम्unmoving	धारयन्  (धारय्)present participle, masculine nominative singularto hold; to keep; to possess; to maintainअचलम्  (अचल)adjective, masculine accusative singularnot moving; immovable; firm
-T	स्थिरः	स्थिरःsteady	स्थिरः  (स्थिर)adjective, masculine nominative singularfirm; hard; solid; compact
-T	संप्रेक्ष्य	सम्प्रेक्ष्यhaving looked well at	सम्प्रेक्ष्य  (सम्प्रेक्ष्)absolutive (having ...)to look well at; to observe carefully; to become aware of; to consider well
-T	नासिकाग्रं	नासिका-अग्रम्nose-tip	नासिकाfirst part of a compounda nostril; the nose; the proboscis of an elephant; name of Ashvinî (mother of the two Ashvins)अग्रम्  (अग्र)noun, neuter accusative singularforemost point or part; tip; front; uppermost part
-T	स्वं	स्वम्own	स्वम्  (स्व)adjective, neuter accusative singularown; one's own; related; akin
-T	दिशश्चानवलोकयन्	दिशःdirectionsचandअनवलोकयन्not looking at	दिशः  (दिश्)noun, feminine accusative pluralquarter or region pointed at; direction; cardinal point (four in number); quarterचconjunctionand; both; also; moreoverअनवलोकयन्  (अनवलोकयत्)adjective, masculine nominative singularnot looking at
-V	bg	6.14		The self serene, fearless, firm in the vow of the Brahmachâri, the mind controlled, thinking on Me, harmonised, let him sit aspiring after Me.	A Brahmachârî is a man who is keeping the vow of continence, a celibate.Manah.	प्रशान्तात्माविगतभीर्ब्रह्मचारिव्रतेस्थितः~।मनःसंयम्यमच्चित्तोयुक्तआसीतमत्परः~॥ १४ ॥	9
-T	प्रशान्तात्मा	प्रशान्त-आत्माbecome calm-self	प्रशान्त  (प्रशम्)first part of a compound (verb)to become calm or tranquil; to be pacified or soothed; to settle down (as dust); to be allayed or extinguishedआत्मा  (आत्मन्)noun, masculine nominative singularthe breath; the soul; principle of life and sensation; the individual soul
-T	विगतभीर्ब्रह्मचारिव्रते	विगत-भीःgone away-fearब्रह्मचारि-व्रतेin young Brâhman before-vow	विगत  (विगम्)first part of a compound (verb)to go asunder; to sever; to separate; to go awayभीः  (भी)noun, feminine nominative singularfear; apprehension; fright; alarmब्रह्मचारि  (ब्रह्मचारिन्)first part of a compounda young Brâhman before marriage (in the first period of his life); name of a Gandharva; name of Skanda; name of Shivaव्रते  (व्रत)noun, neuter locative singularwill; command; law; ordinance
-T	स्थितः	स्थितःstood	स्थितः  (स्था)participle, masculine nominative singularto stand; to station one's self; to get upon; to stay
-T	मनः	मनःmind	मनः  (मनस्)noun, neuter accusative singularmind (in its widest sense as applied to all the mental powers); intellect; intelligence; understanding
-T	संयम्य	संयम्यhaving restrained	संयम्य  (संयम्)absolutive (having ...)to hold together; to hold in; to hold fast; to restrain
-T	मच्चित्तो	मद्-चित्तःmy-mind	मद्first part of a compound (pronoun)I; weचित्तः  (चित्त)noun, masculine nominative singularattending; observing; thinking; reflecting
-T	युक्त	युक्तःharmonized	युक्तः  (युज्)participle, masculine nominative singularto yoke or join or fasten or harness (horses or a chariot); to make ready; to prepare; to arrange
-T	आसीत	आसीतshould sit	आसीत  (आस्)verb: present optative 3rd person singularto sit; to sit down; to rest; to lie
-T	मत्परः	मद्-परःmy-supreme	मद्first part of a compound (pronoun)I; weपरः  (पर)pronoun, masculine nominative singularfar; remote; opposite; previous
-V	bg	6.15		The Yogî ever united thus with the Self, with the mind controlled, goeth to Peace, to the supreme Bliss that abideth in Me.	Manah.Nirvana.	युञ्जन्नेवंसदाऽऽत्मानंयोगीनियतमानसः~।शान्तिंनिर्वाणपरमांमत्संस्थामधिगच्छति~॥ १५ ॥	7
-T	युञ्जन्नेवं	युञ्जन्harmonizingएवम्thus	युञ्जन्  (युज्)present participle, masculine nominative singularto yoke or join or fasten or harness (horses or a chariot); to make ready; to prepare; to arrangeएवम्adverbthus; in this way; in such a manner; such
-T	सदाऽऽत्मानं	सदाalwaysआत्मानम्self	सदाadverbalways; ever; every time; continuallyआत्मानम्  (आत्मन्)noun, masculine accusative singularthe breath; the soul; principle of life and sensation; the individual soul
-T	योगी	योगीyogi	योगी  (योगिन्)noun, masculine nominative singulara follower of the Yoga system; a Yogin (usually called Yogî) or contemplative saint; devotee; ascetic
-T	नियतमानसः	नियत-मानसःcontrolled-mind	नियत  (नियम्)first part of a compound (verb)to stop (trans.); to hold back; to detain with; to stop (intrans.)मानसः  (मानस)noun, masculine nominative singularthe mental powers; mind; spirit; heart
-T	शान्तिं	शान्तिम्peace	शान्तिम्  (शान्ति)noun, feminine accusative singulartranquillity; peace; quiet; peace or calmness of mind
-T	निर्वाणपरमां	निर्वाण-परमाम्nirvana-supreme	निर्वाणfirst part of a compoundblowing out; extinction; cessation; settingपरमाम्  (परम)adjective, feminine accusative singularremotest; extreme; last; chief
-T	मत्संस्थामधिगच्छति	मद्-संस्थाम्my-stayingअधिगच्छतिattains	मद्first part of a compound (pronoun)I; weसंस्थाम्  (संस्था)noun, feminine accusative singularstaying or abiding with; shape; form; manifestationअधिगच्छति  (अधिगम्)verb: present 3rd person singularto go up to; to approach; to overtake; to approach for sexual intercourse
-V	bg	6.16		Verily yoga is not for him who eateth too much, nor who abstaineth to excess, nor who is too much addicted to sleep, nor even to wakefulness, O Arjuna.		नात्यश्नतस्तुयोगोऽस्तिनचैकान्तमनश्नतः~।नचातिस्वप्नशीलस्यजाग्रतोनैवचार्जुन~॥ १६ ॥	9
-T	नात्यश्नतस्तु	नnotअत्यश्नतःpreceding in eatingतुbut	नparticlenot; no; nor; neitherअत्यश्नतः  (अत्यश्)present participle, masculine genitive singularto precede in eating; to eat too much; to eat before someone (acc.)तुparticledo; now; then; but
-T	योगोऽस्ति	योगःyogaअस्तिis	योगः  (योग)noun, masculine nominative singularthe act of yoking; joining; attaching; harnessingअस्ति  (अस्)verb: present 3rd person singularto be; to live; to exist; to be present
-T	न	नnot	नparticlenot; no; nor; neither
-T	चैकान्तमनश्नतः	चandएकान्तम्?अनश्नतःnot attaining	चconjunctionand; both; also; moreoverएकान्तम्adverbअन्negative prefixnotnot; un-; in-अश्नतः  (अश्)present participle, masculine genitive singularto eat; to consume
-T	न	नnot	नparticlenot; no; nor; neither
-T	चातिस्वप्नशीलस्य	चandअतिveryस्वप्न-शीलस्यof dream-habit	चconjunctionand; both; also; moreoverअतिprepositionvery; extremelyस्वप्नfirst part of a compoundsleep; sleeping; sleepiness; drowsinessशीलस्य  (शील)noun, masculine genitive singularhabit; custom; usage; natural or acquired way of living or acting
-T	जाग्रतो	जाग्रतःbeing awake	जाग्रतः  (जागृ)present participle, masculine genitive singularto be awake or watchful; to awake; to watch over; to be attentive to or intent on
-T	नैव	नnotएवindeed	नparticlenot; no; nor; neitherएवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	चार्जुन	चandअर्जुनO Arjuna	चconjunctionand; both; also; moreoverअर्जुनnoun, masculine vocative singulara peacock; cutaneous disease; Terminalia arjuna Bedd.; name of a man
+V	bg	10.34		And all-devouring Death am I, and the origin of all to come; and of feminine qualities, fame, prosperity, speech, memory, intelligence, constancy, forgiveness.		मृत्युःसर्वहरश्चाहमुद्भवश्चभविष्यताम्~।कीर्तिःश्रीर्वाक्चनारीणांस्मृतिर्मेधाधृतिःक्षमा~॥ ३४ ॥	9
+T	मृत्युः	मृत्युःdeath	मृत्युः2290
+T	सर्वहरश्चाहमुद्भवश्च	सर्व-हरःall-bearingचandअहम्Iउद्भवःarisingचand	सर्व1319हरः63431च41अहम्212उद्भवः2887च41
+T	भविष्यताम्	भविष्यताम्about to be	भविष्यताम्23220
+T	कीर्तिः	कीर्तिःfame	कीर्तिः121313
+T	श्रीर्वाक्च	श्रीःblessedवाच्speechचand	श्रीः121552वाच्12412च41
+T	नारीणां	नारीणाम्of women	नारीणाम्1161390
+T	स्मृतिर्मेधा	स्मृतिःmemoryमेधाmental vigour	स्मृतिः12581मेधा121891
+T	धृतिः	धृतिःfirmness	धृतिः12223
+T	क्षमा	क्षमाforgiveness	क्षमा12624
+V	bg	10.35		Of hymns also Brihatsâman; Gâyatrî of metres am I; of months I am Mârgasîrsha; of seasons the flowery.		बृहत्सामतथासाम्नांगायत्रीछन्दसामहम्~।मासानांमार्गशीर्षोऽहमृतूनांकुसुमाकरः~॥ ३५ ॥	8
+T	बृहत्साम	बृहत्सामSâman	बृहत्साम52968
+T	तथा	तथाlikewise	तथा325
+T	साम्नां	साम्नाम्of metrical hymns	साम्नाम्621587
+T	गायत्री	गायत्रीancient metre of	गायत्री121701
+T	छन्दसामहम्	छन्दसाम्of hymnsअहम्I	छन्दसाम्62907अहम्212
+T	मासानां	मासानाम्of months	मासानाम्47lunar month981
+T	मार्गशीर्षोऽहमृतूनां	मार्गशीर्षःAghanअहम्Iऋतूनाम्of seasons	मार्गशीर्षः2Aghan3026अहम्212ऋतूनाम्47season2497
+T	कुसुमाकरः	कुसुमाकरःspring	कुसुमाकरः2spring2547
+V	bg	10.36		I am the gambling of the cheat, and the splendour of splendid things I; I am victory, I am determination, and the truth of the truthful I.		द्यूतंछलयतामस्मितेजस्तेजस्विनामहम्~।जयोऽस्मिव्यवसायोऽस्मिसत्त्वंसत्त्ववतामहम्~॥ ३६ ॥	7
+T	द्यूतं	द्यूतम्gambling	द्यूतम्5gambling2728
+T	छलयतामस्मि	छलयताम्deceivingअस्मिI am	छलयताम्1242630अस्मि3912
+T	तेजस्तेजस्विनामहम्	तेजःsplendourतेजस्विनाम्sharpअहम्I	तेजः5189तेजस्विनाम्751360अहम्212
+T	जयोऽस्मि	जयःconquestअस्मिI am	जयः2434अस्मि3912
+T	व्यवसायोऽस्मि	व्यवसायःresolveअस्मिI am	व्यवसायः21537अस्मि3912
+T	सत्त्वं	सत्त्वम्goodness	सत्त्वम्5178
+T	सत्त्ववतामहम्	सत्त्ववताम्endowed with lifeअहम्I	सत्त्ववताम्753323अहम्212
+V	bg	10.37		Of the Vriishnis Vâsudeva am I; of the Pândavas Dhananjaya; of the Sages also I am Vyâsa; of poets Ushanâ the Bard.	A family, or clan, among the Hindus.A family, or clan, among the Hindus.Munis.	वृष्णीनांवासुदेवोऽस्मिपाण्डवानांधनञ्जयः~।मुनीनामप्यहंव्यासःकवीनामुशनाकविः~॥ ३७ ॥	8
+T	वृष्णीनां	वृष्णीनाम्of rams	वृष्णीनाम्473203
+T	वासुदेवोऽस्मि	वासुदेवःVasudevaअस्मिI am	वासुदेवः2734अस्मि3912
+T	पाण्डवानां	पाण्डवानाम्of sons of Pandu	पाण्डवानाम्47544
+T	धनञ्जयः	धनंजयःDhananjaya	धनंजयः2928
+T	मुनीनामप्यहं	मुनीनाम्of sagesअपिalsoअहम्I	मुनीनाम्47228अपि16अहम्212
+T	व्यासः	व्यासःVyasa	व्यासः21540
+T	कवीनामुशना	कवीनाम्of seersउशनाancient sage with the	कवीनाम्47522उशना22491
+T	कविः	कविःseer	कविः2522
+V	bg	10.38		Of rulers I am the sceptre; of those that seek victory I am statesmanship; and of secrets I am also silence; the knowledge of knowers am I.		दण्डोदमयतामस्मिनीतिरस्मिजिगीषताम्~।मौनंचैवास्मिगुह्यानांज्ञानंज्ञानवतामहम्~॥ ३८ ॥	9
+T	दण्डो	दण्डःstick	दण्डः22676
+T	दमयतामस्मि	दमयताम्subduingअस्मिI am	दमयताम्1242678अस्मि3912
+T	नीतिरस्मि	नीतिःleadingअस्मिI am	नीतिः121414अस्मि3912
+T	जिगीषताम्	जिगीषताम्wanting to overcome	जिगीषताम्1242644
+T	मौनं	मौनम्office	मौनम्51482
+T	चैवास्मि	चandएवindeedअस्मिI am	च41एव14अस्मि3912
+T	गुह्यानां	गुह्यानाम्of secrets	गुह्यानाम्62674
+T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्529
+T	ज्ञानवतामहम्	ज्ञानवताम्wiseअहम्I	ज्ञानवताम्75677अहम्212
+V	bg	10.39		And whatsoever is the seed of all beings, that am I, O Arjuna; nor is there aught, moving or unmoving, that may exist bereft of Me.		यच्चापिसर्वभूतानांबीजंतदहमर्जुन~।नतदस्तिविनायत्स्यान्मयाभूतंचराचरम्~॥ ३९ ॥	10
+T	यच्चापि	यत्whichचandअपिalso	यत्175च41अपि16
+T	सर्वभूतानां	सर्व-भूतानाम्of all-beings	सर्व1319भूतानाम्6235
+T	बीजं	बीजम्seed	बीजम्5714
+T	तदहमर्जुन	तत्thatअहम्Iअर्जुनO Arjuna	तत्173अहम्212अर्जुन1693
+T	न	नnot	न10
+T	तदस्ति	तत्thatअस्तिis	तत्173अस्ति712
+T	विना	विनाwithout	विना32138
+T	यत्स्यान्मया	यत्whichस्यात्should beमयाby me	यत्175स्यात्5312मया712
+T	भूतं	भूतम्been	भूतम्2920
+T	चराचरम्	चराचरम्aggregate of all created	चराचरम्51341
+V	bg	10.40		There is no end of My divine powers, O Parantapa. What has been declared is illustrative of My infinite glory.		नान्तोऽस्तिममदिव्यानांविभूतीनांपरन्तप~।एषतूद्देशतःप्रोक्तोविभूतेर्विस्तरोमया~॥ ४० ॥	10
+T	नान्तोऽस्ति	नnotअन्तःendअस्तिis	न10अन्तः2133अस्ति712
+T	मम	ममmy	मम232
+T	दिव्यानां	दिव्यानाम्divine	दिव्यानाम्193191
+T	विभूतीनां	विभूतीनाम्of glories	विभूतीनाम्116385
+T	परन्तप	परंतपO scorcher of foes	परंतप84234
+T	एष	एषthis	एष1022
+T	तूद्देशतः	तुbutउद्देशतःfrom act of pointing to	तु123उद्देशतः352456
+T	प्रोक्तो	प्रोक्तःdeclared	प्रोक्तः15126
+T	विभूतेर्विस्तरो	विभूतेःof gloryविस्तरःdetail	विभूतेः93385विस्तरः21016
+T	मया	मयाby me	मया712
+V	bg	10.41		Whatsoever is glorious, good, beautiful, and mighty, understand thou that to go forth from a fragment of My splendour.		यद्यद्विभूतिमत्सत्त्वंश्रीमदूर्जितमेववा~।तत्तदेवावगच्छत्वंममतेजोंऽशसम्भवम्~॥ ४१ ॥	7
+T	यद्यद्विभूतिमत्सत्त्वं	यत्whichयत्whichविभूतिमत्gloriousसत्त्वम्goodness	यत्175यत्175विभूतिमत्181830सत्त्वम्5178
+T	श्रीमदूर्जितमेव	श्रीमत्beautifulऊर्जितम्strengthenedएवindeed	श्रीमत्181721ऊर्जितम्292492एव14
+T	वा	वाor	वा414
+T	तत्तदेवावगच्छ	तत्thatतत्thatएवindeedअवगच्छgo down!	तत्243तत्243एव14अवगच्छ262321
+T	त्वं	त्वम्you	त्वम्219
+T	मम	ममmy	मम232
+T	तेजोंऽशसम्भवम्	तेजः-अंश-संभवम्splendour-part-origin	तेजः0189अंश02010संभवम्11474
+V	bg	10.42		But what is the knowledge of all these details to thee, O Arjuna? Having pervaded this whole universe with one fragment of Myself, I remain.		अथवाबहुनैतेनकिंज्ञातेनतवार्जुन~।विष्टभ्याहमिदंकृत्स्नमेकांशेनस्थितोजगत्~॥ ४२ ॥	9
+T	अथवा	अथवाor	अथवा4829
+T	बहुनैतेन	बहुनाmanyएतेनby this	बहुना96225एतेन10222
+T	किं	किम्what	किम्1727
+T	ज्ञातेन	ज्ञातेनknown	ज्ञातेन14134
+T	तवार्जुन	तवyourअर्जुनO Arjuna	तव239अर्जुन1693
+T	विष्टभ्याहमिदं	विष्टभ्यhaving fixed asunderअहम्Iइदम्this	विष्टभ्य143190अहम्212इदम्2428
+T	कृत्स्नमेकांशेन	कृत्स्नम्wholeएक-अंशेनwith one-part	कृत्स्नम्30273एक90199अंशेन441209
+T	स्थितो	स्थितःstood	स्थितः1539
+T	जगत्	जगत्world	जगत्11118
+V	bg	11.1	Arjuna said:	This word of the supreme Secret concerning the Self, Thou hast spoken out of compassion; by this my delusion is taken away.		अर्जुनउवाच~।मदनुग्रहायपरमंगुह्यमध्यात्मसंज्ञितम्~।यत्त्वयोक्तंवचस्तेनमोहोऽयंविगतोमम~॥ १ ॥	10
+T	अर्जुन	अर्जुनःArjuna	अर्जुनः287
+T	उवाच	उवाचsaid	उवाच4111
+T	मदनुग्रहाय	मद्-अनुग्रहायfor my-favour	मत्132अनुग्रहाय892225
+T	परमं	परमम्supreme	परमम्1898
+T	गुह्यमध्यात्मसंज्ञितम्	गुह्यम्secretअध्यात्म-संज्ञितम्inner Self-called	गुह्यम्5674अध्यात्म0414संज्ञितम्181030
+T	यत्त्वयोक्तं	यत्whichत्वयाby youउक्तम्said	यत्175त्वया719उक्तम्2911
+T	वचस्तेन	वचःwordतेनby that	वचः5729तेन1023
+T	मोहोऽयं	मोहःdelusionअयम्this	मोहः2156अयम्1016
+T	विगतो	विगतःgone away	विगतः15339
+T	मम	ममmy	मम232
+V	bg	11.2		The production and destruction of beings have been heard by me in detail from Thee, O Lotus-eyed, and also Thy imperishable greatness.		भवाप्ययौहिभूतानांश्रुतौविस्तरशोमया~।त्वत्तःकमलपत्राक्षमाहात्म्यमपिचाव्ययम्~॥ २ ॥	10
+T	भवाप्ययौ	भव-अप्ययौcoming info existence-joints	भव0802अप्ययौ942272
+T	हि	हिfor	हि121
+T	भूतानां	भूतानाम्of beings	भूतानाम्4735
+T	श्रुतौ	श्रुतौheard	श्रुतौ15555
+T	विस्तरशो	विस्तरशःextensively	विस्तरशः31097
+T	मया	मयाby me	मया712
+T	त्वत्तः	त्वत्तःfrom you	त्वत्तः1199
+T	कमलपत्राक्ष	कमल-पत्र-अक्षO lotus-leaf-eye	कमल01127पत्र0946अक्ष16837
+T	माहात्म्यमपि	माहात्म्यम्magnanimityअपिalso	माहात्म्यम्53029अपि16
+T	चाव्ययम्	चandअव्ययम्imperishable	च41अव्ययम्1894
+V	bg	11.3		O supreme Lord, even as Thou describest Thyself, O best of beings, I desire to see Thy Form omnipotent.	Ishvara, the Creator and Ruler of a Universe.	एवमेतद्यथाऽऽत्थत्वमात्मानंपरमेश्वर~।द्रष्टुमिच्छामितेरूपमैश्वरंपुरुषोत्तम~॥ ३ ॥	7
+T	एवमेतद्यथाऽऽत्थ	एवम्thusएतत्thisयथाasआत्थyou said	एवम्340एतत्2422यथा149आत्थ192271
+T	त्वमात्मानं	त्वम्youआत्मानम्self	त्वम्219आत्मानम्97
+T	परमेश्वर	परमेश्वरO supreme lord	परमेश्वर162081
+T	द्रष्टुमिच्छामि	द्रष्टुम्to seeइच्छामिI desire	द्रष्टुम्5718इच्छामि3988
+T	ते	तेyour	ते239
+T	रूपमैश्वरं	रूपम्formऐश्वरम्sovereign	रूपम्1158ऐश्वरम्30660
+T	पुरुषोत्तम	पुरुषोत्तमO Supreme Person	पुरुषोत्तम16839
+V	bg	11.4		If Thou thinkest that by me It can be seen, O Lord, Lord of Yoga, then show me Thine imperishable Self.		मन्यसेयदितच्छक्यंमयाद्रष्टुमितिप्रभो~।योगेश्वरततोमेत्वंदर्शयात्मानमव्ययम्~॥ ४ ॥	11
+T	मन्यसे	मन्यसेyou think	मन्यसे5168
+T	यदि	यदिif	यदि4236
+T	तच्छक्यं	तत्thatशक्यम्possible	तत्243शक्यम्30748
+T	मया	मयाby me	मया712
+T	द्रष्टुमिति	द्रष्टुम्to seeइतिthus	द्रष्टुम्5718इति117
+T	प्रभो	प्रभोO lord	प्रभो16958
+T	योगेश्वर	योग-ईश्वरO lord of yoga	योग070ईश्वर16392
+T	ततो	ततःthen	ततः346
+T	मे	मेmy	मे232
+T	त्वं	त्वम्you	त्वम्219
+T	दर्शयात्मानमव्ययम्	दर्शयshow!आत्मानम्selfअव्ययम्imperishable	दर्शय26533आत्मानम्97अव्ययम्3394

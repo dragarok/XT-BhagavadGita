@@ -1,79 +1,135 @@
-V	bg	4.1	The Blessed Lord said:	This imperishable yoga I declared to Vivasvân; Vivasvân taught it to Manu; Manu to Ikshvâku told it.		श्रीभगवानुवाच~।इमंविवस्वतेयोगंप्रोक्तवानहमव्ययम्~।विवस्वान्मनवेप्राहमनुरिक्ष्वाकवेऽब्रवीत्~॥ १ ॥	8
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्रीfirst part of a compoundlight; lustre; radiance; splendourभगवान्  (भगवन्त्)noun, masculine nominative singularname of Krishna; name of Shiva; name of a Buddha or a Bodhisattva or a Jina; name of Vishnuउवाच  (वच्)verb: perfect 3rd person singularto speak; to say; to tell; to declare
-T	इमं	इमम्this	इमम्  (इदम्)pronoun, masculine accusative singularthis; (near deictic pronoun in Vedic)
-T	विवस्वते	विवस्वतेfor Vivasvan	विवस्वते  (विवस्वन्त्)noun, masculine dative singularname of the sun (sometimes regarded as one of the eight Âdityas or sons of Aditi); the Soma priest; name of Aruna (charioteer of the Sun)
-T	योगं	योगम्yoga	योगम्  (योग)noun, masculine accusative singularthe act of yoking; joining; attaching; harnessing
-T	प्रोक्तवानहमव्ययम्	प्रोक्तवान्declaredअहम्Iअव्ययम्imperishable	प्रोक्तवान्  (प्रवच्)participle, masculine nominative singularto proclaim; to announce; to praise; to commendअहम्  (मद्)pronoun, nominative singularI; weअव्ययम्  (अव्यय)adjective, masculine accusative singularnot liable to change; imperishable; undecaying; parsimonious
-T	विवस्वान्मनवे	विवस्वान्Vivasvanमनवेfor Manu	विवस्वान्  (विवस्वन्त्)noun, masculine nominative singularname of the sun (sometimes regarded as one of the eight Âdityas or sons of Aditi); the Soma priest; name of Aruna (charioteer of the Sun)मनवे  (मनु)noun, masculine dative singularman; mankind; the Man par excellence or the representative man and father of the human race; thought
-T	प्राह	प्राहcalled	प्राह  (प्राह्)verb: perfect 3rd person singularto announce; to declare; to utter; to express
-T	मनुरिक्ष्वाकवेऽब्रवीत्	मनुःManuइक्ष्वाकवेfor manअब्रवीत्told	मनुः  (मनु)noun, masculine nominative singularman; mankind; the Man par excellence or the representative man and father of the human race; thoughtइक्ष्वाकवे  (इक्ष्वाकु)noun, masculine dative singularname of a man; name of a son of Manu Vaivasvata (father of Kukshi and first king of the solar dynasty in Ayodhyâ); a descendant of Ikshvâkuअब्रवीत्  (ब्रू)verb: imperfect 3rd person singularto speak; to say; to tell; to speak about any person or thing (acc. with or without prati)
-V	bg	4.2		This, handed on down the line, the King-Sages knew. This yoga by great efflux of time decayed in the world, O Parantapa.		एवंपरम्पराप्राप्तमिमंराजर्षयोविदुः~।सकालेनेहमहतायोगोनष्टःपरन्तप~॥ २ ॥	10
-T	एवं	एवम्thus	एवम्adverbthus; in this way; in such a manner; such
-T	परम्पराप्राप्तमिमं	परंपरा-प्राप्तम्uninterrupted row-attainedइमम्this	परंपरा  (परम्परा)first part of a compoundan uninterrupted row or series; order; succession; continuationप्राप्तम्  (प्राप्)participle, masculine accusative singularto attain to; to reach; to arrive at; to meet withइमम्  (इदम्)pronoun, masculine accusative singularthis; (near deictic pronoun in Vedic)
-T	राजर्षयो	राजर्षयःroyal Rishis	राजर्षयः  (राजर्षि)noun, masculine nominative plurala royal Rishi or saint; a Rishi of royal descent
-T	विदुः	विदुःknew	विदुः  (विद्)verb: perfect 3rd person pluralto know; to understand; to learn; to be conscious of
-T	स	सhe	स  (तद्)pronoun, masculine nominative singularthis; gleicher
-T	कालेनेह	कालेनwith timeइहhere	कालेन  (काल)noun, masculine instrumental singulartime; the proper time or season for; a spot; tenseइहadverbin this place; here; to this place; in this world
-T	महता	महताgreat	महता  (महत्)adjective, masculine instrumental singulargreat; large; big; huge
-T	योगो	योगःyoga	योगः  (योग)noun, masculine nominative singularthe act of yoking; joining; attaching; harnessing
-T	नष्टः	नष्टःperished	नष्टः  (नश्)participle, masculine nominative singularto be lost; to perish; to disappear; to be gone
-T	परन्तप	परंतपO scorcher of foes	परंतपadjective, masculine vocative singulardestroying foes (said of heroes)
-V	bg	4.3		This same ancient yoga hath been to-day declared to thee by Me, for thou art My devotee and My friend; it is the supreme Secret.		सएवाऽयंमयातेऽद्ययोगःप्रोक्तःपुरातनः~।भक्तोऽसिमेसखाचेतिरहस्यंह्येतदुत्तमम्~॥ ३ ॥	13
-T	स	सःhe	सः  (तद्)pronoun, masculine nominative singularthis; gleicher
-T	एवाऽयं	एवindeedअयम्this	एवparticleso; just so; exactly so (in the sense of the later evam); indeedअयम्  (इदम्)pronoun, masculine nominative singularthis; (near deictic pronoun in Vedic)
-T	मया	मयाby me	मया  (मद्)pronoun, instrumental singularI; we
-T	तेऽद्य	तेfor youअद्यtoday	ते  (त्वद्)pronoun, dative singularyouअद्यadverbto-day; now-a-days; now
-T	योगः	योगःyoga	योगः  (योग)noun, masculine nominative singularthe act of yoking; joining; attaching; harnessing
-T	प्रोक्तः	प्रोक्तःdeclared	प्रोक्तः  (प्रवच्)participle, masculine nominative singularto proclaim; to announce; to praise; to commend
-T	पुरातनः	पुरातनःbelonging to the past	पुरातनः  (पुरातन)adjective, masculine nominative singularbelonging to the past; former; old; used-up
-T	भक्तोऽसि	भक्तःdevoteeअसिyou are	भक्तः  (भक्त)noun, masculine nominative singulara worshipper; votary (esp. as name of a division of the Shâktas)असि  (अस्)verb: present 2nd person singularto be; to live; to exist; to be present
-T	मे	मेmy	मे  (मद्)pronoun, genitive singularI; we
-T	सखा	सखाfriend	सखा  (सखि)noun, masculine nominative singularfriend; companion
-T	चेति	चandइतिthus	चconjunctionand; both; also; moreoverइतिparticlein this manner; thus (in its original signification iti refers to something that has been said or thought); so
-T	रहस्यं	रहस्यम्secret	रहस्यम्  (रहस्य)noun, neuter nominative singulara secret; any secret doctrine or mystery; any subtle or recondite point; mystical or esoteric teaching
-T	ह्येतदुत्तमम्	हिforएतत्thisउत्तमम्highest	हिparticlefor; because; on account ofएतत्  (एतद्)pronoun, neuter nominative singularthisउत्तमम्  (उत्तम)adjective, neuter nominative singularuppermost; highest; chief; most elevated
-V	bg	4.4	Arjuna said:	Later was Thy birth, earlier the birth of Vivasvân; how then am I to understand that Thou declaredst it in the beginning?		अर्जुनउवाच~।अपरंभवतोजन्मपरंजन्मविवस्वतः~।कथमेतद्विजानीयांत्वमादौप्रोक्तवानिति~॥ ४ ॥	11
-T	अर्जुन	अर्जुनःArjuna	अर्जुनः  (अर्जुन)noun, masculine nominative singularArjunaa peacock; cutaneous disease; Terminalia arjuna Bedd.; name of a man
-T	उवाच	उवाचsaid	उवाच  (वच्)verb: perfect 3rd person singularto speak; to say; to tell; to declare
-T	अपरं	अपरम्other	अपरम्  (अपर)pronoun, neuter nominative singularthe other; another; future; next
-T	भवतो	भवतःyou, sir	भवतः  (भवत्)adjective, masculine genitive singularyour honour; your worship; your lordship or ladyship; you (lit. "the gentleman or lady present")
-T	जन्म	जन्मbirth	जन्म  (जन्मन्)noun, neuter nominative singularbirth; origin; existence; life
-T	परं	परम्supreme	परम्  (पर)pronoun, neuter nominative singularfar; remote; opposite; previous
-T	जन्म	जन्मbirth	जन्म  (जन्मन्)noun, neuter nominative singularreincarnationbirth; origin; existence; life
-T	विवस्वतः	विवस्वतःof Vivasvan	विवस्वतः  (विवस्वन्त्)noun, masculine genitive singularname of the sun (sometimes regarded as one of the eight Âdityas or sons of Aditi); the Soma priest; name of Aruna (charioteer of the Sun)
-T	कथमेतद्विजानीयां	कथम्howएतत्thisविजानीयाम्I should understand	कथम्adverbhow?एतत्  (एतद्)pronoun, neuter accusative singularthisविजानीयाम्  (विज्ञा)verb: present optative 1st person singularto distinguish; to discern; to observe; to investigate
-T	त्वमादौ	त्वम्youआदौfirst	त्वम्  (त्वद्)pronoun, nominative singularyouyouआदौadverbfirstfirst
-T	प्रोक्तवानिति	प्रोक्तवान्declaredइतिthus	प्रोक्तवान्  (प्रवच्)participle, masculine nominative singulartellto proclaim; to announce; to praise; to commendइतिparticlein this manner; thus (in its original signification iti refers to something that has been said or thought); so
-V	bg	4.5	The Blessed Lord said:	Many births have been left behind by Me and by thee, O Arjuna. I know them all, but thou knowest not thine, O Parantapa.		श्रीभगवानुवाच~।बहूनिमेव्यतीतानिजन्मानितवचार्जुन~।तान्यहंवेदसर्वाणिनत्वंवेत्थपरन्तप~॥ ५ ॥	14
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्रीfirst part of a compoundlight; lustre; radiance; splendourभगवान्  (भगवन्त्)noun, masculine nominative singularname of Krishna; name of Shiva; name of a Buddha or a Bodhisattva or a Jina; name of Vishnuउवाच  (वच्)verb: perfect 3rd person singularto speak; to say; to tell; to declare
-T	बहूनि	बहूनिmany	बहूनि  (बहु)adjective, neuter nominative pluralmuch; many; abundant; great in quantity
-T	मे	मेmy	मे  (मद्)pronoun, genitive singularI; we
-T	व्यतीतानि	व्यतीतानिpassed away	व्यतीतानि  (व्यती)participle, neuter nominative pluralto pass away; to elapse; to take an irregular course; to depart or deviate or swerve from (abl.)
-T	जन्मानि	जन्मानिbirths	जन्मानि  (जन्मन्)noun, neuter nominative pluralbirth; origin; existence; life
-T	तव	तवyour	तव  (त्वद्)pronoun, genitive singularyou
-T	चार्जुन	चandअर्जुनO Arjuna	चconjunctionandand; both; also; moreoverअर्जुनnoun, masculine vocative singularArjunaa peacock; cutaneous disease; Terminalia arjuna Bedd.; name of a man
-T	तान्यहं	तानिthoseअहम्I	तानि  (तद्)pronoun, neuter accusative pluralthis; gleicherअहम्  (मद्)pronoun, nominative singularI; we
-T	वेद	वेदI knew	वेद  (विद्)verb: perfect 1st person singularto know; to understand; to learn; to be conscious of
-T	सर्वाणि	सर्वाणिall	सर्वाणि  (सर्व)pronoun, neuter accusative pluralwhole; entire; all; every
-T	न	नnot	नparticlenot; no; nor; neither
-T	त्वं	त्वम्you	त्वम्  (त्वद्)pronoun, nominative singularyou
-T	वेत्थ	वेत्थyou knew	वेत्थ  (विद्)verb: perfect 2nd person singularto know; to understand; to learn; to be conscious of
-T	परन्तप	परंतपO scorcher of foes	परंतपadjective, masculine vocative singulardestroying foes (said of heroes)
-V	bg	4.6		Though unborn, the imperishable Self, and also the Lord of all beings, brooding over naturewhich is Mine own, yet I am born through My own Power.	Mâyâ, the power of thought that produces form, which is transient and therefore unreal compared with the eternal Reality; hence Mâyâ comes to be taken as the power of producing illusion.	अजोऽपिसन्नव्ययात्माभूतानामीश्वरोऽपिसन्~।प्रकृतिंस्वामधिष्टायसम्भवाम्यात्ममायया~॥ ६ ॥	7
-T	अजोऽपि	अजःunbornअपिalso	अजः  (अज)adjective, masculine nominative singularnot born; existing from all eternityअपिparticlealso; moreover; besides; assuredly
-T	सन्नव्ययात्मा	सन्beingअव्यय-आत्माimperishable-self	सन्  (अस्)present participle, masculine nominative singularto be; to live; to exist; to be presentअव्ययfirst part of a compound (adjective)not liable to change; imperishable; undecaying; parsimoniousआत्मा  (आत्मन्)noun, masculine nominative singularthe breath; the soul; principle of life and sensation; the individual soul
-T	भूतानामीश्वरोऽपि	भूतानाम्of beingsईश्वरःLordअपिalso	भूतानाम्  (भूत)noun, neuter genitive pluralthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased personईश्वरः  (ईश्वर)noun, masculine nominative singulara husband; God; the Supreme Being; kingअपिparticlealso; moreover; besides; assuredly
-T	सन्	सन्being	सन्  (अस्)present participle, masculine nominative singularto be; to live; to exist; to be present
-T	प्रकृतिं	प्रकृतिम्nature	प्रकृतिम्  (प्रकृति)noun, feminine accusative singularthe original or natural form or condition of anything; original or primary substance (opp. to vi-kriti); cause; origin
-T	स्वामधिष्टाय	स्वाम्ownअधिष्ठायhaving stood upon	स्वाम्  (स्व)adjective, feminine accusative singularown; one's own; related; akinअधिष्ठाय  (अधिष्ठा)absolutive (having ...)to stand upon; to depend upon; to superintend; to govern
-T	सम्भवाम्यात्ममायया	सम्भवामिI come into beingआत्म-माययाwith self-illusion	सम्भवामि  (सम्भू)verb: present 1st person singularto be or come together; to assemble; to meet; to be joined or united with (instr. with or without saha)आत्म  (आत्मन्)first part of a compoundthe breath; the soul; principle of life and sensation; the individual soulमायया  (माया)noun, feminine instrumental singularart; wisdom; extraordinary or supernatural power (only in the earlier language); illusion
-V	bg	4.7		Whenever there is decay of righteousness, O Bhârata, and there is exaltation of unrighteousness, then I Myself come forth;	Dharma.Adharma, the opposite of dharma, all that is disorderly, against the nature of things.	यदायदाहिधर्मस्यग्लानिर्भवतिभारत~।अभ्युत्थानमधर्मस्यतदाऽऽत्मानंसृजाम्यहम्~॥ ७ ॥	9
-T	यदा	यदाwhen	यदाconjunctionwhen; at what time; whenever
-T	यदा	यदाwhen	यदाconjunctionwhen; at what time; whenever
-T	हि	हिfor	हिparticlefor; because; on account of
-T	धर्मस्य	धर्मस्यof dharma	धर्मस्य  (धर्म)noun, masculine genitive singularthat which is established or firm; steadfast decree; statute; ordinance
-T	ग्लानिर्भवति	ग्लानिःexhaustionभवतिis	ग्लानिः  (ग्लानि)noun, feminine nominative singularexhaustion; fatigue of the body; lassitude; languorभवति  (भू)verb: present 3rd person singularto be; to become; to come into being; to happen
-T	भारत	भारतO Bharata	भारतnoun, masculine vocative singularactor; fire; a descendant of Bharata; name of the author of RV, V. 27
-T	अभ्युत्थानमधर्मस्य	अभ्युत्थानम्rising from a seatअधर्मस्यof adharma	अभ्युत्थानम्  (अभ्युत्थान)noun, neuter nominative singularrising from a seat through politeness; rising; setting out; rebellionअधर्मस्य  (अधर्म)noun, masculine genitive singularunrighteousness; injustice; irreligion; wickedness
-T	तदाऽऽत्मानं	तदाthenआत्मानम्self	तदाadverbat that time; then; in that case (often used redundantly)आत्मानम्  (आत्मन्)noun, masculine accusative singularthe breath; the soul; principle of life and sensation; the individual soul
-T	सृजाम्यहम्	सृजामिI createअहम्I	सृजामि  (सृज्)verb: present 1st person singularto let go or fly; to discharge; to throw; to castअहम्  (मद्)pronoun, nominative singularI; we
+V	bg	6.36		Yoga is hard to attain, methinks, by a self that is uncontrolled; but by the Self-controlled it is attainable by properly directed energy.		असंयतात्मनायोगोदुष्प्रापइतिमेमतिः~।वश्यात्मनातुयतताशक्योऽवाप्तुमुपायतः~॥ ३६ ॥	10
+T	असंयतात्मना	असंयत-आत्मनाwith not kept together-self	असंयत81931आत्मना447
+T	योगो	योगःyoga	योगः236
+T	दुष्प्राप	दुष्प्रापःhard to attain	दुष्प्रापः62713
+T	इति	इतिthus	इति117
+T	मे	मेmy	मे232
+T	मतिः	मतिःmind	मतिः12456
+T	वश्यात्मना	वश्य-आत्मनाwith be subjected-self	वश्य81197आत्मना447
+T	तु	तुbut	तु123
+T	यतता	यतताstriving	यतता183250
+T	शक्योऽवाप्तुमुपायतः	शक्यःpossibleअवाप्तुम्to attainउपायतःfrom coming near	शक्यः6748अवाप्तुम्57169उपायतः351297
+V	bg	6.37	Arjuna said:	He who is unsubdued but who possesseth faith, with the mind wandering away from yoga, failing to attain perfection in yoga, what path doth he tread, O Krishna?	Manah.	अर्जुनउवाच~।अयतिःश्रद्धयोपेतोयोगाच्चलितमानसः~।अप्राप्ययोगसंसिद्धिंकांगतिंकृष्णगच्छति~॥ ३७ ॥	11
+T	अर्जुन	अर्जुनःArjuna	अर्जुनः2Arjuna87
+T	उवाच	उवाचsaid	उवाच41say11
+T	अयतिः	अयतिःno ascetic	अयतिः22307
+T	श्रद्धयोपेतो	श्रद्धयाwith faithउपेतःcome to	श्रद्धया54295उपेतः15313
+T	योगाच्चलितमानसः	योगात्from yogaचलित-मानसःmoved-mind	योगात्3536चलित191343मानसः2249
+T	अप्राप्य	अप्राप्यnot having attained	अ34not15प्राप्य1474
+T	योगसंसिद्धिं	योग-संसिद्धिम्yoga-perfection	योग070संसिद्धिम्36568
+T	कां	काम्whom	काम्7427
+T	गतिं	गतिम्goal	गतिम्36117
+T	कृष्ण	कृष्णO Krishna	कृष्ण16Krishna238
+T	गच्छति	गच्छतिgoes	गच्छति741
+V	bg	6.38		Fallen from both, is he destroyed like a rent cloud, unsteadfast, O mighty-armed, deluded in the path of the Eternal?		कच्चिन्नोभयविभ्रष्टश्छिन्नाभ्रमिवनश्यति~।अप्रतिष्ठोमहाबाहोविमूढोब्रह्मणःपथि~॥ ३८ ॥	7
+T	कच्चिन्नोभयविभ्रष्टश्छिन्नाभ्रमिव	कच्चित्is it thatनnotउभय-विभ्रष्टःboth-unfortunateछिन्न-अभ्रम्cut-cloudइवlike	कच्चित्3772न10उभय8798विभ्रष्टः153165छिन्न19276अभ्रम्52303इव147
+T	नश्यति	नश्यतिperishes	नश्यति7280
+T	अप्रतिष्ठो	अप्रतिष्ठःhaving no solid ground	अप्रतिष्ठः61242
+T	महाबाहो	महा-बाहोO mighty-armed	महा831बाहो16145
+T	विमूढो	विमूढःbewildered	विमूढः15230
+T	ब्रह्मणः	ब्रह्मणःof Brahman	ब्रह्मणः6033
+T	पथि	पथिin road	पथि221419
+V	bg	6.39		Deign, O Krishna, to completely dispel thisdoubt of mine; for there is none to be found save Thyself able to destroy this doubt.		एतंमेसंशयंकृष्णछेत्तुमर्हस्यशेषतः~।त्वदन्यःसंशयस्यास्यछेत्तानह्युपपद्यते~॥ ३९ ॥	9
+T	एतं	एतत्thisमेmy	एतत्2422मे232
+T	मे	मेmy	मे23mine2
+T	संशयं	संशयम्doubt	संशयम्9297
+T	कृष्ण	कृष्णO Krishna	कृष्ण16Krishna238
+T	छेत्तुमर्हस्यशेषतः	छेत्तुम्to cutअर्हसिyou oughtअशेषतःfully	छेत्तुम्57276अर्हसि51218अशेषतः3649
+T	त्वदन्यः	त्वत्from youअन्यःother	त्वत्2819अन्यः1050
+T	संशयस्यास्य	संशयस्यof doubtअस्यof this	संशयस्य32297अस्य4516
+T	छेत्ता	छेत्ताone who cuts off	छेत्ता62632
+T	नह्युपपद्यते	नnotहिforउपपद्यतेis fitting	न10हि121उपपद्यते7518
+V	bg	6.40	The Blessed Lord said:	O son of Prithâ, neither in this world nor in the life to come is there destruction for him; never doth any who worketh righteousness, O beloved, tread the path of woe.		श्रीभगवानुवाच~।पार्थनैवेहनामुत्रविनाशस्तस्यविद्यते~।नहिकल्याणकृत्कश्चिद्‌दुर्गतिंतातगच्छति~॥ ४० ॥	11
+T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री073भगवान्267उवाच4111
+T	पार्थ	पार्थO son of Pritha	पार्थ1652
+T	नैवेह	नnotएवindeedइहhere	न10एव14इह369
+T	नामुत्र	नnotअमुत्रthere	न10अमुत्र31196
+T	विनाशस्तस्य	विनाशःdestructionतस्यhis	विनाशः2738तस्य453
+T	विद्यते	विद्यतेis known	विद्यते37158
+T	न	नnot	न10
+T	हि	हिfor	हि121
+T	कल्याणकृत्कश्चिद्‌दुर्गतिं	कल्याण-कृत्good-makingकश्चित्someoneदुर्गतिम्misfortune	कल्याण81722कृत्6354कश्चित्10200दुर्गतिम्362697
+T	तात	तातO father	तात16391
+T	गच्छति	गच्छतिgoes	गच्छति741
+V	bg	6.41		Having attained to the worlds of the pure-doing, and having dwelt there for immemorial years, he who fell from yoga is reborn in a pure and blessed house;		प्राप्यपुण्यकृतांलोकानुषित्वाशाश्वतीःसमाः~।शुचीनांश्रीमतांगेहेयोगभ्रष्टोऽभिजायते~॥ ४१ ॥	9
+T	प्राप्य	प्राप्यhaving attained	प्राप्य1474
+T	पुण्यकृतां	पुण्यकृतां	
+T	लोकानुषित्वा	पुण्य-कृताम्holy-makingलोकान्worldsउषित्वाhaving dwelt	पुण्य8347कृताम्752553लोकान्4251उषित्वा14stay3102
+T	शाश्वतीः	शाश्वतीःeverlasting	शाश्वतीः224everlasting342
+T	समाः	समाःyears	समाः99year3332
+T	शुचीनां	शुचीनाम्pure	शुचीनाम्75751
+T	श्रीमतां	श्रीमताम्beautiful	श्रीमताम्751553
+T	गेहे	गेहेin house	गेहे272596
+T	योगभ्रष्टोऽभिजायते	योग-भ्रष्टःyoga-fallenअभिजायतेis born	योग070भ्रष्टः152999अभिजायते7363
+V	bg	6.42		Or he may even be born into a family of wise Yogîs; but such a birth as that is most difficult to obtain in this world.		अथवायोगिनामेवकुलेभवतिधीमताम्~।एतद्धिदुर्लभतरंलोकेजन्मयदीदृशम्~॥ ४२ ॥	10
+T	अथवा	अथवाor	अथवा4829
+T	योगिनामेव	योगिनाम्of yogisएवindeed	योगिनाम्4748एव14
+T	कुले	कुलेin family	कुले27897
+T	भवति	भवतिis	भवति720
+T	धीमताम्	धीमताम्intelligent	धीमताम्75931
+T	एतद्धि	एतत्thisहिfor	एतत्1722हि121
+T	दुर्लभतरं	दुर्लभतरम्very difficult to get	दुर्लभतरम्182708
+T	लोके	लोकेin world	लोके2251
+T	जन्म	जन्मbirth	जन्म596
+T	यदीदृशम्	यत्whichईदृशम्endowed with such	यत्175ईदृशम्181288
+V	bg	6.43		There he recovereth the characteristics belonging to this former body, and with these he again laboureth for perfection, O joy of the Kurus.		तत्रतंबुद्धिसंयोगंलभतेपौर्वदेहिकम्~।यततेचततोभूयःसंसिद्धौकुरुनन्दन~॥ ४३ ॥	11
+T	तत्र	तत्रthere	तत्र380
+T	तं	तम्him	तम्463
+T	बुद्धिसंयोगं	बुद्धि-संयोगम्intellect-contact	बुद्धि0165संयोगम्9472
+T	लभते	लभतेobtains	लभते7121
+T	पौर्वदेहिकम्	पौर्वदेहिकम्belonging to	पौर्वदेहिकम्332889
+T	यतते	यततेstrives	यतते7250
+T	च	चand	च41
+T	ततो	ततःthen	ततः346
+T	भूयः	भूयःagain	भूयः3212
+T	संसिद्धौ	संसिद्धौin perfection	संसिद्धौ66568
+T	कुरुनन्दन	कुरु-नन्दनO joy of the Kurus	कुरु0621नन्दन16780
+V	bg	6.44		By that former practice he is irresistibly swept away. Only wishing to know yoga, even the seeker after yoga goeth beyond the Brâhmic world;	The Vedas.	पूर्वाभ्यासेनतेनैवह्रियतेह्यवशोऽपिसः~।जिज्ञासुरपियोगस्यशब्दब्रह्मातिवर्तते~॥ ४४ ॥	8
+T	पूर्वाभ्यासेन	पूर्व-अभ्यासेनwith former-practice	पूर्व131076अभ्यासेन44364
+T	तेनैव	तेनby himएवindeed	तेन783एव14
+T	ह्रियते	ह्रियतेis carried away	ह्रियते37771
+T	ह्यवशोऽपि	हिforअवशःhelplessअपिalso	हि121अवशः6505अपि16
+T	सः	सःhe	सः103
+T	जिज्ञासुरपि	जिज्ञासुःdesirous of knowingअपिalso	जिज्ञासुः6908अपि16
+T	योगस्य	योगस्यof yoga	योगस्य3236
+T	शब्दब्रह्मातिवर्तते	शब्दब्रह्मVeda considered as aअतिवर्ततेpasses beyond	शब्दब्रह्म113234अतिवर्तते71216
+V	bg	6.45		But the Yogî, labouring with assiduity, purifiedfrom sin, fully perfected through manifold births, he reacheth the supreme goal.		प्रयत्नाद्यतमानस्तुयोगीसंशुद्धकिल्बिषः~।अनेकजन्मसंसिद्धस्ततोयातिपरांगतिम्~॥ ४५ ॥	7
+T	प्रयत्नाद्यतमानस्तु	प्रयत्नात्from persevering effortयतमानःstrivingतुbut	प्रयत्नात्351443यतमानः40250तु123
+T	योगी	योगीyogi	योगी248
+T	संशुद्धकिल्बिषः	संशुद्ध-किल्बिषःbecome completely pure-guilt	संशुद्ध193300किल्बिषः2665
+T	अनेकजन्मसंसिद्धस्ततो	अनेक-जन्म-संसिद्धःmany-birth-accomplishedततःthen	अनेक13305जन्म096संसिद्धः151564ततः346
+T	याति	यातिgoes	याति779
+T	परां	पराम्supreme	पराम्7430
+T	गतिम्	गतिम्goal	गतिम्36117
+V	bg	6.46		The Yogî is greater than the ascetics; he is thought to be greater than even the wise; the Yogî is greater than the men of action; therefore become thou a Yogî, O Arjuna!		तपस्विभ्योऽधिकोयोगीज्ञानिभ्योऽपिमतोऽधिकः~।कर्मिभ्यश्चाधिकोयोगीतस्माद्योगीभवार्जुन~॥ ४६ ॥	8
+T	तपस्विभ्योऽधिको	तपस्विभ्यःfrom asceticsअधिकःgreater	तपस्विभ्यः1351356अधिकः6643
+T	योगी	योगीyogi	योगी248
+T	ज्ञानिभ्योऽपि	ज्ञानिभ्यःwiseअपिalso	ज्ञानिभ्यः168320अपि16
+T	मतोऽधिकः	मतःthoughtअधिकःgreater	मतः1568अधिकः6643
+T	कर्मिभ्यश्चाधिको	कर्मिभ्यःactingचandअधिकःgreater	कर्मिभ्यः1682520च41अधिकः6643
+T	योगी	योगीyogi	योगी248
+T	तस्माद्योगी	तस्मात्thereforeयोगीyogi	तस्मात्377योगी248
+T	भवार्जुन	भवbe!अर्जुनO Arjuna	भव2620अर्जुन1693
+V	bg	6.47		And among all Yogîs, he who, full of faith, with the inner Self abiding in Me, adoreth Me, he is considered by Me to be the most completely harmonised.		योगिनामपिसर्वेषांमद्गतेनान्तरात्मना~।श्रद्धावान्भजतेयोमांसमेयुक्ततमोमतः~॥ ४७ ॥	10
+T	योगिनामपि	योगिनाम्of yogisअपिalso	योगिनाम्4748अपि16
+T	सर्वेषां	सर्वेषाम्all	सर्वेषाम्8024
+T	मद्गतेनान्तरात्मना	मद्-गतेनmy-goneअन्तरात्मनाwith soul	मत्132गतेन17941अन्तरात्मना44857
+T	श्रद्धावान्भजते	श्रद्धावान्full of faithभजतेworships	श्रद्धावान्6753भजते7172
+T	यो	यःwho	यः105
+T	मां	माम्me	माम्382
+T	स	सhe	स103
+T	मे	मेmy	मे232
+T	युक्ततमो	युक्ततमःmost fit	युक्ततमः61486
+T	मतः	मतःthought	मतः1568
+V	bg	7.1	The Blessed Lord said:	With the mind clinging to me, O Pârtha, performing yoga, refuged in Me, how thou shalt without doubt know Me to the uttermost, that hear thou.	Manah.	श्रीभगवानुवाच~।मय्यासक्तमनाःपार्थयोगंयुञ्जन्मदाश्रयः~।असंशयंसमग्रंमांयथाज्ञास्यसितच्छृणु~॥ १ ॥	11
+T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री0mister73भगवान्2Krishna67उवाच41say11
+T	मय्यासक्तमनाः	मयिin meआसक्त-मनाःattached-mind	मयि61I2आसक्त19attach1283मनाः2mind32
+T	पार्थ	पार्थO son of Pritha	पार्थ16Arjuna52
+T	योगं	योगम्yoga	योगम्9yoga36
+T	युञ्जन्मदाश्रयः	युञ्जन्harmonizingमद्-आश्रयःmy-shelter	युञ्जन्40to practice Yoga37मत्13I2आश्रयः2shelter2419
+T	असंशयं	असंशयम्surely	असंशयम्3surely600
+T	समग्रं	समग्रम्entire	समग्रम्33whole758
+T	मां	माम्me	माम्38I2
+T	यथा	यथाas	यथा1how49
+T	ज्ञास्यसि	ज्ञास्यसिyou will know	ज्ञास्यसि64know34
+T	तच्छृणु	तत्thatशृणुhear!	तत्24this3शृणु26listen55

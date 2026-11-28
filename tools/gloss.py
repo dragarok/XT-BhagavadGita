@@ -70,6 +70,14 @@ IRREGULAR = {  # base: (past, past participle)
     'spring': ('sprang', 'sprung'), 'get': ('got', 'got'), 'withdraw': ('withdrew', 'withdrawn'),
     'shed': ('shed', 'shed'), 'spread': ('spread', 'spread'), 'beget': ('begot', 'begotten'),
     'meet': ('met', 'met'), 'can': ('could', 'been able'), 'ought': ('ought', 'ought'), 'lie': ('lay', 'lain'), 'dry': ('dried', 'dried'),
+    'drink': ('drank', 'drunk'), 'bite': ('bit', 'bitten'), 'wake': ('woke', 'woken'), 'weave': ('wove', 'woven'),
+    'break': ('broke', 'broken'), 'choose': ('chose', 'chosen'), 'fly': ('flew', 'flown'), 'hide': ('hid', 'hidden'),
+    'wear': ('wore', 'worn'), 'tear': ('tore', 'torn'), 'build': ('built', 'built'), 'send': ('sent', 'sent'),
+    'bend': ('bent', 'bent'), 'weep': ('wept', 'wept'), 'creep': ('crept', 'crept'), 'fling': ('flung', 'flung'),
+    'shoot': ('shot', 'shot'), 'buy': ('bought', 'bought'), 'catch': ('caught', 'caught'), 'pay': ('paid', 'paid'),
+    'lay': ('laid', 'laid'), 'sell': ('sold', 'sold'), 'shut': ('shut', 'shut'), 'let': ('let', 'let'),
+    'set': ('set', 'set'), 'run': ('ran', 'run'), 'sink': ('sank', 'sunk'), 'drive': ('drove', 'driven'),
+    'strive': ('strove', 'striven'), 'write': ('wrote', 'written'), 'swim': ('swam', 'swum'), 'sing': ('sang', 'sung'),
 }
 DOUBLE = {'control', 'excel', 'compel', 'stop', 'admit', 'commit', 'permit', 'omit', 'prefer', 'refer',
           'occur', 'beg', 'drop', 'plan', 'regret', 'rob', 'shun', 'stir', 'abhor', 'wet', 'repel', 'expel'}
@@ -332,7 +340,7 @@ def join(parts):
             out = p
         elif p.startswith('-'):
             out += p[1:]
-        elif out.endswith('not'):
+        elif out.endswith('not') or out.endswith(' of'):    # 'free of' + 'grief': free of grief
             out += ' ' + p
         else:
             out += '-' + p

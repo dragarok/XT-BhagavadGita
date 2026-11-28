@@ -1,70 +1,154 @@
-V	bg	17.22		That alms given at unfit place and time, and to unworthy persons, disrespectfully and contemptuously, that is declared of darkness.		अदेशकालेयद्दानमपात्रेभ्यश्चदीयते~।असत्कृतमवज्ञातंतत्तामसमुदाहृतम्~॥ २२ ॥	5
-T	अदेशकाले	अदेश-कालेin not place-time	अnegative prefixnotnot; un-; in-देशfirst part of a compoundpoint; region; spot; placeकाले  (काल)noun, masculine locative singulartime; the proper time or season for; a spot; tense
-T	यद्दानमपात्रेभ्यश्च	यत्whichदानम्givingअपात्रेभ्यःfor worthlessesचand	यत्  (यद्)pronoun, neuter nominative singularwhat; which; whoदानम्  (दान)noun, neuter nominative singularthe act of giving; giving in marriage; giving up; communicatingअपात्रेभ्यः  (अपात्र)noun, neuter dative plurala worthless or common utensil; an undeserving or worthless object; unfit recipient; unworthyचconjunctionand; both; also; moreover
-T	दीयते	दीयतेis given	दीयते  (दा)verb: passive present 3rd person singularto give; to offer to; to yield; to give (a daughter) in marriage
-T	असत्कृतमवज्ञातं	असत्कृतम्treated badlyअवज्ञातम्disesteemed	असत्कृतम्  (असत्कृ)participle, neuter nominative singularto treat badlyअवज्ञातम्  (अवज्ञा)participle, neuter nominative singularto disesteem; to have a low opinion of; to despise; to treat with contempt
-T	तत्तामसमुदाहृतम्	तत्thatतामसम्dullउदाहृतम्declared	तत्  (तद्)pronoun, neuter nominative singularthis; gleicherतामसम्  (तामस)adjective, neuter nominative singulardark; appertaining to or affected by the quality tamas; ignorant; variousउदाहृतम्  (उदाहृ)participle, neuter nominative singularto set up; to put up; to relate; to declare
-V	bg	17.23		"Aum Tat Sat," this has been considered to be the threefold designation of the Eternal. Bythat were ordained of old Brâhmanas, Vedas and sacrifices.		ओंतत्सदितिनिर्देशोब्रह्मणस्त्रिविधःस्मृतः~।ब्राह्मणास्तेनवेदाश्चयज्ञाश्चविहिताःपुरा~॥ २३ ॥	10
-T	ओं	ॐOm	ॐinterjectiona word of solemn affirmation and respectful assent
-T	तत्सदिति	तत्thatसत्beingइतिthus	तत्  (तद्)pronoun, neuter nominative singularthis; gleicherसत्  (अस्)present participle, neuter nominative singularto be; to live; to exist; to be presentइतिparticlein this manner; thus (in its original signification iti refers to something that has been said or thought); so
-T	निर्देशो	निर्देशःpointing out	निर्देशः  (निर्देश)noun, masculine nominative singularpointing out; indicating; directing; order
-T	ब्रह्मणस्त्रिविधः	ब्रह्मणःof Brahmanत्रिविधःthreefold	ब्रह्मणः  (ब्रह्मन्)noun, neuter genitive singularpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)त्रिविधः  (त्रिविध)adjective, masculine nominative singularof 3 kinds; triple; threefold
-T	स्मृतः	स्मृतःremembered	स्मृतः  (स्मृ)participle, masculine nominative singularto remember; to recollect; to bear in mind; to think of
-T	ब्राह्मणास्तेन	ब्राह्मणाःbrahminतेनby him	ब्राह्मणाः  (ब्राह्मण)adjective, masculine nominative pluralrelating to or given by a Brâhman; befitting or becoming a Brâhman; Brâhmanicalतेन  (तद्)pronoun, masculine instrumental singularthis; gleicher
-T	वेदाश्च	वेदाःVedasचand	वेदाः  (वेद)noun, masculine nominative pluralknowledge; true or sacred knowledge or lore; knowledge of ritualचconjunctionand; both; also; moreover
-T	यज्ञाश्च	यज्ञाःsacrificesचand	यज्ञाः  (यज्ञ)noun, masculine nominative pluralworship; devotion; prayer; praiseचconjunctionand; both; also; moreover
-T	विहिताः	विहिताःordained	विहिताः  (विधा)participle, masculine nominative pluralto distribute; to apportion; to grant; to bestow
-T	पुरा	पुराof old	पुराadverbbefore; formerly; of old; soon
-V	bg	17.24		Therefore with the pronunciation of "Aum" the acts of sacrifice, gift and austerity as laid down in the ordinances are always commenced by the knowers of the Eternal.		तस्मादोमित्युदाहृत्ययज्ञदानतपःक्रियाः~।प्रवर्तन्तेविधानोक्ताःसततंब्रह्मवादिनाम्~॥ २४ ॥	6
-T	तस्मादोमित्युदाहृत्य	तस्मात्thereforeॐOmइतिthusउदाहृत्यhaving declared	तस्मात्adverbthereforeॐinterjectiona word of solemn affirmation and respectful assentइतिparticlein this manner; thus (in its original signification iti refers to something that has been said or thought); soउदाहृत्य  (उदाहृ)absolutive (having ...)to set up; to put up; to relate; to declare
-T	यज्ञदानतपःक्रियाः	यज्ञ-दान-तपः-क्रियाःsacrifice-giving-austerity-activities	यज्ञfirst part of a compoundworship; devotion; prayer; praiseदानfirst part of a compoundthe act of giving; giving in marriage; giving up; communicatingतपः  (तपस्)first part of a compoundwarmth; heat; pain; sufferingक्रियाः  (क्रिया)noun, feminine nominative pluraldoing; performing; performance; occupation with (in comp.)
-T	प्रवर्तन्ते	प्रवर्तन्तेengage	प्रवर्तन्ते  (प्रवृत्)verb: present 3rd person pluralto roll or go onwards (as a carriage); to be set in motion or going; to set out; to depart
-T	विधानोक्ताः	विधान-उक्ताःorder-said	विधानfirst part of a compoundorder; measure; disposition; arrangementउक्ताः  (वच्)participle, feminine nominative pluralto speak; to say; to tell; to declare
-T	सततं	सततम्always	सततम्adverbalways
-T	ब्रह्मवादिनाम्	ब्रह्म-वादिनाम्Brahman-saying	ब्रह्म  (ब्रह्मन्)first part of a compoundpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)वादिनाम्  (वादिन्)adjective, masculine genitive pluralsaying; discoursing; speaking; talking
-V	bg	17.25		With the pronunciation of "Tat" and without aiming at fruit are performed the various acts of sacrifice, austerity and gift, by those desiring liberation.		तदित्यनभिसन्धायफलंयज्ञतपःक्रियाः~।दानक्रियाश्चविविधाःक्रियन्तेमोक्षकाङ्क्षिभिः~॥ २५ ॥	7
-T	तदित्यनभिसन्धाय	तत्thatइतिthusअनभिसंधायnot having snaped at for devouring	तत्  (तद्)pronoun, neuter nominative singularthis; gleicherइतिparticlein this manner; thus (in its original signification iti refers to something that has been said or thought); soअन्negative prefixnotnot; un-; in-अभिसंधाय  (अभिसंधा)absolutive (having ...)to snap at (acc.) for devouring; to take aim at (dat. or acc.); to aim at; to have in view
-T	फलं	फलम्fruit	फलम्  (फल)noun, neuter accusative singularfruit (esp. of trees); the kernel or seed of a fruit; a nutmeg; the 3 myrobalans
-T	यज्ञतपःक्रियाः	यज्ञ-तपः-क्रियाःsacrifice-austerity-activities	यज्ञfirst part of a compoundworship; devotion; prayer; praiseतपः  (तपस्)first part of a compoundwarmth; heat; pain; sufferingक्रियाः  (क्रिया)noun, feminine nominative pluraldoing; performing; performance; occupation with (in comp.)
-T	दानक्रियाश्च	दान-क्रियाःgiving-activitiesचand	दानfirst part of a compoundthe act of giving; giving in marriage; giving up; communicatingक्रियाः  (क्रिया)noun, feminine nominative pluraldoing; performing; performance; occupation with (in comp.)चconjunctionand; both; also; moreover
-T	विविधाः	विविधाःvarious	विविधाः  (विविध)adjective, feminine nominative pluralof various sorts; manifold; divers; eventful
-T	क्रियन्ते	क्रियन्तेare done	क्रियन्ते  (कृ)verb: passive present 3rd person pluralto make like or similar; to consider equivalent; to reduce anything to; to cause to become
-T	मोक्षकाङ्क्षिभिः	मोक्ष-काङ्क्षिभिःliberation-desiring	मोक्षfirst part of a compoundemancipation; liberation; release from; release from worldly existence or transmigrationकाङ्क्षिभिः  (काङ्क्षिन्)adjective, masculine instrumental pluraldesiring; longing for; expecting; waiting for (acc. or in comp.)
-V	bg	17.26		"Sat" is used in the sense of reality andgoodness; likewise, O Pârtha, the word "Sat" is used in the sense of a good work.		सद्भावेसाधुभावेचसदित्येतत्प्रयुज्यते~।प्रशस्तेकर्मणितथासच्छब्दःपार्थयुज्यते~॥ २६ ॥	10
-T	सद्भावे	सद्भावेin real being	सद्भावे  (सद्भाव)noun, masculine locative singularreal being; existence; the being true; truth
-T	साधुभावे	साधु-भावेin righteous-state	साधुfirst part of a compound (adjective)straight; right; leading to a goal; unerringभावे  (भाव)noun, masculine locative singularbecoming; being; existing; occurring
-T	च	चand	चconjunctionand; both; also; moreover
-T	सदित्येतत्प्रयुज्यते	सत्realइतिthusएतत्thisप्रयुज्यतेis yoked	सत्adjective, neuter nominative singulargood; right; virtuous; genuineइतिparticlein this manner; thus (in its original signification iti refers to something that has been said or thought); soएतत्  (एतद्)pronoun, neuter nominative singularthisप्रयुज्यते  (प्रयुज्)verb: passive present 3rd person singularto yoke or join or harness to; to unite with (instr.); to turn (the mind) to; to prepare for (dat.)
-T	प्रशस्ते	प्रशस्तेproclaimed	प्रशस्ते  (प्रशंस्)participle, neuter locative singularto proclaim; to declare; to praise; to laud
-T	कर्मणि	कर्मणिin action	कर्मणि  (कर्मन्)noun, neuter locative singularact; action; performance; business
-T	तथा	तथाlikewise	तथाadverbin that manner; so; thus; yes
-T	सच्छब्दः	सत्-शब्दःreal-sound	सत्first part of a compound (adjective)good; right; virtuous; genuineशब्दः  (शब्द)noun, masculine nominative singularnoise; voice; tone; note
-T	पार्थ	पार्थO son of Pritha	पार्थnoun, masculine vocative singularpatr. of Tânva; metron. of Yudhishthira; name of a king of Kashmîra (son of Pangu) and of another man; the tree Terminalia Arjuna
-T	युज्यते	युज्यतेis harmonized	युज्यते  (युज्)verb: passive present 3rd person singularto yoke or join or fasten or harness (horses or a chariot); to make ready; to prepare; to arrange
-V	bg	17.27		Steadfastness in sacrifice, austerity and gift is also called "Sat", and action for the sake of the Supreme is also named "Sat."	Tat.	यज्ञेतपसिदानेचस्थितिःसदितिचोच्यते~।कर्मचैवतदर्थीयंसदित्येवाभिधीयते~॥ २७ ॥	11
-T	यज्ञे	यज्ञेin sacrifice	यज्ञे  (यज्ञ)noun, masculine locative singularworship; devotion; prayer; praise
-T	तपसि	तपसिin austerity	तपसि  (तपस्)noun, neuter locative singularwarmth; heat; pain; suffering
-T	दाने	दानेin giving	दाने  (दान)noun, neuter locative singularthe act of giving; giving in marriage; giving up; communicating
-T	च	चand	चconjunctionand; both; also; moreover
-T	स्थितिः	स्थितिःsteadiness	स्थितिः  (स्थिति)noun, feminine nominative singularstanding upright or firmly; not falling; standing; staying
-T	सदिति	सत्realइतिthus	सत्adjective, neuter nominative singulargood; right; virtuous; genuineइतिparticlein this manner; thus (in its original signification iti refers to something that has been said or thought); so
-T	चोच्यते	चandउच्यतेis said	चconjunctionand; both; also; moreoverउच्यते  (वच्)verb: passive present 3rd person singularto speak; to say; to tell; to declare
-T	कर्म	कर्मaction	कर्म  (कर्मन्)noun, neuter nominative singularact; action; performance; business
-T	चैव	चandएवindeed	चconjunctionand; both; also; moreoverएवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	तदर्थीयं	तद्-अर्थीयम्that-related	तद्first part of a compound (pronoun)this; gleicherअर्थीयम्  (अर्थीय)adjective, neuter nominative singularrelatedifc. destined for; relating to
-T	सदित्येवाभिधीयते	सत्realइतिthusएवindeedअभिधीयतेis called	सत्adjective, neuter nominative singulargood; right; virtuous; genuineइतिparticlein this manner; thus (in its original signification iti refers to something that has been said or thought); soएवparticleso; just so; exactly so (in the sense of the later evam); indeedअभिधीयते  (अभिधा)verb: passive present 3rd person singularto surrender any one to; to bring upon (dat.); to put on the furniture of a horse; to cover (a country) with an army
-V	bg	17.28		Whatsoever is wrought without faith, oblation, gift, austerity, or other deed, "Asat" it is called, O Pârtha; it is nought, here or hereafter.		अश्रद्धयाहुतंदत्तंतपस्तप्तंकृतंचयत्~।असदित्युच्यतेपार्थनचतत्प्रेत्यनोइह~॥ २८ ॥	14
-T	अश्रद्धया	अश्रद्धयाwith want of trust	अश्रद्धया  (अश्रद्धा)noun, feminine instrumental singularwant of trust; unbelief
-T	हुतं	हुतम्offered	हुतम्  (हु)participle, neuter nominative singularto sacrifice (esp. pour butter into the fire); to offer or present an oblation (acc. or gen.) to (dat.) or in; to sacrifice to
-T	दत्तं	दत्तम्given	दत्तम्  (दा)participle, neuter nominative singularto give; to offer to; to yield; to give (a daughter) in marriage
-T	तपस्तप्तं	तपःausterityतप्तम्heated	तपः  (तपस्)noun, neuter nominative singularwarmth; heat; pain; sufferingतप्तम्  (तप्)participle, neuter nominative singularto give out heat; to be hot; to shine (as the sun); to make hot or warm
-T	कृतं	कृतम्done	कृतम्  (कृ)participle, neuter nominative singularto make like or similar; to consider equivalent; to reduce anything to; to cause to become
-T	च	चand	चconjunctionand; both; also; moreover
-T	यत्	यत्which	यत्  (यद्)pronoun, neuter nominative singularwhat; which; who
-T	असदित्युच्यते	असत्unrealइतिthusउच्यतेis said	असत्adjective, neuter nominative singularuntrue; wrong; bad; not existingइतिparticlein this manner; thus (in its original signification iti refers to something that has been said or thought); soउच्यते  (वच्)verb: passive present 3rd person singularto speak; to say; to tell; to declare
-T	पार्थ	पार्थO son of Pritha	पार्थnoun, masculine vocative singularpatr. of Tânva; metron. of Yudhishthira; name of a king of Kashmîra (son of Pangu) and of another man; the tree Terminalia Arjuna
-T	न	नnot	नparticlenot; no; nor; neither
-T	च	चand	चconjunctionand; both; also; moreover
-T	तत्प्रेत्य	तत्thatप्रेत्यhaving come forth	तत्  (तद्)pronoun, neuter nominative singularthis; gleicherप्रेत्य  (प्रे)absolutive (having ...)to come forth; to appear; to begin; to go on
-T	नो	नो= na + u	नोparticle= na + u
-T	इह	इहhere	इहadverbin this place; here; to this place; in this world
+V	av	15.20		Give up the practice of concentration completely and hold nothing in your mind. You are free in your very nature, so what will you achieve by working your brain?		त्यजैवध्यानंसर्वत्रमाकिंचिद्धृदिधारय~।आत्मात्वंमुक्तएवासिकिंविमृश्यकरिष्यसि~॥ २० ॥	13
+T	त्यजैव	त्यजabandon!एवindeed	त्यज2661एव14
+T	ध्यानं	ध्यानम्meditation	ध्यानम्11324
+T	सर्वत्र	सर्वत्रeverywhere	सर्वत्र3105
+T	मा	माnot	मा1163
+T	किंचिद्धृदि	किंचित्someoneहृदिin heart	किंचित्2457हृदि27301
+T	धारय	धारयhold!	धारय26372
+T	आत्मा	आत्माself	आत्मा27
+T	त्वं	त्वम्you	त्वम्219
+T	मुक्त	मुक्तःfreed	मुक्तः1545
+T	एवासि	एवindeedअसिyou are	एव14असि5112
+T	किं	किम्what	किम्2427
+T	विमृश्य	विमृश्यhaving reflected	विमृश्य141006
+T	करिष्यसि	करिष्यसिyou will do	करिष्यसि6413
+V	av	16.1	Ashtavakra:	My son, you may recite or listen to countless scriptures, but you will not be established within until you can forget everything.		अष्टावक्रउवाच~।आचक्ष्वशृणुवातातनानाशास्त्राण्यनेकशः~।तथापिनतवस्वास्थ्यंसर्वविस्मरणादृते~॥ १ ॥	12
+T	अष्टावक्र	अष्टावक्रःAshtavakra	अष्टावक्रः2186
+T	उवाच	उवाचsaid	उवाच4111
+T	आचक्ष्व	आचक्ष्वyou told	आचक्ष्व2172384
+T	शृणु	शृणुhear!	शृणु2655
+T	वा	वाor	वा414
+T	तात	तातO dear son	तात16391
+T	नानाशास्त्राण्यनेकशः	नानाvariousशास्त्राणिscripturesअनेकशःin great numbers	नाना3349शास्त्राणि55467अनेकशः32249
+T	तथापि	तथाlikewiseअपिalso	तथा325अपि16
+T	न	नnot	न10
+T	तव	तेyour	ते239
+T	स्वास्थ्यं	स्वास्थ्यम्self-abiding	स्वास्थ्यम्111043
+T	सर्वविस्मरणादृते	सर्व-विस्मरणात्from forgetting allऋतेwithout	सर्व1319विस्मरणात्431528ऋते3494
+V	av	16.2		You may, as a learned man, indulge in wealth, activity and meditation, but your mind will still long for that which is the cessation of desire, and beyond all goals.		भोगंकर्मसमाधिंवाकुरुविज्ञतथापिते~।चित्तंनिरस्तसर्वाशमत्यर्थंरोचयिष्यति~॥ २ ॥	11
+T	भोगं	भोगम्enjoyment	भोगम्9173
+T	कर्म	कर्मaction	कर्म118
+T	समाधिं	समाधिम्samadhi	समाधिम्9148
+T	वा	वाor	वा414
+T	कुरु	कुरुdo!	कुरु2613
+T	विज्ञ	विज्ञO wise one	विज्ञ841876
+T	तथापि	तथाlikewiseअपिalso	तथा325अपि16
+T	ते	तेyour	ते239
+T	चित्तं	चित्तम्mind	चित्तम्560
+T	निरस्तसर्वाशमत्यर्थं	निरस्त-सर्व-आशम्with all hopes goneअत्यर्थम्greatly	निरस्त191401सर्व1319आशम्5514अत्यर्थम्31096
+T	रोचयिष्यति	रोचयिष्यतिwill please	रोचयिष्यति1033077
+V	av	16.3		It is because of effort that everyone is in pain, but no-one realises it. By just this simple instruction, the lucky one attains tranquility.		आयासात्सकलोदुःखीनैनंजानातिकश्चन~।अनेनैवोपदेशेनधन्यःप्राप्नोतिनिर्वृतिम्~॥ ३ ॥	10
+T	आयासात्	आयासात्from effort	आयासात्351276
+T	सकलो	सकलःwhole	सकलः63320
+T	दुःखी	दुःखीpained	दुःखी61366
+T	नैनं	नnotएनम्him	न10एनम्4691
+T	जानाति	जानातिknows	जानाति734
+T	कश्चन	कश्चनanyone	कश्चन10411
+T	अनेनैवोपदेशेन	अनेनby thisएवindeedउपदेशेनwith teaching	अनेन7816एव14उपदेशेन44655
+T	धन्यः	धन्यःblessed	धन्यः6441
+T	प्राप्नोति	प्राप्नोतिattains	प्राप्नोति774
+T	निर्वृतिम्	निर्वृतिम्bliss	निर्वृतिम्36941
+V	av	16.4		Happiness belongs to no-one but that supremely lazy man for whom even opening and closing his eyes is a bother.		व्यापारेखिद्यतेयस्तुनिमेषोन्मेषयोरपि~।तस्यालस्यधुरीणस्यसुखंनान्यस्यकस्यचित्~॥ ४ ॥	9
+T	व्यापारे	व्यापारेin activity	व्यापारे223222
+T	खिद्यते	खिद्यतेis distressed	खिद्यते37431
+T	यस्	यःwho	यः105
+T	तु	तुbut	तु123
+T	निमेषोन्मेषयोरपि	निमेष-उन्मेषयोःin closing and opening the eyesअपिalso	निमेष0blink2015उन्मेषयोः139blink2465अपि16
+T	तस्यालस्यधुरीणस्य	तस्यhisआलस्य-धुरीणस्यof master of idleness	तस्य453आलस्य0614धुरीणस्य322738
+T	सुखं	सुखम्happiness	सुखम्553
+T	नान्यस्य	नnotअन्यस्यother	न10अन्यस्य4550
+T	कस्यचित्	कस्यचित्someone	कस्यचित्4557
+V	av	16.5		When the mind is freed from such pairs of opposites as, 'I have done this', and 'I have not done that', it becomes indifferent to merit, wealth, sensuality and liberation.		इदंकृतमिदंनेतिद्वन्द्वैर्मुक्तंयदामनः~।धर्मार्थकाममोक्षेषुनिरपेक्षंतदाभवेत्~॥ ५ ॥	10
+T	इदं	इदम्this	इदम्1728
+T	कृतमिदं	कृतम्doneइदम्this	कृतम्2913इदम्1728
+T	नेति	नnotइतिthus	न10इति117
+T	द्वन्द्वैर्मुक्तं	द्वंद्वैःwith dualitiesमुक्तम्freed	द्वंद्वैः77439मुक्तम्2945
+T	यदा	यदाwhen	यदा486
+T	मनः	मनःmind	मनः532
+T	धर्मार्थकाममोक्षेषु	धर्म-अर्थ-काम-मोक्षेषुin dharma, wealth, pleasure, liberations	धर्म0164अर्थ0115काम0112मोक्षेषु58128
+T	निरपेक्षं	निरपेक्षम्independent	निरपेक्षम्18936
+T	तदा	तदाthen	तदा385
+T	भवेत्	भवेत्should be	भवेत्5320
+V	av	16.6		One man is abstemious and averse to the senses, another is greedy and attached to them, but he who is free from both taking and rejecting is neither abstemious nor greedy.		विरक्तोविषयद्वेष्टारागीविषयलोलुपः~।ग्रहमोक्षविहीनस्तुनविरक्तोनरागवान्~॥ ६ ॥	10
+T	विरक्तो	विरक्तःdispassionate	विरक्तः15740
+T	विषयद्वेष्टा	विषय-द्वेष्टाsense-object-one who hates	विषय0142द्वेष्टा6925
+T	रागी	रागीattached	रागी6991
+T	विषयलोलुपः	विषय-लोलुपःsense-object-greedy	विषय0142लोलुपः61496
+T	ग्रहमोक्षविहीनस्	ग्रह-मोक्ष-विहीनःbeyond grasping and letting go	ग्रह01052मोक्ष0351विहीनः15253
+T	तु	तुbut	तु123
+T	न	नnot	न10
+T	विरक्तो	विरक्तःdispassionate	विरक्तः15740
+T	न	नnot	न10
+T	रागवान्	रागवान्attached	रागवान्63069
+V	av	16.7		So long as desire, which is the state of lack of discrimination, remains, the sense of revulsion and attraction will remain, which is the root and branch of samsara.		हेयोपादेयतातावत्संसारविटपाङ्कुरः~।स्पृहाजीवतियावद्वैनिर्विचारदशास्पदम्~॥ ७ ॥	8
+T	हेयोपादेयता	हेय-उपादेय-ताrejecting and accepting	हेय19129उपादेय19519ता1275
+T	तावत्	तावत्so long	तावत्31167
+T	संसारविटपाङ्कुरः	संसार-विटप-अङ्कुरःsprout of the tree of samsara	संसार0353विटप02089अङ्कुरः22159
+T	स्पृहा	स्पृहाlonging	स्पृहा12350
+T	जीवति	जीवतिlives	जीवति7909
+T	यावद्	यावत्as long as	यावत्4792
+T	वै	वैindeed	वै1592
+T	निर्विचारदशास्पदम्	निर्विचार-दशा-आस्पदम्ground of the thought-free state	निर्विचार81142दशा01065आस्पदम्52427
+V	av	16.8		Desire springs from usage, and aversion from abstention, but the wise man is free from the pairs of opposites like a child, and becomes established.		प्रवृत्तौजायतेरागोनिर्वृत्तौद्वेषएवहि~।निर्द्वन्द्वोबालवद्धीमानेवमेवव्यवस्थितः~॥ ८ ॥	11
+T	प्रवृत्तौ	प्रवृत्तौin activity	प्रवृत्तौ66193
+T	जायते	जायतेis born	जायते7143
+T	रागो	रागःpassion	रागः2556
+T	निर्वृत्तौ	निर्वृत्तौin cessation	निर्वृत्तौ66942
+T	द्वेष	द्वेषःhatred	द्वेषः2323
+T	एव	एवindeed	एव14
+T	हि	हिfor	हि121
+T	निर्द्वन्द्वो	निर्द्वंद्वःbeyond opposites	निर्द्वंद्वः6539
+T	बालवद्	बाल-वत्child-like	बाल0588वत्372
+T	धीमानेवमेव	धीमान्wiseएवम्thusएवindeed	धीमान्6931एवम्340एव14
+T	व्यवस्थितः	व्यवस्थितःestablished	व्यवस्थितः15747
+V	av	16.9		The passionate man wants to be rid of samsara so as to avoid pain, but the dispassionate man is without pain and feels no distress even in it.		हातुमिच्छतिसंसारंरागीदुःखजिहासया~।वीतरागोहिनिर्दुःखस्तस्मिन्नपिनखिद्यति~॥ ९ ॥	10
+T	हातुमिच्छति	हातुम्to cast offइच्छतिdesires	हातुम्57129इच्छति788
+T	संसारं	संसारम्worldly existence	संसारम्9256
+T	रागी	रागीattached	रागी6991
+T	दुःखजिहासया	दुःख-जिहासयाwith wish to escape pain	दुःख0101जिहासया542646
+T	वीतरागो	वीत-रागःfree of passion	वीत19340रागः2556
+T	हि	हिfor	हि121
+T	निर्दुःखस्	निर्दुःखःpainless	निर्दुःखः62783
+T	तस्मिन्नपि	तस्मिन्in himअपिalso	तस्मिन्1263अपि16
+T	न	नnot	न10
+T	खिद्यति	खिद्यतिis distressed	खिद्यति7431
+V	av	16.10		He who is proud about even liberation or his own body, and feels them his own, is neither a seer or a yogi. He is still just a sufferer.		यस्याभिमानोमोक्षेऽपिदेहेऽपिममतातथा~।नचज्ञानीनवायोगीकेवलंदुःखभागसौ~॥ १० ॥	13
+T	यस्याभिमानो	यस्यwhoseअभिमानःidentification	यस्य455अभिमानः22289
+T	मोक्षेऽपि	मोक्षेin liberationअपिalso	मोक्षे22128अपि16
+T	देहेऽपि	देहेin bodyअपिalso	देहे2265अपि16
+T	ममता	ममताsense of mine	ममता122077
+T	तथा	तथाlikewise	तथा325
+T	न	नnot	न10
+T	च	चand	च41
+T	ज्ञानी	ज्ञानीwise	ज्ञानी6320
+T	न	नnot	न10
+T	वा	वाor	वा414
+T	योगी	योगीyogi	योगी248
+T	केवलं	केवलम्only	केवलम्31148
+T	दुःखभागसौ	दुःख-भाज्sharing in painअसौthat	दुःख0101भाज्6832असौ10185
+V	av	16.11		If even Shiva, Vishnu or the lotus-born Brahma were your instructor, until you have forgotten everything you cannot be established within.		हरोयद्युपदेष्टातेहरिःकमलजोऽपिवा~।तथापिनतवस्वास्थ्यंसर्वविस्मरणादृते~॥ ११ ॥	11
+T	हरो	हरःShiva	हरः2Shiva3432
+T	यद्युपदेष्टा	यदिifउपदेष्टाteacher	यदि4236उपदेष्टा22468
+T	ते	तेyour	ते239
+T	हरिः	हरिःVishnu	हरिः2Vishnu770
+T	कमलजोऽपि	कमल-जःlotus-born Brahmaअपिalso	कमल0lotus1127जः6born95अपि16
+T	वा	वाor	वा414
+T	तथापि	तथाlikewiseअपिalso	तथा325अपि16
+T	न	नnot	न10
+T	तव	तेyour	ते239
+T	स्वास्थ्यं	स्वास्थ्यम्self-abiding	स्वास्थ्यम्51043
+T	सर्वविस्मरणादृते	सर्व-विस्मरणात्from forgetting allऋतेwithout	सर्व1319विस्मरणात्431528ऋते3494
+V	av	17.1	Ashtavakra:	He who is content, with purified senses, and always enjoys solitude, has gained the fruit of knowledge and the fruit of the practice of yoga too.		अष्टावक्रउवाच~।तेनज्ञानफलंप्राप्तंयोगाभ्यासफलंतथा~।तृप्तःस्वच्छेन्द्रियोनित्यमेकाकीरमतेतुयः~॥ १ ॥	13
+T	अष्टावक्र	अष्टावक्रःAshtavakra	अष्टावक्रः2186
+T	उवाच	उवाचsaid	उवाच4111
+T	तेन	तेनby him	तेन783
+T	ज्ञानफलं	ज्ञान-फलम्knowledge-fruit	ज्ञान056फलम्582
+T	प्राप्तं	प्राप्तम्attained	प्राप्तम्2974
+T	योगाभ्यासफलं	योग-अभ्यास-फलम्yoga-practice-fruit	योग070अभ्यास0357फलम्582
+T	तथा	तथाlikewise	तथा325
+T	तृप्तः	तृप्तःsatisfied	तृप्तः15244
+T	स्वच्छेन्द्रियो	सुwellअच्छ-इन्द्रियःwith clear senses	सु3130अच्छ81956इन्द्रियः264
+T	नित्यमेकाकी	नित्यम्alwaysएकाकीalone	नित्यम्3110एकाकी61299
+T	रमते	रमतेdelights	रमते7338
+T	तु	तुbut	तु123
+T	यः	यःwho	यः105

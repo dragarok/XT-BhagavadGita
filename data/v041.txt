@@ -1,80 +1,144 @@
-V	bg	7.15		The evil-doing, the deluded, the vilest men, they come not to Me, they whose wisdom is destroyed by illusion, who have embraced the nature of demons.	Mâyâ.Asuras, the opponents of the Suras or gods.	नमांदुष्कृतिनोमूढाःप्रपद्यन्तेनराधमाः~।माययाऽपहृतज्ञानाआसुरंभावमाश्रिताः~॥१५॥	10
-T	न	नnot	नparticlenotnot; no; nor; neither
-T	मां	माम्me	माम्  (मद्)pronoun, accusative singularII; we
-T	दुष्कृतिनो	दुष्कृतिनःwicked	दुष्कृतिनः  (दुष्कृतिन्)adjective, masculine nominative pluralwickedacting wickedly
-T	मूढाः	मूढाःdeluded	मूढाः  (मुह्)participle, masculine nominative pluralconfuseto become stupefied or unconscious; to be bewildered or perplexed; to err; to be mistaken
-T	प्रपद्यन्ते	प्रपद्यन्तेtake refuge in	प्रपद्यन्ते  (प्रपद्)verb: present 3rd person pluralarriveto fall or drop down from (abl.); to throw one's self down (at a person's feet); to go forwards; to resort to
-T	नराधमाः	नर-अधमाःman-lowest	नरfirst part of a compoundmana man; a male; a person; husbandअधमाः  (अधम)adjective, masculine nominative pluralworstlowest; vilest; worst; very low or vile or bad (often ifc)
-T	माययाऽपहृतज्ञाना	माययाwith illusionअपहृत-ज्ञानाःtaken away-knowledge	मायया  (माया)noun, feminine instrumental singularMâyâart; wisdom; extraordinary or supernatural power (only in the earlier language); illusionअपहृत  (अपहृ)first part of a compound (verb)take awayto snatch away; to carry off; to plunder; to removeज्ञानाः  (ज्ञान)noun, masculine nominative pluralknowledgeknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)
-T	आसुरं	आसुरम्demonic	आसुरम्  (आसुर)adjective, masculine accusative singularâsuraspiritual; divine; belonging or devoted to evil spirits; belonging or relating to the Asuras
-T	भावमाश्रिताः	भावम्stateआश्रिताःresorted to	भावम्  (भाव)noun, masculine accusative singulardispositionbecoming; being; existing; occurringआश्रिताः  (आश्रि)participle, masculine nominative pluralreachto affix; to apply anything; to join; to adhere
-T	१५॥	१५॥	
-V	bg	7.16		Fourfold in division are the righteous ones who worship me, O Arjuna; the suffering, the seeker for knowledge, the self-interested and the wise, O Lord of the Bhâratas.		चतुर्विधाभजन्तेमांजनाःसुकृतिनोऽर्जुन~।आर्तोजिज्ञासुरर्थार्थीज्ञानीचभरतर्षभ~॥ १६ ॥	10
-T	चतुर्विधा	चतुर्विधाःfourfold	चतुर्विधाः  (चतुर्विध)adjective, masculine nominative pluralquadruplefourfold; of 4 sorts or kinds
-T	भजन्ते	भजन्तेworship	भजन्ते  (भज्)verb: present 3rd person pluralworshipto divide; to distribute; to allot or apportion to (dat. or gen.); to share with (instr.)
-T	मां	माम्me	माम्  (मद्)pronoun, accusative singularII; we
-T	जनाः	जनाःpeople	जनाः  (जन)noun, masculine nominative pluralpeopleliving being; man; person; name of a man
-T	सुकृतिनोऽर्जुन	सुकृतिनःgoodअर्जुनO Arjuna	सुकृतिनः  (सुकृतिन्)adjective, masculine nominative pluralgooddoing good actions; virtuous; generous; prosperousअर्जुनnoun, masculine vocative singularArjunaa peacock; cutaneous disease; Terminalia arjuna Bedd.; name of a man
-T	आर्तो	आर्तःafflicted	आर्तः  (आर्त)adjective, masculine nominative singularafflictedfallen into (misfortune); struck by calamity; afflicted; pained
-T	जिज्ञासुरर्थार्थी	जिज्ञासुःinquisitiveअर्थ-अर्थीpurpose-desirous	जिज्ञासुः  (जिज्ञासु)adjective, masculine nominative singularinquisitivedesirous of knowing; inquiring into; examining; testingअर्थfirst part of a compoundpurposeaim; purpose; cause; motiveअर्थी  (अर्थिन्)adjective, masculine nominative singulardesirousactive; industrious; one who wants or desires anything (instr. or in comp); supplicating or entreating any one (gen.)
-T	ज्ञानी	ज्ञानीwise	ज्ञानी  (ज्ञानिन्)adjective, masculine nominative singularwiseknowing; endowed with knowledge or intelligence; wise; knowing the higher knowledge or knowledge of spirit
-T	च	चand	चconjunctionandand; both; also; moreover
-T	भरतर्षभ	भरत-ऋषभO best of the Bharatas	भरतfirst part of a compoundBhârataname of Agni (kept alive by the care of men); name of a particular Agni (father of Bharata and Bharatî); a priest; an actorऋषभnoun, masculine vocative singularbesta bull (as impregnating the flock); any male animal in general; the best or most excellent of any kind or race; the second of the seven notes of the Hindû gamut
-V	bg	7.17		Of these the wise, constantly harmonised, worshipping the One, is the best; I am supremely dear to the wise, and he is dear to Me.		तेषांज्ञानीनित्ययुक्तएकभक्तिर्विशिष्यते~।प्रियोहिज्ञानिनोऽत्यर्थमहंसचममप्रियः~॥ १७ ॥	11
-T	तेषां	तेषाम्their	तेषाम्  (तद्)pronoun, masculine genitive pluralthisthis; gleicher
-T	ज्ञानी	ज्ञानीwise	ज्ञानी  (ज्ञानिन्)adjective, masculine nominative singularwiseknowing; endowed with knowledge or intelligence; wise; knowing the higher knowledge or knowledge of spirit
-T	नित्ययुक्त	नित्य-युक्तःeternal-harmonized	नित्यfirst part of a compound (adjective)continuousinnate; native; one's own (opp. to arana); continualयुक्तः  (युज्)participle, masculine nominative singularto practice Yogato yoke or join or fasten or harness (horses or a chariot); to make ready; to prepare; to arrange
-T	एकभक्तिर्विशिष्यते	एक-भक्तिःone-devotionविशिष्यतेis excelled	एकfirst part of a compound (number)single(a)one; alone; happening only once; single of its kindभक्तिः  (भक्ति)noun, masculine nominative singularBhaktidistribution; partition; separation; a divisionविशिष्यते  (विशिष्)verb: passive present 3rd person singularexcelto distinguish; to make distinct or different; to particularize; to specify
-T	प्रियो	प्रियःdear	प्रियः  (प्रिय)adjective, masculine nominative singulardearbeloved; dear to; liked; favourite
-T	हि	हिfor	हिparticlebecausefor; because; on account of
-T	ज्ञानिनोऽत्यर्थमहं	ज्ञानिनःwiseअत्यर्थम्veryअहम्I	ज्ञानिनः  (ज्ञानिन्)adjective, masculine genitive singularwiseknowing; endowed with knowledge or intelligence; wise; knowing the higher knowledge or knowledge of spiritअत्यर्थम्adverbveryexcessivelyअहम्  (मद्)pronoun, nominative singularII; we
-T	स	सhe	स  (तद्)pronoun, masculine nominative singularhe,she,it (pers. pron.)this; gleicher
-T	च	चand	चconjunctionandand; both; also; moreover
-T	मम	ममmy	मम  (मद्)pronoun, genitive singularII; we
-T	प्रियः	प्रियःdear	प्रियः  (प्रिय)adjective, masculine nominative singulardearbeloved; dear to; liked; favourite
-V	bg	7.18		Noble are all these, but I hold the wise as verily Myself; he, Self united, is fixed on Me, the highest Path.		उदाराःसर्वएवैतेज्ञानीत्वात्मैवमेमतम्~।आस्थितःसहियुक्तात्मामामेवानुत्तमांगतिम्~॥ १८ ॥	13
-T	उदाराः	उदाराःeminent	उदाराः  (उदार)adjective, masculine nominative pluraleminenthigh; lofty; great; noble
-T	सर्व	सर्वेall	सर्वे  (सर्व)pronoun, masculine nominative pluralall(a)whole; entire; all; every
-T	एवैते	एवindeedएतेthese	एवparticleindeedso; just so; exactly so (in the sense of the later evam); indeedएते  (एतद्)pronoun, masculine nominative pluralhe,she,it (pers. pron.)this
-T	ज्ञानी	ज्ञानीwise	ज्ञानी  (ज्ञानिन्)adjective, masculine nominative singularwiseknowing; endowed with knowledge or intelligence; wise; knowing the higher knowledge or knowledge of spirit
-T	त्वात्मैव	तुbutआत्माselfएवindeed	तुparticlebutdo; now; then; butआत्मा  (आत्मन्)noun, masculine nominative singularselfthe breath; the soul; principle of life and sensation; the individual soulएवparticleindeedso; just so; exactly so (in the sense of the later evam); indeed
-T	मे	मेmy	मे  (मद्)pronoun, genitive singularII; we
-T	मतम्	मतम्thought	मतम्  (मन्)participle, neuter nominative singularthink ofto think; to believe; to imagine; to suppose
-T	आस्थितः	आस्थितःresorted to	आस्थितः  (आस्था)participle, masculine nominative singularreachto stand or remain on or by; to ascend; to mount; to stay near
-T	स	सhe	स  (तद्)pronoun, masculine nominative singularhe,she,it (pers. pron.)this; gleicher
-T	हि	हिfor	हिparticlebecausefor; because; on account of
-T	युक्तात्मा	युक्त-आत्माharmonized-self	युक्त  (युज्)first part of a compound (verb)to practice Yogato yoke or join or fasten or harness (horses or a chariot); to make ready; to prepare; to arrangeआत्मा  (आत्मन्)noun, masculine nominative singularselfthe breath; the soul; principle of life and sensation; the individual soul
-T	मामेवानुत्तमां	माम्meएवindeedअनुत्तमाम्best	माम्  (मद्)pronoun, accusative singularII; weएवparticleindeedso; just so; exactly so (in the sense of the later evam); indeedअनुत्तमाम्  (अनुत्तम)adjective, feminine accusative singularbestunsurpassed; incomparably the best or chief; excellent; excessive
-T	गतिम्	गतिम्goal	गतिम्  (गति)noun, feminine accusative singularwaygoing; moving; gait; deportment
-V	bg	7.19		At the close of many births the man full of wisdom cometh unto Me; "Vâsudeva is all." saith he, the Mahâtmâ, very difficult to find.	A name of Shrî Krishna, as the son of Vasudeva.	बहूनांजन्मनामन्तेज्ञानवान्मांप्रपद्यते~।वासुदेवःसर्वमितिसमहात्मासुदुर्लभः~॥ १९ ॥	9
-T	बहूनां	बहूनाम्many	बहूनाम्  (बहु)adjective, neuter genitive pluralmanymuch; many; abundant; great in quantity
-T	जन्मनामन्ते	जन्मनाम्of birthsअन्तेin end	जन्मनाम्  (जन्मन्)noun, neuter genitive pluralreincarnationbirth; origin; existence; lifeअन्ते  (अन्त)noun, masculine locative singularendend; limit; boundary; term
-T	ज्ञानवान्मां	ज्ञानवान्wiseमाम्me	ज्ञानवान्  (ज्ञानवत्)adjective, masculine nominative singularwiseknowing; endowed with knowledge or science; intelligent; wiseमाम्  (मद्)pronoun, accusative singularII; we
-T	प्रपद्यते	प्रपद्यतेtakes refuge in	प्रपद्यते  (प्रपद्)verb: present 3rd person singulararriveto fall or drop down from (abl.); to throw one's self down (at a person's feet); to go forwards; to resort to
-T	वासुदेवः	वासुदेवःVasudeva	वासुदेवः  (वासुदेव)noun, masculine nominative singularKrishnapatr. of Krishna; name of a king of the Pundras; name of a class of beings peculiar to the Jainas; a horse
-T	सर्वमिति	सर्वम्allइतिthus	सर्वम्  (सर्व)pronoun, neuter nominative singularall(a)whole; entire; all; everyइतिparticlesoin this manner; thus (in its original signification iti refers to something that has been said or thought); so
-T	स	सhe	स  (तद्)pronoun, masculine nominative singularthisthis; gleicher
-T	महात्मा	महात्माgreat-souled	महात्मा  (महात्मन्)adjective, masculine nominative singularnoblemagnanimous; having a great or noble nature; high-minded; noble
-T	सुदुर्लभः	सुwellदुर्लभःhard to find	सुadverbvery[ibc.] good-; [ibc.] very; quite; feinदुर्लभः  (दुर्लभ)adjective, masculine nominative singularscarcedifficult to be obtained or found; hard; scarce; rare
-V	bg	7.20		They whose wisdom hath been rent away by desires go forth to other Shining Ones, resorting to various external observances, according to their own natures.		कामैस्तैस्तैर्हृतज्ञानाःप्रपद्यन्तेऽन्यदेवताः~।तंतंनियममास्थायप्रकृत्यानियताःस्वया~॥ २० ॥	8
-T	कामैस्तैस्तैर्हृतज्ञानाः	कामैःwith desiresतैःby themतैःby themहृत-ज्ञानाःcarried away-knowledge	कामैः  (काम)noun, masculine instrumental pluraldesirewish; desire; longing; desire forतैः  (तद्)pronoun, masculine instrumental pluralthisthis; gleicherतैः  (तद्)pronoun, masculine instrumental pluralthisthis; gleicherहृत  (हृ)first part of a compound (verb)removeto take; to bear; to carry in or on; to take awayज्ञानाः  (ज्ञान)noun, masculine nominative pluralknowledgeknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)
-T	प्रपद्यन्तेऽन्यदेवताः	प्रपद्यन्तेtake refuge inअन्य-देवताःother-deities	प्रपद्यन्ते  (प्रपद्)verb: present 3rd person pluralapproachto fall or drop down from (abl.); to throw one's self down (at a person's feet); to go forwards; to resort toअन्यfirst part of a compound (pronoun)otherother; anotherदेवताः  (देवता)noun, feminine accusative pluraldeitygodhead; divinity (abstr. & concr.); image of a deity; idol
-T	तं	तम्him	तम्  (तद्)pronoun, masculine accusative singularthisthis; gleicher
-T	तं	तम्him	तम्  (तद्)pronoun, masculine accusative singularthisthis; gleicher
-T	नियममास्थाय	नियमम्niyamaआस्थायhaving resorted to	नियमम्  (नियम)noun, masculine accusative singularniyamarestraining; checking; holding back; preventingआस्थाय  (आस्था)absolutive (having ...)practiceto stand or remain on or by; to ascend; to mount; to stay near
-T	प्रकृत्या	प्रकृत्याwith nature	प्रकृत्या  (प्रकृति)noun, feminine instrumental singulardispositionthe original or natural form or condition of anything; original or primary substance (opp. to vi-kriti); cause; origin
-T	नियताः	नियताःcontrolled	नियताः  (नियम्)participle, masculine nominative pluralcontrolto stop (trans.); to hold back; to detain with; to stop (intrans.)
-T	स्वया	स्वयाown	स्वया  (स्व)adjective, feminine instrumental singularown(a)own; one's own; related; akin
-V	bg	7.21		Any devotee who seeketh to worship with faith any such aspect, I verily bestow the unswerving faith of that man.		योयोयांयांतनुंभक्तःश्रद्धयाऽर्चितुमिच्छति~।तस्यतस्याचलांश्रद्धांतामेवविदधाम्यहम्~॥ २१ ॥	12
-T	यो	यःwho	यः  (यद्)pronoun, masculine nominative singularwhowhat; which; who
-T	यो	यःwho	यः  (यद्)pronoun, masculine nominative singularwhowhat; which; who
-T	यां	याम्whom	याम्  (यद्)pronoun, feminine accusative singularwhichwhat; which; who
-T	यां	याम्whom	याम्  (यद्)pronoun, feminine accusative singularwhichwhat; which; who
-T	तनुं	तनुम्body	तनुम्  (तनु)noun, feminine accusative singularbody= tanû; the body; person; form
-T	भक्तः	भक्तःdevotee	भक्तः  (भक्त)noun, masculine nominative singularBhaktaa worshipper; votary (esp. as name of a division of the Shâktas)
-T	श्रद्धयाऽर्चितुमिच्छति	श्रद्धयाwith faithअर्चितुम्to worshipइच्छतिdesires	श्रद्धया  (श्रद्धा)noun, feminine instrumental singularfaithfaith; confidence; trustfulness; faithfulnessअर्चितुम्  (अर्च्)infinitiveworshipto shine; to praise; to sing (dat.); to recommendइच्छति  (इष्)verb: present 3rd person singulardesireto seek for; to desire; to intend; to assent
-T	तस्य	तस्यhis	तस्य  (तद्)pronoun, masculine genitive singularthisthis; gleicher
-T	तस्याचलां	तस्यhisअचलाम्unmoving	तस्य  (तद्)pronoun, masculine genitive singularthisthis; gleicherअचलाम्  (अचल)adjective, feminine accusative singularimmovablenot moving; immovable; firm
-T	श्रद्धां	श्रद्धाम्faith	श्रद्धाम्  (श्रद्धा)noun, feminine accusative singularfaithfaith; confidence; trustfulness; faithfulness
-T	तामेव	ताम्herएवindeed	ताम्  (तद्)pronoun, feminine accusative singularthisthis; gleicherएवparticleindeedso; just so; exactly so (in the sense of the later evam); indeed
-T	विदधाम्यहम्	विदधामिI ordainअहम्I	विदधामि  (विधा)verb: present 1st person singularcauseto distribute; to apportion; to grant; to bestowअहम्  (मद्)pronoun, nominative singularI; we
+V	bg	12.13		He who beareth no ill-will to any being, friendly and compassionate, without attachment and egoism, balanced in pleasure and pain, and forgiving,		अद्वेष्टासर्वभूतानांमैत्रःकरुणएवच~।निर्ममोनिरहङ्कारःसमदुःखसुखःक्षमी~॥ १३ ॥	10
+T	अद्वेष्टा	अद्वेष्टाnot hating	अ34not15द्वेष्टा6hating925
+T	सर्वभूतानां	सर्व-भूतानाम्of all-beings	सर्व13all(a)19भूतानाम्47being35
+T	मैत्रः	मैत्रःfriendly	मैत्रः6friendly3041
+T	करुण	करुणःcompassionate	करुणः6compassionate2519
+T	एव	एवindeed	एव1indeed4
+T	च	चand	च4and1
+T	निर्ममो	निर्ममःunpossessive	निर्ममः6unselfish327
+T	निरहङ्कारः	निरहंकारःunconceited	निरहंकारः6unconceited538
+T	समदुःखसुखः	सम-दुःख-सुखःequal-pain-happiness	सम13same123दुःख0sorrow101सुखः2joy53
+T	क्षमी	क्षमीpatient	क्षमी6patient2571
+V	bg	12.14		Ever content, harmonious, with the self-controlled, resolute, with mind and Reason dedicated to Me, he, My devotee, is dear to Me.	Manah.Buddhi.	सन्तुष्टःसततंयोगीयतात्मादृढनिश्चयः~।मय्यर्पितमनोबुद्धिर्योमेभक्तःसमेप्रियः~॥ १४ ॥	11
+T	सन्तुष्टः	संतुष्टःcontent	संतुष्टः15rejoice389
+T	सततं	सततम्always	सततम्3always110
+T	योगी	योगीyogi	योगी2yogin48
+T	यतात्मा	यत-आत्माcontrolled-self	यत19concentrate251आत्मा2self7
+T	दृढनिश्चयः	दृढ-निश्चयःfirm-certainty	दृढ8resolute609निश्चयः2determination541
+T	मय्यर्पितमनोबुद्धिर्यो	मयिin meअर्पित-मनः-बुद्धिःdirected-mind-intellectयःwho	मयि61I2अर्पित19direct1255मनः0mind32बुद्धिः2intelligence42यः10who5
+T	मे	मेmy	मे23mine2
+T	भक्तः	मद्-भक्तःmy-devotee	मत्13I2भक्तः2Bhakta155
+T	स	सhe	स10he,she,it (pers. pron.)3
+T	मे	मेmy	मे23I2
+T	प्रियः	प्रियःdear	प्रियः6dear127
+V	bg	12.15		He from whom the world doth not shrink away, who doth not shrink away from the world, freed from the anxieties of joy, anger, and fear, he is dear to me.		यस्मान्नोद्विजतेलोकोलोकान्नोद्विजतेचयः~।हर्षामर्षभयोद्वेगैर्मुक्तोयःसचमेप्रियः~॥ १५ ॥	11
+T	यस्मान्नोद्विजते	यस्मात्from whomनnotउद्विजतेis agitated	यस्मात्119who5न1not0उद्विजते7fear516
+T	लोको	लोकःworld	लोकः2world51
+T	लोकान्नोद्विजते	लोकात्from worldनnotउद्विजतेis agitated	लोकात्35world51न1not0उद्विजते7fear516
+T	च	चand	च4and1
+T	यः	यःwho	यः10who5
+T	हर्षामर्षभयोद्वेगैर्मुक्तो	हर्ष-अमर्ष-भय-उद्वेगैःwith joy-anger-fear-agitationsमुक्तःfreed	हर्ष0excitement599अमर्ष0anger1924भय0fear398उद्वेगैः70agitation2462मुक्तः15get rid of45
+T	यः	यःwho	यः10who5
+T	स	सhe	स10he,she,it (pers. pron.)3
+T	च	चand	च4and1
+T	मे	मेmy	मे23I2
+T	प्रियः	प्रियःdear	प्रियः6dear127
+V	bg	12.16		He who wants nothing, is pure, expert, passionless, untroubled, renouncing every undertaking, he, My devotee, is dear to Me.		अनपेक्षःशुचिर्दक्षउदासीनोगतव्यथः~।सर्वारम्भपरित्यागीयोमद्भक्तःसमेप्रियः~॥ १६ ॥	10
+T	अनपेक्षः	अनपेक्षःimpartial	अनपेक्षः6impartial2197
+T	शुचिर्दक्ष	शुचिःpureदक्षःdeft	शुचिः6clean751दक्षः6deft1363
+T	उदासीनो	उदासीनःneutral	उदासीनः6unprejudiced2453
+T	गतव्यथः	गत-व्यथःgone-agitation	गत19disappear41व्यथः2agitation3215
+T	सर्वारम्भपरित्यागी	सर्व-आरम्भ-परित्यागीall-undertaking-relinquisher	सर्व13all(a)19आरम्भ0undertaking1200परित्यागी6renouncing948
+T	यो	यःwho	यः10who5
+T	मद्भक्तः	मद्-भक्तःmy-devotee	मत्13mine2भक्तः2Bhakta155
+T	स	सhe	स10he,she,it (pers. pron.)3
+T	मे	मेmy	मे23I2
+T	प्रियः	प्रियःdear	प्रियः6dear127
+V	bg	12.17		He who neither loveth nor hateth, nor grieveth, nor desireth, renouncing good and evil, full of devotion, he is dear to Me.		योनहृष्यतिनद्वेष्टिनशोचतिनकाङ्क्षति~।शुभाशुभपरित्यागीभक्तिमान्यःसमेप्रियः~॥ १७ ॥	14
+T	यो	यःwho	यः10who5
+T	न	नnot	न1not0
+T	हृष्यति	हृष्यतिrejoices	हृष्यति7rejoice346
+T	न	नnot	न1not0
+T	द्वेष्टि	द्वेष्टिhates	द्वेष्टि7hate278
+T	न	नnot	न1not0
+T	शोचति	शोचतिgrieves	शोचति7mourn231
+T	न	नnot	न1not0
+T	काङ्क्षति	काङ्क्षतिdesires	काङ्क्षति7desire367
+T	शुभाशुभपरित्यागी	शुभ-अशुभ-परित्यागीauspicious-evil-relinquisher	शुभ8good632अशुभ8bad1140परित्यागी6renouncing948
+T	भक्तिमान्यः	भक्तिमान्devotedयःwho	भक्तिमान्6devoted1463यः10who5
+T	स	सhe	स10he,she,it (pers. pron.)3
+T	मे	मेmy	मे23mine2
+T	प्रियः	प्रियःdear	प्रियः6dear127
+V	bg	12.18		Alike to foe and friend, and also in fame and ignominy, alike in cold and heat, pleasures and pains, destitute of attachment,		समःशत्रौचमित्रेचतथामानपमानयोः~।शीतोष्णसुखदुःखेषुसमःसङ्गविवर्जितः~॥ १८ ॥	10
+T	समः	समःequal	समः10impartial113
+T	शत्रौ	शत्रौin enemy	शत्रौ22enemy749
+T	च	चand	च4and1
+T	मित्रे	मित्रेin friend	मित्रे22friend1478
+T	च	चand	च4and1
+T	तथा	तथाlikewise	तथा3so25
+T	मानपमानयोः	मान-अवमानयोःin honour-dishonours	मान0honor404अवमानयोः139dishonor865
+T	शीतोष्णसुखदुःखेषु	शीत-उष्ण-सुख-दुःखेषुin cold-heat-happiness-pains	शीत0coldness799उष्ण0hotness814सुख0joy150दुःखेषु67sorrow97
+T	समः	समःequal	समः10imperturbable113
+T	सङ्गविवर्जितः	सङ्ग-विवर्जितःattachment-avoided	सङ्ग0attachment413विवर्जितः15refrain from741
+V	bg	12.19		Taking equally praise and reproach, silent, wholly content with what cometh, homeless, firm in mind, full of devotion, that man is dear to Me.		तुल्यनिन्दास्तुतिर्मौनीसन्तुष्टोयेनकेनचित्~।अनिकेतःस्थिरमतिर्भक्तिमान्मेप्रियोनरः~॥ १९ ॥	7
+T	तुल्यनिन्दास्तुतिर्मौनी	तुल्य-निन्दा-स्तुतिःequal-blame-praiseमौनीtaciturn	तुल्य8equal608निन्दा0blame1079स्तुतिः2praise1596मौनी6taciturn3045
+T	सन्तुष्टो	संतुष्टःcontent	संतुष्टः15rejoice389
+T	येनकेनचित्	येनby whichकेनचित्someone	येन102which5केनचित्102any(a)57
+T	अनिकेतः	अनिकेतःdispossessed	अनिकेतः6dispossessed2216
+T	स्थिरमतिर्भक्तिमान्मे	स्थिर-मतिःsteady-mindभक्तिमान्devotedमेmy	स्थिर8firm808मतिः2decision456भक्तिमान्6devoted1463मे23I2
+T	प्रियो	प्रियःdear	प्रियः6dear127
+T	नरः	नरःman	नरः2man224
+V	bg	12.20		They verily who partake of this life-giving wisdom as taught herein, endued with faith, I their supreme Object, devotees, they are surpassingly dear to Me.	Amrita-Dharma.	येतुधर्म्यामृतमिदंयथोक्तंपर्युपासते~।श्रद्दधानामत्परमाभक्तास्तेऽतीवमेप्रियाः~॥ २० ॥	10
+T	ये	येwho	ये31who5
+T	तु	तुbut	तु1but23
+T	धर्म्यामृतमिदं	धर्म्य-अमृतम्righteous-immortalइदम्this	धर्म्य8lawful1878अमृतम्11ambrosia365इदम्24this28
+T	यथोक्तं	यथाasउक्तम्said	यथा1as49उक्तम्81describe11
+T	पर्युपासते	पर्युपासतेworships	पर्युपासते7worship543
+T	श्रद्दधाना	श्रद्दधानाःfaithing	श्रद्दधानाः82believe564
+T	मत्परमा	मद्-परमाःmy-supreme	मत्13I2परमाः28devoted(p)98
+T	भक्तास्तेऽतीव	भक्ताःdevoteesतेtheyअतीवvery	भक्ताः20Bhakta155ते31he,she,it (pers. pron.)3अतीव3very1806
+T	मे	मेmy	मे23I2
+T	प्रियाः	प्रियाःdear	प्रियाः28dear127
+V	bg	13.1	Arjuna said:	Matter and Spirit, even the Field and the Knower of the Field, wisdom and that which ought to be known, these I fain would learn, O Keshava.	Prakriti and Purusha.	अर्जुनउवाच~।प्रकृतिंपुरुषंचैवक्षेत्रंक्षेत्रज्ञमेवच~।एतद्वेदितुमिच्छामिज्ञानंज्ञेयंचकेशव~॥ १ ॥	13
+T	अर्जुन	अर्जुनःArjuna	अर्जुनः2Arjuna87
+T	उवाच	उवाचsaid	उवाच41say11
+T	प्रकृतिं	प्रकृतिम्nature	प्रकृतिम्3678
+T	पुरुषं	पुरुषम्person	पुरुषम्9man81
+T	चैव	चandएवindeed	च4and1एव1indeed4
+T	क्षेत्रं	क्षेत्रम्field	क्षेत्रम्5275
+T	क्षेत्रज्ञमेव	क्षेत्रज्ञमेव	
+T	च	चand	च4and1
+T	एतद्वेदितुमिच्छामि	एतद्वेदितुमिच्छामि	
+T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्1129
+T	ज्ञेयं	ज्ञेयम्to be known	ज्ञेयम्5934
+T	च	चand	च4and1
+T	केशव	केशवO Keshava	केशव16Krishna402
+V	bg	13.2	The Blessed Lord said:	This body, son of Kuntî, is called the Field; that which knoweth it is called the Knower of the Field by the Sages.		श्रीभगवानुवाच~।इदंशरीरंकौन्तेयक्षेत्रमित्यभिधीयते~।एतद्योवेत्तितंप्राहुःक्षेत्रज्ञइतितद्विदः~॥ २ ॥	12
+T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री0mister73भगवान्2Krishna67उवाच41say11
+T	इदं	इदम्this	इदम्17this28
+T	शरीरं	शरीरम्body	शरीरम्5body177
+T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेय16Arjuna90
+T	क्षेत्रमित्यभिधीयते	क्षेत्रम्fieldइतिthusअभिधीयतेis called	क्षेत्रम्5field275इति1so17अभिधीयते37name504
+T	एतद्यो	एतत्thisयःwho	एतत्24this22यः10who5
+T	वेत्ति	वेत्तिknows	वेत्ति7know26
+T	तं	तम्him	तम्46he,she,it (pers. pron.)3
+T	प्राहुः	प्राहुःcalled	प्राहुः87call453
+T	क्षेत्रज्ञ	क्षेत्रज्ञःknower of the field	क्षेत्रज्ञः2672
+T	इति	इतिthus	इति1so17
+T	तद्विदः	तद्-विदःthat-know	तत्13this3विदः28conversant(p)176
+V	bg	13.3		Understand Me as the Knower of the Field in all Fields, O Bhârata. Wisdom as to the Field and the Knower of the Field, that in My opinion is the wisdom.		क्षेत्रज्ञंचापिमांविद्धिसर्वक्षेत्रेषुभारत~।क्षेत्रक्षेत्रज्ञयोर्ज्ञानंयत्तज्ज्ञानंमतंमम~॥ ३ ॥	10
+T	क्षेत्रज्ञं	क्षेत्रज्ञम्knower of the field	क्षेत्रज्ञम्9672
+T	चापि	चandअपिalso	च4and1अपि1besides6
+T	मां	माम्me	माम्38I2
+T	विद्धि	विद्धिknow!	विद्धि26know26
+T	सर्वक्षेत्रेषु	सर्व-क्षेत्रेषुin all-fields	सर्व13all(a)19क्षेत्रेषु67field275
+T	भारत	भारतO Bharata	भारत16Bhârata99
+T	क्षेत्रक्षेत्रज्ञयोर्ज्ञानं	क्षेत्र-क्षेत्रज्ञयोःof field-knowers of the fieldज्ञानम्knowledge	क्षेत्र0field617क्षेत्रज्ञयोः113672ज्ञानम्5knowledge29
+T	यत्तज्ज्ञानं	यत्whichतत्thatज्ञानम्knowledge	यत्17which5तत्17this3ज्ञानम्5knowledge29
+T	मतं	मतम्thought	मतम्29think of68
+T	मम	ममmy	मम23I2
+V	bg	13.4		What that Field is and of what nature, how modified, and whence it is, and what He is and what His powers, hear that now briefly from Me.	Kshetrajna, the Knower of the Field.	तत्क्षेत्रंयच्चयादृक्चयद्विकारियतश्चयत्~।सचयोयत्प्रभावश्चतत्समासेनमेशृणु~॥ ४ ॥	14
+T	तत्क्षेत्रं	तत्thatक्षेत्रम्field	तत्17this3क्षेत्रम्5field275
+T	यच्च	यत्whichचand	यत्17which5च4and1
+T	यादृक्	यादृश्which likeचand	यादृश्18which like2132च4and1
+T	च	चand	च4and1
+T	यद्विकारि	यत्whichविकारिchangeable	यत्17which5विकारि18changeable3122
+T	यतश्च	यतःwhenceचand	यतः4from which336च4and1
+T	यत्	यत्which	यत्17which5
+T	स	सhe	स10he,she,it (pers. pron.)3
+T	च	चand	च4and1
+T	यो	यःwho	यः10who5
+T	यत्प्रभावश्च	यद्-प्रभावःwhich-powerचand	यत्13which5प्रभावः2power2926च4and1
+T	तत्समासेन	तत्thatसमासेनbriefly	तत्24this3समासेन3concisely801
+T	मे	मेmy	मे23I2
+T	शृणु	शृणुhear!	शृणु26learn55

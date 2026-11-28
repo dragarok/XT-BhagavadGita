@@ -1,0 +1,174 @@
+861 898 935 985 1126 1161 1208 1243 1295 1352 1379 1462 1523 1588 1629 1663 1744 1797 1908 1945 1988 2038 2137 2196 2246 2262 2376 2428 2457 2570 2624 2671 2684 2822 2844 2924 2964 3003 3052 3093 3133 3198 3275 3303 3358 3428 3463 3511 3570 3610 3628 3725 3797 3859 3978 4011 4052 4092 4129 4171 4196 4251 4285 4353 4367 4412 4448 4537 4578 4613 4672 4712 4754 4797 4837 4875 4917 4959 5007 5068 5083 5129 5196 5211 5292 5336 5400 5429 5475 5610 5632 5667 5724 5787 5830 5888 5954 5975 6033 6080 6123 6148 6182 6223 6325 6390 6414 6512 6550 6641 6691 6717 6773 6784 6816 6852 6866 6903 6919 6959 6990 7034 7083 7100 7167 7216 7250 7267 7307 7340 7358 7394 7450 7493 7511 7536 7619 7667 7696 7733 7777 7830 7922 7949 7999 8069 8145 8186 8219 8261 8316 8438 8478 8518 8564 8639 8682 8721 8760 8816 8878 8918 8979 9028 9065 9083 9126 9210 9271 9329 9357 9492 9537
+1730	black; dark; dark-blue; wicked
+1731	blood; saffron; name of a city
+1732	blowing out; extinction; cessation; setting
+1733	breathing upwards; one of the five vital airs of the human body (that which is in the throat and rises upwards); the navel; an eyelash
+1734	bright; light; whitish; pure
+1735	brilliant; beautiful; glorious; superior
+1736	by force; forcibly; suddenly
+1737	by name i.e. named; called; indeed; certainly
+1738	calmness; tranquillity (esp. of mind); quiet; rest
+1739	carrying; supporting
+1740	causing to be heard; announcing; proclaiming; knowledge derived from hearing
+1741	cessation; termination; end; end of a word or sentence
+1742	change or loss of colour; excitement; irritation; aversion
+1743	choicest; valuable; precious; best
+1744	circuit; edge; border; side
+1745	circumanibulation; wandering about or through (comp.); attendance; service
+1746	circumference; compass; neighbourhood; clothes
+1747	cleanness; purity; purification (esp. from defilement caused by the death of a relation); purity of mind
+1748	cleansed; cleared; clean; pure
+1749	clear; transparent; white; stainless
+1750	clearness; brightness; pellucidnees; purity
+1751	close connection or contact with (comp.); tying or fastening together; intercourse; intimacy
+1752	close or mutual contact; touch; conjunction; mixture
+1753	coldness; chilliness; stiffness; inactivity
+1754	colouring
+1755	coming together; meeting or a place of meeting; intercourse with (instr.); coming to a mutual understanding
+1756	comparison; resemblance; equality; similarity
+1757	complaint; lamentation
+1758	completion; end; the emancipation of the soul from bodily existence; exemption from further transmigration
+1759	confidence; trust; reliance; faith or belief in
+1760	confounded; confused; agitated; flurried
+1761	cotton
+1762	counter-order; suspension of a general prohibition in a particular case; an exception to an exception; return to the original state
+1763	criminal action
+1764	dark; appertaining to or affected by the quality tamas; ignorant; various
+1765	dejectedness; melancholy; despair
+1766	delight; pleasure; gladness; joy
+1767	density; thickness; grossness; massiveness
+1768	derived from the Veda or tradition
+1769	desire of abandoning or giving up
+1770	desire of enjoying anything; wish to eat; appetise; hunger
+1771	despair; complete indifference; disregard of worldly objects; loathing
+1772	detailled explanation
+1773	dirt; filth; dust; impurity (physical and moral)
+1774	disjunction; separation from a lover; unfitness; unsuitableness
+1775	dislike; abhorrence; disgust
+1776	disrespect; dishonour; ignominy; contempt
+1777	dissolution; reabsorption; destruction; annihilation
+1778	distant; far; remote; long (away)
+1779	distraction
+1780	distribution; transposition (of words); arrangement or disposition (of the 3 sacred fires)
+1781	dominion; supremacy; power; might (whether human or supernatural)
+1782	dragged or drawn apart; remote; distant; a long way off
+1783	drawing back (troops from a battle); retreat; withdrawal (esp. of the senses from external objects); abstraction
+1784	dried; dried up; dry; arid
+1785	duality; duplicity; dualism; doubt
+1786	duly; properly; rightly; suitably
+1787	dumb; speechless; mute; silent
+1788	earth; territory; country; position
+1789	easily; pleasantly
+1790	eating with a relish; tasting; enjoying; flavour
+1791	edge; border; margin; verge
+1792	effort; exertion (of bodily or mental power); trouble; labour
+1793	egotism
+1794	eight-fold; in eight parts or sections
+1795	election; wish; request; boon
+1796	elsewhere; in another place (with abl.); on another occasion; at another time than
+1797	elsewhere; on the other hand; else
+1798	emitting; exhaling; vomiting
+1799	end of the Veda (= "complete knowledge of the Veda")
+1800	endowed with such qualities; such
+1801	enjoyment; eating; consuming; using
+1802	enmity; hostility; animosity; grudge
+1803	eternal; constant; perpetual; all
+1804	ever; always; indeed; certainly
+1805	evil; misfortune; ill-luck; trouble
+1806	exceedingly; very; excessively; too
+1807	existence; generation; origin; production
+1808	extraordinary; supernatural; wonderful; unerforschlich
+1809	far away
+1810	fearful; terrific; terrible; tremendous
+1811	fight; war; (in astron.) opposition; conflict of the planets
+1812	fighting
+1813	fire; sacrificial fire (of three kinds); the number three; the god of fire
+1814	fixing; setting up; raising; erecting
+1815	flame; illumination; causing a flame to blaze; burnt rice
+1816	flowing; flow; current
+1817	foam; froth; scum; moisture of the lips
+1818	food or victuals; boiled rice; bread corn; food in a mystical sense (or the lowest form in which the supreme soul is manifested)
+1819	for; because of
+1820	form; figure; shape; stature
+1821	free from apprehension or perplexity; easy in mind
+1822	free from deceit or ambiguity; undisputed; exact; honest
+1823	free from egotism; unselfish; humble
+1824	free from fear or pain; not feeling or causing pain
+1825	free from thirst; free from desire; not desirous of (comp.)
+1826	free of thirst
+1827	freedom from disease; health; a particular ceremony
+1828	further away; further on; towards; above
+1829	gift; present; donation; nuptial fee
+1830	glorious; powerful
+1831	glow; scorching; heat; pain
+1832	going; setting off; journey; march
+1833	grass; sacred grass used at certain religious ceremonies; rope; name of a son of Vasu Uparicara
+1834	gravel; grit; shingle; gravelly mould or soil (mostly pl.)
+1835	happy; prosperous
+1836	having an end or term; limited; perishable; containing a word which has the meaning of anta
+1837	having an unformed mind; stupid
+1838	having ears; possessed of knowledge; learned; having the Veda as source or authority
+1839	having faults; faulty; defective; blemished
+1840	having no beginning
+1841	having no qualities; having no cord; bad; vicious
+1842	herb
+1843	high; lofty; great; noble
+1844	hindmost; last; latest; worst
+1845	hoiho!!
+1846	hot; warm; passionate; pungent
+1847	how many?
+1848	immediately; without interruption
+1849	impatience; anger; wrath
+1850	imposing (as of a foot); an appendage
+1851	in 3 ways; in 3 parts; in 3 places; triply
+1852	in 7 parts
+1853	in one; in one and the same; in one place; in the same place
+1854	in vain; uselessly; to no purpose; wrongly
+1855	in various ways; name often
+1856	incomplete
+1857	inconceivable; surpassing thought
+1858	incontinence; intemperance
+1859	incorrectly
+1860	indeed; a kind of bîja; thus
+1861	infinity; eternity; immortality; future happiness
+1862	inner part; interior; inside; middle
+1863	innumerable
+1864	instantly; at once
+1865	intention to injure; insidiousness; high opinion of one's self; self-conceit
+1866	intentness or concentration on one object
+1867	intervention; obstacle
+1868	intuitive knowledge; intuition
+1869	invisible; latent; not fit to be seen
+1870	invisible; unobserved; unmarked; not indicated
+1871	isolation; abstraction; detachment of the soul from matter or further transmigrations
+1872	jest; joke; derision
+1873	joy; gladness; complacency; sympathy in joy
+1874	keeping back; warding off; prevention; repulsion (of a disease)
+1875	knowing; familiar with (chiefly in comp.); intelligent; having a soul
+1876	knowing; intelligent; wise; clever
+1877	large; thick; massive; big
+1878	legal; legitimate; usual; customary
+1879	light; splendour; radiance; beautiful appearance
+1880	livelihood; business; profession (esp. that of a Vaishya); (sometimes pl.) an account of anything that has happened
+1881	look; shape; appearance; pleasure
+1882	looking; seeing; beholding; sight
+1883	looseness; laxity; flaccidity; decrease
+1884	loss of consciousness; mental confusion; bewilderment; embarrassment
+1885	lowness; miserable state; depression
+1886	making thin; attenuation; paring
+1887	man; people; human being; a hero
+1888	measure (of any kind); quantity; duration; number
+1889	measure; scale; standard; measure of any kind (as size)
+1890	measuring; measure; reach; extent
+1891	mental vigour or power; intelligence; prudence; wisdom
+1892	mention; making mention of; speech; report
+1893	might; power; majesty; dignity
+1894	mind; heart
+1895	minute; diminutive; tiny; very small
+1896	mixing together; commingling; intermixture; the offspring of a mixed marriage
+1897	most splendid or beautiful; most beautiful of or among
+1898	moving to and fro; unsteady; flickering; inconstant
+1899	mud; mire; dirt; clay
+1900	muttering prayers; repeating in a murmuring tone passages from scripture or charms or names of a deity; muttered prayer or spell
+1901	mutual; each other's; like one another
+1902	name of Arjuna; name of Krishna; Terminalia Arjuna

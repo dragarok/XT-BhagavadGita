@@ -1,64 +1,147 @@
-V	bg	18.38		That which from the union of the senses with their objects at first is as nectar, but in the end is like venom, that pleasure is accounted passionate.		विषयेन्द्रियसंयोगाद्यत्तदग्रेऽमृतोपमम्~।परिणामेविषमिवतत्सुखंराजसंस्मृतम्~॥ ३८ ॥	6
-T	विषयेन्द्रियसंयोगाद्यत्तदग्रेऽमृतोपमम्	विषय-इन्द्रिय-संयोगात्from sense-object-sense-contactयत्whichतत्thatअग्रेin tipअमृत-उपमम्immortal-equal	विषयfirst part of a compoundsphere (of influence or activity); dominion; kingdom; territoryइन्द्रियfirst part of a compoundpower; force; the quality which belongs especially to the mighty Indra; exhibition of powerसंयोगात्  (संयोग)noun, masculine ablative singularconjunction; combination; union; absorptionयत्  (यद्)pronoun, neuter nominative singularwhat; which; whoतत्  (तद्)pronoun, neuter nominative singularthis; gleicherअग्रे  (अग्र)noun, neuter locative singularforemost point or part; tip; front; uppermost partअमृतfirst part of a compoundcollective body of immortals; world of immortality; heaven; eternityउपमम्  (उपम)adjective, neuter nominative singularequal; similar; resembling; like
-T	परिणामे	परिणामेin change	परिणामे  (परिणाम)noun, masculine locative singularchange; alteration; transformation into (instr.); development
-T	विषमिव	विषम्poisonइवlike	विषम्  (विष)noun, neuter nominative singularpoison; bane; anything actively pernicious; a particular vegetable poisonइवparticlelike; in the same manner as (in this sense = yathâ); as it were; as if
-T	तत्सुखं	तत्thatसुखम्happiness	तत्  (तद्)pronoun, neuter nominative singularthis; gleicherसुखम्  (सुख)noun, neuter nominative singularease; easiness; comfort; prosperity
-T	राजसं	राजसम्passionate	राजसम्  (राजस)adjective, neuter nominative singularbelonging or relating to the quality rajas; endowed with or influenced by the quality of passion
-T	स्मृतम्	स्मृतम्remembered	स्मृतम्  (स्मृ)participle, neuter nominative singularto remember; to recollect; to bear in mind; to think of
-V	bg	18.39		That pleasure which both at first and afterwards is delusive of the self, arising from sleep, indolence and heedlessness, that is declared dark.		यदग्रेचानुबन्धेचसुखंमोहनमात्मनः~।निद्रालस्यप्रमादोत्थंतत्तामसमुदाहृतम्~॥ ३९ ॥	7
-T	यदग्रे	यत्whichअग्रेin tip	यत्  (यद्)pronoun, neuter nominative singularwhat; which; whoअग्रे  (अग्र)noun, neuter locative singularforemost point or part; tip; front; uppermost part
-T	चानुबन्धे	चandअनुबन्धेin consequence	चconjunctionand; both; also; moreoverअनुबन्धे  (अनुबन्ध)noun, masculine locative singularconsequencebinding; connection; attachment; encumbrance
-T	च	चand	चconjunctionand; both; also; moreover
-T	सुखं	सुखम्happiness	सुखम्  (सुख)noun, neuter nominative singularease; easiness; comfort; prosperity
-T	मोहनमात्मनः	मोहनम्confusingआत्मनःof self	मोहनम्  (मोहन)adjective, neuter nominative singularconfusingdepriving of consciousness; bewildering; confusing; perplexingआत्मनः  (आत्मन्)noun, masculine genitive singularthe breath; the soul; principle of life and sensation; the individual soul
-T	निद्रालस्यप्रमादोत्थं	निद्रा-आलस्य-प्रमाद-उत्थम्sleep-sloth-heedlessness-standing up	निद्राfirst part of a compoundsleep; slumber; sleepiness; slothआलस्यfirst part of a compoundidleness; sloth; want of energyप्रमादfirst part of a compoundintoxication; madness; insanity; negligenceउत्थम्  (उत्थ)adjective, neuter nominative singular(generally ifc.) standing up; rising; arising; coming forth
-T	तत्तामसमुदाहृतम्	तत्thatतामसम्dullउदाहृतम्declared	तत्  (तद्)pronoun, neuter nominative singularthis; gleicherतामसम्  (तामस)adjective, neuter nominative singulardark; appertaining to or affected by the quality tamas; ignorant; variousउदाहृतम्  (उदाहृ)participle, neuter nominative singularto set up; to put up; to relate; to declare
-V	bg	18.40		There is not an entity, either on the earth or again in heaven among the Shining Ones, that is liberated from these three qualities, born of Matter.	Gunas.Prakriti.	नतदस्तिपृथिव्यांवादिविदेवेषुवापुनः~।सत्त्वंप्रकृतिजैर्मुक्तंयदेभिःस्यात्त्रिभिर्गुणैः~॥ ४० ॥	12
-T	न	नnot	नparticlenot; no; nor; neither
-T	तदस्ति	तत्thatअस्तिis	तत्  (तद्)pronoun, neuter nominative singularthis; gleicherअस्ति  (अस्)verb: present 3rd person singularto be; to live; to exist; to be present
-T	पृथिव्यां	पृथिव्याम्in earth	पृथिव्याम्  (पृथिवी)noun, feminine locative singularthe earth or wide world; land; ground; soil
-T	वा	वाor	वाconjunctioneither - or; on the one side - on the other side; optionally
-T	दिवि	दिविin heaven	दिवि  (दिव्)noun, masculine locative singularthe sky; heaven
-T	देवेषु	देवेषुin gods	देवेषु  (देव)noun, masculine locative plurala deity; god; (rarely applied to) evil demons; the gods as the heavenly or shining ones
-T	वा	वाor	वाconjunctioneither - or; on the one side - on the other side; optionally
-T	पुनः	पुनःagain	पुनः  (पुनर्)adverbback; home; in an opposite direction; again and again
-T	सत्त्वं	सत्त्वम्goodness	सत्त्वम्  (सत्त्व)noun, neuter nominative singularbeing; existence; reality; true essence
-T	प्रकृतिजैर्मुक्तं	प्रकृति-जैःnature-bornमुक्तम्freed	प्रकृतिfirst part of a compoundthe original or natural form or condition of anything; original or primary substance (opp. to vi-kriti); cause; originजैः  (ज)adjective, masculine instrumental pluralifc. born or descended from; produced or caused by; born or produced in or at or upon; growing inमुक्तम्  (मुच्)participle, neuter nominative singularto loose; to let loose; to release; to liberate from
-T	यदेभिः	यत्whichएभिःby these	यत्  (यद्)pronoun, neuter nominative singularwhat; which; whoएभिः  (इदम्)pronoun, masculine instrumental pluralthis; (near deictic pronoun in Vedic)
-T	स्यात्त्रिभिर्गुणैः	स्यात्should beत्रिभिःthreeगुणैःwith qualities	स्यात्  (अस्)verb: present optative 3rd person singularto be; to live; to exist; to be presentत्रिभिः  (त्रि)number, masculine instrumental pluralthreeगुणैः  (गुण)noun, masculine instrumental pluralpropertya single thread or strand of a cord or twine; string or thread; rope; a garland
-V	bg	18.41		Of Brâhmanas, Kshattriyas, Vaishyas and Shûdras, O Parantapa, the duties have been distributed, according to the qualities born of their own natures.	Karma; it is action arising from the nature fashioned by past thoughts and desires.Gunas.	ब्राह्मणक्षत्रियविशांशूद्राणांचपरन्तप~।कर्माणिप्रविभक्तानिस्वभावप्रभवैर्गुणैः~॥ ४१ ॥	7
-T	ब्राह्मणक्षत्रियविशां	ब्राह्मण-क्षत्रिय-विशाम्of brahmin-warrior-enters	ब्राह्मणfirst part of a compoundone who has divine knowledge (sometimes applied to Agni); a Brâhmanक्षत्रियfirst part of a compounda member of the military or reigning order; a red horse; name of a peopleविशाम्  (विश्)noun, feminine genitive plurala settlement; homestead; house; dwelling
-T	शूद्राणां	शूद्राणाम्of labourers	शूद्राणाम्  (शूद्र)noun, masculine genitive plurala Shûdra; a man of the fourth or lowest of the four original classes or castes; a man of mixed origin; name of a Brâhman
-T	च	चand	चconjunctionand; both; also; moreover
-T	परन्तप	परंतपO scorcher of foes	परंतपadjective, masculine vocative singulardestroying foes (said of heroes)
-T	कर्माणि	कर्माणिactions	कर्माणि  (कर्मन्)noun, neuter nominative pluralact; action; performance; business
-T	प्रविभक्तानि	प्रविभक्तानिseparated	प्रविभक्तानि  (प्रविभज्)participle, neuter nominative pluralto separate; to divide; to distribute; to apportion
-T	स्वभावप्रभवैर्गुणैः	स्वभाव-प्रभवैःwith own nature-originsगुणैःwith qualities	स्वभावfirst part of a compoundnative place; own condition or state of being; natural state or constitution; innate or inherent dispositionप्रभवैः  (प्रभव)noun, masculine instrumental pluralproduction; source; origin; cause of existence (as father or mother)गुणैः  (गुण)noun, masculine instrumental plurala single thread or strand of a cord or twine; string or thread; rope; a garland
-V	bg	18.42		Serenity, self-restraint, austerity, purity, forgiveness and also uprightness, wisdom, knowledge, belief in God, are the Brâhmana duty, born of his own nature.	Karma.	शमोदमस्तपःशौचंक्षान्तिरार्जवमेवच~।ज्ञानंविज्ञानमास्तिक्यंब्रह्मकर्मस्वभावजम्~॥ ४२ ॥	9
-T	शमो	शमःcalm	शमः  (शम)noun, masculine nominative singulartranquillity; rest; equanimity; quietism
-T	दमस्तपः	दमःself-controlतपःausterity	दमः  (दम)noun, masculine nominative singularself-restraint; selfcontrol; self-command; tamingतपः  (तपस्)noun, neuter nominative singularwarmth; heat; pain; suffering
-T	शौचं	शौचम्purity	शौचम्  (शौच)noun, neuter nominative singularcleanness; purity; purification (esp. from defilement caused by the death of a relation); purity of mind
-T	क्षान्तिरार्जवमेव	क्षान्तिःpatienceआर्जवम्uprightnessएवindeed	क्षान्तिः  (क्षान्ति)noun, feminine nominative singularpatient waiting for anything; patience; forbearance; enduranceआर्जवम्  (आर्जव)noun, neuter nominative singularstraightness; straight direction; rectitude; propriety of act or observanceएवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	च	चand	चconjunctionand; both; also; moreover
-T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्  (ज्ञान)noun, neuter nominative singularknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)
-T	विज्ञानमास्तिक्यं	विज्ञानम्realizationआस्तिक्यम्belief in God	विज्ञानम्  (विज्ञान)noun, neuter nominative singularthe act of distinguishing or discerning; understanding; comprehending; recognizingआस्तिक्यम्  (आस्तिक्य)noun, neuter nominative singularbelief in God; piety; faithfulness; a believing nature or disposition
-T	ब्रह्मकर्म	ब्रह्म-कर्मBrahman-action	ब्रह्म  (ब्रह्मन्)first part of a compoundpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)कर्म  (कर्मन्)noun, neuter nominative singularact; action; performance; business
-T	स्वभावजम्	स्वभाव-जम्own nature-born	स्वभावfirst part of a compoundnative place; own condition or state of being; natural state or constitution; innate or inherent dispositionजम्  (ज)adjective, neuter nominative singularifc. born or descended from; produced or caused by; born or produced in or at or upon; growing in
-V	bg	18.43		Prowess, splendour, firmness, dexterity, and also not flying from battle, generosity, the nature of a ruler, are the Kshattriya duty, born of his own nature.	Karma.	शौर्यंतेजोधृतिर्दाक्ष्यंयुद्धेचाप्यपलायनम्~।दानमीश्वरभावश्चक्षात्रंकर्मस्वभावजम्~॥ ४३ ॥	9
-T	शौर्यं	शौर्यम्heroism	शौर्यम्  (शौर्य)noun, neuter nominative singularheroism; valour; prowess; might
-T	तेजो	तेजःsplendour	तेजः  (तेजस्)noun, neuter nominative singularthe sharp edge (of a knife etc.); point or top of a flame or ray; glow; glare
-T	धृतिर्दाक्ष्यं	धृतिःfirmnessदाक्ष्यम्cleverness	धृतिः  (धृति)noun, feminine nominative singularholding; seizing; keeping; supportingदाक्ष्यम्  (दाक्ष्य)noun, neuter nominative singularcleverness; skill; fitness; capability
-T	युद्धे	युद्धेin battle	युद्धे  (युद्ध)noun, neuter locative singularfight; war; (in astron.) opposition; conflict of the planets
-T	चाप्यपलायनम्	चandअपिalsoअपलायनम्courage	चconjunctionand; both; also; moreoverअपिparticlealso; moreover; besides; assuredlyअपलायनम्  (अपलायन)noun, neuter nominative singularcouragenot fleeing; braveness
-T	दानमीश्वरभावश्च	दानम्givingईश्वर-भावःLord-stateचand	दानम्  (दान)noun, neuter nominative singularthe act of giving; giving in marriage; giving up; communicatingईश्वरfirst part of a compounda husband; God; the Supreme Being; kingभावः  (भाव)noun, masculine nominative singularbecoming; being; existing; occurringचconjunctionand; both; also; moreover
-T	क्षात्रं	क्षत्र-कर्मdominion-action	क्षत्रfirst part of a compounddominion; supremacy; power; might (whether human or supernatural)कर्म  (कर्मन्)noun, neuter nominative singularact; action; performance; business
-T	कर्म	कर्मaction	कर्म  (कर्मन्)noun, neuter nominative singularact; action; performance; business
-T	स्वभावजम्	स्वभाव-जम्own nature-born	स्वभावfirst part of a compoundnative place; own condition or state of being; natural state or constitution; innate or inherent dispositionजम्  (ज)adjective, neuter nominative singularifc. born or descended from; produced or caused by; born or produced in or at or upon; growing in
-V	bg	18.44		Ploughing, protection of kine, and trade are the Vaishya duty, born of his own nature. Action of the nature of service is the Shûdra duty, born of his own nature.	Karma.Karma.	कृषिगौरक्ष्यवाणिज्यंवैश्यकर्मस्वभावजम्~।परिचर्यात्मकंकर्मशूद्रस्यापिस्वभावजम्~॥ ४४ ॥	7
-T	कृषिगौरक्ष्यवाणिज्यं	कृषि-गोरक्ष्य-वाणिज्यम्ploughing-ûkshyâtta-business	कृषिfirst part of a compoundploughing; cultivation of the soil; agriculture; cultivation of the soil personifiedगोरक्ष्यfirst part of a compoundûkshyâtta; name of a localityवाणिज्यम्  (वाणिज्य)noun, neuter nominative singularbusiness
-T	वैश्यकर्म	वैश्य-कर्मmerchant-action	वैश्यfirst part of a compounda peasant; agriculturist; man of the third class or caste (whose business was trade as well as agriculture); name of a peopleकर्म  (कर्मन्)noun, neuter nominative singularact; action; performance; business
-T	स्वभावजम्	स्वभाव-जम्own nature-born	स्वभावfirst part of a compoundnative place; own condition or state of being; natural state or constitution; innate or inherent dispositionजम्  (ज)adjective, neuter nominative singularifc. born or descended from; produced or caused by; born or produced in or at or upon; growing in
-T	परिचर्यात्मकं	परिचर्या-आत्मकम्circumanibulation-of the nature of	परिचर्याfirst part of a compoundcircumanibulation; wandering about or through (comp.); attendance; serviceआत्मकम्  (आत्मक)adjective, neuter nominative singular(ifc.) having the nature of
-T	कर्म	कर्मaction	कर्म  (कर्मन्)noun, neuter nominative singularact; action; performance; business
-T	शूद्रस्यापि	शूद्रस्यof labourerअपिalso	शूद्रस्य  (शूद्र)noun, masculine genitive singulara Shûdra; a man of the fourth or lowest of the four original classes or castes; a man of mixed origin; name of a Brâhmanअपिparticlealso; moreover; besides; assuredly
-T	स्वभावजम्	स्वभाव-जम्own nature-born	स्वभावfirst part of a compoundnative place; own condition or state of being; natural state or constitution; innate or inherent dispositionजम्  (ज)adjective, neuter nominative singularifc. born or descended from; produced or caused by; born or produced in or at or upon; growing in
+V	av	18.47		The man who is free from doubts and whose mind is free does not bother about means of liberation. Whether seeing, hearing, feeling smelling or tasting, he lives at ease.		नमुक्तिकारिकांधत्तेनिःशङ्कोयुक्तमानसः~।पश्यञ्छृण्वन्स्पृशञ्जिघ्रन्नश्नन्नास्तेयथासुखम्~॥ ४७ ॥	9
+T	न	नnot	न10
+T	मुक्तिकारिकां	मुक्ति-कारिकाम्liberation-performer	मुक्ति02008कारिकाम्362534
+T	धत्ते	धत्तेputs	धत्ते71379
+T	निःशङ्को	निःशङ्कःfearless	निःशङ्कः62756
+T	युक्तमानसः	युक्त-मानसःwith mind composed	युक्त1937मानसः2249
+T	पश्यञ्छृण्वन्	पश्यन्seeingशृण्वन्hearing	पश्यन्4018शृण्वन्4055
+T	स्पृशञ्	स्पृशन्touching	स्पृशन्40580
+T	जिघ्रन्नश्नन्नास्ते	जिघ्रन्smellingअश्नन्eatingआस्तेsits	जिघ्रन्40527अश्नन्40270आस्ते7125
+T	यथासुखम्	यथासुखम्as it pleases	यथासुखम्3261
+V	av	18.48		He whose mind is pure and undistracted from the simple hearing of the Truth sees neither something to do nor something to avoid nor a cause for indifference.		वस्तुश्रवणमात्रेणशुद्धबुद्धिर्निराकुलः~।नैवाचारमनाचारमौदास्यंवाप्रपश्यति~॥ ४८ ॥	5
+T	वस्तुश्रवणमात्रेण	वस्तु-श्रवण-मात्रेणwith just hearing the truth	वस्तु0416श्रवण02055मात्रेण52103
+T	शुद्धबुद्धिर्निराकुलः	शुद्ध-बुद्धिःpure in mindनिराकुलःuntroubled	शुद्ध81748बुद्धिः242निराकुलः6938
+T	नैवाचारमनाचारमौदास्यं	नnotएवindeedआचारम्conductअनाचारम्misconductऔदास्यम्indifference	न10एव14आचारम्9872अनाचारम्92209औदास्यम्112508
+T	वा	वाor	वा414
+T	प्रपश्यति	प्रपश्यतिbeholds	प्रपश्यति7703
+V	av	18.49		The straightforward person does whatever arrives to be done, good or bad, for his actions are like those of a child.		यदायत्कर्तुमायातितदातत्कुरुतेऋजुः~।शुभंवाप्यशुभंवापितस्यचेष्टाहिबालवत्~॥ ४९ ॥	13
+T	यदा	यदाwhen	यदा486
+T	यत्	यत्which	यत्245
+T	कर्तुमायाति	कर्तुम्to doआयातिcomes	कर्तुम्5713आयाति7308
+T	तदा	तदाthen	तदा385
+T	तत्कुरुते	तत्thatकुरुतेdoes	तत्243कुरुते713
+T	ऋजुः	ऋजुःupright	ऋजुः62494
+T	शुभं	शुभम्auspicious	शुभम्301026
+T	वाप्यशुभं	वाorअपिalsoअशुभम्evil	वा414अपि16अशुभम्30366
+T	वापि	वाorअपिalso	वा414अपि16
+T	तस्य	तस्यhis	तस्य453
+T	चेष्टा	चेष्टाactivity	चेष्टा12823
+T	हि	हिfor	हि121
+T	बालवत्	बाल-वत्child-like	बाल0588वत्372
+V	av	18.50		By inner freedom one attains happiness, by inner freedom one reaches the Supreme, by inner freedom one comes to absence of thought, by inner freedom to the Ultimate State.		स्वातन्त्र्यात्सुखमाप्नोतिस्वातन्त्र्याल्लभतेपरम्~।स्वातन्त्र्यान्निर्वृतिंगच्छेत्स्वातन्त्र्यात्परमंपदम्~॥ ५० ॥	11
+T	स्वातन्त्र्यात्	स्वातन्त्र्यात्from freedom	स्वातन्त्र्यात्43769
+T	सुखमाप्नोति	सुखम्happinessआप्नोतिobtains	सुखम्1153आप्नोति7134
+T	स्वातन्त्र्याल्	स्वातन्त्र्यात्from freedom	स्वातन्त्र्यात्43769
+T	लभते	लभतेobtains	लभते7121
+T	परम्	परम्supreme	परम्2430
+T	स्वातन्त्र्यान्	स्वातन्त्र्यात्from freedom	स्वातन्त्र्यात्43769
+T	निर्वृतिं	निर्वृतिम्bliss	निर्वृतिम्36941
+T	गच्छेत्	गच्छेत्should go	गच्छेत्5341
+T	स्वातन्त्र्यात्	स्वातन्त्र्यात्from freedom	स्वातन्त्र्यात्43769
+T	परमं	परमम्supreme	परमम्3098
+T	पदम्	पदम्abode	पदम्11210
+V	av	18.51		When one sees oneself as neither the doer nor the reaper of the consequences, then all mind waves come to an end.		अकर्तृत्वमभोक्तृत्वंस्वात्मनोमन्यतेयदा~।तदाक्षीणाभवन्त्येवसमस्ताश्चित्तवृत्तयः~॥ ५१ ॥	9
+T	अकर्तृत्वमभोक्तृत्वं	अकर्तृ-त्वम्doershipअभोक्तृ-त्वम्enjoyership	अ34not15कर्तृ0836त्वम्538अ34not15भोक्तृ01948त्वम्538
+T	स्वात्मनो	स्व-आत्मनःof own-self	स्व843आत्मनः327
+T	मन्यते	मन्यतेthinks	मन्यते768
+T	यदा	यदाwhen	यदा486
+T	तदा	तदाthen	तदा385
+T	क्षीणा	क्षीणाःdestroyed	क्षीणाः140274
+T	भवन्त्येव	भवन्तिareएवindeed	भवन्ति2520एव14
+T	समस्ताश्	समस्ताःwhole	समस्ताः1111574
+T	चित्तवृत्तयः	चित्त-वृत्तयःactivities of the mind	चित्त0111वृत्तयः69293
+V	av	18.52		The spontaneous unassumed behaviour of the wise is noteworthy, but not the deliberate, intentional stillness of the fool.		उच्छृङ्खलाप्यकृतिकास्थितिर्धीरस्यराजते~।नतुसस्पृहचित्तस्यशान्तिर्मूढस्यकृत्रिमा~॥ ५२ ॥	8
+T	उच्छृङ्खलाप्यकृतिका	उच्छृङ्खलाunbridledअपिalsoअकृतिकाuncontrived	उच्छृङ्खला562439अपि16अकृतिका562152
+T	स्थितिर्धीरस्य	स्थितिःsteadinessधीरस्यwise	स्थितिः12300धीरस्य4966
+T	राजते	राजतेreigns	राजते7726
+T	न	नnot	न10
+T	तु	तुbut	तु123
+T	सस्पृहचित्तस्य	सwithस्पृहा-चित्तस्यof longing-mind	स3114स्पृहा0350चित्तस्य3260
+T	शान्तिर्मूढस्य	शान्तिःpeaceमूढस्यof the fool	शान्तिः12194मूढस्य6583
+T	कृत्रिमा	कृत्रिमाartificial	कृत्रिमा56898
+V	av	18.53		The wise who are rid of imagination, unbound and with unfettered awareness may enjoy themselves in the midst of many goods, or alternatively go off to mountain caves.		विलसन्तिमहाभोगैर्विशन्तिगिरिगह्वरान्~।निरस्तकल्पनाधीराअबद्धामुक्तबुद्धयः~॥ ५३ ॥	7
+T	विलसन्ति	विलसन्तिgleam	विलसन्ति253176
+T	महाभोगैर्विशन्ति	महा-भोगैःwith great-enjoymentsविशन्तिenter	महा831भोगैः70173विशन्ति25252
+T	गिरिगह्वरान्	गिरि-गह्वरान्mountain caveses	गिरि01655गह्वरान्422588
+T	निरस्तकल्पना	निरस्त-कल्पनाःfrees of imaginings	निरस्त191401कल्पनाः202524
+T	धीरा	धीराःwise	धीराः2866
+T	अबद्धा	अबद्धाःnot bound	अ34not15बद्धाः48331
+T	मुक्तबुद्धयः	मुक्त-बुद्धयःthe free in minds	मुक्त1945बुद्धयः2042
+V	av	18.54		There is no attachment in the heart of a wise man whether he sees or pays homage to a learned brahmin, a celestial being, a holy place, a woman, a king or a friend.		श्रोत्रियंदेवतांतीर्थमङ्गनांभूपतिंप्रियम्~।दृष्ट्वासम्पूज्यधीरस्यनकापिहृदिवासना~॥ ५४ ॥	12
+T	श्रोत्रियं	श्रोत्रियम्learned brahmin	श्रोत्रियम्93258
+T	देवतां	देवताम्deity	देवताम्36535
+T	तीर्थमङ्गनां	तीर्थम्holy placeअङ्गनाम्woman	तीर्थम्112665अङ्गनाम्362160
+T	भूपतिं	भूपतिम्king	भूपतिम्91470
+T	प्रियम्	प्रियम्dear	प्रियम्33127
+T	दृष्ट्वा	दृष्ट्वाhaving seen	दृष्ट्वा1418
+T	सम्पूज्य	सम्पूज्यhaving saluted deferentially	सम्पूज्य143354
+T	धीरस्य	धीरस्यwise	धीरस्य4966
+T	न	नnot	न10
+T	कापि	काwhoअपिalso	का6327अपि16
+T	हृदि	हृदिin heart	हृदि27301
+T	वासना	वासनाlatent desire	वासना12636
+V	av	18.55		A yogi is not in the least put out even when humiliated by the ridicule of servants, sons, wives, grandchildren or other relatives.		भृत्यैःपुत्रैःकलत्रैश्चदौहित्रैश्चापिगोत्रजैः~।विहस्यधिक्कृतोयोगीनयातिविकृतिंमनाक्~॥ ५५ ॥	14
+T	भृत्यैः	भृत्यैःwith servants	भृत्यैः702992
+T	पुत्रैः	पुत्रैःwith sons	पुत्रैः70329
+T	कलत्रैश्	कलत्रैःwith wifes	कलत्रैः771307
+T	च	चand	च41
+T	दौहित्रैश्	दौहित्रैःwith daughter's sons	दौहित्रैः702725
+T	चापि	चandअपिalso	च41अपि16
+T	गोत्रजैः	गोत्र-जैःkinsmen	गोत्र01973जैः9295
+T	विहस्य	विहस्यhaving laughed loudly	विहस्य143197
+T	धिक्कृतो	धिक्कृतःscorned	धिक्कृतः62737
+T	योगी	योगीyogi	योगी248
+T	न	नnot	न10
+T	याति	यातिgoes	याति779
+T	विकृतिं	विकृतिम्change	विकृतिम्363123
+T	मनाक्	मनाक्a little	मनाक्31647
+V	av	18.56		Even when pleased he is not pleased, not suffering even when in pain. Only those like him can know the wonderful state of such a man.		संतुष्टोऽपिनसंतुष्टःखिन्नोऽपिनचखिद्यते~।तस्याश्चर्यदशांतांतांतादृशाएवजानते~॥ ५६ ॥	13
+T	संतुष्टोऽपि	संतुष्टःcontentअपिalso	संतुष्टः15389अपि16
+T	न	नnot	न10
+T	संतुष्टः	संतुष्टःcontent	संतुष्टः15389
+T	खिन्नोऽपि	खिन्नःdistressedअपिalso	खिन्नः15431अपि16
+T	न	नnot	न10
+T	च	चand	च41
+T	खिद्यते	खिद्यतेis distressed	खिद्यते37431
+T	तस्याश्चर्यदशां	तस्यhisआश्चर्य-दशाम्wondrous state	तस्य453आश्चर्य81714दशाम्36920
+T	तां	ताम्her	ताम्743
+T	तां	ताम्her	ताम्743
+T	तादृशा	तादृशाःsuch	तादृशाः28912
+T	एव	एवindeed	एव14
+T	जानते	जानतेknow	जानते2534
+V	av	18.57		It is the sense of responsibility which is samsara. The wise who are of the form of emptiness, formless, unchanging and spotless see no such thing.		कर्तव्यतैवसंसारोनतांपश्यन्तिसूरयः~।शून्याकारानिराकारानिर्विकारानिरामयाः~॥ ५७ ॥	10
+T	कर्तव्यतैव	कर्तव्य-ताdonenessएवindeed	कर्तव्य1913ता1275एव14
+T	संसारो	संसारःworldly existence	संसारः2256
+T	न	नnot	न10
+T	तां	ताम्her	ताम्743
+T	पश्यन्ति	पश्यन्तिsee	पश्यन्ति2518
+T	सूरयः	सूरयःsages	सूरयः203394
+T	शून्याकारा	शून्य-आकाराःempty in forms	शून्य8605आकाराः201270
+T	निराकारा	निराकाराःformless	निराकाराः28687
+T	निर्विकारा	निर्विकाराःchangeless	निर्विकाराः28375
+T	निरामयाः	निरामयाःuntroubled	निरामयाः281402
+V	av	18.58		Even when doing nothing the fool is agitated by restlessness, while a skilful man remains undisturbed even when doing what there is to do.		अकुर्वन्नपिसंक्षोभाद्व्यग्रःसर्वत्रमूढधीः~।कुर्वन्नपितुकृत्यानिकुशलोहिनिराकुलः~॥ ५८ ॥	11
+T	अकुर्वन्नपि	अकुर्वान्not actingअपिalso	अकुर्वान्62148अपि16
+T	संक्षोभाद्	संक्षोभात्from upheaval	संक्षोभात्353268
+T	व्यग्रः	व्यग्रःdistracted	व्यग्रः61532
+T	सर्वत्र	सर्वत्रeverywhere	सर्वत्र3105
+T	मूढधीः	मूढ-धीःthe deluded	मूढ1983धीः2279
+T	कुर्वन्नपि	कुर्वन्doingअपिalso	कुर्वन्4013अपि16
+T	तु	तुbut	तु123
+T	कृत्यानि	कृत्यानिduties	कृत्यानि55667
+T	कुशलो	कुशलःskilful	कुशलः61315
+T	हि	हिfor	हि121
+T	निराकुलः	निराकुलःuntroubled	निराकुलः6938
+V	av	18.59		Happy he stands, happy he sits, happy sleeps and happy he comes and goes. Happy he speaks, and happy he eats. Such is the life of a man at peace.		सुखमास्तेसुखंशेतेसुखमायातियातिच~।सुखंवक्तिसुखंभुङ्क्तेव्यवहारेऽपिशान्तधीः~॥ ५९ ॥	12
+T	सुखमास्ते	सुखम्happilyआस्तेsits	सुखम्3182आस्ते7125
+T	सुखं	सुखम्happily	सुखम्3182
+T	शेते	शेतेlies down	शेते71548
+T	सुखमायाति	सुखम्happilyआयातिcomes	सुखम्3182आयाति7308
+T	याति	यातिgoes	याति779
+T	च	चand	च41
+T	सुखं	सुखम्happily	सुखम्3182
+T	वक्ति	वक्तिsays	वक्ति711
+T	सुखं	सुखम्happily	सुखम्3182
+T	भुङ्क्ते	भुङ्क्तेenjoys	भुङ्क्ते7211
+T	व्यवहारेऽपि	व्यवहारेin worldly activityअपिalso	व्यवहारे221021अपि16
+T	शान्तधीः	शान्त-धीःthe calm in mind	शान्त1989धीः2279
