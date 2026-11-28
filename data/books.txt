@@ -1,0 +1,33 @@
+B	bg	The Bhagavad Gita	श्रीमद्भगवद्गीता	Bhagavad Gita	Gita	Chapter	verse	verses	Besant translation, padachheda	notes
+C	bg	1	47	The Despondency of Arjuna	अर्जुनविषादयोगः
+C	bg	2	72	Yoga by the Sankhya	साङ्ख्ययोगः
+C	bg	3	43	The Yoga of Action	कर्मयोगः
+C	bg	4	42	The Yoga of Wisdom	ज्ञानविभागयोगः
+C	bg	5	29	The Yoga of the Renunciation of Action	संन्यासयोगः
+C	bg	6	47	The Yoga of Self-Subdual	अध्यात्मयोगः
+C	bg	7	30	The Yoga of Discriminative Knowledge	ज्ञानयोगः
+C	bg	8	28	The Yoga of the Indestructible Supreme Eternal	अक्षरब्रह्मयोगः
+C	bg	9	34	The Yoga of the Kingly Science and the Kingly Secret	राजविद्याराजगुह्ययोगः
+C	bg	10	42	The Yoga of Sovereignty	विभूतियोगः
+C	bg	11	55	The Yoga of the Vision of the Universal Form	विश्वरूपदर्शनयोगः
+C	bg	12	20	The Yoga of Devotion	भक्तियोगः
+C	bg	13	35	The Yoga of the Distinction between the Field and the Knower of the Field	क्षेत्रक्षेत्रज्ञविभागयोगः
+C	bg	14	27	The Yoga of Separation from the Three Qualities	गुणत्रयविभागयोगः
+C	bg	15	20	The Yoga of Attaining the Supreme Spirit	पुरुषोत्तमयोगः
+C	bg	16	24	The Yoga of Division between the Divine and the Demoniacal	दैवासुरसम्पद्विभागयोगः
+C	bg	17	28	The Yoga of the Division of Threefold Faith	श्रद्धात्रयविभागयोगः
+C	bg	18	78	The Yoga of Liberation by Renunciation	संन्यासयोगः
+A	bg	Sanskrit text and translation: Annie Besant, The Bhagavad-Gita, 4th edition (1922), public domain, as proofread on Wikisource.
+A	bg	Padachheda, grammar and meanings: the Digital Corpus of Sanskrit (DCS), Oliver Hellwig 2010-2024, CC BY 4.0.
+A	bg	Chapter 13 follows Besant's numbering (35 verses: Arjuna's question is verse 1).
+B	ys	The Yoga Sutras of Patanjali	पातञ्जलयोगसूत्राणि	Yoga Sutra	Sutras	Pada	sutra	sutras	Vivekananda translation, padachheda	commentary
+C	ys	1	51	Concentration: Its Spiritual Uses	समाधिपादः
+C	ys	2	55	Concentration: Its Practice	साधनपादः
+C	ys	3	56	Powers	विभूतिपादः
+C	ys	4	33	Independence	कैवल्यपादः
+A	ys	Sanskrit text, translation and commentary: Swami Vivekananda, Raja-Yoga (1896), Patanjali's Yoga Aphorisms, public domain, as proofread on Wikisource (The Complete Works of Swami Vivekananda, volume 1).
+A	ys	Padachheda, grammar and meanings: the Digital Corpus of Sanskrit (DCS), Oliver Hellwig 2010-2024, CC BY 4.0. The corpus leaves some sutras out and analyses others only in part; those were analysed for this app in the same terms.
+A	ys	The numbering is Vivekananda's: 51, 55, 56 and 33 sutras. He counts 3.22, and gives the disputed 4.16 in a note, so his 4.16 to 4.33 are 4.17 to 4.34 in most editions.
+A	*	The short meaning under each word is a gloss made for this app from the word analysis. Long press a word for its full grammar and dictionary meanings.
+A	*	Devanagari: drawn by the reader with the .ttf picked in Ink App settings (Tiro Devanagari Hindi, SIL Open Font License).
+A	*	Everything is on the reader: no Wi-Fi is used.

@@ -1,56 +1,83 @@
-V	12.9		And if thou art not able firmly to fix thy mind on Me, then by the yoga of practice seek to reach Me, O Dhananjaya.	Chitta.	अथचित्तंसमाधातुंनशक्नोषिमयिस्थिरम्~।अभ्यासयोगेनततोमामिच्छाप्तुंधनञ्जय~॥ ९ ॥	11
-T	अथ	अथnow	अथadverbnowan auspicious and inceptive particle (not easily expressed in English); now; then; moreover
-T	चित्तं	चित्तम्mind	चित्तम्  (चित्त)noun, neuter accusative singularattentionattending; observing; thinking; reflecting
-T	समाधातुं	समाधातुम्to fix	समाधातुम्  (समाधा)infinitiveconcentrateto place or put or hold or fix together; to compose; to set right; to repair
-T	न	नnot	नparticlenotnot; no; nor; neither
-T	शक्नोषि	शक्नोषिyou are able	शक्नोषि  (शक्)verb: present 2nd person singularcanto be strong or powerful; to be able to or capable of or competent for; to be overcome or subdued; to succumb
-T	मयि	मयिin me	मयि  (मद्)pronoun, locative singularII; we
-T	स्थिरम्	स्थिरम्steady	स्थिरम्  (स्थिर)adjective, neuter accusative singularstablefirm; hard; solid; compact
-T	अभ्यासयोगेन	अभ्यास-योगेनwith practice-yoga	अभ्यासfirst part of a compoundexercisethe act of adding anything; (in Gr.) "what is prefixed"; the first syllable of a reduplicated radical; reduplicationयोगेन  (योग)noun, masculine instrumental singularyogathe act of yoking; joining; attaching; harnessing
-T	ततो	ततःthen	ततः  (ततस्)adverbthenfrom that; in consequence of that; for that reason; consequently
-T	मामिच्छाप्तुं	माम्meइच्छdesire!आप्तुम्to obtain	माम्  (मद्)pronoun, accusative singularII; weइच्छ  (इष्)verb: present imperative 2nd person singulardesireto seek for; to desire; to intend; to assentआप्तुम्  (आप्)infinitivereachto reach; to overtake; to meet with; to fall upon
-T	धनञ्जय	धनंजयO Dhananjaya	धनंजयnoun, masculine vocative singularArjunafire; a particular vital air supposed to nourish the body; Plumbago Zeylanica; name of Arjuna
-V	12.10		If also thou art not equal to constant practice, be intent on My service; performing actions for My sake, thou shalt attain perfection.		अभ्यासेऽप्यसमर्थोऽसिमत्कर्मपरमोभव~।मदर्थमपिकर्माणिकुर्वन्सिद्धिमवाप्स्यसि~॥ १० ॥	6
-T	अभ्यासेऽप्यसमर्थोऽसि	अभ्यासेin practiceअपिalsoअसमर्थःunableअसिyou are	अभ्यासे  (अभ्यास)noun, masculine locative singularexercisethe act of adding anything; (in Gr.) "what is prefixed"; the first syllable of a reduplicated radical; reduplicationअपिparticleevenalso; moreover; besides; assuredlyअसमर्थः  (असमर्थ)adjective, masculine nominative singularunableunable to; not having the intended meaningअसि  (अस्)verb: present 2nd person singularbeto be; to live; to exist; to be present
-T	मत्कर्मपरमो	मद्-कर्म-परमःmy-action-supreme	मद्first part of a compound (pronoun)II; weकर्म  (कर्मन्)first part of a compoundactionact; action; performance; businessपरमः  (परम)adjective, masculine nominative singulardevoted(p)remotest; extreme; last; chief
-T	भव	भवbe!	भव  (भू)verb: present imperative 2nd person singularbeto be; to become; to come into being; to happen
-T	मदर्थमपि	मद्-अर्थम्my-purposeअपिalso	मद्first part of a compound (pronoun)II; weअर्थम्  (अर्थ)noun, masculine accusative singularforaim; purpose; cause; motiveअपिparticleevenalso; moreover; besides; assuredly
-T	कर्माणि	कर्माणिactions	कर्माणि  (कर्मन्)noun, neuter accusative pluralactionact; action; performance; business
-T	कुर्वन्सिद्धिमवाप्स्यसि	कुर्वन्doingसिद्धिम्successअवाप्स्यसिyou will attain	कुर्वन्  (कृ)present participle, masculine nominative singularmaketo make like or similar; to consider equivalent; to reduce anything to; to cause to becomeसिद्धिम्  (सिद्धि)noun, feminine accusative singularblissaccomplishment; performance; fulfilment; complete attainment (of any object)अवाप्स्यसि  (अवाप्)verb: future 2nd person singulargetto reach; to attain; to obtain; to gain
-V	12.11		If even to do this thou hast not strength, then, taking refuge in union with Me, renounce all fruit of action with the self controlled.		अथैतदप्यशक्तोऽसिकर्तुंमद्योगमाश्रितः~।सर्वकर्मफलत्यागंततःकुरुयतात्मवान्~॥ ११ ॥	7
-T	अथैतदप्यशक्तोऽसि	अथnowएतत्thisअपिalsoअशक्तःunableअसिyou are	अथadverbnowan auspicious and inceptive particle (not easily expressed in English); now; then; moreoverएतत्  (एतद्)pronoun, neuter accusative singularthisthisअपिparticleevenalso; moreover; besides; assuredlyअशक्तः  (अशक्त)adjective, masculine nominative singularunableunable; incompetent (with Inf. or loc. or dat.); impotentअसि  (अस्)verb: present 2nd person singularbeto be; to live; to exist; to be present
-T	कर्तुं	कर्तुम्to do	कर्तुम्  (कृ)infinitivemaketo make like or similar; to consider equivalent; to reduce anything to; to cause to become
-T	मद्योगमाश्रितः	मद्-योगम्my-yogaआश्रितःresorted to	मद्first part of a compound (pronoun)II; weयोगम्  (योग)noun, masculine accusative singularyogathe act of yoking; joining; attaching; harnessingआश्रितः  (आश्रि)participle, masculine nominative singularadhereto affix; to apply anything; to join; to adhere
-T	सर्वकर्मफलत्यागं	सर्व-कर्म-फल-त्यागम्all-action-fruit-relinquishment	सर्वfirst part of a compound (pronoun)all(a)whole; entire; all; everyकर्म  (कर्मन्)first part of a compoundactionact; action; performance; businessफलfirst part of a compoundresultfruit (esp. of trees); the kernel or seed of a fruit; a nutmeg; the 3 myrobalansत्यागम्  (त्याग)noun, masculine accusative singularabandonmentleaving; abandoning; forsaking; quitting (a place)
-T	ततः	ततःthen	ततः  (ततस्)adverbthenfrom that; in consequence of that; for that reason; consequently
-T	कुरु	कुरुdo!	कुरु  (कृ)verb: present imperative 2nd person singularmaketo make like or similar; to consider equivalent; to reduce anything to; to cause to become
-T	यतात्मवान्	यत-आत्मवान्controlled-self-possessed	यत  (यम्)first part of a compound (verb)concentrateto sustain; to hold; to support; to raiseआत्मवान्  (आत्मवत्)adjective, masculine nominative singularcomposedhaving a soul; self-possessed; composed; prudent
-V	12.12		Better indeed is wisdom than constant-practice; than wisdom, meditation is better; than meditation, renunciation of the fruit of action; on renunciation follows peace.		श्रेयोहिज्ञानमभ्यासाज्ज्ञानाद्ध्यानंविशिष्यते~।ध्यानात्कर्मफलत्यागस्त्यागाच्छान्तिरनन्तरम्~॥ १२ ॥	5
-T	श्रेयो	श्रेयःbetter	श्रेयः  (श्रेयस्)adjective, neuter nominative singularbettermore splendid or beautiful; more excellent or distinguished; superior; preferable
-T	हि	हिfor	हिparticlebecausefor; because; on account of
-T	ज्ञानमभ्यासाज्ज्ञानाद्ध्यानं	ज्ञानम्knowledgeअभ्यासात्from practiceज्ञानात्from knowledgeध्यानम्meditation	ज्ञानम्  (ज्ञान)noun, neuter nominative singularknowledgeknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)अभ्यासात्  (अभ्यास)noun, masculine ablative singularexercisethe act of adding anything; (in Gr.) "what is prefixed"; the first syllable of a reduplicated radical; reduplicationज्ञानात्  (ज्ञान)noun, neuter ablative singularknowledgeknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)ध्यानम्  (ध्यान)noun, neuter nominative singularcontemplationmeditation; thought; reflection; profound and abstract religious meditation
-T	विशिष्यते	विशिष्यतेis excelled	विशिष्यते  (विशिष्)verb: passive present 3rd person singularexcelto distinguish; to make distinct or different; to particularize; to specify
-T	ध्यानात्कर्मफलत्यागस्त्यागाच्छान्तिरनन्तरम्	ध्यानात्from meditationकर्म-फल-त्यागःaction-fruit-relinquishmentत्यागात्from relinquishmentशान्तिःpeaceअनन्तरम्right after	ध्यानात्  (ध्यान)noun, neuter ablative singularmeditation; thought; reflection; profound and abstract religious meditationकर्म  (कर्मन्)first part of a compoundact; action; performance; businessफलfirst part of a compoundfruit (esp. of trees); the kernel or seed of a fruit; a nutmeg; the 3 myrobalansत्यागः  (त्याग)noun, masculine nominative singularleaving; abandoning; forsaking; quitting (a place)त्यागात्  (त्याग)noun, masculine ablative singularleaving; abandoning; forsaking; quitting (a place)शान्तिः  (शान्ति)noun, feminine nominative singulartranquillity; peace; quiet; peace or calmness of mindअनन्तरम्adverbright after ...
-V	12.13		He who beareth no ill-will to any being, friendly and compassionate, without attachment and egoism, balanced in pleasure and pain, and forgiving,		अद्वेष्टासर्वभूतानांमैत्रःकरुणएवच~।निर्ममोनिरहङ्कारःसमदुःखसुखःक्षमी~॥ १३ ॥	10
-T	अद्वेष्टा	अद्वेष्टाnot hating	अnegative prefixnotnot; un-; in-द्वेष्टा  (द्वेष्टृ)adjective, masculine nominative singularhatingone who hates or dislikes (comp.); enemy; foe
-T	सर्वभूतानां	सर्व-भूतानाम्of all-beings	सर्वfirst part of a compound (pronoun)all(a)whole; entire; all; everyभूतानाम्  (भूत)noun, masculine genitive pluralbeingthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased person
-T	मैत्रः	मैत्रःfriendly	मैत्रः  (मैत्र)adjective, masculine nominative singularfriendlycoming from or given by or belonging to a friend; friendly; amicable; benevolent
-T	करुण	करुणःcompassionate	करुणः  (करुण)adjective, masculine nominative singularcompassionatemournful; miserable; lamenting; compassionate
-T	एव	एवindeed	एवparticleindeedso; just so; exactly so (in the sense of the later evam); indeed
-T	च	चand	चconjunctionandand; both; also; moreover
-T	निर्ममो	निर्ममःunpossessive	निर्ममः  (निर्मम)adjective, masculine nominative singularunselfishunselfish; free from all wordly connections; indifferent to
-T	निरहङ्कारः	निरहंकारःunconceited	निरहंकारः  (निरहंकार)adjective, masculine nominative singularunconceitedfree from egotism; unselfish; humble
-T	समदुःखसुखः	सम-दुःख-सुखःequal-pain-happiness	समfirst part of a compound (pronoun)sameeven; flat; level; parallelदुःखfirst part of a compoundsorrowuneasiness; pain; sorrow; troubleसुखः  (सुख)noun, masculine nominative singularjoyease; easiness; comfort; prosperity
-T	क्षमी	क्षमीpatient	क्षमी  (क्षमिन्)adjective, masculine nominative singularpatientpatient
-V	12.14		Ever content, harmonious, with the self-controlled, resolute, with mind and Reason dedicated to Me, he, My devotee, is dear to Me.	Manah.Buddhi.	सन्तुष्टःसततंयोगीयतात्मादृढनिश्चयः~।मय्यर्पितमनोबुद्धिर्योमेभक्तःसमेप्रियः~॥ १४ ॥	11
-T	सन्तुष्टः	संतुष्टःcontent	संतुष्टः  (संतुष्)participle, masculine nominative singularrejoiceto feel satisfied; to have great pleasure in
-T	सततं	सततम्always	सततम्adverbalwaysalways
-T	योगी	योगीyogi	योगी  (योगिन्)noun, masculine nominative singularyogina follower of the Yoga system; a Yogin (usually called Yogî) or contemplative saint; devotee; ascetic
-T	यतात्मा	यत-आत्माcontrolled-self	यत  (यम्)first part of a compound (verb)concentrateto sustain; to hold; to support; to raiseआत्मा  (आत्मन्)noun, masculine nominative singularselfthe breath; the soul; principle of life and sensation; the individual soul
-T	दृढनिश्चयः	दृढ-निश्चयःfirm-certainty	दृढfirst part of a compound (adjective)resolutefixed; firm; hard; strongनिश्चयः  (निश्चय)noun, masculine nominative singulardeterminationinquiry; ascertainment; fixed opinion; conviction
-T	मय्यर्पितमनोबुद्धिर्यो	मयिin meअर्पित-मनः-बुद्धिःdirected-mind-intellectयःwho	मयि  (मद्)pronoun, locative singularII; weअर्पित  (अर्पय्)first part of a compound (verb)directto cause to move; to throw; to cast; to cast throughमनः  (मनस्)first part of a compoundmindmind (in its widest sense as applied to all the mental powers); intellect; intelligence; understandingबुद्धिः  (बुद्धि)noun, masculine nominative singularintelligencethe power of forming and retaining conceptions and general notions; intelligence; reason; intellectयः  (यद्)pronoun, masculine nominative singularwhowhat; which; who
-T	मे	मेmy	मे  (मद्)pronoun, genitive singularmineI; we
-T	भक्तः	मद्-भक्तःmy-devotee	मद्first part of a compound (pronoun)II; weभक्तः  (भक्त)noun, masculine nominative singularBhaktaa worshipper; votary (esp. as name of a division of the Shâktas)
-T	स	सhe	स  (तद्)pronoun, masculine nominative singularhe,she,it (pers. pron.)this; gleicher
-T	मे	मेmy	मे  (मद्)pronoun, genitive singularII; we
-T	प्रियः	प्रियःdear	प्रियः  (प्रिय)adjective, masculine nominative singulardearbeloved; dear to; liked; favourite
+V	bg	14.12		Greed, outgoing energy, undertaking of actions, restlessness, desire - these are born of the increase of Motion, O best of the Bhâratas.		लोभःप्रवृत्तिरारंभःकर्मणामशमःस्पृहा~।रजस्येतानिजायन्तेविवृद्धेभरतर्षभ~॥ १२ ॥	8
+T	लोभः	लोभःgreed	लोभः  (लोभ)noun, masculine nominative singularperplexity; confusion; impatience; eager desire for or longing after
+T	प्रवृत्तिरारंभः	प्रवृत्तिःactivityआरम्भःundertaking	प्रवृत्तिः  (प्रवृत्ति)noun, feminine nominative singularmoving onwards; advance; progress; coming forthआरम्भः  (आरम्भ)noun, masculine nominative singularundertaking; beginning; a thing begun; origin
+T	कर्मणामशमः	कर्मणाम्of actionsअशमःdisquietude	कर्मणाम्  (कर्मन्)noun, neuter genitive pluralact; action; performance; businessअशमः  (अशम)noun, masculine nominative singulardisquietude; uneasiness
+T	स्पृहा	स्पृहाlonging	स्पृहाnoun, feminine nominative singulareager desire; desire; covetousness; envy
+T	रजस्येतानि	रजसिin passionएतानिthese	रजसि  (रजस्)noun, neuter locative singularthe sphere of vapour or mist; region of clouds; atmosphere; airएतानि  (एतद्)pronoun, neuter nominative pluralthis
+T	जायन्ते	जायन्तेare born	जायन्ते  (जन्)verb: present 3rd person pluralto come into existence; to grow (as plants); to be born as; to be by birth or nature
+T	विवृद्धे	विवृद्धेincreased	विवृद्धे  (विवृध्)participle, neuter locative singularto grow; to increase; to swell; to become large or powerful
+T	भरतर्षभ	भरत-ऋषभO best of the Bharatas	भरतfirst part of a compoundname of Agni (kept alive by the care of men); name of a particular Agni (father of Bharata and Bharatî); a priest; an actorऋषभnoun, masculine vocative singulara bull (as impregnating the flock); any male animal in general; the best or most excellent of any kind or race; the second of the seven notes of the Hindû gamut
+V	bg	14.13		Darkness, stagnation and heedlessness and also delusion - these are born of the increase of Inertia, O joy of the Kurus.		अप्रकाशोऽप्रवृत्तिश्चप्रमादोमोहएवच~।तमस्येतानिजायन्तेविवृद्धेकुरुनन्दन~॥ १३ ॥	9
+T	अप्रकाशोऽप्रवृत्तिश्च	अप्रकाशःnot shiningअप्रवृत्तिःnot proceedingचand	अप्रकाशः  (अप्रकाश)adjective, masculine nominative singularnot shining; dark; not visible; hiddenअप्रवृत्तिः  (अप्रवृत्ति)noun, feminine nominative singularnot proceeding; no further effect or applicability of a precept; abstaining from action; inertionचconjunctionand; both; also; moreover
+T	प्रमादो	प्रमादःheedlessness	प्रमादः  (प्रमाद)noun, masculine nominative singularintoxication; madness; insanity; negligence
+T	मोह	मोहःdelusion	मोहः  (मोह)noun, masculine nominative singularloss of consciousness; bewilderment; perplexity; distraction
+T	एव	एवindeed	एवparticleso; just so; exactly so (in the sense of the later evam); indeed
+T	च	चand	चconjunctionand; both; also; moreover
+T	तमस्येतानि	तमसिin darknessएतानिthese	तमसि  (तमस्)noun, neuter locative singulardarkness; gloom; the darkness of hell; hell or a particular division of hellएतानि  (एतद्)pronoun, neuter nominative pluralthis
+T	जायन्ते	जायन्तेare born	जायन्ते  (जन्)verb: present 3rd person pluralto come into existence; to grow (as plants); to be born as; to be by birth or nature
+T	विवृद्धे	विवृद्धेincreased	विवृद्धे  (विवृध्)participle, neuter locative singularto grow; to increase; to swell; to become large or powerful
+T	कुरुनन्दन	कुरु-नन्दनO joy of the Kurus	कुरुfirst part of a compoundname of a people of India and of their country (situated near the country of the Pancâlas); = ritvijas (priests); = kartâras ("doers")नन्दनnoun, masculine vocative singulara son; a frog; a kind of poisonous plant; a particular form of temple
+V	bg	14.14		If Harmony verily prevaileth when the embodied goeth to dissolution, then he goeth forth to the spotless worlds of the great Sages.		यदासत्त्वेप्रवृद्धेतुप्रलयंयातिदेहभृत्~।तदोत्तमविदांलोकानमलान्प्रतिपद्यते~॥ १४ ॥	9
+T	यदा	यदाwhen	यदाconjunctionwhen; at what time; whenever
+T	सत्त्वे	सत्त्वेin goodness	सत्त्वे  (सत्त्व)noun, neuter locative singularbeing; existence; reality; true essence
+T	प्रवृद्धे	प्रवृद्धेgrown	प्रवृद्धे  (प्रवृध्)participle, neuter locative singularto exalt; to magnify; to grow up; to grow
+T	तु	तुbut	तुparticledo; now; then; but
+T	प्रलयं	प्रलयम्dissolution	प्रलयम्  (प्रलय)noun, masculine accusative singulardissolution; reabsorption; destruction; annihilation
+T	याति	यातिgoes	याति  (या)verb: present 3rd person singularto go; to move; to set out; to travel
+T	देहभृत्	देहभृत्embodied one	देहभृत्noun, masculine nominative singulara living creature (esp. man); name of Shiva; life; vitality
+T	तदोत्तमविदां	तदाthenउत्तम-विदाम्highest-know	तदाadverbat that time; then; in that case (often used redundantly)उत्तमfirst part of a compound (adjective)uppermost; highest; chief; most elevatedविदाम्  (विद्)adjective, masculine genitive pluralknowing; understanding; a knower
+T	लोकानमलान्प्रतिपद्यते	लोकान्worldsअमलान्spotlessप्रतिपद्यतेsets foot upon	लोकान्  (लोक)noun, masculine accusative pluralfree or open space; room; place; scopeअमलान्  (अमल)adjective, masculine accusative pluralspotless; stainless; clean; pureप्रतिपद्यते  (प्रतिपद्)verb: present 3rd person singularto set foot upon; to enter; to go or resort to; to arrive at
+V	bg	14.15		Having gone to dissolution in Motion, he is born among those attached to action; if dissolved in Inertia, he is born in the wombs of the senseless.		रजसिप्रलयंगत्वाकर्मसङ्गिषुजायते~।तथाप्रलीनस्तमसिमूढयोनिषुजायते~॥ १५ ॥	9
+T	रजसि	रजसिin passion	रजसि  (रजस्)noun, neuter locative singularthe sphere of vapour or mist; region of clouds; atmosphere; air
+T	प्रलयं	प्रलयम्dissolution	प्रलयम्  (प्रलय)noun, masculine accusative singulardissolution; reabsorption; destruction; annihilation
+T	गत्वा	गत्वाhaving gone	गत्वा  (गम्)absolutive (having ...)to go; to move; to approach; to understand
+T	कर्मसङ्गिषु	कर्म-सङ्गिषुaction-hanging on	कर्म  (कर्मन्)first part of a compoundact; action; performance; businessसङ्गिषु  (सङ्गिन्)adjective, masculine locative pluralhanging on; sticking in; clinging or adhering to (comp.); coming into contact with
+T	जायते	जायतेis born	जायते  (जन्)verb: present 3rd person singularto come into existence; to grow (as plants); to be born as; to be by birth or nature
+T	तथा	तथाlikewise	तथाadverbin that manner; so; thus; yes
+T	प्रलीनस्तमसि	प्रलीनःdissolvedतमसिin darkness	प्रलीनः  (प्रली)participle, masculine nominative singularto become dissolved or reabsorbed into; to disappear; to perishतमसि  (तमस्)noun, neuter locative singulardarkness; gloom; the darkness of hell; hell or a particular division of hell
+T	मूढयोनिषु	मूढ-योनिषुin deluded-wombs	मूढ  (मुह्)first part of a compound (verb)to become stupefied or unconscious; to be bewildered or perplexed; to err; to be mistakenयोनिषु  (योनि)noun, feminine locative pluralthe womb; uterus; vulva; vagina
+T	जायते	जायतेis born	जायते  (जन्)verb: present 3rd person singularto come into existence; to grow (as plants); to be born as; to be by birth or nature
+V	bg	14.16		It is said the fruit of a good action is harmonious and spotless; verily the fruit of Motion is pain, and the fruit of Inertia unwisdom		कर्मणःसुकृतस्याहुःसात्त्विकंनिर्मलंफलम्~।रजसस्तुफलंदुःखमज्ञानंतमसःफलम्~॥ १६ ॥	10
+T	कर्मणः	कर्मणःof action	कर्मणः  (कर्मन्)noun, neuter genitive singularact; action; performance; business
+T	सुकृतस्याहुः	सुwellकृतस्यdoneआहुःsaid	सुadverb[ibc.] good-; [ibc.] very; quite; feinकृतस्य  (कृ)participle, neuter genitive singularto make like or similar; to consider equivalent; to reduce anything to; to cause to becomeआहुः  (अह्)verb: perfect 3rd person pluralto say; to call; to consider; to declare
+T	सात्त्विकं	सात्त्विकम्pure	सात्त्विकम्  (सात्त्विक)adjective, neuter accusative singularspirited; vigorous; energetic; relating to or endowed with the quality Sattva
+T	निर्मलं	निर्मलम्spotless	निर्मलम्  (निर्मल)adjective, neuter accusative singularspotless; unsullied; clean; shining
+T	फलम्	फलम्fruit	फलम्  (फल)noun, neuter accusative singularfruit (esp. of trees); the kernel or seed of a fruit; a nutmeg; the 3 myrobalans
+T	रजसस्तु	रजसःof passionतुbut	रजसः  (रजस्)noun, neuter genitive singularthe sphere of vapour or mist; region of clouds; atmosphere; airतुparticledo; now; then; but
+T	फलं	फलम्fruit	फलम्  (फल)noun, neuter accusative singularfruit (esp. of trees); the kernel or seed of a fruit; a nutmeg; the 3 myrobalans
+T	दुःखमज्ञानं	दुःखम्painअज्ञानम्ignorance	दुःखम्  (दुःख)noun, neuter accusative singularuneasiness; pain; sorrow; troubleअज्ञानम्  (अज्ञान)noun, neuter accusative singularnon-cognizance; ignorance; (in philosophy) spiritual ignorance; Prakriti
+T	तमसः	तमसःof darkness	तमसः  (तमस्)noun, neuter genitive singulardarkness; gloom; the darkness of hell; hell or a particular division of hell
+T	फलम्	फलम्fruit	फलम्  (फल)noun, neuter accusative singularfruit (esp. of trees); the kernel or seed of a fruit; a nutmeg; the 3 myrobalans
+V	bg	14.17		From Harmony wisdom is born, and also greed from Motion; heedlessness and delusion are of Inertia and also unwisdom.		सत्त्वात्सञ्जायतेज्ञानंरजसोलोभएवच~।प्रमादमोहौतमसोभवतोऽज्ञानमेवच~॥ १७ ॥	10
+T	सत्त्वात्सञ्जायते	सत्त्वात्from goodnessसंजायतेarises	सत्त्वात्  (सत्त्व)noun, neuter ablative singularbeing; existence; reality; true essenceसंजायते  (संजन्)verb: present 3rd person singularto be born or produced together with (abl.); to be born from; to arise or come forth from (abl.); to come into existence
+T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्  (ज्ञान)noun, neuter nominative singularknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)
+T	रजसो	रजसःfrom passion	रजसः  (रजस्)noun, neuter ablative singularthe sphere of vapour or mist; region of clouds; atmosphere; air
+T	लोभ	लोभःgreed	लोभः  (लोभ)noun, masculine nominative singularperplexity; confusion; impatience; eager desire for or longing after
+T	एव	एवindeed	एवparticleso; just so; exactly so (in the sense of the later evam); indeed
+T	च	चand	चconjunctionand; both; also; moreover
+T	प्रमादमोहौ	प्रमाद-मोहौheedlessness-delusions	प्रमादfirst part of a compoundintoxication; madness; insanity; negligenceमोहौ  (मोह)noun, masculine nominative dualloss of consciousness; bewilderment; perplexity; distraction
+T	तमसो	तमसःfrom darkness	तमसः  (तमस्)noun, neuter ablative singulardarkness; gloom; the darkness of hell; hell or a particular division of hell
+T	भवतोऽज्ञानमेव	भवतःareअज्ञानम्ignoranceएवindeed	भवतः  (भू)verb: present 3rd person dualto be; to become; to come into being; to happenअज्ञानम्  (अज्ञान)noun, neuter nominative singularnon-cognizance; ignorance; (in philosophy) spiritual ignorance; Prakritiएवparticleso; just so; exactly so (in the sense of the later evam); indeed
+T	च	चand	चconjunctionand; both; also; moreover
+V	bg	14.18		They rise upwards who are settled in Harmony; the Active dwell in the mid-most place: the Inert go downwards, enveloped in the vilest		ऊर्ध्वंगच्छन्तिसत्त्वस्थामध्येतिष्ठन्तिराजसाः~।जघन्यगुणवृत्तिस्थाअधोगच्छन्तितामसाः~॥ १८ ॥	10
+T	ऊर्ध्वं	ऊर्ध्वम्upward	ऊर्ध्वम्adverbfurthermore; after; upward
+T	गच्छन्ति	गच्छन्तिgo	गच्छन्ति  (गम्)verb: present 3rd person pluralto go; to move; to approach; to understand
+T	सत्त्वस्था	सत्त्व-स्थाःgoodness-abiding	सत्त्वfirst part of a compoundbeing; existence; reality; true essenceस्थाः  (स्थ)adjective, masculine nominative pluralstanding; staying; abiding; being situated in
+T	मध्ये	मध्येin middle	मध्ये  (मध्य)noun, neuter locative singularthe middle; midst; centre; inside
+T	तिष्ठन्ति	तिष्ठन्तिstand	तिष्ठन्ति  (स्था)verb: present 3rd person pluralto stand; to station one's self; to get upon; to stay
+T	राजसाः	राजसाःpassionate	राजसाः  (राजस)adjective, masculine nominative pluralbelonging or relating to the quality rajas; endowed with or influenced by the quality of passion
+T	जघन्यगुणवृत्तिस्था	जघन्य-गुण-वृत्त-स्थाःhindmost-quality-behavior-abiding	जघन्यfirst part of a compound (adjective)hindmost; last; latest; worstगुणfirst part of a compounda single thread or strand of a cord or twine; string or thread; rope; a garlandवृत्तfirst part of a compoundbehavior; acting; act; daily routineस्थाः  (स्थ)adjective, masculine nominative pluralstanding; staying; abiding; being situated in
+T	अधो	अधःbelow	अधः  (अधस्)adverbbelow; down; in the lower region; beneath
+T	गच्छन्ति	गच्छन्तिgo	गच्छन्ति  (गम्)verb: present 3rd person pluralto go; to move; to approach; to understand
+T	तामसाः	तामसाःdull	तामसाः  (तामस)adjective, masculine nominative pluraldark; appertaining to or affected by the quality tamas; ignorant; various
+V	bg	14.19		When the Seer perceiveth no agent other than the qualities, and knoweth That which is higher than the qualities, he entereth into My Nature.	Gunas.Gunas.	नान्यंगुणेभ्यःकर्तारंयदाद्रष्टाऽनुपश्यति~।गुणेभ्यश्चपरंवेत्तिमद्भावंसोऽधिगच्छति~॥ १९ ॥	10
+T	नान्यं	नnotअन्यम्other	नparticlenot; no; nor; neitherअन्यम्  (अन्य)pronoun, masculine accusative singularother; another
+T	गुणेभ्यः	गुणेभ्यःfrom qualities	गुणेभ्यः  (गुण)noun, masculine ablative plurala single thread or strand of a cord or twine; string or thread; rope; a garland
+T	कर्तारं	कर्तारम्doer	कर्तारम्  (कर्तृ)adjective, masculine accusative singularone who makes or does or acts or effects; a doer; maker; agent
+T	यदा	यदाwhen	यदाconjunctionwhen; at what time; whenever
+T	द्रष्टाऽनुपश्यति	द्रष्टाseeingअनुपश्यतिsees	द्रष्टा  (द्रष्टृ)adjective, masculine nominative singularseeing; perceivingअनुपश्यति  (अनुपश्)verb: present 3rd person singularto look at; to perceive; to notice; to discover
+T	गुणेभ्यश्च	गुणेभ्यःfrom qualitiesचand	गुणेभ्यः  (गुण)noun, masculine ablative plurala single thread or strand of a cord or twine; string or thread; rope; a garlandचconjunctionand; both; also; moreover
+T	परं	परम्supreme	परम्  (पर)pronoun, masculine accusative singularfar; remote; opposite; previous
+T	वेत्ति	वेत्तिknows	वेत्ति  (विद्)verb: present 3rd person singularto know; to understand; to learn; to be conscious of
+T	मद्भावं	मद्-भावम्my-state	मद्first part of a compound (pronoun)I; weभावम्  (भाव)noun, masculine accusative singularbecoming; being; existing; occurring
+T	सोऽधिगच्छति	सःheअधिगच्छतिattains	सः  (तद्)pronoun, masculine nominative singularthis; gleicherअधिगच्छति  (अधिगम्)verb: present 3rd person singularto go up to; to approach; to overtake; to approach for sexual intercourse

@@ -1,66 +1,81 @@
-V	11.41		If, thinking Thee but friend, importunate, O Krishna! or O Yâdava! O friend! I cried, unknowing of Thy majesty, And careless in the fondness of my love;		सखेतिमत्वाप्रसभंयदुक्तम्हेकृष्णहेयादवहेसखेति~।अजानतामहिमानंतवेदम्मयाप्रमादात्प्रणयेनवापि~॥ ४१ ॥	16
-T	सखेति	सखाfriendइतिthus	सखा  (सखि)noun, masculine nominative singularfriend; companionइतिparticlein this manner; thus (in its original signification iti refers to something that has been said or thought); so
-T	मत्वा	मत्वाhaving thought	मत्वा  (मन्)absolutive (having ...)to think; to believe; to imagine; to suppose
-T	प्रसभं	प्रसभम्violently	प्रसभम्adverbviolently; forcibly; very much; quickly
-T	यदुक्तम्	यत्whichउक्तम्said	यत्  (यद्)pronoun, neuter nominative singularwhat; which; whoउक्तम्  (वच्)participle, neuter nominative singularto speak; to say; to tell; to declare
-T	हे	हेO	हेinterjectionhossa!!; a kind of bîja
-T	कृष्ण	कृष्णO Krishna	कृष्णnoun, masculine vocative singularKrishnathe dark half of the lunar month from full to new moon; fourth or Kaliyuga; black; antelope
-T	हे	हेO	हेinterjectionhossa!!; a kind of bîja
-T	यादव	यादवO Krishna	यादवnoun, masculine vocative singularKrishnaa descendant of Yadu; name of Krishna; name of various authors; [rel.] name of Vishnu
-T	हे	हेO	हेinterjectionhossa!!; a kind of bîja
-T	सखेति	सखाfriendइतिthus	सखा  (सखि)noun, masculine nominative singularfriendfriend; companionइतिparticlein this manner; thus (in its original signification iti refers to something that has been said or thought); so
-T	अजानता	अजानताnot knowing	अnegative prefixnotnot; un-; in-जानता  (ज्ञा)present participle, masculine instrumental singularto know; to have knowledge; to become acquainted with; to perceive
-T	महिमानं	महिमानम्greatness	महिमानम्  (महिमन्)noun, masculine accusative singulargreatness; might; power; majesty
-T	तवेदम्	तवyourइदम्this	तव  (त्वद्)pronoun, genitive singularyouइदम्pronoun, neuter nominative singularthis; (near deictic pronoun in Vedic)
-T	मया	मयाby me	मया  (मद्)pronoun, instrumental singularI; we
-T	प्रमादात्प्रणयेन	प्रमादात्from heedlessnessप्रणयेनwith desire	प्रमादात्  (प्रमाद)noun, masculine ablative singularintoxication; madness; insanity; negligenceप्रणयेन  (प्रणय)noun, masculine instrumental singulardesire; longing for; an entreaty; request
-T	वापि	वाorअपिalso	वाconjunctioneither - or; on the one side - on the other side; optionallyअपिparticlealso; moreover; besides; assuredly
-V	11.42		If jesting I irreverence showed to Thee, At play, reposing, sitting or at meals, Alone, O sinless One, or with my friends, Forgive my error, O Thou boundless One.		यच्चावहासार्थमसत्कृतोऽसिविहारशय्यासनभोजनेषु~।एकोऽथवाऽप्यच्युततत्समक्षम्तत्क्षामयेत्वामहमप्रमेयम्~॥ ४२ ॥	6
-T	यच्चावहासार्थमसत्कृतोऽसि	यत्striveचandअवहास-अर्थम्jest-purposeअसत्कृतःtreated badlyअसिyou are	यत्conjunctionas often; how many or often; as many as (= Lat. quot); becauseचconjunctionand; both; also; moreoverअवहासfirst part of a compoundjest; joke; derisionअर्थम्  (अर्थ)noun, masculine accusative singularaim; purpose; cause; motiveअसत्कृतः  (असत्कृ)participle, masculine nominative singularto treat badlyअसि  (अस्)verb: present 2nd person singularto be; to live; to exist; to be present
-T	विहारशय्यासनभोजनेषु	विहार-शय्या-आसन-भोजनेषुin distribution-bed-seat-acts of enjoying	विहारfirst part of a compounddistribution; transposition (of words); arrangement or disposition (of the 3 sacred fires)शय्याfirst part of a compounda bed; couch; sofa; lyingआसनfirst part of a compoundsitting; sitting down; sitting in peculiar posture according to the custom of devotees; haltingभोजनेषु  (भोजन)noun, neuter locative pluralthe act of enjoying; using; the act of eating (exceptionally with acc. of object); a meal
-T	एकोऽथवाऽप्यच्युत	एकःoneअथnowवाorअपिalsoअच्युतO Achyuta	एकः  (एक)number, masculine nominative singularone; alone; happening only once; single of its kindअथadverban auspicious and inceptive particle (not easily expressed in English); now; then; moreoverवाconjunctioneither - or; on the one side - on the other side; optionallyअपिparticlealso; moreover; besides; assuredlyअच्युतnoun, masculine vocative singularname of Vishnu; name of Krishna; name of a physician; the plant Morinda Tinctoria
-T	तत्समक्षम्	तत्thatसमक्षम्being within sight	तत्  (तद्)pronoun, neuter accusative singularthis; gleicherसमक्षम्  (समक्ष)adjective, neuter accusative singularbeing within sight or before the eyes; present; visible
-T	तत्क्षामये	तत्thatक्षामयेI ask forbearance	तत्  (तद्)pronoun, neuter accusative singularthis; gleicherक्षामये  (क्षामय्)verb: present 1st person singularto ask forbearance
-T	त्वामहमप्रमेयम्	त्वाम्youअहम्Iअप्रमेयम्not to be measured	त्वाम्  (त्वद्)pronoun, accusative singularyouअहम्  (मद्)pronoun, nominative singularI; weअnegative prefixnotnot; un-; in-प्रमेयम्  (प्रमा)gerundive (to be ...), masculine accusative singularto measure; to mete out; to estimate; to form
-V	11.43		Father of worlds, of all that moves and stands, Worthier of reverence than the Guru's self, There is none like to Thee. Who passeth Thee? Pre-eminent Thy power in all the worlds.		पिताऽसिलोकस्यचराचरस्यत्वमस्यपूज्यश्चगुरुर्गरीयान्~।नत्वत्समोऽस्त्यभ्यधिकःकुतोऽन्योलोकत्रयेऽप्यप्रतिमप्रभावः~॥ ४३ ॥	10
-T	पिताऽसि	पिताfatherअसिyou are	पिता  (पितृ)noun, masculine nominative singulara father; parents; the fathers; forefathersअसि  (अस्)verb: present 2nd person singularto be; to live; to exist; to be present
-T	लोकस्य	लोकस्यof world	लोकस्य  (लोक)noun, masculine genitive singularfree or open space; room; place; scope
-T	चराचरस्य	चराचरस्यof aggregate of all created	चराचरस्य  (चराचर)noun, neuter genitive singularthe aggregate of all created things whether animate or inanimate; world
-T	त्वमस्य	त्वम्youअस्यof this	त्वम्  (त्वद्)pronoun, nominative singularyouअस्य  (इदम्)pronoun, neuter genitive singularthis; (near deictic pronoun in Vedic)
-T	पूज्यश्च	पूज्यःto be honouredचand	पूज्यः  (पूजय्)gerundive (to be ...), masculine nominative singularto honour; to worship; to revere; to respectचconjunctionand; both; also; moreover
-T	गुरुर्गरीयान्	गुरुःelderगरीयान्greater	गुरुः  (गुरु)noun, masculine nominative singularany venerable or respectable person; a spiritual parent or preceptor (from whom a youth receives the initiatory Mantra or prayer)गरीयान्  (गरीयस्)adjective, masculine nominative singularheavier; extremely heavy; greater than (abl.); more precious or valuable
-T	न	नnot	नparticlenot; no; nor; neither
-T	त्वत्समोऽस्त्यभ्यधिकः	त्वद्-समःyour-equalअस्तिisअभ्यधिकःsurpassing	त्वद्first part of a compound (pronoun)youसमः  (सम)pronoun, masculine nominative singulareven; flat; level; parallelअस्ति  (अस्)verb: present 3rd person singularto be; to live; to exist; to be presentअभ्यधिकः  (अभ्यधिक)adjective, masculine nominative singularsurpassing; exceeding the common measure; pre-eminent; extraordinary
-T	कुतोऽन्यो	कुतःwhenceअन्यःother	कुतः  (कुतस्)adverbfrom whom?; from where? whence?; whereto? in which direction?; where?अन्यः  (अन्य)pronoun, masculine nominative singularother; another
-T	लोकत्रयेऽप्यप्रतिमप्रभावः	लोकत्रयेin three worldsअपिalsoअप्रतिम-प्रभावO unequalled-might	लोकत्रये  (लोकत्रय)noun, neuter locative singularthe three worldअपिparticlealso; moreover; besides; assuredlyअप्रतिमfirst part of a compound (adjective)unequalled; without a match; incomparableप्रभावnoun, masculine vocative singularmight; power; majesty; dignity
-V	11.44		Therefore I fall before Thee; with my body I worship as it fitting; bless Thou me. As father with the son, as friend with friend, With the beloved as lover, bear with me.		तस्मात्प्रणम्यप्रणिधायकायम्प्रसादयेत्वामहमीशमीड्यम्~।पितेवपुत्रस्यसखेवसख्युःप्रियःप्रियायार्हसिदेवसोढुम्~॥ ४४ ॥	13
-T	तस्मात्प्रणम्य	तस्मात्thereforeप्रणम्यhaving bowed	तस्मात्adverbthereforeप्रणम्य  (प्रणम्)absolutive (having ...)to bend or bow down before; to make obeisance to
-T	प्रणिधाय	प्रणिधायhaving placed in front	प्रणिधाय  (प्रणिधा)absolutive (having ...)to place in front; to cause to precede; to put down; to deposit
-T	कायम्	कायम्body	कायम्  (काय)noun, masculine accusative singularthe body; the trunk of a tree; the body of a lute (the whole except the wires); assemblage
-T	प्रसादये	प्रसादयेI make serene	प्रसादये  (प्रसादय्)verb: present 1st person singularto make serene; to gladden (the heart); to render calm; to soothe
-T	त्वामहमीशमीड्यम्	त्वाम्youअहम्Iईशम्lordईड्यम्to be implored	त्वाम्  (त्वद्)pronoun, accusative singularyouअहम्  (मद्)pronoun, nominative singularI; weईशम्  (ईश)noun, masculine accusative singularmaster; lord; the supreme spirit; name of Shivaईड्यम्  (ईड्)gerundive (to be ...), masculine accusative singularto implore; to request; to ask for (with two acc.); to praise
-T	पितेव	पिताfatherइवlike	पिता  (पितृ)noun, masculine nominative singulara father; parents; the fathers; forefathersइवparticlelike; in the same manner as (in this sense = yathâ); as it were; as if
-T	पुत्रस्य	पुत्रस्यof son	पुत्रस्य  (पुत्र)noun, masculine genitive singulara son; child; a species of small venomous animal; (in astrol.) name of the fifth house
-T	सखेव	सखाfriendइवlike	सखा  (सखि)noun, masculine nominative singularfriend; companionइवparticlelike; in the same manner as (in this sense = yathâ); as it were; as if
-T	सख्युः	सख्युःof friend	सख्युः  (सखि)noun, masculine genitive singularfriend; companion
-T	प्रियः	प्रियःdear	प्रियः  (प्रिय)adjective, masculine nominative singularbeloved; dear to; liked; favourite
-T	प्रियायार्हसि	प्रियायdearअर्हसिyou ought	प्रियाय  (प्रिय)adjective, masculine dative singularbeloved; dear to; liked; favouriteअर्हसि  (अर्ह्)verb: present 2nd person singularto deserve; to merit; to be worthy of; to be allowed to
-T	देव	देवO god	देवnoun, masculine vocative singulara deity; god; (rarely applied to) evil demons; the gods as the heavenly or shining ones
-T	सोढुम्	सोढुम्to be victorious	सोढुम्  (सह्)infinitiveto be victorious; to defeat; to win; to be able
-V	11.45		I have seen that which none hath seen before, My heart is glad, yet faileth me for fear; Show me, O God, Thine other Form again -  Mercy, O God of Gods, home of all worlds - 		अदृष्टपूर्वंहृषितोऽस्मिदृष्ट्वाभयेनचप्रव्यथितंमनोमे~।तदेवमेदर्शयदेवरूपम्प्रसीददेवेशजगन्निवास~॥ ४५ ॥	16
-T	अदृष्टपूर्वं	अदृष्ट-पूर्वम्unseen-before	अदृष्टfirst part of a compound (adjective)unseen; unforeseen; invisible; not experiencedपूर्वम्adverbbefore; formerly; hitherto; previously (sometimes with pres.)
-T	हृषितोऽस्मि	हृषितःrejoicedअस्मिI am	हृषितः  (हृष्)participle, masculine nominative singularto thrill with rapture; to rejoice; to exult; to be glad or pleasedअस्मि  (अस्)verb: present 1st person singularto be; to live; to exist; to be present
-T	दृष्ट्वा	दृष्ट्वाhaving seen	दृष्ट्वा  (दृश्)absolutive (having ...)to behold; to look at; to regard; to consider
-T	भयेन	भयेनwith fear	भयेन  (भय)noun, neuter instrumental singularfear; alarm; fear of; terror
+V	bg	13.16		Without and within all beings, immovable and also movable; by reason of His subtlety imperceptible; at hand and far away is That.		बहिरन्तश्चभूतानामचरंचरमेवच~।सूक्ष्मत्वात्तदविज्ञेयंदूरस्थंचान्तिकेचतत्~॥ १६ ॥	9
+T	बहिरन्तश्च	बहिःforthअन्तःwithinचand	बहिः  (बहिस्)adverbforth; outwards; outside (a house); apart fromअन्तः  (अन्तर्)adverbwithin; between; amongst; in the middleचconjunctionand; both; also; moreover
+T	भूतानामचरं	भूतानाम्of beingsअचरम्immovable	भूतानाम्  (भूत)noun, neuter genitive pluralthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased personअचरम्  (अचर)adjective, neuter nominative singularimmovable; vegetable
+T	चरमेव	चरम्movingएवindeed	चरम्  (चर)adjective, neuter nominative singularmoving; locomotive (as animals opposed to plants); forming the retinue of any one; movableएवparticleso; just so; exactly so (in the sense of the later evam); indeed
 T	च	चand	चconjunctionand; both; also; moreover
-T	प्रव्यथितं	प्रव्यथितम्shaken	प्रव्यथितम्  (प्रव्यथ्)participle, neuter nominative singularto tremble; to be afraid of (gen.); to be disquieted or distressed
-T	मनो	मनःmind	मनः  (मनस्)noun, neuter nominative singularmind (in its widest sense as applied to all the mental powers); intellect; intelligence; understanding
-T	मे	मेmy	मे  (मद्)pronoun, genitive singularI; we
-T	तदेव	तत्thatएवindeed	तत्  (तद्)pronoun, neuter accusative singularthis; gleicherएवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	मे	मेfor me	मे  (मद्)pronoun, dative singularI; we
-T	दर्शय	दर्शयshow!	दर्शय  (दर्शय्)verb: present imperative 2nd person singularto prove; to demonstrate; to produce; to show
-T	देव	देवO god	देवnoun, masculine vocative singulara deity; god; (rarely applied to) evil demons; the gods as the heavenly or shining ones
-T	रूपम्	रूपम्form	रूपम्  (रूप)noun, neuter accusative singularany outward appearance or phenomenon or colour (often pl.); form; shape; phantom shapes
-T	प्रसीद	प्रसीदbe gracious!	प्रसीद  (प्रसद्)verb: present imperative 2nd person singularto fall into the power of (acc.); to settle down; to grow clear and bright; to become placid or tranquil (as the sea or sky)
-T	देवेश	देवेशO lord of gods	देवेशnoun, masculine vocative singularname of Brahmâ; a king; prince; name of Vishnu
-T	जगन्निवास	जगन्निवासO abode of the universe	जगन्निवासnoun, masculine vocative singularVishnu or Krishna; Shiva
+T	सूक्ष्मत्वात्तदविज्ञेयं	सूक्ष्म-त्वात्from subtlenessतत्thatअविज्ञेयम्not to be understood	सूक्ष्मfirst part of a compound (adjective)minute; small; fine; thinत्वात्  (त्व)noun, neuter ablative singular(suffix creating abstract nouns)तत्  (तद्)pronoun, neuter nominative singularthis; gleicherअnegative prefixnotnot; un-; in-विज्ञेयम्  (विज्ञा)gerundive (to be ...), neuter nominative singularto distinguish; to discern; to observe; to investigate
+T	दूरस्थं	दूर-स्थम्distant-abiding	दूरfirst part of a compound (adjective)distant; far; remote; long (away)स्थम्  (स्थ)adjective, neuter nominative singularstanding; staying; abiding; being situated in
+T	चान्तिके	चandअन्तिकेin vicinity	चconjunctionand; both; also; moreoverअन्तिके  (अन्तिक)noun, neuter locative singularvicinity; proximity
+T	च	चand	चconjunctionand; both; also; moreover
+T	तत्	तत्that	तत्  (तद्)pronoun, neuter nominative singularthis; gleicher
+V	bg	13.17		Not divided amid beings, and yet seateddistributively; that is to be known as the supporter of beings; He devours and He generates.		अविभक्तंचभूतेषुविभक्तमिवचस्थितम्~।भूतभर्तृचतज्ज्ञेयंग्रसिष्णुप्रभविष्णुच~॥ १७ ॥	12
+T	अविभक्तं	अविभक्तम्undivided	अविभक्तम्  (अविभक्त)adjective, neuter nominative singularundivided; joint (as co-heirs who have not divided their inheritance); unaltered
+T	च	चand	चconjunctionand; both; also; moreover
+T	भूतेषु	भूतेषुin beings	भूतेषु  (भूत)noun, neuter locative pluralthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased person
+T	विभक्तमिव	विभक्तम्dividedइवlike	विभक्तम्  (विभज्)participle, neuter nominative singularto divide; to distribute; to apportion; to assignइवparticlelike; in the same manner as (in this sense = yathâ); as it were; as if
+T	च	चand	चconjunctionand; both; also; moreover
+T	स्थितम्	स्थितम्stood	स्थितम्  (स्था)participle, neuter nominative singularto stand; to station one's self; to get upon; to stay
+T	भूतभर्तृ	भूत-भर्तृbeing-supporter	भूतfirst part of a compoundthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased personभर्तृadjective, neuter nominative singularcarrying; supporting
+T	च	चand	चconjunctionand; both; also; moreover
+T	तज्ज्ञेयं	तत्thatज्ञेयम्to be known	तत्  (तद्)pronoun, neuter nominative singularthis; gleicherज्ञेयम्  (ज्ञा)gerundive (to be ...), neuter nominative singularto know; to have knowledge; to become acquainted with; to perceive
+T	ग्रसिष्णु	ग्रसिष्णुaccustomed to swallow	ग्रसिष्णुadjective, neuter nominative singularaccustomed to swallow or absorb
+T	प्रभविष्णु	प्रभविष्णु= prec	प्रभविष्णुadjective, neuter nominative singular= prec
+T	च	चand	चconjunctionand; both; also; moreover
+V	bg	13.18		That, the Light of all lights, is said to be beyond darkness; Wisdom, the Object of Wisdom, by Wisdom to be reached, seated in the hearts of all.		ज्योतिषामपितज्ज्योतिस्तमसःपरमुच्यते~।ज्ञानंज्ञेयंज्ञानगम्यंहृदिसर्वस्यधिष्ठितम्~॥ १८ ॥	9
+T	ज्योतिषामपि	ज्योतिषाम्of lightsअपिalso	ज्योतिषाम्  (ज्योतिस्)noun, neuter genitive plurallight; brightness (of the sky); fire; flash of lightningअपिparticlealso; moreover; besides; assuredly
+T	तज्ज्योतिस्तमसः	तज्ज्योतिस्तमसः	
+T	परमुच्यते	परम्supremeउच्यतेis said	परम्  (पर)pronoun, neuter nominative singularfar; remote; opposite; previousउच्यते  (वच्)verb: passive present 3rd person singularto speak; to say; to tell; to declare
+T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्  (ज्ञान)noun, neuter nominative singularknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)
+T	ज्ञेयं	ज्ञेयम्to be known	ज्ञेयम्  (ज्ञा)gerundive (to be ...), neuter nominative singularto know; to have knowledge; to become acquainted with; to perceive
+T	ज्ञानगम्यं	ज्ञान-गम्यम्knowledge-to be gone	ज्ञानfirst part of a compoundknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)गम्यम्  (गम्)gerundive (to be ...), neuter nominative singularto go; to move; to approach; to understand
+T	हृदि	हृदिin heart	हृदि  (हृद्)noun, neuter locative singularthe heart (as the seat of feelings and emotions); soul; mind (as seat of thought and intellectual operations); breast
+T	सर्वस्य	सर्वस्यall	सर्वस्य  (सर्व)pronoun, masculine genitive singularwhole; entire; all; every
+T	धिष्ठितम्	विष्ठितम्stood apart	विष्ठितम्  (विष्ठा)participle, neuter nominative singularto stand apart; to be spread; to be removed; to stand still
+V	bg	13.19		Thus the Field, Wisdom and the Object of Wisdom, have been briefly told. My devotee, thus knowing, enters into My Being.		इतिक्षेत्रंतथाज्ञानंज्ञेयंचोक्तंसमासतः~।मद्भक्तएतद्विज्ञायमद्भावायोपपद्यते~॥ १९ ॥	10
+T	इति	इतिthus	इतिparticlein this manner; thus (in its original signification iti refers to something that has been said or thought); so
+T	क्षेत्रं	क्षेत्रम्field	क्षेत्रम्  (क्षेत्र)noun, neuter nominative singularlanded property; land; soil; name of a kind of tutelary deity
+T	तथा	तथाlikewise	तथाadverbin that manner; so; thus; yes
+T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्  (ज्ञान)noun, neuter nominative singularknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)
+T	ज्ञेयं	ज्ञेयम्to be known	ज्ञेयम्  (ज्ञा)gerundive (to be ...), neuter nominative singularto know; to have knowledge; to become acquainted with; to perceive
+T	चोक्तं	चandउक्तम्said	चconjunctionand; both; also; moreoverउक्तम्  (वच्)participle, neuter nominative singularto speak; to say; to tell; to declare
+T	समासतः	समासतःin a summary manner	समासतः  (समासतस्)adverbin a summary manner; succinctly; concisely
+T	मद्भक्त	मद्-भक्तःmy-devotee	मद्first part of a compound (pronoun)I; weभक्तः  (भक्त)noun, masculine nominative singulara worshipper; votary (esp. as name of a division of the Shâktas)
+T	एतद्विज्ञाय	एतत्thisविज्ञायhaving understood	एतत्  (एतद्)pronoun, neuter accusative singularthisविज्ञाय  (विज्ञा)absolutive (having ...)to distinguish; to discern; to observe; to investigate
+T	मद्भावायोपपद्यते	मद्-भावायfor my-stateउपपद्यतेis fitting	मद्first part of a compound (pronoun)I; weभावाय  (भाव)noun, masculine dative singularbecoming; being; existing; occurringउपपद्यते  (उपपद्)verb: present 3rd person singularto go towards or against; to attack; to approach; to come to
+V	bg	13.20		Know thou that Matter and Spirit are both without beginning; and know thou also that modifications and qualities are all Matter-born.	Prakriti.Purusha.Gunas.Prakriti.	प्रकृतिंपुरुषंचैवविद्ध्यनादीउभावपि~।विकारांश्चगुणांश्चैवविद्धिप्रकृतिसंभवान्~॥ २० ॥	9
+T	प्रकृतिं	प्रकृतिम्nature	प्रकृतिम्  (प्रकृति)noun, feminine accusative singularthe original or natural form or condition of anything; original or primary substance (opp. to vi-kriti); cause; origin
+T	पुरुषं	पुरुषम्person	पुरुषम्  (पुरुष)noun, masculine accusative singulara man; male; human being (people); a person
+T	चैव	चandएवindeed	चconjunctionand; both; also; moreoverएवparticleso; just so; exactly so (in the sense of the later evam); indeed
+T	विद्ध्यनादी	विद्धिknow!अनादीbeginningless	विद्धि  (विद्)verb: present imperative 2nd person singularto know; to understand; to learn; to be conscious ofअनादी  (अनादि)adjective, masculine accusative dualhaving no beginning; existing from eternity
+T	उभावपि	उभौbothअपिalso	उभौ  (उभ्)pronoun, masculine accusative dualbothअपिparticlealso; moreover; besides; assuredly
+T	विकारांश्च	विकारान्changes of formचand	विकारान्  (विकार)noun, masculine accusative pluralchange of form or nature; alteration or deviation from any natural state; transformation; modificationचconjunctionand; both; also; moreover
+T	गुणांश्चैव	गुणान्qualitiesचandएवindeed	गुणान्  (गुण)noun, masculine accusative plurala single thread or strand of a cord or twine; string or thread; rope; a garlandचconjunctionand; both; also; moreoverएवparticleso; just so; exactly so (in the sense of the later evam); indeed
+T	विद्धि	विद्धिknow!	विद्धि  (विद्)verb: present imperative 2nd person singularto know; to understand; to learn; to be conscious of
+T	प्रकृतिसंभवान्	प्रकृति-संभवान्nature-origins	प्रकृतिfirst part of a compoundthe original or natural form or condition of anything; original or primary substance (opp. to vi-kriti); cause; originसंभवान्  (सम्भव)noun, masculine accusative pluralbeing or coming together; meeting; union; intercourse (esp. sexual intercourse)
+V	bg	13.21		Matter is called the cause of the generation of causes and effects; Spirit is called the cause of the enjoyment of pleasure and pain.	Prakriti.Purusha.	कार्यकारणकर्तृत्वेहेतुःप्रकृतिरुच्यते~।पुरुषःसुखदुःखानांभोक्तृत्वेहेतुरुच्यते~॥ २१ ॥	7
+T	कार्यकारणकर्तृत्वे	कार्य-कारण-कर्तृ-त्वेin duty-cause-doerness	कार्यfirst part of a compoundwork or business to be done; duty; affair; a religious action or performanceकारणfirst part of a compoundcause; reason; the cause of anything; instrumentकर्तृfirst part of a compoundthe creator of the world; name of Vishnu; name of Brahman; name of Shivaत्वे  (त्व)noun, neuter locative singular(suffix creating abstract nouns)
+T	हेतुः	हेतुःcause	हेतुः  (हेतु)noun, masculine nominative singularmotive; cause; cause of; reason for
+T	प्रकृतिरुच्यते	प्रकृतिःnatureउच्यतेis said	प्रकृतिः  (प्रकृति)noun, feminine nominative singularthe original or natural form or condition of anything; original or primary substance (opp. to vi-kriti); cause; originउच्यते  (वच्)verb: passive present 3rd person singularto speak; to say; to tell; to declare
+T	पुरुषः	पुरुषःperson	पुरुषः  (पुरुष)noun, masculine nominative singulara man; male; human being (people); a person
+T	सुखदुःखानां	सुख-दुःखानाम्of happiness-pains	सुखfirst part of a compoundease; easiness; comfort; prosperityदुःखानाम्  (दुःख)noun, neuter genitive pluraluneasiness; pain; sorrow; trouble
+T	भोक्तृत्वे	भोक्तृ-त्वेin enjoyerness	भोक्तृfirst part of a compound (adjective)enjoying; eatingत्वे  (त्व)noun, neuter locative singular(suffix creating abstract nouns)
+T	हेतुरुच्यते	हेतुःcauseउच्यतेis said	हेतुः  (हेतु)noun, masculine nominative singularmotive; cause; cause of; reason forउच्यते  (वच्)verb: passive present 3rd person singularto speak; to say; to tell; to declare
+V	bg	13.22		Spirit seated in Matter useth the qualities born of Matter; attachment to the qualities is the cause of his births in good and evil wombs.	Purusha.Prakriti.Prakriti.Gunas.	पुरुषःप्रकृतिस्थोहिभुङ्‌क्तेप्रकृतिजान्गुणान्~।कारणंगुणसङ्गोऽस्यसदसद्योनिजन्मसु~॥ २२ ॥	8
+T	पुरुषः	पुरुषःperson	पुरुषः  (पुरुष)noun, masculine nominative singulara man; male; human being (people); a person
+T	प्रकृतिस्थो	प्रकृति-स्थःnature-abiding	प्रकृतिfirst part of a compoundthe original or natural form or condition of anything; original or primary substance (opp. to vi-kriti); cause; originस्थः  (स्थ)adjective, masculine nominative singularstanding; staying; abiding; being situated in
+T	हि	हिfor	हिparticlefor; because; on account of
+T	भुङ्‌क्ते	भुङ्क्तेenjoys	भुङ्क्ते  (भुज्)verb: present 3rd person singularto enjoy; to use; to eat; to consume
+T	प्रकृतिजान्गुणान्	प्रकृति-जान्nature-bornगुणान्qualities	प्रकृतिfirst part of a compoundthe original or natural form or condition of anything; original or primary substance (opp. to vi-kriti); cause; originजान्  (ज)adjective, masculine accusative pluralifc. born or descended from; produced or caused by; born or produced in or at or upon; growing inगुणान्  (गुण)noun, masculine accusative plurala single thread or strand of a cord or twine; string or thread; rope; a garland
+T	कारणं	कारणम्cause	कारणम्  (कारण)noun, neuter nominative singularcause; reason; the cause of anything; instrument
+T	गुणसङ्गोऽस्य	गुण-सङ्गःquality-attachmentअस्यof this	गुणfirst part of a compounda single thread or strand of a cord or twine; string or thread; rope; a garlandसङ्गः  (सङ्ग)noun, masculine nominative singularsticking; clinging to; touch; contact withअस्य  (इदम्)pronoun, masculine genitive singularthis; (near deictic pronoun in Vedic)
+T	सदसद्योनिजन्मसु	सत्-असत्-योनि-जन्मसुin been-unreal-womb-births	सत्  (अस्)first part of a compound (verb)to be; to live; to exist; to be presentअसत्first part of a compound (adjective)untrue; wrong; bad; not existingयोनिfirst part of a compoundthe womb; uterus; vulva; vaginaजन्मसु  (जन्मन्)noun, neuter locative pluralbirth; origin; existence; life
+V	bg	13.23		Supervisor and permitter, supporter, enjoyer, the great Lord, and also the supreme Self; thus is styled in this body the supreme Spirit.	Prakriti.	उपद्रष्टाऽनुमन्ताचभर्ताभोक्तामहेश्वरः~।परमात्मेतिचाप्युक्तोदेहेऽस्मिन्पुरुषःपरः~॥ २३ ॥	9
+T	उपद्रष्टाऽनुमन्ता	उपद्रष्टाlooker-onअनुमन्ताconsenting to	उपद्रष्टा  (उपद्रष्टृ)noun, masculine nominative singulara looker-on; spectator; a witness; kritischer Zuschauerअनुमन्ता  (अनुमन्तृ)adjective, masculine nominative singularconsenting to; permitting
+T	च	चand	चconjunctionand; both; also; moreover
+T	भर्ता	भर्ताsupporter	भर्ता  (भर्तृ)noun, masculine nominative singulara bearer; one who bears or carries or maintains; a husband
+T	भोक्ता	भोक्ताenjoyer	भोक्ता  (भोक्तृ)adjective, masculine nominative singularenjoying; eating
+T	महेश्वरः	महेश्वरःgreat lord	महेश्वरः  (महेश्वर)noun, masculine nominative singulara great lord; sovereign; chief; name of various gods (esp. of Shiva and of Krishna)
+T	परमात्मेति	परमात्माSupreme Selfइतिthus	परमात्मा  (परमात्मन्)noun, masculine nominative singularall the heart; the Supreme spiritइतिparticlein this manner; thus (in its original signification iti refers to something that has been said or thought); so
+T	चाप्युक्तो	चandअपिalsoउक्तःsaid	चconjunctionand; both; also; moreoverअपिparticlealso; moreover; besides; assuredlyउक्तः  (वच्)participle, masculine nominative singularto speak; to say; to tell; to declare
+T	देहेऽस्मिन्पुरुषः	देहेin bodyअस्मिन्in thisपुरुषःperson	देहे  (देह)noun, masculine locative singularform; shape; mass; bulk (as of a cloud)अस्मिन्  (इदम्)pronoun, masculine locative singularthis; (near deictic pronoun in Vedic)पुरुषः  (पुरुष)noun, masculine nominative singulara man; male; human being (people); a person
+T	परः	परःsupreme	परः  (पर)pronoun, masculine nominative singularfar; remote; opposite; previous

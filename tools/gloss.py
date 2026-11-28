@@ -34,6 +34,18 @@ def load_glossary(path=os.path.join(HERE, 'glossary.tsv')):
 
 
 GLOSSARY, COMPOUNDS = load_glossary()
+BASE = (dict(GLOSSARY), dict(COMPOUNDS))
+
+
+def use_glossary(extra=None):
+    """glossary.tsv, with a book's own glossary on top (its lines win); None: glossary.tsv alone.
+    A book glossary may also set a pronoun's forms: '@tad:masculine:singular' with the seven
+    cases as in PRONOUNS ('it it|by it|for it|from it|its|in it')."""
+    GLOSSARY.clear(); COMPOUNDS.clear()
+    GLOSSARY.update(BASE[0]); COMPOUNDS.update(BASE[1])
+    if extra:
+        words, compounds = load_glossary(os.path.join(HERE, extra))
+        GLOSSARY.update(words); COMPOUNDS.update(compounds)
 
 # ------------------------------------------------------------------ English verbs
 
@@ -223,9 +235,12 @@ def pronoun_form(lemma, label):
     gender = next((g for g in ('masculine', 'feminine', 'neuter') if g in label), '')
     table = PRONOUNS.get(lemma + ':' + gender) or PRONOUNS.get(lemma)
     case = next((c for c in CASES if c in label), None)
+    number = 'singular' if 'singular' in label else 'plural'
+    own = GLOSSARY.get('@%s:%s:%s' % (lemma, gender, number))
+    if own:
+        table = {number: own}
     if not table or not case or case == 'vocative':
         return None
-    number = 'singular' if 'singular' in label else 'plural'
     nom, _, rest = table[number].partition(' ')
     forms = [nom] + rest.split('|')
     return forms[CASES.index(case)]
@@ -242,12 +257,12 @@ def plural(g):
         return head + sep + PLURAL_WORD[last]
     if not last or not last[-1].isalpha() or last[0].isupper():
         return g if not last[:1].isupper() else g + 's'
-    if re.search(r'(s|x|z|ch|sh)$', last):
+    if last.endswith('ness') or last in ('knowledge', 'wisdom', 'peace', 'goodness', 'passion', 'darkness'):
+        pass                                      # before the -s rule: 'hardness', not 'hardnesses'
+    elif re.search(r'(s|x|z|ch|sh)$', last):
         last += 'es'
     elif re.search(r'[^aeiou]y$', last):
         last = last[:-1] + 'ies'
-    elif last.endswith('ness') or last in ('knowledge', 'wisdom', 'peace', 'goodness', 'passion', 'darkness'):
-        pass
     else:
         last += 's'
     return head + sep + last
@@ -280,6 +295,9 @@ def base_meaning(w):
 def word_gloss(w, last):
     """(case word, gloss) of one DCS word; the case word goes before the whole pada"""
     label, lemma = w['gram'], w['lemma']
+    own = GLOSSARY.get('%s:%s' % (lemma, w.get('iast') or ''))
+    if own:                          # 'lemma:form' in a glossary: this one form's whole meaning
+        return '', own
     if label.startswith('first part of a compound'):
         if '(verb)' in label:
             return '', nonfinite(base_meaning(w), 'past participle')

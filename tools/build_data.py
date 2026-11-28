@@ -154,9 +154,13 @@ def besant_chapter(n):
 # ---------------------------------------------------------------- DCS (CoNLL-U)
 
 def dcs_chapter(n):
+    return dcs_file(os.path.join(CACHE, 'dcs', 'bg%02d.conllu' % n))
+
+
+def dcs_file(path):
     """sentences of tokens; a token is a printed string of the corpus with its words"""
     sents, cur, rng = [], None, None
-    for line in open(os.path.join(CACHE, 'dcs', 'bg%02d.conllu' % n), encoding='utf-8'):
+    for line in open(path, encoding='utf-8'):
         line = line.rstrip('\n')
         if line.startswith('# text = '):
             cur = {'text': line[9:], 'tokens': []}; sents.append(cur); rng = None; continue

@@ -1,44 +1,4 @@
-V	1.35		These I do not wish to kill, though myself slain, O Madhusûdana, even for the sake of the kingship of the three worlds; how then for earth?	The slayer of Madhu, a demon.	एतान्नहन्तुमिच्छामिघ्नतोऽपिमधुसूदन~।अपित्रैलोक्यराज्यस्यहेतोःकिंनुमहीकृते~॥ ३५ ॥	10
-T	एतान्न	एतान्theseनnot	एतान्  (एतद्)pronoun, masculine accusative pluralthisthisनparticlenotnot; no; nor; neither
-T	हन्तुमिच्छामि	हन्तुम्to slayइच्छामिI desire	हन्तुम्  (हन्)infinitivekillto strike; to beat; to pound; to hammerइच्छामि  (इष्)verb: present 1st person singulardesireto seek for; to desire; to intend; to assent
-T	घ्नतोऽपि	घ्नतःslayingअपिalso	घ्नतः  (हन्)present participle, masculine accusative pluralkillto strike; to beat; to pound; to hammerअपिparticleevenalso; moreover; besides; assuredly
-T	मधुसूदन	मधुसूदनO Madhusudana	मधुसूदनnoun, masculine vocative singularKrishnaa bee; name of Vishnu-Krishna; name of various scholars
-T	अपि	अपिalso	अपिparticleevenalso; moreover; besides; assuredly
-T	त्रैलोक्यराज्यस्य	त्रैलोक्य-राज्यस्यof Triloka-kingdom	त्रैलोक्यfirst part of a compoundTrilokathe 3 Lokas or worlds; a mystic name of some part of the bodyराज्यस्य  (राज्य)noun, neuter genitive singularkingdomroyalty; kingship; sovereignty; empire
-T	हेतोः	हेतोःfrom cause	हेतोः  (हेतु)noun, masculine ablative singularformotive; cause; cause of; reason for
-T	किं	किम्what	किम्  (क)pronoun, neuter nominative singularwhatwho?; what?
-T	नु	नुnow	नुparticlenownow
-T	महीकृते	मही-कृतेEarth-for	महीfirst part of a compoundEarththe earth; soil; land; countryकृतेadverbforfor; because of
-V	1.36		Slaying these sons of Dhritarâshtra, what pleasure can be ours, O Janârdana? Killing these desperadoes, sin will but take hold of us.	"Destroyer of the people." Shri Krishna as the warrior conquering all forms of evil.	निहत्यधार्तराष्ट्रान्नःकाप्रीतिःस्याज्जनार्दन~।पापमेवाश्रयेदस्मान्हत्वैतानाततायिनः~॥ ३६ ॥	6
-T	निहत्य	निहत्यhaving killed	निहत्य  (निहन्)absolutive (having ...)killto strike or fix in; to hurl in or upon or against; to make an attempt upon; to attack
-T	धार्तराष्ट्रान्नः	धार्तराष्ट्रान्sons of Dhritarashtraनःour	धार्तराष्ट्रान्  (धार्तराष्ट्र)noun, masculine accusative pluralDhârtarâshtraa son of Dhritarâshtra; a Kuru; patr. of Duryodhana; a kind of snakeनः  (मद्)pronoun, genitive pluralII; we
-T	का	काwho	का  (क)pronoun, feminine nominative singularwhatwho?; what?
-T	प्रीतिः	प्रीतिःlove	प्रीतिः  (प्रीति)noun, feminine nominative singularjoyany pleasurable sensation; pleasure; joy; gladness
-T	स्याज्जनार्दन	स्यात्should beजनार्दनO Janardana	स्यात्  (अस्)verb: present optative 3rd person singularexistto be; to live; to exist; to be presentजनार्दनnoun, masculine vocative singularKrishnaVishnu or Krishna; name of several men; name of a locality
-T	पापमेवाश्रयेदस्मान्हत्वैतानाततायिनः	पापम्sinएवindeedआश्रयेत्should resort toअस्मान्usहत्वाhaving slainएतान्theseआततायिनःkilling	पापम्  (पाप)noun, neuter nominative singularsinevil; misfortune; ill-luck; troubleएवparticleindeedso; just so; exactly so (in the sense of the later evam); indeedआश्रयेत्  (आश्रि)verb: present optative 3rd person singularinhereto affix; to apply anything; to join; to adhereअस्मान्  (मद्)pronoun, masculine accusative pluralII; weहत्वा  (हन्)absolutive (having ...)killto strike; to beat; to pound; to hammerएतान्  (एतद्)pronoun, masculine accusative pluralhe,she,it (pers. pron.)thisआततायिनः  (आततायिन्)adjective, masculine accusative pluralkillinghaving one's bow drawn; endeavouring to kill some one; a murderer
-V	1.37		Therefore we should not kill the sons of Dhritarâshtra, our relatives; for how, killing our kinsmen, may we be happy, O Mâdhava?		तस्मान्नार्हावयंहन्तुंधार्तराष्ट्रान्स्वबान्धवान्~।स्वजनंहिकथंहत्वासुखिनःस्याममाधव~॥ ३७ ॥	11
-T	तस्मान्नार्हा	तस्मात्thereforeनnotअर्हाःentitled	तस्मात्adverbthereforethereforeनparticlenotnot; no; nor; neitherअर्हाः  (अर्ह)adjective, masculine nominative pluralentitledmeriting; deserving; worthy of; being entitled to
-T	वयं	वयम्we	वयम्  (मद्)pronoun, nominative pluralII; we
-T	हन्तुं	हन्तुम्to slay	हन्तुम्  (हन्)infinitivekillto strike; to beat; to pound; to hammer
-T	धार्तराष्ट्रान्स्वबान्धवान्	धार्तराष्ट्रान्sons of Dhritarashtraसwithबान्धवान्relatives	धार्तराष्ट्रान्  (धार्तराष्ट्र)noun, masculine accusative pluralDhârtarâshtraa son of Dhritarâshtra; a Kuru; patr. of Duryodhana; a kind of snakeसadverbwith(ibc.) withबान्धवान्  (बान्धव)noun, masculine accusative pluralrelativea kinsman; relation (esp. maternal relation); friend; a brother
-T	स्वजनं	स्व-जनम्own-person	स्वfirst part of a compound (adjective)own(a)own; one's own; related; akinजनम्  (जन)noun, masculine accusative singularrelativeliving being; man; person; name of a man
-T	हि	हिfor	हिparticlebecausefor; because; on account of
-T	कथं	कथम्how	कथम्adverbhowhow?
-T	हत्वा	हत्वाhaving slain	हत्वा  (हन्)absolutive (having ...)killto strike; to beat; to pound; to hammer
-T	सुखिनः	सुखिनःhappy	सुखिनः  (सुखिन्)adjective, masculine nominative pluralhappypossessing or causing happiness or pleasure; happy; joyful; pleasant
-T	स्याम	स्यामwe should be	स्याम  (अस्)verb: present optative 1st person pluralbeto be; to live; to exist; to be present
-T	माधव	माधवO Madhava	माधवnoun, masculine vocative singularKrishnaspring; Bassia Latifolia; Phaseolus Mungo; a son or descendant of Madhu
-V	1.38		Although these, with intelligence overpowered by greed, see no guilt in the destruction of a family, no crime in hostility to friends,		यद्यप्येतेनपश्यन्तिलोभोपहतचेतसः~।कुलक्षयकृतंदोषंमित्रद्रोहेचपातकम्~॥ ३८ ॥	9
-T	यद्यप्येते	यदिifअपिalsoएतेthese	यदिconjunctionifin case that; if; whetherअपिparticleevenalso; moreover; besides; assuredlyएते  (एतद्)pronoun, masculine nominative pluralhe,she,it (pers. pron.)this
-T	न	नnot	नparticlenotnot; no; nor; neither
-T	पश्यन्ति	पश्यन्तिsee	पश्यन्ति  (दृश्)verb: present 3rd person pluralseeto behold; to look at; to regard; to consider
-T	लोभोपहतचेतसः	लोभ-उपहत-चेतसःgreed-ruined-minds	लोभfirst part of a compoundavariceperplexity; confusion; impatience; eager desire for or longing afterउपहत  (उपहन्)first part of a compound (verb)afflictto beat; to hit at; to strike; to touchचेतसः  (चेतस्)noun, masculine nominative pluralmindsplendour; consciousness; intelligence; thinking soul
-T	कुलक्षयकृतं	कुल-क्षय-कृतम्family-destruction-done	कुलfirst part of a compoundfamilya herd; troop; flock; assemblageक्षयfirst part of a compounddestructionloss; waste; wane; diminutionकृतम्  (कृ)participle, masculine accusative singularcauseto make like or similar; to consider equivalent; to reduce anything to; to cause to become
-T	दोषं	दोषम्fault	दोषम्  (दोष)noun, masculine accusative singularevilfault; vice; deficiency; want
-T	मित्रद्रोहे	मित्र-द्रोहेin friend-hate	मित्रfirst part of a compoundfrienda friend; companion; name of an Âditya (generally invoked together with Varuna); the sunद्रोहे  (द्रोह)noun, masculine locative singularhateinjury; mischief; perfidy; treachery
-T	च	चand	चconjunctionandand; both; also; moreover
-T	पातकम्	पातकम्crime	पातकम्  (पातक)noun, neuter accusative singularcrimesin; crime; loss of caste
-V	1.39		Why should not we learn to turn away from such a sin, O Janârdana, who see the evils in the destruction of a family?		कथंनज्ञेयमस्माभिःपापादस्मान्निवर्तितुम्~।कुलक्षयकृतंदोषंप्रपश्यद्भिर्जनार्दन~॥ ३९ ॥	7
+V	bg	1.39		Why should not we learn to turn away from such a sin, O Janârdana, who see the evils in the destruction of a family?		कथंनज्ञेयमस्माभिःपापादस्मान्निवर्तितुम्~।कुलक्षयकृतंदोषंप्रपश्यद्भिर्जनार्दन~॥ ३९ ॥	7
 T	कथं	कथम्how	कथम्adverbhowhow?
 T	न	नnot	नparticlenotnot; no; nor; neither
 T	ज्ञेयमस्माभिः	ज्ञेयम्to be knownअस्माभिःby us	ज्ञेयम्  (ज्ञा)gerundive (to be ...), neuter nominative singularknowto know; to have knowledge; to become acquainted with; to perceiveअस्माभिः  (मद्)pronoun, instrumental pluralII; we
@@ -46,7 +6,7 @@ T	पापादस्मान्निवर्तितुम्	पाप�
 T	कुलक्षयकृतं	कुल-क्षय-कृतम्family-destruction-done	कुलfirst part of a compoundfamilya herd; troop; flock; assemblageक्षयfirst part of a compounddestructionloss; waste; wane; diminutionकृतम्  (कृ)participle, masculine accusative singularcauseto make like or similar; to consider equivalent; to reduce anything to; to cause to become
 T	दोषं	दोषम्fault	दोषम्  (दोष)noun, masculine accusative singularevilfault; vice; deficiency; want
 T	प्रपश्यद्भिर्जनार्दन	प्रपश्यद्भिःbeholdingजनार्दनO Janardana	प्रपश्यद्भिः  (प्रपश्)present participle, masculine instrumental pluralseeto see before one's eyes; to look at; to observe; to beholdजनार्दनnoun, masculine vocative singularKrishnaVishnu or Krishna; name of several men; name of a locality
-V	1.40		In the destruction of a family the immemorialfamily traditions perish; in the perishing of tradition, lawlessness overcomes the whole family;	Dharma; this is a wide word, primarily meaning the essential nature of a thing, that which makes it to be what it is externally: hence, the laws of its being, its duty: and it includes religious rites, appropriate to those laws, customs, also righteousness.	कुलक्षयेप्रणश्यन्तिकुलधर्माःसनातनाः~।धर्मेनष्टेकुलंकृत्स्नमधर्मोऽभिभवत्युत~॥ ४० ॥	8
+V	bg	1.40		In the destruction of a family the immemorialfamily traditions perish; in the perishing of tradition, lawlessness overcomes the whole family;	Dharma; this is a wide word, primarily meaning the essential nature of a thing, that which makes it to be what it is externally: hence, the laws of its being, its duty: and it includes religious rites, appropriate to those laws, customs, also righteousness.	कुलक्षयेप्रणश्यन्तिकुलधर्माःसनातनाः~।धर्मेनष्टेकुलंकृत्स्नमधर्मोऽभिभवत्युत~॥ ४० ॥	8
 T	कुलक्षये	कुल-क्षयेin family-destruction	कुलfirst part of a compoundfamilya herd; troop; flock; assemblageक्षये  (क्षय)noun, masculine locative singulardestructionloss; waste; wane; diminution
 T	प्रणश्यन्ति	प्रणश्यन्तिperish	प्रणश्यन्ति  (प्रणश्)verb: present 3rd person pluralperishto be lost; to disappear; to vanish; to flee
 T	कुलधर्माः	कुल-धर्माःfamily-dharmas	कुलfirst part of a compoundfamilya herd; troop; flock; assemblageधर्माः  (धर्म)noun, masculine nominative pluralDharmathat which is established or firm; steadfast decree; statute; ordinance
@@ -55,7 +15,7 @@ T	धर्मे	धर्मेin dharma	धर्मे  (धर्म)noun
 T	नष्टे	नष्टेperished	नष्टे  (नश्)participle, masculine locative singularperishto be lost; to perish; to disappear; to be gone
 T	कुलं	कुलम्family	कुलम्  (कुल)noun, neuter accusative singularfamilya herd; troop; flock; assemblage
 T	कृत्स्नमधर्मोऽभिभवत्युत	कृत्स्नम्wholeअधर्मःadharmaअभिभवतिovercomesउतalso	कृत्स्नम्  (कृत्स्न)adjective, neuter accusative singularwholeall; whole; entireअधर्मः  (अधर्म)noun, masculine nominative singularAdharmaunrighteousness; injustice; irreligion; wickednessअभिभवति  (अभिभू)verb: present 3rd person singularovercometo overcome; to overpower; to predominate; to conquerउतconjunctionbesidesand; also; even; or
-V	1.41		Owing to predominance of lawlessness, O Krishna, the women of the family become corrupt; women corrupted, O Vârshneya, there ariseth caste confusion;	Belonging to the family of Vrishni.	अधर्माभिभवात्कृष्णप्रदुष्यन्तिकुलस्त्रियः~।स्त्रीषुदुष्टासुवार्ष्णेयजायतेवर्णसङ्करः~॥ ४१ ॥	8
+V	bg	1.41		Owing to predominance of lawlessness, O Krishna, the women of the family become corrupt; women corrupted, O Vârshneya, there ariseth caste confusion;	Belonging to the family of Vrishni.	अधर्माभिभवात्कृष्णप्रदुष्यन्तिकुलस्त्रियः~।स्त्रीषुदुष्टासुवार्ष्णेयजायतेवर्णसङ्करः~॥ ४१ ॥	8
 T	अधर्माभिभवात्कृष्ण	अधर्म-अभिभवात्from adharma-predominanceकृष्णO Krishna	अधर्मfirst part of a compoundAdharmaunrighteousness; injustice; irreligion; wickednessअभिभवात्  (अभिभव)noun, masculine ablative singularpredominanceprevailing; overpowering; predominance; defeatकृष्णnoun, masculine vocative singularKrishnathe dark half of the lunar month from full to new moon; fourth or Kaliyuga; black; antelope
 T	प्रदुष्यन्ति	प्रदुष्यन्तिcorrupt	प्रदुष्यन्ति  (प्रदुष्)verb: present 3rd person pluralcorruptto become worse; to deteriorate; to be defiled or polluted; to fall (morally)
 T	कुलस्त्रियः	कुल-स्त्रियःfamily-women	कुलfirst part of a compoundfamilya herd; troop; flock; assemblageस्त्रियः  (स्त्री)noun, feminine nominative pluralwomana woman; female; wife; the female of any animal
@@ -64,3 +24,48 @@ T	दुष्टासु	दुष्टासुcorrupted	दुष्टा
 T	वार्ष्णेय	वार्ष्णेयO Krishna	वार्ष्णेयnoun, masculine vocative singularKrishnapatr. of Shûsha; name of Cekitâna; name of Krishna; name of Nala's charioteer (who afterwards became a servant of Rituparna)
 T	जायते	जायतेis born	जायते  (जन्)verb: present 3rd person singularhappento come into existence; to grow (as plants); to be born as; to be by birth or nature
 T	वर्णसङ्करः	वर्ण-संकरःcaste-confusion	वर्णfirst part of a compoundcastea covering; cloak; mantle; a coverसंकरः  (संकर)noun, masculine nominative singularmixmixing together; commingling; intermixture; the offspring of a mixed marriage
+V	bg	1.42		This confusion draggeth to hell the slayers of the family, and the family; for their ancestors fall, deprived of rice-balls and libations.		सङ्करोनरकायैवकुलघ्नानांकुलस्यच~।पतन्तिपितरोह्येषांलुप्तपिण्डोदकक्रियाः~॥ ४२ ॥	9
+T	सङ्करो	संकरःconfusion	संकरः  (संकर)noun, masculine nominative singularmixmixing together; commingling; intermixture; the offspring of a mixed marriage
+T	नरकायैव	नरकायfor hellएवindeed	नरकाय  (नरक)noun, masculine dative singularhellhell; place of tormentएवparticlesurelyso; just so; exactly so (in the sense of the later evam); indeed
+T	कुलघ्नानां	कुल-घ्नानाम्family-destroying	कुलfirst part of a compoundfamilya herd; troop; flock; assemblageघ्नानाम्  (घ्न)adjective, masculine genitive pluraldestroyingstriking with; killing; killer; murderer
+T	कुलस्य	कुलस्यof family	कुलस्य  (कुल)noun, neuter genitive singularfamilya herd; troop; flock; assemblage
+T	च	चand	चconjunctionandand; both; also; moreover
+T	पतन्ति	पतन्तिfall	पतन्ति  (पत्)verb: present 3rd person pluralfall downto fly; to soar; to rush on; to fall down
+T	पितरो	पितरःfathers	पितरः  (पितृ)noun, masculine nominative pluralfathera father; parents; the fathers; forefathers
+T	ह्येषां	हिforएषाम्of these	हिparticlebecausefor; because; on account ofएषाम्  (इदम्)pronoun, masculine genitive pluralthisthis; (near deictic pronoun in Vedic)
+T	लुप्तपिण्डोदकक्रियाः	लुप्त-पिण्ड-उदक-क्रियाःinterrupted-Shrâddha-Udaka-activities	लुप्त  (लुप्)first part of a compound (verb)interruptto break; to hurt; to spoil; to seizeपिण्डfirst part of a compoundShrâddhaany round or roundish mass or heap; a ball; globe; knobउदकfirst part of a compoundUdakawater; the ceremony of offering water to a dead person; ablution (as a ceremony); a particular metreक्रियाः  (क्रिया)noun, masculine nominative pluralritualdoing; performing; performance; occupation with (in comp.)
+V	bg	1.43		By these caste-confusing misdeeds of the slayers of the family, the everlasting caste customs and family customs are abolished.	Dharma.Dharma.	दोषैरेतैःकुलघ्नानांवर्णसङ्करकारकैः~।उत्साद्यन्तेजातिधर्माःकुलधर्माश्चशाश्वताः~॥ ४३ ॥	7
+T	दोषैरेतैः	दोषैःwith faultsएतैःby these	दोषैः  (दोष)noun, masculine instrumental pluralsinfault; vice; deficiency; wantएतैः  (एतद्)pronoun, masculine instrumental pluralthisthis
+T	कुलघ्नानां	कुल-घ्नानाम्family-destroying	कुलfirst part of a compoundfamilya herd; troop; flock; assemblageघ्नानाम्  (घ्न)adjective, masculine genitive pluraldestroyingstriking with; killing; killer; murderer
+T	वर्णसङ्करकारकैः	वर्ण-संकर-कारकैःcaste-confusion-causing	वर्णfirst part of a compoundcastea covering; cloak; mantle; a coverसंकरfirst part of a compoundmixmixing together; commingling; intermixture; the offspring of a mixed marriageकारकैः  (कारक)adjective, masculine instrumental pluralcausingproducing; making
+T	उत्साद्यन्ते	उत्साद्यन्तेare abolished	उत्साद्यन्ते  (उत्सादय्)verb: passive present 3rd person pluralabolishto abolish; to destroy; to annihilate; to anoint
+T	जातिधर्माः	जाति-धर्माःcaste-dharmas	जातिfirst part of a compoundcastebirth; production; re-birth; the form of existenceधर्माः  (धर्म)noun, masculine nominative pluralDharmathat which is established or firm; steadfast decree; statute; ordinance
+T	कुलधर्माश्च	कुल-धर्माःfamily-dharmasचand	कुलfirst part of a compoundfamilya herd; troop; flock; assemblageधर्माः  (धर्म)noun, masculine nominative pluralDharmathat which is established or firm; steadfast decree; statute; ordinanceचconjunctionandand; both; also; moreover
+T	शाश्वताः	शाश्वताःeverlasting	शाश्वताः  (शाश्वत)adjective, masculine nominative pluraleverlastingeternal; constant; perpetual; all
+V	bg	1.44		The abode of the men whose family customs are extinguished, O Janârdana, is everlastingly in hell. Thus have we heard.	Dharma.	उत्सन्नकुलधर्माणांमनुष्याणांजनार्दन~।नरकेनियतंवासोभवतीत्यनुशुश्रुम~॥ ४४ ॥	7
+T	उत्सन्नकुलधर्माणां	उत्सन्न-कुल-धर्माणाम्of vanished-family-dharmas	उत्सन्न  (उत्सद्)first part of a compound (verb)vanishto sit upwards; to raise one's self or rise up to (acc.); to withdraw; to leave offकुलfirst part of a compoundfamilya herd; troop; flock; assemblageधर्माणाम्  (धर्म)noun, masculine genitive pluralDharmathat which is established or firm; steadfast decree; statute; ordinance
+T	मनुष्याणां	मनुष्याणाम्of humans	मनुष्याणाम्  (मनुष्य)noun, masculine genitive pluralmana man; human being; a man (as opp. to woman); a husband
+T	जनार्दन	जनार्दनO Janardana	जनार्दनnoun, masculine vocative singularKrishnaVishnu or Krishna; name of several men; name of a locality
+T	नरके	नरकेin hell	नरके  (नरक)noun, masculine locative singularhellhell; place of torment
+T	नियतं	नियतम्surely	नियतम्adverbsurelycertainly; invariably
+T	वासो	वासःdwelling	वासः  (वास)noun, masculine nominative singulardwellingstaying; remaining (esp. "overnight"); abiding; dwelling
+T	भवतीत्यनुशुश्रुम	भवतिisइतिthusअनुशुश्रुमwe learned	भवति  (भू)verb: present 3rd person singularbecometo be; to become; to come into being; to happenइतिparticlesoin this manner; thus (in its original signification iti refers to something that has been said or thought); soअनुशुश्रुम  (अनुश्रु)verb: perfect 1st person plurallearnto hear repeatedly (especially what is handed down in the Veda)
+V	bg	1.45		Alas! in committing a great sin are we engaged, we who are endeavouring to kill our kindred from greed of the pleasures of kingship.		अहोबतमहत्पापंकर्तुंव्यवसितावयम्~।यद्राज्यसुखलोभेनहन्तुंस्वजनमुद्यताः~॥ ४५ ॥	9
+T	अहो	अहोalas	अहोinterjectionunfortunatelya particle (implying joyful or painful surprise)
+T	बत	बतalas	बतinterjectiondeplorablyan interjection expressing astonishment or regret
+T	महत्पापं	महत्greatपापम्sin	महत्adjective, neuter accusative singulargreatgreat; large; big; hugeपापम्  (पाप)noun, neuter accusative singularevildoingevil; misfortune; ill-luck; trouble
+T	कर्तुं	कर्तुम्to do	कर्तुम्  (कृ)infinitivemaketo make like or similar; to consider equivalent; to reduce anything to; to cause to become
+T	व्यवसिता	व्यवसिताःdecided	व्यवसिताः  (व्यवसा)participle, masculine nominative pluraldecideto settle down or dwell separately; to differ (in opinion); to contest; to quarrel
+T	वयम्	वयम्we	वयम्  (मद्)pronoun, nominative pluralII; we
+T	यद्राज्यसुखलोभेन	यत्striveराज्य-सुख-लोभेनwith kingdom-happiness-greed	यत्conjunctionbecauseas often; how many or often; as many as (= Lat. quot); becauseराज्यfirst part of a compoundkingdomroyalty; kingship; sovereignty; empireसुखfirst part of a compoundpleasureease; easiness; comfort; prosperityलोभेन  (लोभ)noun, masculine instrumental singulardesireperplexity; confusion; impatience; eager desire for or longing after
+T	हन्तुं	हन्तुम्to slay	हन्तुम्  (हन्)infinitivekillto strike; to beat; to pound; to hammer
+T	स्वजनमुद्यताः	स्व-जनम्own-personउद्यताःraised	स्वfirst part of a compound (adjective)own(a)own; one's own; related; akinजनम्  (जन)noun, masculine accusative singularrelativeliving being; man; person; name of a manउद्यताः  (उद्यम्)participle, masculine nominative pluralprepareto lift up; to raise; to set up; to elevate
+V	bg	1.46		If the sons of Dhritarâshtra, weapon in hand, should slay me, unresisting, unarmed, in the battle, that would for me be the better.		यदिमामप्रतीकारमशस्त्रंशस्त्रपाणयः~।धार्तराष्ट्रारणेहन्युस्तन्मेक्षेमतरंभवेत्~॥ ४६ ॥	8
+T	यदि	यदिif	यदिconjunctionifin case that; if; whether
+T	मामप्रतीकारमशस्त्रं	माम्meअप्रतीकारम्resistlessअशस्त्रम्unarmed	माम्  (मद्)pronoun, accusative singularII; weअप्रतीकारम्  (अप्रतीकार)adjective, masculine accusative singularresistlessnot admitting of any relief or remedy; unresistingअशस्त्रम्  (अशस्त्र)adjective, masculine accusative singularunarmedweaponless; unarmed
+T	शस्त्रपाणयः	शस्त्र-पाणयःweapon-hands	शस्त्रfirst part of a compoundweaponan instrument for cutting or wounding; knife; sword; daggerपाणयः  (पाणि)noun, masculine nominative pluralhandthe hand; a hoof
+T	धार्तराष्ट्रा	धार्तराष्ट्राःsons of Dhritarashtra	धार्तराष्ट्राः  (धार्तराष्ट्र)noun, masculine nominative pluralDhârtarâshtraa son of Dhritarâshtra; a Kuru; patr. of Duryodhana; a kind of snake
+T	रणे	रणेin battle	रणे  (रण)noun, masculine locative singularbattledelight; pleasure; gladness; joy
+T	हन्युस्तन्मे	हन्युःshould slayतत्thatमेmy	हन्युः  (हन्)verb: present optative 3rd person pluralkillto strike; to beat; to pound; to hammerतत्  (तद्)pronoun, neuter nominative singularthisthis; gleicherमे  (मद्)pronoun, genitive singularII; we
+T	क्षेमतरं	क्षेमतरम्easier	क्षेमतरम्  (क्षेमतर)adjective, neuter nominative singulareasiereasier
+T	भवेत्	भवेत्should be	भवेत्  (भू)verb: present optative 3rd person singularbeto be; to become; to come into being; to happen

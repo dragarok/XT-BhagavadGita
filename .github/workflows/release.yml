@@ -33,7 +33,7 @@ jobs:
       - name: Lint (the reader runs Lua 5.5)
         run: python -I kit/lualint55.py src/*.lua
 
-      - name: Test (bundles src/ into index.lua, then runs all 701 verses under Lua 5.4)
+      - name: Test (bundles src/ into index.lua, then opens every verse of every book under Lua 5.4)
         run: python -I test_gita.py
 
       - name: index.lua is up to date

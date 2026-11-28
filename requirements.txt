@@ -1,3 +1,4 @@
 lupa==2.4            # the tests run the app under Lua 5.4
 cryptography==44.0.0 # kit/xtpack.py encrypts the package for the reader
 pillow==11.0.0       # the icon (xtpack.py, make_icon.py)
+indic_transliteration==2.3.69  # tools/build_data.py and build_ys.py (Devanagari to SLP1 and IAST)

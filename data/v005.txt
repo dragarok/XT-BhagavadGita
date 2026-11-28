@@ -1,39 +1,4 @@
-V	1.28	Arjuna said:	Deeply moved to pity, thus uttered in sadness: Seeing these my kinsmen, O Krishna, arrayed, eager to fight,		कृपयापरयाऽऽविष्टोविषीदन्निदमब्रवीत्~।अर्जुनउवाच~।दृष्ट्वेमंस्वजनंकृष्णयुयुत्सुंसमुपस्थितम्~॥ २८ ॥	10
-T	कृपया	कृपयाwith compassion	कृपया  (कृपा)noun, feminine instrumental singularcompassionpity; tenderness; name of a river
-T	परयाऽऽविष्टो	परयाsupremeआविष्टःentered	परया  (पर)pronoun, feminine instrumental singularextremefar; remote; opposite; previousआविष्टः  (आविश्)participle, masculine nominative singularoverwhelmto go or drive in or towards; to approach; to enter; to take possession of
-T	विषीदन्निदमब्रवीत्	विषीदन्being dejectedइदम्thisअब्रवीत्told	विषीदन्  (विषद्)present participle, masculine nominative singulardespairto be exhausted or dejected; to despond; to despair; to sink downइदम्pronoun, neuter accusative singularthisthis; (near deictic pronoun in Vedic)अब्रवीत्  (ब्रू)verb: imperfect 3rd person singularsayto speak; to say; to tell; to speak about any person or thing (acc. with or without prati)
-T	अर्जुन	अर्जुनःArjuna	अर्जुनः  (अर्जुन)noun, masculine nominative singularArjunaa peacock; cutaneous disease; Terminalia arjuna Bedd.; name of a man
-T	उवाच	उवाचsaid	उवाच  (वच्)verb: perfect 3rd person singularsayto speak; to say; to tell; to declare
-T	दृष्ट्वेमं	दृष्ट्वाhaving seenइमान्theseस्व-जनान्own-peopleकृष्णO Krishna	दृष्ट्वा  (दृश्)absolutive (having ...)seeto behold; to look at; to regard; to considerइमान्  (इदम्)pronoun, masculine accusative pluralthisthis; (near deictic pronoun in Vedic)स्वfirst part of a compound (adjective)own(a)own; one's own; related; akinजनान्  (जन)noun, masculine accusative pluralrelativeliving being; man; person; name of a manकृष्णnoun, masculine vocative singularKrishnathe dark half of the lunar month from full to new moon; fourth or Kaliyuga; black; antelope
-T	स्वजनं	स्व-जनम्own-person	स्वfirst part of a compound (adjective)own(a)own; one's own; related; akinजनम्  (जन)noun, masculine accusative singularrelativeliving being; man; person; name of a man
-T	कृष्ण	कृष्णO Krishna	कृष्णnoun, masculine vocative singularKrishnathe dark half of the lunar month from full to new moon; fourth or Kaliyuga; black; antelope
-T	युयुत्सुं	युयुत्सुं	
-T	समुपस्थितम्	युयुत्सून्eager to fightसमवस्थितान्stayed	युयुत्सून्  (युयुत्सु)adjective, masculine accusative pluralpugnaciouswishing to fight; eager for battle; pugnaciousसमवस्थितान्  (समवस्था)participle, masculine accusative pluralstayto stay; to dwell; to stand
-V	1.29		My limbs fail and my mouth is parched, my body quivers, and my hair stands on end,		सीदन्तिममगात्राणिमुखंचपरिशुष्यति~।वेपथुश्चशरीरेमेरोमहर्षश्चजायते~॥ २९ ॥	11
-T	सीदन्ति	सीदन्तिsink	सीदन्ति  (सद्)verb: present 3rd person pluralsinkto sit down (esp. at a sacrifice); to sit upon or in or at (acc. or loc.); to sit down before; to besiege
-T	मम	ममmy	मम  (मद्)pronoun, genitive singularmineI; we
-T	गात्राणि	गात्राणिbody parts	गात्राणि  (गात्र)noun, neuter nominative pluralbody parta limb or member of the body; the body; the forequarter of an elephant
-T	मुखं	मुखम्face	मुखम्  (मुख)noun, neuter nominative singularmouththe mouth; face; countenance; the beak of a bird
-T	च	चand	चconjunctionandand; both; also; moreover
-T	परिशुष्यति	परिशुष्यतिdehydrates	परिशुष्यति  (परिशुष्)verb: present 3rd person singulardehydrateto be thoroughly dried up; to shrivel; to wither (lit. and fig.); to pine
-T	वेपथुश्च	वेपथुःtremorचand	वेपथुः  (वेपथु)noun, masculine nominative singulartremorquivering; trembling; tremorचconjunctionandand; both; also; moreover
-T	शरीरे	शरीरेin body	शरीरे  (शरीर)noun, neuter locative singularbodythe body; bodily frame; solid parts of the body; any solid body (opp. to udaka etc.)
-T	मे	मेmy	मे  (मद्)pronoun, genitive singularmineI; we
-T	रोमहर्षश्च	रोमहर्षःthrillचand	रोमहर्षः  (रोमहर्ष)noun, masculine nominative singularthrillthe bristling of the hairs of the body; thrill (caused by joy)चconjunctionandand; both; also; moreover
-T	जायते	जायतेis born	जायते  (जन्)verb: present 3rd person singularhappento come into existence; to grow (as plants); to be born as; to be by birth or nature
-V	1.30		Gândîva slips from my hand, and my skin burns all over, I am not able to stand, my mind is whirling,		गाण्डीवंस्रंसतेहस्तात्त्वक्चैवपरिदह्यते~।नचशक्नोम्यवस्थातुंभ्रमतीवचमेमनः~॥ ३० ॥	11
-T	गाण्डीवं	गाण्डीवम्Gandiva	गाण्डीवम्  (गाण्डीव)noun, neuter nominative singularGândîvaname of a bow
-T	स्रंसते	स्रंसतेfalls down	स्रंसते  (स्रंस्)verb: present 3rd person singularfall downto drop; to fall down
-T	हस्तात्त्वक्चैव	हस्तात्from handत्वच्skinचandएवindeed	हस्तात्  (हस्त)noun, masculine ablative singularhandthe hand; trunk (of an elephant); autograph; [astron.] name of a lunar mansionत्वच्noun, feminine nominative singularskinskin (of men); hide (of goats); a cow's hide (used in pressing out the Soma); a leather bagचconjunctionandand; both; also; moreoverएवparticleindeedso; just so; exactly so (in the sense of the later evam); indeed
-T	परिदह्यते	परिदह्यतेis burnt	परिदह्यते  (परिदह्)verb: passive present 3rd person singularburnto burn round or through or entirely; to consume by fire; to dry up; to be burnt through or wholly consumed
-T	न	नnot	नparticlenotnot; no; nor; neither
-T	च	चand	चconjunctionandand; both; also; moreover
-T	शक्नोम्यवस्थातुं	शक्नोमिI am ableअवस्थातुम्to be situated	शक्नोमि  (शक्)verb: present 1st person singularcanto be strong or powerful; to be able to or capable of or competent for; to be overcome or subdued; to succumbअवस्थातुम्  (अवस्था)infinitivestandto reach down to; to remain standing; to be separated from; to abide
-T	भ्रमतीव	भ्रमतिconfusesइवlike	भ्रमति  (भ्रम्)verb: present 3rd person singularconfuseto wander or roam about; to rove; to ramble; to cause to wander or roamइवparticlelike; in the same manner as (in this sense = yathâ); as it were; as if
-T	च	चand	चconjunctionandand; both; also; moreover
-T	मे	मेmy	मे  (मद्)pronoun, genitive singularmineI; we
-T	मनः	मनःmind	मनः  (मनस्)noun, neuter nominative singularmindmind (in its widest sense as applied to all the mental powers); intellect; intelligence; understanding
-V	1.31		And I see adverse omens, O Keshava. Nor do I foresee any advantage from slaying kinsmen in battle.	"He who has luxurious hair," or, "He who sleeps on the waters."	निमित्तानिचपश्यामिविपरीतानिकेशव~।नचश्रेयोऽनुपश्यामिहत्वास्वजनमाहवे~॥ ३१ ॥	10
+V	bg	1.31		And I see adverse omens, O Keshava. Nor do I foresee any advantage from slaying kinsmen in battle.	"He who has luxurious hair," or, "He who sleeps on the waters."	निमित्तानिचपश्यामिविपरीतानिकेशव~।नचश्रेयोऽनुपश्यामिहत्वास्वजनमाहवे~॥ ३१ ॥	10
 T	निमित्तानि	निमित्तानिomens	निमित्तानि  (निमित्त)noun, neuter accusative pluralomena butt; mark; target; sign
 T	च	चand	चconjunctionandand; both; also; moreover
 T	पश्यामि	पश्यामिI see	पश्यामि  (पश्)verb: present 1st person singularseeto see; to see with the spiritual eye; to compose; to consider
@@ -44,7 +9,7 @@ T	च	चand	चconjunctionandand; both; also; moreover
 T	श्रेयोऽनुपश्यामि	श्रेयःbetterअनुपश्यामिI see	श्रेयः  (श्रेयस्)noun, neuter accusative singularwell-beingthe better state; the better fortune or condition (sometimes used when the subject of a sentence would seem to require the masc. form)अनुपश्यामि  (अनुपश्)verb: present 1st person singularnoticeto look at; to perceive; to notice; to discover
 T	हत्वा	हत्वाhaving slain	हत्वा  (हन्)absolutive (having ...)killto strike; to beat; to pound; to hammer
 T	स्वजनमाहवे	स्व-जनम्own-personआहवेin battle	स्वfirst part of a compound (adjective)own(a)own; one's own; related; akinजनम्  (जन)noun, masculine accusative singularrelativeliving being; man; person; name of a manआहवे  (आहव)noun, masculine locative singularbattlechallenge; provoking; war; battle
-V	1.32		For I desire not victory, O Krishna, nor kingdom, nor pleasures; what is kingdom to us, O Govinda, what enjoyment or even life?		नकाङ्क्षेविजयंकृष्णनचराज्यंसुखानिच~।किंनोराज्येनगोविन्दकिंभोगैर्जीवितेनवा~॥ ३२ ॥	16
+V	bg	1.32		For I desire not victory, O Krishna, nor kingdom, nor pleasures; what is kingdom to us, O Govinda, what enjoyment or even life?		नकाङ्क्षेविजयंकृष्णनचराज्यंसुखानिच~।किंनोराज्येनगोविन्दकिंभोगैर्जीवितेनवा~॥ ३२ ॥	16
 T	न	नnot	नparticlenotnot; no; nor; neither
 T	काङ्क्षे	काङ्क्षेI desire	काङ्क्षे  (काङ्क्ष्)verb: present 1st person singulardesireto wish; to desire; to long for; to hope for (with acc.)
 T	विजयं	विजयम्victory	विजयम्  (विजय)noun, masculine accusative singularvictorycontest for victory; victory; conquest; triumph
@@ -52,7 +17,7 @@ T	कृष्ण	कृष्णO Krishna	कृष्णnoun, masculine voca
 T	न	नnot	नparticlenotnot; no; nor; neither
 T	च	चand	चconjunctionandand; both; also; moreover
 T	राज्यं	राज्यम्kingdom	राज्यम्  (राज्य)noun, neuter accusative singularkingshiproyalty; kingship; sovereignty; empire
-T	सुखानि	सुखानिhappinesses	सुखानि  (सुख)noun, neuter accusative pluralpleasureease; easiness; comfort; prosperity
+T	सुखानि	सुखानिhappiness	सुखानि  (सुख)noun, neuter accusative pluralpleasureease; easiness; comfort; prosperity
 T	च	चand	चconjunctionandand; both; also; moreover
 T	किं	किम्what	किम्  (क)pronoun, neuter nominative singularwhatwho?; what?
 T	नो	नःour	नः  (मद्)pronoun, genitive pluralII; we
@@ -61,13 +26,13 @@ T	गोविन्द	गोविन्दO Govinda	गोविन्दno
 T	किं	किम्what	किम्  (क)pronoun, neuter nominative singularwhatwho?; what?
 T	भोगैर्जीवितेन	भोगैःwith enjoymentsजीवितेनwith life	भोगैः  (भोग)noun, masculine instrumental pluralenjoymentenjoyment; eating; feeding on; possessionजीवितेन  (जीवित)noun, neuter instrumental singularlifea living being; life; duration of life; livelihood
 T	वा	वाor	वाconjunctionoreither - or; on the one side - on the other side; optionally
-V	1.33		Those for whose sake we desire kingdom, enjoyments and pleasures, they stand here in battle, abandoning life and riches - 		येषामर्थेकाङ्क्षितंनोराज्यंभोगाःसुखानिच~।तइमेऽवस्थितायुद्धेप्राणांस्त्यक्त्वाधनानिच~॥ ३३ ॥	13
+V	bg	1.33		Those for whose sake we desire kingdom, enjoyments and pleasures, they stand here in battle, abandoning life and riches - 		येषामर्थेकाङ्क्षितंनोराज्यंभोगाःसुखानिच~।तइमेऽवस्थितायुद्धेप्राणांस्त्यक्त्वाधनानिच~॥ ३३ ॥	13
 T	येषामर्थे	येषाम्whoseअर्थेin purpose	येषाम्  (यद्)pronoun, masculine genitive pluralwhichwhat; which; whoअर्थे  (अर्थ)noun, masculine locative singularforaim; purpose; cause; motive
 T	काङ्क्षितं	काङ्क्षितम्desired	काङ्क्षितम्  (काङ्क्ष्)participle, neuter nominative singulardesireto wish; to desire; to long for; to hope for (with acc.)
 T	नो	नःour	नः  (मद्)pronoun, genitive pluralII; we
 T	राज्यं	राज्यम्kingdom	राज्यम्  (राज्य)noun, neuter nominative singularkingshiproyalty; kingship; sovereignty; empire
 T	भोगाः	भोगाःenjoyments	भोगाः  (भोग)noun, masculine nominative pluralenjoymentenjoyment; eating; feeding on; possession
-T	सुखानि	सुखानिhappinesses	सुखानि  (सुख)noun, neuter nominative pluralpleasureease; easiness; comfort; prosperity
+T	सुखानि	सुखानिhappiness	सुखानि  (सुख)noun, neuter nominative pluralpleasureease; easiness; comfort; prosperity
 T	च	चand	चconjunctionandand; both; also; moreover
 T	त	तेthey	ते  (तद्)pronoun, masculine nominative pluralhe,she,it (pers. pron.)this; gleicher
 T	इमेऽवस्थिता	इमेtheseअवस्थिताःsituated	इमे  (इदम्)pronoun, masculine nominative pluralthisthis; (near deictic pronoun in Vedic)अवस्थिताः  (अवस्था)participle, masculine nominative pluralstayto reach down to; to remain standing; to be separated from; to abide
@@ -75,7 +40,7 @@ T	युद्धे	युद्धेin battle	युद्धे  (युद
 T	प्राणांस्त्यक्त्वा	प्राणान्breathsत्यक्त्वाhaving abandoned	प्राणान्  (प्राण)noun, masculine accusative plurallifethe breath of life; breath; respiration; lifeत्यक्त्वा  (त्यज्)absolutive (having ...)abandonto leave; to abandon; to quit; to leave a place
 T	धनानि	धनानिwealths	धनानि  (धन)noun, neuter accusative pluralwealththe prize of a contest or the contest itself (lit. a running match); the thing raced for; booty; prey
 T	च	चand	चconjunctionandand; both; also; moreover
-V	1.34		Teachers, fathers, sons, as well as grandfathers, mother's brothers, fathers-in-law, grandsons, brothers-in-law, and other relatives.		आचार्याःपितरःपुत्रास्तथैवचपितामहाः~।मातुलाःश्वशुराःपौत्राःश्यालाःसम्बन्धिनस्तथा~॥ ३४ ॥	10
+V	bg	1.34		Teachers, fathers, sons, as well as grandfathers, mother's brothers, fathers-in-law, grandsons, brothers-in-law, and other relatives.		आचार्याःपितरःपुत्रास्तथैवचपितामहाः~।मातुलाःश्वशुराःपौत्राःश्यालाःसम्बन्धिनस्तथा~॥ ३४ ॥	10
 T	आचार्याः	आचार्याःteachers	आचार्याः  (आचार्य)noun, masculine nominative pluralgurua spiritual guide or teacher; a name of Drona
 T	पितरः	पितरःfathers	पितरः  (पितृ)noun, masculine nominative pluralfathera father; parents; the fathers; forefathers
 T	पुत्रास्तथैव	पुत्राःsonsतथाlikewiseएवindeed	पुत्राः  (पुत्र)noun, masculine nominative pluralsona son; child; a species of small venomous animal; (in astrol.) name of the fifth houseतथाadverbandin that manner; so; thus; yesएवparticleindeedso; just so; exactly so (in the sense of the later evam); indeed
@@ -86,3 +51,43 @@ T	श्वशुराः	श्वशुराःfather-in-laws	श्वश�
 T	पौत्राः	पौत्राःgrandsons	पौत्राः  (पौत्र)noun, masculine nominative pluralgrandsona grandson
 T	श्यालाः	स्यालाःbrother-in-laws	स्यालाः  (स्याल)noun, masculine nominative pluralbrother-in-lawthe brother of a bride; a wife's brother (in later literature esp. the brother-in-law or favourite of a king)
 T	सम्बन्धिनस्तथा	सम्बन्धिनःrelatedतथाlikewise	सम्बन्धिनः  (सम्बन्धिन्)adjective, masculine nominative pluralrelatedconnected with; belonging or relating to (gen. or comp.); adjunct; inherentतथाadverbandin that manner; so; thus; yes
+V	bg	1.35		These I do not wish to kill, though myself slain, O Madhusûdana, even for the sake of the kingship of the three worlds; how then for earth?	The slayer of Madhu, a demon.	एतान्नहन्तुमिच्छामिघ्नतोऽपिमधुसूदन~।अपित्रैलोक्यराज्यस्यहेतोःकिंनुमहीकृते~॥ ३५ ॥	10
+T	एतान्न	एतान्theseनnot	एतान्  (एतद्)pronoun, masculine accusative pluralthisthisनparticlenotnot; no; nor; neither
+T	हन्तुमिच्छामि	हन्तुम्to slayइच्छामिI desire	हन्तुम्  (हन्)infinitivekillto strike; to beat; to pound; to hammerइच्छामि  (इष्)verb: present 1st person singulardesireto seek for; to desire; to intend; to assent
+T	घ्नतोऽपि	घ्नतःslayingअपिalso	घ्नतः  (हन्)present participle, masculine accusative pluralkillto strike; to beat; to pound; to hammerअपिparticleevenalso; moreover; besides; assuredly
+T	मधुसूदन	मधुसूदनO Madhusudana	मधुसूदनnoun, masculine vocative singularKrishnaa bee; name of Vishnu-Krishna; name of various scholars
+T	अपि	अपिalso	अपिparticleevenalso; moreover; besides; assuredly
+T	त्रैलोक्यराज्यस्य	त्रैलोक्य-राज्यस्यof Triloka-kingdom	त्रैलोक्यfirst part of a compoundTrilokathe 3 Lokas or worlds; a mystic name of some part of the bodyराज्यस्य  (राज्य)noun, neuter genitive singularkingdomroyalty; kingship; sovereignty; empire
+T	हेतोः	हेतोःfrom cause	हेतोः  (हेतु)noun, masculine ablative singularformotive; cause; cause of; reason for
+T	किं	किम्what	किम्  (क)pronoun, neuter nominative singularwhatwho?; what?
+T	नु	नुnow	नुparticlenownow
+T	महीकृते	मही-कृतेEarth-for	महीfirst part of a compoundEarththe earth; soil; land; countryकृतेadverbforfor; because of
+V	bg	1.36		Slaying these sons of Dhritarâshtra, what pleasure can be ours, O Janârdana? Killing these desperadoes, sin will but take hold of us.	"Destroyer of the people." Shri Krishna as the warrior conquering all forms of evil.	निहत्यधार्तराष्ट्रान्नःकाप्रीतिःस्याज्जनार्दन~।पापमेवाश्रयेदस्मान्हत्वैतानाततायिनः~॥ ३६ ॥	6
+T	निहत्य	निहत्यhaving killed	निहत्य  (निहन्)absolutive (having ...)killto strike or fix in; to hurl in or upon or against; to make an attempt upon; to attack
+T	धार्तराष्ट्रान्नः	धार्तराष्ट्रान्sons of Dhritarashtraनःour	धार्तराष्ट्रान्  (धार्तराष्ट्र)noun, masculine accusative pluralDhârtarâshtraa son of Dhritarâshtra; a Kuru; patr. of Duryodhana; a kind of snakeनः  (मद्)pronoun, genitive pluralII; we
+T	का	काwho	का  (क)pronoun, feminine nominative singularwhatwho?; what?
+T	प्रीतिः	प्रीतिःlove	प्रीतिः  (प्रीति)noun, feminine nominative singularjoyany pleasurable sensation; pleasure; joy; gladness
+T	स्याज्जनार्दन	स्यात्should beजनार्दनO Janardana	स्यात्  (अस्)verb: present optative 3rd person singularexistto be; to live; to exist; to be presentजनार्दनnoun, masculine vocative singularKrishnaVishnu or Krishna; name of several men; name of a locality
+T	पापमेवाश्रयेदस्मान्हत्वैतानाततायिनः	पापम्sinएवindeedआश्रयेत्should resort toअस्मान्usहत्वाhaving slainएतान्theseआततायिनःkilling	पापम्  (पाप)noun, neuter nominative singularsinevil; misfortune; ill-luck; troubleएवparticleindeedso; just so; exactly so (in the sense of the later evam); indeedआश्रयेत्  (आश्रि)verb: present optative 3rd person singularinhereto affix; to apply anything; to join; to adhereअस्मान्  (मद्)pronoun, masculine accusative pluralII; weहत्वा  (हन्)absolutive (having ...)killto strike; to beat; to pound; to hammerएतान्  (एतद्)pronoun, masculine accusative pluralhe,she,it (pers. pron.)thisआततायिनः  (आततायिन्)adjective, masculine accusative pluralkillinghaving one's bow drawn; endeavouring to kill some one; a murderer
+V	bg	1.37		Therefore we should not kill the sons of Dhritarâshtra, our relatives; for how, killing our kinsmen, may we be happy, O Mâdhava?		तस्मान्नार्हावयंहन्तुंधार्तराष्ट्रान्स्वबान्धवान्~।स्वजनंहिकथंहत्वासुखिनःस्याममाधव~॥ ३७ ॥	11
+T	तस्मान्नार्हा	तस्मात्thereforeनnotअर्हाःentitled	तस्मात्adverbthereforethereforeनparticlenotnot; no; nor; neitherअर्हाः  (अर्ह)adjective, masculine nominative pluralentitledmeriting; deserving; worthy of; being entitled to
+T	वयं	वयम्we	वयम्  (मद्)pronoun, nominative pluralII; we
+T	हन्तुं	हन्तुम्to slay	हन्तुम्  (हन्)infinitivekillto strike; to beat; to pound; to hammer
+T	धार्तराष्ट्रान्स्वबान्धवान्	धार्तराष्ट्रान्sons of Dhritarashtraसwithबान्धवान्relatives	धार्तराष्ट्रान्  (धार्तराष्ट्र)noun, masculine accusative pluralDhârtarâshtraa son of Dhritarâshtra; a Kuru; patr. of Duryodhana; a kind of snakeसadverbwith(ibc.) withबान्धवान्  (बान्धव)noun, masculine accusative pluralrelativea kinsman; relation (esp. maternal relation); friend; a brother
+T	स्वजनं	स्व-जनम्own-person	स्वfirst part of a compound (adjective)own(a)own; one's own; related; akinजनम्  (जन)noun, masculine accusative singularrelativeliving being; man; person; name of a man
+T	हि	हिfor	हिparticlebecausefor; because; on account of
+T	कथं	कथम्how	कथम्adverbhowhow?
+T	हत्वा	हत्वाhaving slain	हत्वा  (हन्)absolutive (having ...)killto strike; to beat; to pound; to hammer
+T	सुखिनः	सुखिनःhappy	सुखिनः  (सुखिन्)adjective, masculine nominative pluralhappypossessing or causing happiness or pleasure; happy; joyful; pleasant
+T	स्याम	स्यामwe should be	स्याम  (अस्)verb: present optative 1st person pluralbeto be; to live; to exist; to be present
+T	माधव	माधवO Madhava	माधवnoun, masculine vocative singularKrishnaspring; Bassia Latifolia; Phaseolus Mungo; a son or descendant of Madhu
+V	bg	1.38		Although these, with intelligence overpowered by greed, see no guilt in the destruction of a family, no crime in hostility to friends,		यद्यप्येतेनपश्यन्तिलोभोपहतचेतसः~।कुलक्षयकृतंदोषंमित्रद्रोहेचपातकम्~॥ ३८ ॥	9
+T	यद्यप्येते	यदिifअपिalsoएतेthese	यदिconjunctionifin case that; if; whetherअपिparticleevenalso; moreover; besides; assuredlyएते  (एतद्)pronoun, masculine nominative pluralhe,she,it (pers. pron.)this
+T	न	नnot	नparticlenotnot; no; nor; neither
+T	पश्यन्ति	पश्यन्तिsee	पश्यन्ति  (दृश्)verb: present 3rd person pluralseeto behold; to look at; to regard; to consider
+T	लोभोपहतचेतसः	लोभ-उपहत-चेतसःgreed-ruined-minds	लोभfirst part of a compoundavariceperplexity; confusion; impatience; eager desire for or longing afterउपहत  (उपहन्)first part of a compound (verb)afflictto beat; to hit at; to strike; to touchचेतसः  (चेतस्)noun, masculine nominative pluralmindsplendour; consciousness; intelligence; thinking soul
+T	कुलक्षयकृतं	कुल-क्षय-कृतम्family-destruction-done	कुलfirst part of a compoundfamilya herd; troop; flock; assemblageक्षयfirst part of a compounddestructionloss; waste; wane; diminutionकृतम्  (कृ)participle, masculine accusative singularcauseto make like or similar; to consider equivalent; to reduce anything to; to cause to become
+T	दोषं	दोषम्fault	दोषम्  (दोष)noun, masculine accusative singularevilfault; vice; deficiency; want
+T	मित्रद्रोहे	मित्र-द्रोहेin friend-hate	मित्रfirst part of a compoundfrienda friend; companion; name of an Âditya (generally invoked together with Varuna); the sunद्रोहे  (द्रोह)noun, masculine locative singularhateinjury; mischief; perfidy; treachery
+T	च	चand	चconjunctionandand; both; also; moreover
+T	पातकम्	पातकम्crime	पातकम्  (पातक)noun, neuter accusative singularcrimesin; crime; loss of caste

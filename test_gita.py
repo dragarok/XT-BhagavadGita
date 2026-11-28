@@ -1,4 +1,4 @@
-"""Offline test of the Gita app under Lua 5.4 (lupa), against the data section xtpack builds.
+"""Offline test of the app (the Gita and the Yoga Sutras) under Lua 5.4 (lupa), against the data section xtpack builds.
 
     python -I test_gita.py
 
@@ -134,31 +134,83 @@ def check_glosses():
     assert (g['हन्यमाने'], g['म्रियते']) == ('being slain', 'dies'), g
 
 
+def check_ys_glosses():
+    """the Yoga Sutras' glosses, with their own glossary on top of the Gita's"""
+    import gloss
+    from write_data import groups
+    src = json.load(open(os.path.join(HERE, 'sources', 'ys.json'), encoding='utf-8'))
+    gloss.use_glossary('glossary_ys.tsv')
+    try:
+        def glosses(c, v):
+            out = {}
+            for line in src['chapters'][c - 1]['verses'][v - 1]['lines']:
+                for t in line:
+                    if 'w' in t:
+                        for p, gr in zip(t['p'] or [t['d']], groups(t)):
+                            out[p] = gloss.pada_gloss(gr)
+            return out
+        g = glosses(1, 2)
+        assert (g['योगः'], g['चित्त-वृत्ति-निरोधः']) == ('yoga', 'mind-modification-restraint'), g
+        g = glosses(1, 16)
+        assert (g['परम्'], g['पुरुष-ख्यातेः']) == ('higher', 'from Purusha-discernment'), g
+        g = glosses(4, 12)
+        assert g['अतीत-अनागतम्'] == 'past and future', g
+        g = glosses(1, 41)
+        assert g['ग्रहीतृ-ग्रहण-ग्राह्येषु'] == 'in knower, knowing, known', g
+        n = sum(len(v['lines']) for c in src['chapters'] for v in c['verses'])
+        missing = [(c['n'], v['v'], t['d']) for c in src['chapters'] for v in c['verses'] for line in v['lines']
+                   for t in line if 'w' in t and not t['w']]
+        assert sum(len(c['verses']) for c in src['chapters']) == 195 and n and not missing, missing
+    finally:
+        gloss.use_glossary(None)
+
+
 def check_data():
     sizes = {n: len(b.encode('latin-1')) for n, b in BLOBS.items()}
     verse_files = [n for n in sizes if n.startswith('v')]
     assert len(sizes) <= 128 and len(verse_files) >= 90, len(sizes)
-    assert max(sizes[n] for n in verse_files) <= 20_000, max(sizes.values())
+    assert max(sizes[n] for n in verse_files) <= 22_000, max(sizes.values())
     return len(verse_files), max(sizes[n] for n in verse_files)
+
+
+LIB_Y, LIB_H = 62, 150          # the library's rows (main.lua: LIB_Y = TOP + 8)
+
+
+def every_verse(g, b):
+    """(chapter, verses) of book b"""
+    bk = g.api.D.books[b]
+    return [(int(bk.chapters[c].n), int(bk.chapters[c].count)) for c in range(1, len(list(bk.chapters.values())) + 1)]
 
 
 def main():
     check_glosses()
+    check_ys_glosses()
     nfiles, biggest = check_data()
     g = new_game()
     api = g.api
 
-    # home: the title in Devanagari, 18 chapters, nothing read yet
+    # the library: both books, nothing read yet
     t = draw(g)
-    assert 'श्रीमद्भगवद्गीता' in t, t
+    assert screen(g) == 'library', screen(g)
+    assert 'श्रीमद्भगवद्गीता' in t and 'पातञ्जलयोगसूत्राणि' in t, t
+    assert 'The Bhagavad Gita' in t and 'The Yoga Sutras of Patanjali' in t, t
+    assert '18 chapters, 701 verses' in t and '4 padas, 195 sutras' in t, t
+    assert 'Start Gita 1.1' in t, t
+    assert g.commands() < 1024
+
+    # the Gita's home: 18 chapters
+    g.tap(100, LIB_Y + 20)
+    t = draw(g)
+    assert screen(g) == 'home', screen(g)
+    assert 'श्रीमद्भगवद्गीता' in t and 'Bhagavad Gita - Besant translation, padachheda' in t, t
     assert 'The Despondency of Arjuna' in t and 'The Yoga of Liberation by Renunciation' in t, t
-    assert 'Start at 1.1' in t, t
+    assert 'Start at 1.1' in t and 'Books' in t, t
     assert g.commands() < 1024
 
     # chapter 2, then verse 12
     g.tap(100, 112 + 34 + 10)
     t = draw(g)
-    assert screen(g) == 'chapter' and 'Chapter 2' in t and 'साङ्ख्ययोगः' in t and '72' in t, t
+    assert screen(g) == 'chapter' and 'Chapter 2' in t and 'साङ्ख्ययोगः' in t and '72 verses' in t, t
     g.tap_label('12')
     t = draw(g)
     assert screen(g) == 'verse' and 'Bhagavad Gita 2.12' in t, t
@@ -202,8 +254,8 @@ def main():
     t = draw(g)
     assert 'I was' in t
 
-    # side keys and swipes: 2.72 -> 3.1 and back
-    api.open_verse(2, 72, 1)
+    # side keys and swipes: 2.72 -> 3.1 and back; the Gita's last verse stays in the Gita
+    api.open_verse(1, 2, 72, 1)
     for _ in range(4):
         if int(api.S.c) == 3:
             break
@@ -213,113 +265,195 @@ def main():
     assert (int(api.S.c), int(api.S.v)) == (2, 72), (api.S.c, api.S.v)
     swipe(g, 'swipe_left')
     draw(g)
+    api.open_verse(1, 18, 78, 1)
+    for _ in range(4):
+        g.key('right')
+    assert (int(api.S.b), int(api.S.c), int(api.S.v)) == (1, 18, 78), (api.S.b, api.S.c, api.S.v)
 
-    # Back goes up: verse -> chapter -> home; Back on home leaves the app
-    g.key('back')
-    assert screen(g) == 'chapter'
-    g.key('back')
-    assert screen(g) == 'home'
+    # Back goes up: verse -> chapter -> book -> library; Back on the library leaves the app
+    api.open_verse(1, 2, 12, 1)
+    for want in ('chapter', 'home', 'library'):
+        g.key('back')
+        assert screen(g) == want, (want, screen(g))
     g.advance(1000)
     assert g.L.eval('function() return on_input(ctx, {type="key", key="back"}) end')() is False
 
     # the device sends a press of Back as two events, down and up, and leaves the app when the up
-    # is passed on (on_input returns false). The up that follows the press which brought you Home
-    # must not leave (in 0.1.1 it did); a new press on Home must, up included (0.3.0 swallowed it)
+    # is passed on (on_input returns false). The up that follows the press which brought you to the
+    # library must not leave (in 0.1.1 it did); a new press there must, up included (0.3.0 swallowed it)
     press = g.L.eval('function(ph) return on_input(ctx, {type="key", key="back", phase=ph}) end')
-    api.open_verse(3, 1, 1)                      # the last verse read stays 3.1
-    for want in ('chapter', 'home'):
+    api.open_verse(1, 3, 1, 1)                   # the last verse read stays 3.1
+    for want in ('chapter', 'home', 'library'):
         g.advance(1000)
         assert press('down') is True and screen(g) == want, (want, screen(g))
         assert press('up') is True and screen(g) == want, (want, screen(g))
     g.advance(1000)
-    assert press('down') is False, 'a new press of Back on Home is passed on'
+    assert press('down') is False, 'a new press of Back on the library is passed on'
     assert press('up') is False, 'and so is its release: the reader leaves on the release'
     g.advance(1000)
-    g.tap(100, 112 + 10)                         # the app is still usable if the host stays
-    assert screen(g) == 'chapter'
+    g.tap(100, LIB_Y + 20)                       # the app is still usable if the host stays
+    assert screen(g) == 'home'
     g.advance(1000)
-    assert press('down') is True and press('up') is True and screen(g) == 'home'
+    assert press('down') is True and press('up') is True and screen(g) == 'library'
+    g.tap(100, LIB_Y + 20)
+    g.tap_label('Books')                         # and the book's home has a way back on screen
+    assert screen(g) == 'library'
 
-    # settings are kept
+    # the Yoga Sutras: four padas, Vivekananda's translation and commentary
+    t = draw(g)
+    assert 'Continue Gita 3.1' in t and 'read up to 3.1' in ' '.join(t), t
+    g.tap(100, LIB_Y + LIB_H + 20)
+    t = draw(g)
+    assert screen(g) == 'home' and int(api.S.b) == 2, (screen(g), api.S.b)
+    assert 'पातञ्जलयोगसूत्राणि' in t and 'Yoga Sutra - Vivekananda translation, padachheda' in t, t
+    assert 'Concentration: Its Spiritual Uses' in t and 'समाधिपादः' in t and 'कैवल्यपादः' in t, t
+    assert 'Start at 1.1' in t, t
+    g.tap(100, 112 + 10)
+    t = draw(g)
+    assert screen(g) == 'chapter' and 'Pada 1' in t and '51 sutras' in t, t
+    g.tap_label('2')
+    t = draw(g)
+    assert screen(g) == 'verse' and 'Yoga Sutra 1.2' in t and '2 of 51' in ' '.join(t), t
+    assert 'योगश्चित्तवृत्तिनिरोधः' in t and '॥ २ ॥' in t, t
+    assert 'चित्त-वृत्ति-निरोधः' in t and 'mind-modification-restraint' in t, t
+    assert any(x.startswith('Yoga is restraining the mind-stuff') for x in t), t
+    every = [it.s for pg in api.verse_pages().values() for it in pg.values() if it.kind == 'text']
+    assert any(str(x).startswith('A good deal of explanation is necessary here.') for x in every), every[:5]
+    row = page_items(g, 'deva')[0]
+    unit = [x for x in row.units.values() if x.k == 1][0]
+    hold(g, int(unit.x) + int(unit.w) // 2, int(row.y) + int(row.h) // 2)
+    t = draw(g)
+    assert screen(g) == 'word' and 'चित्त' in t and 'निरोध' in ' '.join(t), t
+    g.key('back')
+    api.open_verse(2, 1, 51, 1)                  # Next at the end of a pada goes on to the next
+    while int(api.S.c) == 1:
+        g.key('right')
+    assert (int(api.S.c), int(api.S.v)) == (2, 1), (api.S.c, api.S.v)
+    api.open_verse(2, 4, 33, 1)                  # and stops at the end of the book
+    for _ in range(12):
+        g.key('right')
+    assert (int(api.S.b), int(api.S.c), int(api.S.v)) == (2, 4, 33), (api.S.b, api.S.c, api.S.v)
+    api.open_verse(2, 1, 2, 1)
+    g.key('back'); g.key('back'); g.key('back')
+    t = draw(g)
+    assert screen(g) == 'library' and 'Continue Sutras 1.2' in t, t
+
+    # settings are kept, and each book's last verse
     g.tap_label('Settings')
     draw(g)
-    g.tap_label('Notes: on')
+    g.tap_label('Notes and commentary: on')
     g.tap_label('English text size: medium')
     g.tap_label('Devanagari size: medium')
     t = draw(g)
-    assert 'Notes: off' in t and 'English text size: large' in t and 'Devanagari size: large' in t, t
-    assert 'Padachheda and meanings: on' in t and not any('text test' in x for x in t), t
+    assert 'Notes and commentary: off' in t and 'English text size: large' in t and 'Devanagari size: large' in t, t
+    assert 'Padachheda and meanings: on' in t, t
+    g.tap_label('About and sources')
+    t = draw(g)
+    apages = len(list(api.V.apages.values()))
+    seen = []
+    for _ in range(apages):
+        seen += draw(g)
+        g.key('right')
+    seen = ' '.join(seen)
+    assert 'Annie Besant' in seen and 'Vivekananda' in seen and 'CC BY 4.0' in seen and 'no Wi-Fi' in seen, seen
     g.key('back')
+    assert screen(g) == 'settings'
+    g.key('back')
+    assert screen(g) == 'library'
     store = str(g.store['config.txt'])
-    assert 'notes=0' in store and 'size=large' in store and 'dsize=large' in store and 'last=3.1' in store, store
+    for want in ('notes=0', 'size=large', 'dsize=large', 'book=ys', 'last_bg=3.1', 'last_ys=1.2'):
+        assert want in store, (want, store)
     g.L.eval('function() on_leave() end')()
     g.restart()
     api = g.api
     t = draw(g)
-    assert 'Continue 3.1' in t, t
-    g.tap_label('Continue 3.1')
+    assert 'Continue Sutras 1.2' in t, t
+    g.tap_label('Continue Sutras 1.2')
     draw(g)
-    assert (screen(g), int(api.S.c), int(api.S.v)) == ('verse', 3, 1)
+    assert (screen(g), int(api.S.b), int(api.S.c), int(api.S.v)) == ('verse', 2, 1, 2)
     assert int(g.g.extends) > 0, 'the slow steps ask the host for more time'
 
-    # every verse opens and draws, with its first and last word, within the host's limits; with
-    # notes on and the largest sizes, so the long verses take two pages
+    # 0.3's config (the Gita alone, last=) is read on
+    g.store['config.txt'] = 'pada=1\nen=1\nnotes=1\nsize=medium\ndsize=medium\nlast=7.4\n'
+    g.restart()
+    api = g.api
+    t = draw(g)
+    assert 'Continue Gita 7.4' in t, t
+    g.tap_label('Continue Gita 7.4')
+    assert (screen(g), int(api.S.b), int(api.S.c), int(api.S.v)) == ('verse', 1, 7, 4)
+
+    # every verse of every book opens and draws, with its first and last word, within the host's
+    # limits; with notes on and the largest sizes, so the long verses take two pages
     api.cfg.notes = True
-    worst_cmds, multi, worst_read = 0, 0, 0
-    chapters = [(int(api.D.chapters[c].n), int(api.D.chapters[c].count)) for c in range(1, 19)]
-    assert sum(n for _c, n in chapters) == 701, chapters
-    for c, n in chapters:
-        for v in range(1, n + 1):
-            g.L.execute('bytes_read = 0')
-            assert api.open_verse(c, v, 1), (c, v, api.S.err)
-            worst_read = max(worst_read, int(g.g.bytes_read))
-            npages = len(list(api.verse_pages().values()))
-            multi += npages > 1
-            for p in range(1, npages + 1):
-                api.S.page = p
-                draw(g)
-                worst_cmds = max(worst_cmds, g.commands())
-            ntok = int(api.D.verse.ntok)
-            assert ntok > 0, (c, v)
-            for k in sorted({1, ntok}):
-                api.open_word(k)
-                assert screen(g) == 'word', (c, v, k, api.S.err)
-                draw(g)
-                worst_cmds = max(worst_cmds, g.commands())
+    api.cfg.size = 'large'
+    api.cfg.dsize = 'large'
+    worst_cmds, multi, worst_read, counts = 0, 0, 0, []
+    for b in (1, 2):
+        chapters = every_verse(g, b)
+        counts.append(sum(n for _c, n in chapters))
+        for c, n in chapters:
+            for v in range(1, n + 1):
+                g.L.execute('bytes_read = 0')
+                assert api.open_verse(b, c, v, 1), (b, c, v, api.S.err)
+                worst_read = max(worst_read, int(g.g.bytes_read))
+                npages = len(list(api.verse_pages().values()))
+                multi += npages > 1
+                for p in range(1, npages + 1):
+                    api.S.page = p
+                    draw(g)
+                    worst_cmds = max(worst_cmds, g.commands())
+                ntok = int(api.D.verse.ntok)
+                assert ntok > 0, (b, c, v)
+                for k in sorted({1, ntok}):
+                    api.open_word(k)
+                    assert screen(g) == 'word', (b, c, v, k, api.S.err)
+                    draw(g)
+                    worst_cmds = max(worst_cmds, g.commands())
+    assert counts == [701, 195], counts
     assert worst_cmds < 1024, worst_cmds
     assert multi > 0, 'some verses in the largest sizes take two pages'
 
+    # every word page of the Yoga Sutras has its words (the corpus lacks some sutras: hand analyses)
+    empty = []
+    for c, n in every_verse(g, 2):
+        for v in range(1, n + 1):
+            api.open_verse(2, c, v, 1)
+            for k in range(1, int(api.D.verse.ntok) + 1):
+                tok = api.D.verse.toks[k]
+                if not list(tok.words.values()) or any(str(p.g) in ('', '?') or '?' in str(p.g) for p in tok.padas.values()):
+                    empty.append((c, v, str(tok.printed)))
+    assert not empty, empty
+
     # the translation is never cut between two pages (unless it is longer than a page)
-    for c, v in ((11, 32), (2, 2), (18, 78)):
-        api.open_verse(c, v, 1)
+    for b, c, v in ((1, 11, 32), (1, 2, 2), (1, 18, 78), (2, 1, 2), (2, 2, 18), (2, 3, 56)):
+        api.open_verse(b, c, v, 1)
         pages = [list(pg.values()) for pg in api.verse_pages().values()]
         where = {i for i, pg in enumerate(pages) for it in pg if it.kind == 'text' and it.block == 'en'}
-        assert len(where) == 1, (c, v, where)
+        assert len(where) == 1, (b, c, v, where)
 
     # paging: Next goes through the pages of a verse, then to the next verse
-    found = next((c, v) for c, n in chapters for v in range(1, n + 1)
-                 if api.open_verse(c, v, 1) and len(list(api.verse_pages().values())) > 1)
-    c, v = found
-    api.open_verse(c, v, 1)
+    api.open_verse(2, 1, 2, 1)
+    assert len(list(api.verse_pages().values())) > 1, 'a sutra with its commentary takes pages'
     t = draw(g)
     assert any(x.startswith('1/') for x in t), t
     g.key('right')
-    assert (int(api.S.c), int(api.S.v), int(api.S.page)) == (c, v, 2), (api.S.c, api.S.v, api.S.page)
+    assert (int(api.S.c), int(api.S.v), int(api.S.page)) == (1, 2, 2), (api.S.c, api.S.v, api.S.page)
     g.key('left')
     assert int(api.S.page) == 1
 
     # a host without seek: the files are read from the top, and that stays small
     g.L.execute('SEEK_BROKEN = true')
     worst_noseek = 0
-    for c, n in chapters:
-        for v in range(1, n + 1):
-            g.L.execute('bytes_read = 0')
-            assert api.open_verse(c, v, 1), (c, v)
-            worst_noseek = max(worst_noseek, int(g.g.bytes_read))
+    for b in (1, 2):
+        for c, n in every_verse(g, b):
+            for v in range(1, n + 1):
+                g.L.execute('bytes_read = 0')
+                assert api.open_verse(b, c, v, 1), (b, c, v)
+                worst_noseek = max(worst_noseek, int(g.g.bytes_read))
     api.open_word(int(api.D.verse.ntok))
     draw(g)
     assert screen(g) == 'word'
-    assert worst_noseek <= 22_000 + 13_000, worst_noseek        # a verse file + the index file
+    assert worst_noseek <= 22_000 + 10_000, worst_noseek        # a verse file + the index file
     g.L.execute('SEEK_BROKEN = false')
 
     # no undefined globals were read
@@ -329,17 +463,19 @@ def main():
       setmetatable(_G, { __index = function(_, k) if not allowed[k] then undef[#undef + 1] = tostring(k) end end })
     ''')
     g.restart()
-    for c, v in ((2, 2), (13, 1)):
-        g.api.open_verse(c, v, 1); draw(g); g.api.open_word(1); draw(g)
-    g.key('back'); g.key('back'); g.key('back')
     draw(g)
+    for b, c, v in ((1, 2, 2), (1, 13, 1), (2, 1, 2), (2, 4, 33)):
+        g.api.open_verse(b, c, v, 1); draw(g); g.api.open_word(1); draw(g)
+    g.key('back'); g.key('back'); g.key('back'); g.key('back')
+    draw(g)
+    g.tap_label('Settings'); g.tap_label('About and sources'); draw(g)
     undef = list(g.g.undef.values())
     assert not undef, undef
 
-    print(f'gita: 701 verses open; worst screen {worst_cmds} draw commands; {multi} verses take two pages '
-          f'in the largest sizes; {nfiles} verse files of at most {biggest} B; a verse reads at most '
-          f'{worst_read} B ({worst_noseek} B without seek)')
-    print('gita tests passed')
+    print(f'books: {counts[0]} verses and {counts[1]} sutras open; worst screen {worst_cmds} draw commands; '
+          f'{multi} verses take more than a page in the largest sizes; {nfiles} verse files of at most {biggest} B; '
+          f'a verse reads at most {worst_read} B ({worst_noseek} B without seek)')
+    print('tests passed')
 
 
 if __name__ == '__main__':

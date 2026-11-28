@@ -1,70 +1,90 @@
-V	17.15		Speech causing no annoyance, truthful, pleasant and beneficial, the practice of the study of the Scriptures, are called the austerity of speech.		अनुद्वेगकरंवाक्यंसत्यंप्रियहितंचयत्~।स्वाध्यायाभ्यसनंचैववाङ्मयंतपउच्यते~॥ १५ ॥	11
-T	अनुद्वेगकरं	अनुद्वेग-करम्not trembling-making	अन्negative prefixnotnot; un-; in-उद्वेगfirst part of a compoundtrembling; waving; shaking; agitationकरम्  (कर)adjective, neuter nominative singularproducing; causing; making; helping
-T	वाक्यं	वाक्यम्word	वाक्यम्  (वाक्य)noun, neuter nominative singularspeech; saying; assertion; statement
-T	सत्यं	सत्यम्truth	सत्यम्  (सत्य)adjective, neuter nominative singulartrue; real; actual; genuine
-T	प्रियहितं	प्रिय-हितम्dear-welfare	प्रियfirst part of a compound (adjective)beloved; dear to; liked; favouriteहितम्  (हित)adjective, neuter nominative singularput; laid upon; situated in; established
+V	bg	18.60		O son of Kuntî, bound by thine own duty born of thine own nature, that which from delusion thou desirest not to do, even that helplessly thou shalt perform.	Karma.	स्वभावजेनकौन्तेयनिबद्धःस्वेनकर्मणा~।कर्तुंनेच्छसियन्मोहात्करिष्यस्यवशोऽपितत्~॥ ६० ॥	9
+T	स्वभावजेन	स्वभाव-जेनown nature-born	स्वभावfirst part of a compoundnative place; own condition or state of being; natural state or constitution; innate or inherent dispositionजेन  (ज)adjective, neuter instrumental singularifc. born or descended from; produced or caused by; born or produced in or at or upon; growing in
+T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेयnoun, masculine vocative singularmetron. from Kuntî; name of Yudhishthira; Bhîmasena; Arjuna
+T	निबद्धः	निबद्धःbound	निबद्धः  (निबन्ध्)participle, masculine nominative singularto bind on; to tie; to fasten to; to enchain
+T	स्वेन	स्वेनown	स्वेन  (स्व)adjective, neuter instrumental singularown; one's own; related; akin
+T	कर्मणा	कर्मणाwith action	कर्मणा  (कर्मन्)noun, neuter instrumental singularact; action; performance; business
+T	कर्तुं	कर्तुम्to do	कर्तुम्  (कृ)infinitiveto make like or similar; to consider equivalent; to reduce anything to; to cause to become
+T	नेच्छसि	नnotइच्छसिyou desire	नparticlenot; no; nor; neitherइच्छसि  (इष्)verb: present 2nd person singularto seek for; to desire; to intend; to assent
+T	यन्मोहात्करिष्यस्यवशोऽपि	यत्whichमोहात्from delusionकरिष्यसिyou will doअवशःhelplessअपिalso	यत्  (यद्)pronoun, neuter accusative singularwhat; which; whoमोहात्  (मोह)noun, masculine ablative singularloss of consciousness; bewilderment; perplexity; distractionकरिष्यसि  (कृ)verb: future 2nd person singularto make like or similar; to consider equivalent; to reduce anything to; to cause to becomeअवशः  (अवश)adjective, masculine nominative singularunsubmissive to another's will; independent; unrestrained; freeअपिparticlealso; moreover; besides; assuredly
+T	तत्	तत्that	तत्  (तद्)pronoun, neuter accusative singularthis; gleicher
+V	bg	18.61		The Lord dwelleth in the hearts of all beings, O Arjuna, by His illusive Power causing all beings to revolve, as though mounted on a potter's wheel.	Mâyâ.	ईश्वरःसर्वभूतानांहृद्देशेऽर्जुनतिष्ठति~।भ्रामयन्सर्वभूतानियन्त्रारूढानिमायया~॥ ६१ ॥	7
+T	ईश्वरः	ईश्वरःLord	ईश्वरः  (ईश्वर)noun, masculine nominative singulara husband; God; the Supreme Being; king
+T	सर्वभूतानां	सर्व-भूतानाम्of all-beings	सर्वfirst part of a compound (pronoun)whole; entire; all; everyभूतानाम्  (भूत)noun, neuter genitive pluralthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased person
+T	हृद्देशेऽर्जुन	हृद्-देशेin heart-placeअर्जुनO Arjuna	हृद्first part of a compoundthe heart (as the seat of feelings and emotions); soul; mind (as seat of thought and intellectual operations); breastदेशे  (देश)noun, masculine locative singularpoint; region; spot; placeअर्जुनnoun, masculine vocative singulara peacock; cutaneous disease; Terminalia arjuna Bedd.; name of a man
+T	तिष्ठति	तिष्ठतिstands	तिष्ठति  (स्था)verb: present 3rd person singularto stand; to station one's self; to get upon; to stay
+T	भ्रामयन्सर्वभूतानि	भ्रामयन्confusingसर्व-भूतानिall-beings	भ्रामयन्  (भ्रामय्)present participle, masculine nominative singularto confuse; to move or roam about; to cause to wander; [alchemy]सर्वfirst part of a compound (pronoun)whole; entire; all; everyभूतानि  (भूत)noun, neuter accusative pluralthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased person
+T	यन्त्रारूढानि	यन्त्र-आरूढानिany instrument for holding-ascended	यन्त्रfirst part of a compoundany instrument for holding or restraining or fastening; a prop; support; barrierआरूढानि  (आरुह्)participle, neuter accusative pluralto ascend; to mount; to bestride; to rise up
+T	मायया	माययाwith illusion	मायया  (माया)noun, feminine instrumental singularart; wisdom; extraordinary or supernatural power (only in the earlier language); illusion
+V	bg	18.62		Flee unto Him for shelter with all thy being, O Bhârata; by His grace thou shalt obtain supreme peace, the everlasting dwelling-place.		तमेवशरणंगच्छसर्वभावेनभारत~।तत्प्रसादात्परांशान्तिंस्थानंप्राप्स्यसिशाश्वतम्~॥ ६२ ॥	10
+T	तमेव	तम्himएवindeed	तम्  (तद्)pronoun, masculine accusative singularthis; gleicherएवparticleso; just so; exactly so (in the sense of the later evam); indeed
+T	शरणं	शरणम्refuge	शरणम्  (शरण)noun, neuter accusative singularshelter; place of shelter or refuge or rest; hut; house
+T	गच्छ	गच्छgo!	गच्छ  (गम्)verb: present imperative 2nd person singularto go; to move; to approach; to understand
+T	सर्वभावेन	सर्व-भावेनwith all-state	सर्वfirst part of a compound (pronoun)whole; entire; all; everyभावेन  (भाव)noun, masculine instrumental singularbecoming; being; existing; occurring
+T	भारत	भारतO Bharata	भारतnoun, masculine vocative singularactor; fire; a descendant of Bharata; name of the author of RV, V. 27
+T	तत्प्रसादात्परां	तद्-प्रसादात्from that-serenityपराम्supreme	तद्first part of a compound (pronoun)this; gleicherप्रसादात्  (प्रसाद)noun, masculine ablative singularclearness; brightness; pellucidnees; purityपराम्  (पर)pronoun, feminine accusative singularfar; remote; opposite; previous
+T	शान्तिं	शान्तिम्peace	शान्तिम्  (शान्ति)noun, feminine accusative singulartranquillity; peace; quiet; peace or calmness of mind
+T	स्थानं	स्थानम्place	स्थानम्  (स्थान)noun, neuter accusative singularthe act of standing; standing firmly; being fixed or stationary; position or posture of the body (in shooting etc.)
+T	प्राप्स्यसि	प्राप्स्यसिyou will attain	प्राप्स्यसि  (प्राप्)verb: future 2nd person singularto attain to; to reach; to arrive at; to meet with
+T	शाश्वतम्	शाश्वतम्everlasting	शाश्वतम्  (शाश्वत)adjective, neuter accusative singulareternal; constant; perpetual; all
+V	bg	18.63		Thus hath wisdom, more secret than secrecy itself, been declared unto thee by Me; having reflected on it fully, then act thou as thou listest.		इतितेज्ञानमाख्यातंगुह्याद्‌गुह्यतरंमया~।विमृश्यैतदशेषेणयथेच्छसितथाकुरु~॥ ६३ ॥	9
+T	इति	इतिthus	इतिparticlein this manner; thus (in its original signification iti refers to something that has been said or thought); so
+T	ते	तेfor you	ते  (त्वद्)pronoun, dative singularyou
+T	ज्ञानमाख्यातं	ज्ञानम्knowledgeआख्यातम्beheld	ज्ञानम्  (ज्ञान)noun, neuter nominative singularknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)आख्यातम्  (आख्या)participle, neuter nominative singularto behold; to tell; to communicate; to inform
+T	गुह्याद्‌गुह्यतरं	गुह्यात्secretगुह्यतरम्more secret	गुह्यात्  (गुह्य)adjective, neuter ablative singularto be covered or concealed or hidden or kept secret; concealable; private; secretगुह्यतरम्  (गुह्यतर)adjective, neuter nominative singularmore secret; very secret
+T	मया	मयाby me	मया  (मद्)pronoun, instrumental singularI; we
+T	विमृश्यैतदशेषेण	विमृश्यhaving touchedएतत्thisअशेषेणcompletely	विमृश्य  (विमृश्)absolutive (having ...)to touch (with the hands); to stroke; to feel; to touch (mentally)एतत्  (एतद्)pronoun, neuter accusative singularthisअशेषेणadverbwholly; totally
+T	यथेच्छसि	यथाasइच्छसिyou desire	यथाparticleaccording; as; likeइच्छसि  (इष्)verb: present 2nd person singularto seek for; to desire; to intend; to assent
+T	तथा	तथाlikewise	तथाadverbin that manner; so; thus; yes
+T	कुरु	कुरुdo!	कुरु  (कृ)verb: present imperative 2nd person singularto make like or similar; to consider equivalent; to reduce anything to; to cause to become
+V	bg	18.64		Listen thou again to My supreme word, most secret of all; beloved art thou of Me, and steadfast of heart, therefore will I speak for thy benefit.		सर्वगुह्यतमंभूयःशृणुमेपरमंवचः~।इष्टोऽसिमेदृढमितिततोवक्ष्यामितेहितम्~॥ ६४ ॥	13
+T	सर्वगुह्यतमं	सर्व-गुह्यतमम्all-most secret	सर्वfirst part of a compound (pronoun)whole; entire; all; everyगुह्यतमम्  (गुह्यतम)adjective, neuter accusative singularmost secret
+T	भूयः	भूयःagain	भूयः  (भूयस्)adverbagain; further; furthermore; in addition
+T	शृणु	शृणुhear!	शृणु  (श्रु)verb: present imperative 2nd person singularto hear; to listen to; to study
+T	मे	मेmy	मे  (मद्)pronoun, genitive singularI; we
+T	परमं	परमम्supreme	परमम्  (परम)adjective, neuter accusative singularremotest; extreme; last; chief
+T	वचः	वचःword	वचः  (वचस्)noun, neuter accusative singularspeech; voice; word; singing
+T	इष्टोऽसि	इष्टःdesiredअसिyou are	इष्टः  (इष्)participle, masculine nominative singularto seek for; to desire; to intend; to assentअसि  (अस्)verb: present 2nd person singularto be; to live; to exist; to be present
+T	मे	मेmy	मे  (मद्)pronoun, genitive singularI; we
+T	दृढमिति	दृढम्intensivelyइतिthus	दृढम्adverbintensivelyइतिparticlein this manner; thus (in its original signification iti refers to something that has been said or thought); so
+T	ततो	ततःthen	ततः  (ततस्)adverbfrom that; in consequence of that; for that reason; consequently
+T	वक्ष्यामि	वक्ष्यामिI will say	वक्ष्यामि  (वच्)verb: future 1st person singularto speak; to say; to tell; to declare
+T	ते	तेfor you	ते  (त्वद्)pronoun, dative singularyou
+T	हितम्	हितम्welfare	हितम्  (हित)adjective, neuter accusative singularput; laid upon; situated in; established
+V	bg	18.65		Merge thy mind in Me, be my devotee, sacrifice to Me, prostrate thyself before Me, thou shalt come even to Me. I pledge thee My troth; thou art dear to Me.	Manah.	मन्मनाभवमद्भक्तोमद्याजीमांनमस्कुरु~।मामेवैष्यसिसत्यंतेप्रतिजानेप्रियोऽसिमे~॥ ६५ ॥	12
+T	मन्मना	मद्-मनाःmy-mind	मद्first part of a compound (pronoun)I; weमनाः  (मनस्)noun, masculine nominative singularmind (in its widest sense as applied to all the mental powers); intellect; intelligence; understanding
+T	भव	भवbe!	भव  (भू)verb: present imperative 2nd person singularto be; to become; to come into being; to happen
+T	मद्भक्तो	मद्-भक्तःmy-devotee	मद्first part of a compound (pronoun)I; weभक्तः  (भक्त)noun, masculine nominative singulara worshipper; votary (esp. as name of a division of the Shâktas)
+T	मद्याजी	मद्-याजीmy-worshipper	मद्first part of a compound (pronoun)I; weयाजी  (याजिन्)adjective, masculine nominative singular(mostly ifc.) worshipping; sacrificing; a sacrificer
+T	मां	माम्me	माम्  (मद्)pronoun, accusative singularI; we
+T	नमस्कुरु	नमस्कुरुbow to!	नमस्कुरु  (नमस्कृ)verb: present imperative 2nd person singularto worship; to salute; verehren; huldigen
+T	मामेवैष्यसि	माम्meएवindeedएष्यसिyou will go	माम्  (मद्)pronoun, accusative singularI; weएवparticleso; just so; exactly so (in the sense of the later evam); indeedएष्यसि  (इ)verb: future 2nd person singularto go; to walk; to flow; to blow
+T	सत्यं	सत्यम्truth	सत्यम्  (सत्य)noun, neuter accusative singulartruth; sincerity; vow; dogma
+T	ते	तेfor you	ते  (त्वद्)pronoun, dative singularyou
+T	प्रतिजाने	प्रतिजानेI promise	प्रतिजाने  (प्रतिज्ञा)verb: present 1st person singularpromiseto admit; to acknowledge; to consent to; to promise
+T	प्रियोऽसि	प्रियःdearअसिyou are	प्रियः  (प्रिय)adjective, masculine nominative singularbeloved; dear to; liked; favouriteअसि  (अस्)verb: present 2nd person singularto be; to live; to exist; to be present
+T	मे	मेmy	मे  (मद्)pronoun, genitive singularI; we
+V	bg	18.66		Abandoning all duties come unto Me alone for shelter; sorrow not, I will liberate thee from all sins.	Dharmas.	सर्वधर्मान्परित्यज्यमामेकंशरणंव्रज~।अहंत्वांसर्वपापेभ्योमोक्षयिष्यामिमाशुचः~॥ ६६ ॥	10
+T	सर्वधर्मान्परित्यज्य	सर्व-धर्मान्all-dharmasपरित्यज्यhaving abandoned	सर्वfirst part of a compound (pronoun)whole; entire; all; everyधर्मान्  (धर्म)noun, masculine accusative pluralthat which is established or firm; steadfast decree; statute; ordinanceपरित्यज्य  (परित्यज्)absolutive (having ...)to leave; to quit; to abandon; to give up
+T	मामेकं	माम्meएकम्one	माम्  (मद्)pronoun, accusative singularI; weएकम्  (एक)number, masculine accusative singularone; alone; happening only once; single of its kind
+T	शरणं	शरणम्refuge	शरणम्  (शरण)noun, neuter accusative singularshelter; place of shelter or refuge or rest; hut; house
+T	व्रज	व्रजgo!	व्रज  (व्रज्)verb: present imperative 2nd person singularto go; to walk; to proceed; to travel
+T	अहं	अहम्I	अहम्  (मद्)pronoun, nominative singularI; we
+T	त्वां	त्वाyou	त्वा  (त्वद्)pronoun, accusative singularyou
+T	सर्वपापेभ्यो	सर्व-पापेभ्यःfrom all-sins	सर्वfirst part of a compound (pronoun)whole; entire; all; everyपापेभ्यः  (पाप)noun, neuter ablative pluralevil; misfortune; ill-luck; trouble
+T	मोक्षयिष्यामि	मोक्षयिष्यामिI will liberate	मोक्षयिष्यामि  (मोक्षय्)verb: future 1st person singularto liberate; to free; to remove
+T	मा	माnot	माparticlenotnot
+T	शुचः	शुचःgrieve	शुचः  (शुच्)verb: perfect injunctive 2nd person singulargrieveto shine; to gleam; to glow; to burn
+V	bg	18.67		Never is this to be spoken by thee to anyone who is without asceticism, nor without devotion, nor to one who desireth not to listen, nor yet to him who speaketh evil of Me.		इदंतेनातपस्कायनाभक्तायकदाचन~।नचाशुश्रूषवेवाच्यंनचमांयोऽभ्यसूयति~॥ ६७ ॥	12
+T	इदं	इदम्this	इदम्pronoun, neuter nominative singularthis; (near deictic pronoun in Vedic)
+T	ते	तेfor you	ते  (त्वद्)pronoun, dative singularyou
+T	नातपस्काय	नnotअतपस्कायone who neglects tapas	नparticlenot; no; nor; neitherअतपस्काय  (अतपस्क)adjective, masculine dative singularone who neglects tapas or the practice of ascetic austerities
+T	नाभक्ताय	नnotअभक्तायnot received as a share	नparticlenot; no; nor; neitherअभक्ताय  (अभक्त)adjective, masculine dative singularnot received as a share; not attached to; detached; unconnected with
+T	कदाचन	कदाचनever	कदाचनadverbever; sometimes; at any time
+T	न	नnot	नparticlenot; no; nor; neither
+T	चाशुश्रूषवे	चandअशुश्रूषवेdisobedient	चconjunctionand; both; also; moreoverअशुश्रूषवे  (अशुश्रूषु)adjective, masculine dative singulardisobedientnot desirous of hearing or learning; disobedient towards (gen.)
+T	वाच्यं	वाच्यम्to be said	वाच्यम्  (वच्)gerundive (to be ...), neuter nominative singularto speak; to say; to tell; to declare
+T	न	नnot	नparticlenot; no; nor; neither
 T	च	चand	चconjunctionand; both; also; moreover
-T	यत्	यत्which	यत्  (यद्)pronoun, neuter nominative singularwhat; which; who
-T	स्वाध्यायाभ्यसनं	स्वाध्याय-अभ्यसनम्scripture study-practice	स्वाध्यायfirst part of a compoundreciting or repeating or rehearsing to one's self; repetition or recitation of the Veda in a low voice to one's self; repeating the Veda aloudअभ्यसनम्  (अभ्यसन)noun, neuter nominative singularpractice; exercise
-T	चैव	चandएवindeed	चconjunctionand; both; also; moreoverएवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	वाङ्मयं	वाच्-मयम्speech-made of	वाच्first part of a compoundspeech; voice; talk; languageमयम्  (मय)adjective, neuter nominative singularconsisting or made of
-T	तप	तपःausterity	तपः  (तपस्)noun, neuter nominative singularwarmth; heat; pain; suffering
-T	उच्यते	उच्यतेis said	उच्यते  (वच्)verb: passive present 3rd person singularto speak; to say; to tell; to declare
-V	17.16		Mental happiness, equilibrium, silence, self-control, purity of nature - these are called the austerity of the mind.	Manah.	मनःप्रसादःसौम्यत्वंमौनमात्मविनिग्रहः~।भावसंशुद्धिरित्येतत्तपोमानसमुच्यते~॥ १६ ॥	5
-T	मनःप्रसादः	मनः-प्रसादःmind-serenity	मनः  (मनस्)first part of a compoundmind (in its widest sense as applied to all the mental powers); intellect; intelligence; understandingप्रसादः  (प्रसाद)noun, masculine nominative singularclearness; brightness; pellucidnees; purity
-T	सौम्यत्वं	सौम्य-त्वम्gentleness	सौम्यfirst part of a compound (adjective)relating to Soma; cool and moist; northern; placidत्वम्  (त्व)noun, neuter nominative singular(suffix creating abstract nouns)
-T	मौनमात्मविनिग्रहः	मौनम्officeआत्म-विनिग्रहःself-separation	मौनम्  (मौन)noun, neuter nominative singularthe office or position of a Muni or holy sage; silence; taciturnityआत्म  (आत्मन्)first part of a compoundthe breath; the soul; principle of life and sensation; the individual soulविनिग्रहः  (विनिग्रह)noun, masculine nominative singularseparation; division; restraining; checking
-T	भावसंशुद्धिरित्येतत्तपो	भाव-संशुद्धिःstate-perfect purificationइतिthusएतत्thisतपःausterity	भावfirst part of a compoundbecoming; being; existing; occurringसंशुद्धिः  (संशुद्धि)noun, feminine nominative singularperfect purification or purity (also in a ritual sense); cleaning (the body); acquittal; acquittanceइतिparticlein this manner; thus (in its original signification iti refers to something that has been said or thought); soएतत्  (एतद्)pronoun, neuter nominative singularthisतपः  (तपस्)noun, neuter nominative singularwarmth; heat; pain; suffering
-T	मानसमुच्यते	मानसम्mindउच्यतेis said	मानसम्  (मानस)adjective, neuter nominative singularbelonging to the spirit; mental; performed in thought; silentउच्यते  (वच्)verb: passive present 3rd person singularto speak; to say; to tell; to declare
-V	17.17		This threefold austerity, performed by men with the utmost faith, without desire for fruit, harmonised, is said to be pure.		श्रद्धयापरयातप्तंतपस्तत्त्रिविधंनरैः~।अफलाकाङ्क्षिभिर्युक्तैःसात्त्विकंपरिचक्षते~॥ १७ ॥	8
-T	श्रद्धया	श्रद्धयाwith faith	श्रद्धया  (श्रद्धा)noun, feminine instrumental singularfaith; confidence; trustfulness; faithfulness
-T	परया	परयाsupreme	परया  (पर)pronoun, feminine instrumental singularfar; remote; opposite; previous
-T	तप्तं	तप्तम्heated	तप्तम्  (तप्)participle, neuter accusative singularto give out heat; to be hot; to shine (as the sun); to make hot or warm
-T	तपस्तत्त्रिविधं	तपःausterityतत्thatत्रिविधम्threefold	तपः  (तपस्)noun, neuter accusative singularwarmth; heat; pain; sufferingतत्  (तद्)pronoun, neuter accusative singularthis; gleicherत्रिविधम्  (त्रिविध)adjective, neuter accusative singularof 3 kinds; triple; threefold
-T	नरैः	नरैःwith men	नरैः  (नर)noun, masculine instrumental plurala man; a male; a person; husband
-T	अफलाकाङ्क्षिभिर्युक्तैः	अफल-आकाङ्क्षिभिःnot fruit-desiringयुक्तैःharmonized	अnegative prefixnotnot; un-; in-फलfirst part of a compoundfruit (esp. of trees); the kernel or seed of a fruit; a nutmeg; the 3 myrobalansआकाङ्क्षिभिः  (आकाङ्क्षिन्)adjective, masculine instrumental pluralifc. wishing; desirous; hoping; expectingयुक्तैः  (युज्)participle, masculine instrumental pluralto yoke or join or fasten or harness (horses or a chariot); to make ready; to prepare; to arrange
-T	सात्त्विकं	सात्त्विकम्pure	सात्त्विकम्  (सात्त्विक)adjective, neuter accusative singularspirited; vigorous; energetic; relating to or endowed with the quality Sattva
-T	परिचक्षते	परिचक्षतेoverlook	परिचक्षते  (परिचक्ष्)verb: present 3rd person pluralto overlook; to pass over; to despise; to reject
-V	17.18		The austerity which is practised with the object of gaining respect, honour and worship, and for ostentation, is said to be of passion, unstable and fleeting.		सत्कारमानपूजार्थंतपोदम्भेनचैवयत्~।क्रियतेतदिहप्रोक्तंराजसंचलमध्रुवम्~॥ १८ ॥	10
-T	सत्कारमानपूजार्थं	सत्कार-मान-पूजा-अर्थम्kind treatment-honour-honour-purpose	सत्कारfirst part of a compoundkind treatment; honour; favour; reverenceमानfirst part of a compoundopinion; notion; conception; ideaपूजाfirst part of a compoundhonour; worship; respect; reverenceअर्थम्  (अर्थ)noun, masculine accusative singularaim; purpose; cause; motive
-T	तपो	तपःausterity	तपः  (तपस्)noun, neuter nominative singularwarmth; heat; pain; suffering
-T	दम्भेन	दम्भेनwith hypocrisy	दम्भेन  (दम्भ)noun, masculine instrumental singulardeceit; fraud; feigning; hypocrisy
-T	चैव	चandएवindeed	चconjunctionand; both; also; moreoverएवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	यत्	यत्which	यत्  (यद्)pronoun, neuter nominative singularwhat; which; who
-T	क्रियते	क्रियतेis done	क्रियते  (कृ)verb: passive present 3rd person singularto make like or similar; to consider equivalent; to reduce anything to; to cause to become
-T	तदिह	तत्thatइहhere	तत्  (तद्)pronoun, neuter nominative singularthis; gleicherइहadverbin this place; here; to this place; in this world
-T	प्रोक्तं	प्रोक्तम्declared	प्रोक्तम्  (प्रवच्)participle, neuter nominative singularto proclaim; to announce; to praise; to commend
-T	राजसं	राजसम्passionate	राजसम्  (राजस)adjective, neuter nominative singularbelonging or relating to the quality rajas; endowed with or influenced by the quality of passion
-T	चलमध्रुवम्	चलम्movingअध्रुवम्not firm	चलम्  (चल)adjective, neuter nominative singularmoving; trembling; shaking; looseअध्रुवम्  (अध्रुव)adjective, neuter nominative singularnot firm; mobile
-V	17.19		That austerity done under a deluded understanding, with self-torture, or with the object of destroying another, that is declared of darkness.		मूढग्राहेणात्मनोयत्पीडयाक्रियतेतपः~।परस्योत्सादनार्थंवातत्तामसमुदाहृतम्~॥ १९ ॥	7
-T	मूढग्राहेणात्मनो	मूढ-ग्राहेणwith deluded-rapacious animal livingआत्मनःof self	मूढ  (मुह्)first part of a compound (verb)to become stupefied or unconscious; to be bewildered or perplexed; to err; to be mistakenग्राहेण  (ग्राह)noun, masculine instrumental singulara rapacious animal living in fresh or sea water; any large fish or marine animal; Gangetic alligator; water elephantआत्मनः  (आत्मन्)noun, masculine genitive singularthe breath; the soul; principle of life and sensation; the individual soul
-T	यत्पीडया	यत्whichपीडयाwith pain	यत्  (यद्)pronoun, neuter nominative singularwhat; which; whoपीडया  (पीडा)noun, feminine instrumental singularpain; suffering; annoyance; harm
-T	क्रियते	क्रियतेis done	क्रियते  (कृ)verb: passive present 3rd person singularto make like or similar; to consider equivalent; to reduce anything to; to cause to become
-T	तपः	तपःausterity	तपः  (तपस्)noun, neuter nominative singularwarmth; heat; pain; suffering
-T	परस्योत्सादनार्थं	परस्यsupremeउत्सादन-अर्थम्putting away-purpose	परस्य  (पर)pronoun, masculine genitive singularfar; remote; opposite; previousउत्सादनfirst part of a compoundputting away or aside; suspending; interrupting; omittingअर्थम्  (अर्थ)noun, masculine accusative singularaim; purpose; cause; motive
-T	वा	वाor	वाconjunctioneither - or; on the one side - on the other side; optionally
-T	तत्तामसमुदाहृतम्	तत्thatतामसम्dullउदाहृतम्declared	तत्  (तद्)pronoun, neuter nominative singularthis; gleicherतामसम्  (तामस)adjective, neuter nominative singulardark; appertaining to or affected by the quality tamas; ignorant; variousउदाहृतम्  (उदाहृ)participle, neuter nominative singularto set up; to put up; to relate; to declare
-V	17.20		That alms given to one who does nothing in return, believing that a gift ought to be made in a fit place and time to a worthy person, that alms is accounted pure.		दातव्यमितियद्दानंदीयतेऽनुपकारिणे~।देशेकालेचपात्रेचतद्दानंसात्त्विकंस्मृतम्~॥ २० ॥	11
-T	दातव्यमिति	दातव्यम्to be givenइतिthus	दातव्यम्  (दा)gerundive (to be ...), neuter nominative singularto give; to offer to; to yield; to give (a daughter) in marriageइतिparticlein this manner; thus (in its original signification iti refers to something that has been said or thought); so
-T	यद्दानं	यत्whichदानम्giving	यत्  (यद्)pronoun, neuter nominative singularwhat; which; whoदानम्  (दान)noun, neuter nominative singularthe act of giving; giving in marriage; giving up; communicating
-T	दीयतेऽनुपकारिणे	दीयतेis givenअनुपकारिणेnot assisting	दीयते  (दा)verb: passive present 3rd person singularto give; to offer to; to yield; to give (a daughter) in marriageअनुपकारिणे  (अनुपकारिन्)adjective, masculine dative singularnot assisting; disobliging; ungrateful; not making a return for benefits received
-T	देशे	देशेin place	देशे  (देश)noun, masculine locative singularpoint; region; spot; place
-T	काले	कालेin time	काले  (काल)noun, masculine locative singulartime; the proper time or season for; a spot; tense
-T	च	चand	चconjunctionand; both; also; moreover
-T	पात्रे	पात्रेin drinking-vessel	पात्रे  (पात्र)noun, neuter locative singulara drinking-vessel; goblet; bowl; cup
-T	च	चand	चconjunctionand; both; also; moreover
-T	तद्दानं	तत्thatदानम्giving	तत्  (तद्)pronoun, neuter nominative singularthis; gleicherदानम्  (दान)noun, neuter nominative singularthe act of giving; giving in marriage; giving up; communicating
-T	सात्त्विकं	सात्त्विकम्pure	सात्त्विकम्  (सात्त्विक)adjective, neuter nominative singularspirited; vigorous; energetic; relating to or endowed with the quality Sattva
-T	स्मृतम्	स्मृतम्remembered	स्मृतम्  (स्मृ)participle, neuter nominative singularto remember; to recollect; to bear in mind; to think of
-V	17.21		That given with a view to receiving in return, or looking for fruit again, or grudgingly, that alms is accounted of passion.		यत्तुप्रत्युपकारार्थंफलमुद्दिश्यवापुनः~।दीयतेचपरिक्लिष्टंतद्दानंराजसंस्मृतम्~॥ २१ ॥	11
-T	यत्तु	यत्whichतुbut	यत्  (यद्)pronoun, neuter nominative singularwhat; which; whoतुparticledo; now; then; but
-T	प्रत्युपकारार्थं	प्रत्युपकार-अर्थम्returning a service-purpose	प्रत्युपकारfirst part of a compoundreturning a service or favour; gratitudeअर्थम्  (अर्थ)noun, masculine accusative singularaim; purpose; cause; motive
-T	फलमुद्दिश्य	फलम्fruitउद्दिश्यhaving intended	फलम्  (फल)noun, neuter accusative singularfruit (esp. of trees); the kernel or seed of a fruit; a nutmeg; the 3 myrobalansउद्दिश्य  (उद्दिश्)absolutive (having ...)intendto show or direct towards; to point out; to signify; to declare
-T	वा	वाor	वाconjunctioneither - or; on the one side - on the other side; optionally
-T	पुनः	पुनःagain	पुनः  (पुनर्)adverbback; home; in an opposite direction; again and again
-T	दीयते	दीयतेis given	दीयते  (दा)verb: passive present 3rd person singularto give; to offer to; to yield; to give (a daughter) in marriage
-T	च	चand	चconjunctionand; both; also; moreover
-T	परिक्लिष्टं	परिक्लिष्टम्pained	परिक्लिष्टम्  (परिक्लिश्)participle, neuter nominative singularto pain; to torment; to vex; to harass
-T	तद्दानं	तत्thatदानम्giving	तत्  (तद्)pronoun, neuter nominative singularthis; gleicherदानम्  (दान)noun, neuter nominative singularthe act of giving; giving in marriage; giving up; communicating
-T	राजसं	राजसम्passionate	राजसम्  (राजस)adjective, neuter nominative singularbelonging or relating to the quality rajas; endowed with or influenced by the quality of passion
-T	स्मृतम्	स्मृतम्remembered	स्मृतम्  (स्मृ)participle, neuter nominative singularto remember; to recollect; to bear in mind; to think of
+T	मां	माम्me	माम्  (मद्)pronoun, accusative singularI; we
+T	योऽभ्यसूयति	यःwhoअभ्यसूयतिshows indignation	यः  (यद्)pronoun, masculine nominative singularwhat; which; whoअभ्यसूयति  (अभ्यसूय्)verb: present 3rd person singularto show indignation; to be indignant at

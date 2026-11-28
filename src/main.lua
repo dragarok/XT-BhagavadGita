@@ -1,17 +1,18 @@
--- Bhagavad Gita for the X4 Pro (XT Licorice, API 2.18), offline.
+-- A Sanskrit library for the X4 Pro (XT Licorice, API 2.18), offline: the Bhagavad Gita and the
+-- Yoga Sutras of Patanjali so far, every book read the same way.
 --
 -- A verse shows the Sanskrit in Devanagari, its padachheda with a short English meaning under
--- every word (on or off), Annie Besant's translation and her notes. A long press on a word of the
--- verse (or of its padachheda) opens that word's page: the words it is made of, each with its
--- base form, grammar and dictionary meanings.
+-- every word (on or off), the translation, and the translator's notes or commentary. A long press
+-- on a word of the verse (or of its padachheda) opens that word's page: the words it is made of,
+-- each with its base form, grammar and dictionary meanings.
 --
 -- The Devanagari is text, drawn by the reader with the .ttf picked in Ink App settings (kit.font
 -- with a pixel size): with Tiro Devanagari Hindi the reader joins the letters correctly. The app
 -- lays out every word itself, so it knows where each one is for the long press.
 --
--- Data (apps/gita/data, read with ctx.package:open_text):
---   chapters.txt   n, verses, title, Devanagari name
---   index.txt      record file: verse k -> its data file and byte offset
+-- Data (data/, read with ctx.package:open_text; tools/write_data.py says more):
+--   books.txt      the books (B lines), their chapters (C) and the About text (A)
+--   index.txt      record file: verse k of the library -> its data file and byte offset
 --   vNNN.txt       a V line per verse, then one T line per printed word (small files: when the
 --                  reader cannot seek, the file is read from the top, and that stays quick)
 -- The slow work (reading a verse, laying it out) runs when a verse is opened, not while drawing,
@@ -28,11 +29,12 @@ local SIZES = { 'small', 'medium', 'large' }
 local DEVA = { small = { 24, 20, 26, 28 }, medium = { 28, 24, 30, 32 }, large = { 32, 28, 34, 36 } }
 local UNIT_GAP = 16                   -- between the words of the padachheda
 
-local cfg = { pada = true, en = true, notes = true, size = 'medium', dsize = 'medium', last = '' }
-local S = { screen = 'home', back_to = 'home', c = 1, v = 1, page = 1, tok = 1, wpage = 1, err = nil, held = false,
-            leaving = false }
-local D = { chapters = {}, start = {}, total = 0, stride = {}, title = '', verse = nil }
-local V = {}                          -- the verse screen's pages (V.pages), the word page's (V.wpages)
+-- cfg.last: the verse last read in each book, by book id; cfg.book: the book last read
+local cfg = { pada = true, en = true, notes = true, size = 'medium', dsize = 'medium', book = '', last = {} }
+local S = { screen = 'library', back_to = 'library', b = 1, c = 1, v = 1, page = 1, tok = 1, wpage = 1, apage = 1,
+            lpage = 1, err = nil, held = false, leaving = false }
+local D = { books = {}, about = {}, stride = {}, verse = nil }
+local V = {}                          -- the pages of the verse (V.pages), word (V.wpages) and About (V.apages)
 local FONTS = {}                      -- fonts by name or pixel size (opening a .ttf size is slow)
 
 ------------------------------------------------------------------ helpers
@@ -74,11 +76,25 @@ local function load_cfg()
   if t.notes then cfg.notes = bool(t.notes) end
   if DEVA[t.size or ''] then cfg.size = t.size end
   if DEVA[t.dsize or ''] then cfg.dsize = t.dsize end
-  if t.last and t.last:match('^%d+%.%d+$') then cfg.last = t.last end
+  if t.book and t.book:match('^%w+$') then cfg.book = t.book end
+  for k, v in pairs(t) do
+    local id = k:match('^last_(%w+)$')
+    if id and v:match('^%d+%.%d+$') then cfg.last[id] = v end
+  end
+  -- 0.3 read the Gita alone, and kept its last verse as last=
+  if not cfg.last.bg and t.last and t.last:match('^%d+%.%d+$') then
+    cfg.last.bg = t.last
+    if cfg.book == '' then cfg.book = 'bg' end
+  end
 end
 local function save_cfg()
-  kit.write(CFG_FILE, string.format('pada=%s\nen=%s\nnotes=%s\nsize=%s\ndsize=%s\nlast=%s\n',
-    cfg.pada and '1' or '0', cfg.en and '1' or '0', cfg.notes and '1' or '0', cfg.size, cfg.dsize, cfg.last))
+  local out = { string.format('pada=%s\nen=%s\nnotes=%s\nsize=%s\ndsize=%s\nbook=%s\n', cfg.pada and '1' or '0',
+    cfg.en and '1' or '0', cfg.notes and '1' or '0', cfg.size, cfg.dsize, cfg.book) }
+  local ids = {}
+  for id in pairs(cfg.last) do ids[#ids + 1] = id end
+  table.sort(ids)
+  for _i, id in ipairs(ids) do out[#out + 1] = 'last_' .. id .. '=' .. cfg.last[id] .. '\n' end
+  kit.write(CFG_FILE, table.concat(out))
 end
 
 ------------------------------------------------------------------ data
@@ -131,7 +147,7 @@ end
 
 -- the stride of the record files, from the banks.tsv that xtpack writes
 local function load_banks()
-  D.stride = { ['index.txt'] = 18 }
+  D.stride = { ['index.txt'] = 11 }
   local r = open_text('banks.tsv')
   if not r then return end
   pcall(function()
@@ -145,26 +161,47 @@ local function load_banks()
   close(r)
 end
 
-local function load_chapters()
-  D.chapters, D.start, D.total = {}, {}, 0
-  local r = open_text('chapters.txt')
+-- books.txt: a book's words for its parts (Chapter / Pada, verse / sutra), its chapters, its About
+local function load_books()
+  D.books, D.about = {}, {}
+  local byid = {}
+  local r = open_text('books.txt')
   if not r then return false end
   pcall(function()
     while true do
       local l = r:read_line()
       if l == nil then break end
       local f = split(l, '\t')
-      local n = tonumber(f[1])
-      if n == 0 then D.title = f[4] or ''
-      elseif n then D.chapters[n] = { n = n, count = tonumber(f[2]) or 0, title = f[3] or '', name = f[4] or '' } end
+      if f[1] == 'B' and f[2] then
+        local bk = { id = f[2], title = f[3] or '', deva = f[4] or '', short = f[5] or '', tag = f[6] or '',
+                     chapter = f[7] or 'Chapter', verse = f[8] or 'verse', verses = f[9] or 'verses', sub = f[10] or '',
+                     notes = f[11] or 'notes', chapters = {}, start = {}, total = 0, about = {} }
+        D.books[#D.books + 1] = bk
+        byid[bk.id] = bk
+      elseif f[1] == 'C' and byid[f[2]] and tonumber(f[3]) then
+        local n = tonumber(f[3])
+        byid[f[2]].chapters[n] = { n = n, count = tonumber(f[4]) or 0, title = f[5] or '', name = f[6] or '' }
+      elseif f[1] == 'A' then
+        local list = byid[f[2]] and byid[f[2]].about or D.about
+        list[#list + 1] = f[3] or ''
+      end
     end
   end)
   close(r)
-  for c = 1, #D.chapters do
-    D.start[c] = D.total
-    D.total = D.total + D.chapters[c].count
+  local first = 0                     -- the books' verses follow each other in index.txt
+  for _i, bk in ipairs(D.books) do
+    for c = 1, #bk.chapters do
+      bk.start[c] = first + bk.total
+      bk.total = bk.total + bk.chapters[c].count
+    end
+    first = first + bk.total
   end
-  return #D.chapters > 0
+  return #D.books > 0
+end
+
+local function book() return D.books[S.b] end
+local function book_index(id)
+  for i, bk in ipairs(D.books) do if bk.id == id then return i end end
 end
 
 -- line k of a record file (every line stride - 1 bytes long)
@@ -174,22 +211,23 @@ local function record(name, k)
   return lines and lines[1]
 end
 
--- the verse c.v with its printed words, or nil and a reason
-function D.load_verse(c, v)
-  local ch = D.chapters[c]
+-- the verse c.v of book b with its printed words, or nil and a reason
+function D.load_verse(b, c, v)
+  local bk = D.books[b]
+  local ch = bk and bk.chapters[c]
   if not ch or v < 1 or v > ch.count then return nil, 'no such verse' end
   local ref = c .. '.' .. v
-  local rec = record('index.txt', D.start[c] + v)
-  local cc, vv, ff, off = (rec or ''):match('^(%d+) (%d+) (%d+) (%d+)$')
-  if not cc or tonumber(cc) ~= c or tonumber(vv) ~= v then return nil, 'index: ' .. tostring(rec) end
+  local rec = record('index.txt', bk.start[c] + v)
+  local ff, off = (rec or ''):match('^(%d+) (%d+)$')
+  if not ff then return nil, 'index: ' .. tostring(rec) end
   local file = string.format('v%03d.txt', tonumber(ff))
-  local head = 'V\t' .. ref .. '\t'
+  local head = 'V\t' .. bk.id .. '\t' .. ref .. '\t'
   local lines = D.lines(file, tonumber(off), function(l) return l:sub(1, #head) == head end,
     function(first) return tonumber(first:match('\t(%d+)$')) or 0 end)
   if not lines then return nil, 'verse ' .. ref .. ' not found' end
   local f = split(lines[1], '\t')
-  local vs = { c = c, v = v, ref = ref, speaker = f[3] or '', en = f[4] or '', notes = split(f[5] or '', '\x1f'),
-               lines = {}, toks = {}, ntok = tonumber(f[7]) or 0 }
+  local vs = { b = b, c = c, v = v, ref = ref, speaker = f[4] or '', en = f[5] or '', notes = split(f[6] or '', '\x1f'),
+               lines = {}, toks = {}, ntok = tonumber(f[8]) or 0 }
   for i = 2, #lines do
     local t = split(lines[i], '\t')
     if t[1] == 'T' then
@@ -206,7 +244,7 @@ function D.load_verse(c, v)
     end
   end
   local k = 0
-  for _i, line in ipairs(split(f[6] or '', '\x1e')) do
+  for _i, line in ipairs(split(f[7] or '', '\x1e')) do
     local items = {}
     for _j, it in ipairs(split(line, '\x1f')) do
       if it:sub(1, 1) == '~' then items[#items + 1] = { s = it:sub(2) }
@@ -305,7 +343,15 @@ local function layout_verse()
     if vs.speaker ~= '' then text(vs.speaker, 'small', 'en') end
     text(vs.en, cfg.size, 'en')
   end
-  if cfg.notes and #vs.notes > 0 then
+  if cfg.notes and #vs.notes > 0 and D.books[vs.b].notes == 'commentary' then
+    -- a commentary is read like the translation, a paragraph at a time; its footnotes are small
+    items[#items + 1] = { kind = 'rule', h = 20 }
+    for _i, n in ipairs(vs.notes) do
+      more_time()
+      text(n, n:sub(1, 6) == 'Note: ' and 'small' or cfg.size)
+      items[#items + 1] = { kind = 'gap', h = 8 }
+    end
+  elseif cfg.notes and #vs.notes > 0 then
     items[#items + 1] = { kind = 'gap', h = 10 }
     for i, n in ipairs(vs.notes) do text((#vs.notes > 1 and (i .. '. ') or 'Note: ') .. n, 'small') end
   end
@@ -360,17 +406,17 @@ end
 
 ------------------------------------------------------------------ navigation
 
-local function chapter_of(c) return D.chapters[c] end
+local function chapter_of(c) return book().chapters[c] end
 
-local function open_verse(c, v, page)
+local function open_verse(b, c, v, page)
   more_time()
-  local vs, err = D.load_verse(c, v)
+  local vs, err = D.load_verse(b, c, v)
   if not vs then S.err = err; return false end
   D.verse = vs
-  S.c, S.v, S.page, S.screen = c, v, page or 1, 'verse'
+  S.b, S.c, S.v, S.page, S.screen = b, c, v, page or 1, 'verse'
   V.pages = nil
   verse_pages()                       -- laid out now, so drawing has nothing slow to do
-  cfg.last = vs.ref
+  cfg.book, cfg.last[book().id] = book().id, vs.ref
   save_cfg()
   return true
 end
@@ -381,10 +427,10 @@ local function step_verse(d)
     if c == 1 then return end
     c = c - 1; v = chapter_of(c).count
   elseif v > chapter_of(c).count then
-    if c == #D.chapters then return end
+    if c == #book().chapters then return end
     c = c + 1; v = 1
   end
-  open_verse(c, v, 1)
+  open_verse(S.b, c, v, 1)
 end
 
 local function page_verse(d)
@@ -469,21 +515,63 @@ local function fit(s, fname, maxw)
   return s .. '~'
 end
 
-local function home_rows() return 112, 34 end
+-- the library: a row per book, its Devanagari title in a size the verses use (each new .ttf size
+-- is slow to open), with how far it was read
+local LIB_Y, LIB_H = TOP + 8, 150
+local function lib_per_page() return (BAR_Y - 4 - LIB_Y) // LIB_H end
+local function lib_pages() return math.max(1, -((-#D.books) // lib_per_page())) end
+local function continue_label()
+  local b = book_index(cfg.book)
+  local bk = D.books[b or 1]
+  if b and cfg.last[bk.id] then return 'Continue ' .. bk.tag .. ' ' .. cfg.last[bk.id] end
+  return 'Start ' .. bk.tag .. ' 1.1'
+end
+local function draw_library(gg)
+  local np = lib_pages()
+  if S.lpage > np then S.lpage = np end
+  title_bar(gg, 'Sanskrit Library', np > 1 and (S.lpage .. '/' .. np) or (#D.books .. ' books'))
+  local per = lib_per_page()
+  for k = 1, per do
+    local bk = D.books[(S.lpage - 1) * per + k]
+    if not bk then break end
+    local y = LIB_Y + (k - 1) * LIB_H
+    gg:text(M, y, bk.deva, { font = font(px(4)) })
+    y = y + dlh(px(4))
+    gg:text(M, y, fit(bk.title, 'medium', CW), { font = font('medium') })
+    y = y + lh('medium') + 4
+    gg:text(M, y, fit(bk.sub, 'small', CW), { font = font('small') })
+    y = y + lh('small') + 2
+    local info = #bk.chapters .. ' ' .. bk.chapter:lower() .. (#bk.chapters > 1 and 's' or '') .. ', ' .. bk.total .. ' '
+      .. bk.verses .. (cfg.last[bk.id] and ('; read up to ' .. cfg.last[bk.id]) or '')
+    gg:text(M, y, fit(info, 'small', CW), { font = font('small') })
+    local ly = LIB_Y + k * LIB_H - 10
+    gg:line(M, ly, W - M, ly)
+  end
+  bar(gg, { continue_label(), 'Settings' })
+end
+
+-- a book's home: its chapters; a short book has room for each chapter's Devanagari name
+local function home_rows(bk)
+  if #bk.chapters > 8 then return 112, 34, false end
+  return 112, 84, true
+end
+local function read_label(bk) return cfg.last[bk.id] and ('Continue ' .. cfg.last[bk.id]) or 'Start at 1.1' end
 local function draw_home(gg)
-  if D.title ~= '' then centred(gg, D.title, px(4), 6) end   -- sizes the verses use: each new .ttf size is slow
-  centred(gg, 'Bhagavad Gita - Besant translation, padachheda', 'small', 66)
+  local bk = book()
+  centred(gg, bk.deva, px(4), 6)
+  centred(gg, bk.short .. ' - ' .. bk.sub, 'small', 66)
   gg:line(M, 96, W - M, 96)
-  local y0, rh = home_rows()
-  for c = 1, #D.chapters do
-    local ch = D.chapters[c]
+  local y0, rh, roomy = home_rows(bk)
+  for c = 1, #bk.chapters do
+    local ch = bk.chapters[c]
     local y = y0 + (c - 1) * rh
     gg:text(M, y + 6, tostring(c), { font = font('medium') })
     local cnt = tostring(ch.count)
     gg:text(W - M - width('small', cnt), y + 9, cnt, { font = font('small') })
     gg:text(M + 34, y + 6, fit(ch.title, 'medium', CW - 34 - 40), { font = font('medium') })
+    if roomy and ch.name ~= '' then gg:text(M + 34, y + 6 + lh('medium') + 4, ch.name, { font = font(px(2)) }) end
   end
-  bar(gg, { cfg.last ~= '' and ('Continue ' .. cfg.last) or 'Start at 1.1', 'Settings' })
+  bar(gg, { 'Books', read_label(bk), 'Settings' })
 end
 
 local function grid_geom(ch)
@@ -493,14 +581,15 @@ local function grid_geom(ch)
 end
 local function draw_chapter(gg)
   local ch = chapter_of(S.c)
-  title_bar(gg, 'Chapter ' .. S.c, ch.count .. ' verses')
+  local bk = book()
+  title_bar(gg, bk.chapter .. ' ' .. S.c, ch.count .. ' ' .. bk.verses)
   for i, l in ipairs(kit.wrap(ch.title, 'small', CW)) do
     if i > 2 then break end
     gg:text(M, TOP + (i - 1) * (lh('small') + 2), l, { font = font('small') })
   end
   if ch.name ~= '' then centred(gg, ch.name, px(1), TOP + 46) end
   local cols, cw, chh, gap, y0 = grid_geom(ch)
-  local last_c, last_v = cfg.last:match('^(%d+)%.(%d+)$')
+  local last_c, last_v = (cfg.last[bk.id] or ''):match('^(%d+)%.(%d+)$')
   for v = 1, ch.count do
     local r, col = (v - 1) // cols, (v - 1) % cols
     local x, y = M + col * (cw + gap), y0 + r * (chh + gap)
@@ -514,7 +603,7 @@ local function draw_verse(gg)
   local vs = D.verse
   local pages = verse_pages()
   local ch = chapter_of(vs.c)
-  title_bar(gg, 'Bhagavad Gita ' .. vs.ref, (#pages > 1 and (S.page .. '/' .. #pages .. '   ') or '') .. vs.v .. ' of ' .. ch.count)
+  title_bar(gg, D.books[vs.b].short .. ' ' .. vs.ref, (#pages > 1 and (S.page .. '/' .. #pages .. '   ') or '') .. vs.v .. ' of ' .. ch.count)
   for _i, it in ipairs(pages[S.page] or {}) do
     if it.kind == 'deva' then
       local f = font(it.px)
@@ -561,7 +650,7 @@ end
 local SETTINGS = {
   { 'pada', function() return 'Padachheda and meanings: ' .. (cfg.pada and 'on' or 'off') end },
   { 'en', function() return 'Translation: ' .. (cfg.en and 'on' or 'off') end },
-  { 'notes', function() return 'Notes: ' .. (cfg.notes and 'on' or 'off') end },
+  { 'notes', function() return 'Notes and commentary: ' .. (cfg.notes and 'on' or 'off') end },
   { 'size', function() return 'English text size: ' .. cfg.size end },
   { 'dsize', function() return 'Devanagari size: ' .. cfg.dsize end },
   { 'about', function() return 'About and sources' end },
@@ -581,27 +670,42 @@ local function draw_settings(gg)
   bar(gg, { 'Back' })
 end
 
-local ABOUT = {
-  'Sanskrit text and translation: Annie Besant, The Bhagavad-Gita, 4th edition (1922), public domain, as proofread on Wikisource.',
-  'Padachheda, grammar and meanings: the Digital Corpus of Sanskrit (DCS), Oliver Hellwig 2010-2024, CC BY 4.0.',
-  'The short meaning under each word is a gloss made for this app from that analysis. Long press a word for its full grammar and dictionary meanings.',
-  'Devanagari: drawn by the reader with the .ttf picked in Ink App settings (Tiro Devanagari Hindi, SIL Open Font License).',
-  'Chapter 13 follows Besant\'s numbering (35 verses: Arjuna\'s question is verse 1).',
-  'Everything is on the reader: no Wi-Fi is used.',
-}
-local function draw_about(gg)
-  title_bar(gg, 'About and sources')
-  local y = TOP + 6
-  for _i, p in ipairs(ABOUT) do
-    for _j, l in ipairs(kit.wrap(p, 'small', CW)) do
-      gg:text(M, y, l, { font = font('small') }); y = y + lh('small') + 2
+-- About: what holds for every book (books.txt's A lines for *), then each book's sources, in pages
+local function layout_about()
+  more_time()
+  local items = {}
+  local function para(s, fname, head)
+    for i, l in ipairs(kit.wrap(s, fname, CW)) do
+      items[#items + 1] = { s = l, font = fname, h = lh(fname) + 2, head = head and i == 1 }
     end
-    y = y + 10
+    items[#items + 1] = { h = head and 4 or 10 }
   end
-  bar(gg, { 'Back' })
+  for _i, p in ipairs(D.about) do para(p, 'small') end
+  for _i, bk in ipairs(D.books) do
+    items[#items + 1] = { h = 8 }
+    para(bk.title, 'medium', true)
+    for _j, p in ipairs(bk.about) do para(p, 'small') end
+  end
+  local pages, cur, y = {}, {}, TOP + 6
+  for _i, it in ipairs(items) do
+    local need = it.head and it.h + 3 * (lh('small') + 2) or it.h   -- a heading keeps a few lines with it
+    if y + need > BAR_Y - 4 and #cur > 0 then pages[#pages + 1] = cur; cur, y = {}, TOP + 6 end
+    if it.s or #cur > 0 then it.y = y; cur[#cur + 1] = it; y = y + it.h end
+  end
+  if #cur > 0 then pages[#pages + 1] = cur end
+  V.apages = pages
+end
+local function about_bar() return #(V.apages or {}) > 1 and { '< Prev', 'Back', 'Next >' } or { 'Back' } end
+local function draw_about(gg)
+  local pages = V.apages or {}
+  title_bar(gg, 'About and sources', #pages > 1 and (S.apage .. '/' .. #pages) or nil)
+  for _i, it in ipairs(pages[S.apage] or {}) do
+    if it.s then gg:text(M, it.y, it.s, { font = font(it.font) }) end
+  end
+  bar(gg, about_bar())
 end
 
-local DRAW = { home = draw_home, chapter = draw_chapter, verse = draw_verse, word = draw_word,
+local DRAW = { library = draw_library, home = draw_home, chapter = draw_chapter, verse = draw_verse, word = draw_word,
                settings = draw_settings, about = draw_about }
 
 ------------------------------------------------------------------ input
@@ -621,30 +725,46 @@ end
 
 local function open_settings(from) S.back_to, S.screen = from, 'settings' end
 local function leave_settings()
-  S.screen = S.back_to or 'home'
+  S.screen = S.back_to or 'library'
   if S.screen == 'verse' then V.pages = nil; verse_pages() end
 end
+local function open_about() S.apage, S.screen = 1, 'about'; layout_about() end
+local function go_library() S.screen = 'library' end
+local function go_book(b) more_time(); S.b, S.screen = b, 'home' end
 local function go_home() S.screen = 'home' end
 local function go_chapter(c) more_time(); S.c = c; S.screen = 'chapter' end
 
-local function continue_reading()
-  local c, v = cfg.last:match('^(%d+)%.(%d+)$')
-  open_verse(tonumber(c) or 1, tonumber(v) or 1, 1)
+local function continue_reading(b)
+  local c, v = (cfg.last[D.books[b].id] or ''):match('^(%d+)%.(%d+)$')
+  open_verse(b, tonumber(c) or 1, tonumber(v) or 1, 1)
+end
+local function page_about(d)
+  local n = #(V.apages or {})
+  if d > 0 and S.apage < n then S.apage = S.apage + 1 elseif d < 0 and S.apage > 1 then S.apage = S.apage - 1 end
 end
 
 local function tap(x, y)
   local sc = S.screen
-  if sc == 'home' then
+  if sc == 'library' then
     local b = bar_hit(x, y, 2)
-    if b == 1 then continue_reading() elseif b == 2 then open_settings('home')
+    if b == 1 then continue_reading(book_index(cfg.book) or 1) elseif b == 2 then open_settings('library')
+    elseif y >= LIB_Y then
+      local k = math.floor((y - LIB_Y) / LIB_H) + 1
+      local i = (S.lpage - 1) * lib_per_page() + k
+      if k <= lib_per_page() and D.books[i] then go_book(i) end
+    end
+  elseif sc == 'home' then
+    local b = bar_hit(x, y, 3)
+    if b == 1 then go_library() elseif b == 2 then continue_reading(S.b) elseif b == 3 then open_settings('home')
+    elseif y < 96 then go_library()
     else
-      local y0, rh = home_rows()
+      local y0, rh = home_rows(book())
       local c = math.floor((y - y0) / rh) + 1
-      if y >= y0 and c >= 1 and c <= #D.chapters then go_chapter(c) end
+      if y >= y0 and c >= 1 and c <= #book().chapters then go_chapter(c) end
     end
   elseif sc == 'chapter' then
     local b = bar_hit(x, y, 2)
-    if b == 1 then go_home() elseif b == 2 then open_verse(S.c, 1, 1)
+    if b == 1 then go_home() elseif b == 2 then open_verse(S.b, S.c, 1, 1)
     else
       local ch = chapter_of(S.c)
       local cols, cw, chh, gap, y0 = grid_geom(ch)
@@ -652,7 +772,7 @@ local function tap(x, y)
         local col = math.floor((x - M) / (cw + gap))
         local r = math.floor((y - y0) / (chh + gap))
         local v = r * cols + col + 1
-        if col < cols and v >= 1 and v <= ch.count then open_verse(S.c, v, 1) end
+        if col < cols and v >= 1 and v <= ch.count then open_verse(S.b, S.c, v, 1) end
       end
     end
   elseif sc == 'verse' then
@@ -668,11 +788,14 @@ local function tap(x, y)
     for i, s in ipairs(SETTINGS) do
       local rx, ry, rw, rh = settings_rect(i)
       if x >= rx and x < rx + rw and y >= ry and y < ry + rh then
-        if s[1] == 'about' then S.screen = 'about' else toggle(s[1]) end
+        if s[1] == 'about' then open_about() else toggle(s[1]) end
       end
     end
   elseif sc == 'about' then
-    if bar_hit(x, y, 1) then S.screen = 'settings' end
+    local n = #about_bar()
+    local b = bar_hit(x, y, n)
+    if n == 1 and b then S.screen = 'settings'
+    elseif b == 1 then page_about(-1) elseif b == 2 then S.screen = 'settings' elseif b == 3 then page_about(1) end
   end
 end
 
@@ -688,6 +811,7 @@ local function back()
   if sc == 'word' then back_to_verse()
   elseif sc == 'verse' then go_chapter(S.c)
   elseif sc == 'chapter' then go_home()
+  elseif sc == 'home' then go_library()
   elseif sc == 'settings' then leave_settings()
   elseif sc == 'about' then S.screen = 'settings'
   end
@@ -698,7 +822,11 @@ local function step(d)
   elseif S.screen == 'word' then page_word(d)
   elseif S.screen == 'chapter' then
     local c = S.c + d
-    if c >= 1 and c <= #D.chapters then go_chapter(c) end
+    if c >= 1 and c <= #book().chapters then go_chapter(c) end
+  elseif S.screen == 'about' then page_about(d)
+  elseif S.screen == 'library' then
+    local p = S.lpage + d
+    if p >= 1 and p <= lib_pages() then S.lpage = p end
   end
 end
 
@@ -710,17 +838,17 @@ end
 
 function on_input(c, ev)
   if type(ev) == 'table' and ev.type == 'key' then
-    -- Back on Home leaves the app. The reader leaves when the app passes on (returns false for)
-    -- the RELEASE of the button, so a Back press made on Home is passed on with its repeats and
-    -- its release. Only a press made on Home: the release of the Back press that brought you
-    -- Home must not leave (0.1.1 left from the chapter screen).
-    if ev.key == 'back' and S.leaving and S.screen == 'home' then
+    -- Back on the library leaves the app. The reader leaves when the app passes on (returns false
+    -- for) the RELEASE of the button, so a Back press made on the library is passed on with its
+    -- repeats and its release. Only a press made there: the release of the Back press that
+    -- brought you to the library must not leave (0.1.1 left from the chapter screen).
+    if ev.key == 'back' and S.leaving and S.screen == 'library' then
       if key_release(ev) then S.leaving = false end
       return false
     end
     -- a button sends several events per press (down, up, repeats); only the first one counts
     if not kit.key_accepted(ev) then return true end
-    if ev.key == 'back' and S.screen == 'home' then S.leaving = true; return false end
+    if ev.key == 'back' and S.screen == 'library' then S.leaving = true; return false end
     S.leaving = false
   end
   local ok, e = pcall(function()
@@ -754,11 +882,11 @@ end
 function on_draw(c, gg)
   pcall(function() gg:clear(0) end)   -- the host keeps the last frame: without this, screens pile up
   local ok, e = pcall(function()
-    if #D.chapters == 0 then
-      gg:text(M, 100, 'The Gita data is missing from this package.', { font = font('medium') })
+    if #D.books == 0 then
+      gg:text(M, 100, 'The books are missing from this package.', { font = font('medium') })
       return
     end
-    local f = DRAW[S.screen] or draw_home
+    local f = DRAW[S.screen] or draw_library
     f(gg)
   end)
   if not ok then S.err = tostring(e) end
@@ -771,7 +899,8 @@ function on_load(c)
   more_time()                         -- the first .ttf sizes open here
   load_cfg()
   load_banks()
-  if not load_chapters() then S.err = 'no data' end
+  if not load_books() then S.err = 'no data' end
+  S.b = book_index(cfg.book) or 1
 end
 
 function on_leave()
@@ -779,5 +908,5 @@ function on_leave()
 end
 
 __TEST = __TEST or {}
-__TEST.api = { S = S, D = D, V = V, cfg = cfg, word_at = word_at, verse_pages = verse_pages,
-               open_verse = open_verse, open_word = open_word, V_reset = function() V.pages = nil end }
+__TEST.api = { S = S, D = D, V = V, cfg = cfg, word_at = word_at, verse_pages = verse_pages, book_index = book_index,
+               open_verse = open_verse, open_word = open_word, go_book = go_book, V_reset = function() V.pages = nil end }

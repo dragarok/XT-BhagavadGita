@@ -1,0 +1,515 @@
+# The Yoga Sutras' own short meanings, read on top of glossary.tsv (a line here wins).
+# lemma<TAB>meaning; compound members joined with + give a whole pada's meaning; @pronoun:gender:number
+# sets a pronoun's seven case forms (see tools/gloss.py). After editing, run tools/write_data.py.
+
+# the Gita's meaning does not fit the Yoga Sutras
+artha	object
+sattva	sattva
+puruṣa	Purusha
+bhūta	element
+bhoga	experience
+para	other
+puṇya	virtue
+siddhi	power
+āsana	posture
+antara	other
+avasthā	state
+dhruva	pole star
+āgama	testimony
+sev	practise
+dharma	property
+pratiṣṭhā	grounding
+hā	avoid
+sukha	pleasure
+prasāda	clarity
+saṃyoga	union
+ādi	etc.
+guṇa	guna
+viṣaya	object
+śabda	word
+guru	teacher
+gati	movement
+ā	up to
+svarūpatas	in own form
+@tad:masculine:singular	it it|by it|for it|from it|its|in it
+
+# one form of a word (lemma:form, the form as the padachheda prints it): its whole meaning
+para:param	higher
+para:paraiḥ	with others
+pūrva:pūrvaḥ	preceded by
+pūrva:pūrvāṇām	of the ancients
+pūrva:pūrvebhyaḥ	than the preceding
+itara:itareṣām	of others
+aneka:anekānām	of many
+vivekin:vivekinaḥ	for the discerning
+vidvas:viduṣaḥ	of the wise
+nirbīja:nirbījasya	of the seedless
+tulya:tulyayoḥ	of two alike
+dṛś:dṛśyam	the seen
+dṛś:dṛśyasya	of the seen
+śudh:śuddhaḥ	pure
+vitarka:vitarkāḥ	harmful thoughts
+
+# technical words
+saṃyama	samyama
+pariṇāma	transformation
+vṛtti	modification
+pratyaya	cognition
+saṃskāra	impression
+nirodha	restraint
+khyāti	discernment
+kleśa	affliction
+bhāvanā	cultivation
+mātra	only
+jāti	birth
+viveka	discrimination
+jaya	mastery
+asmitā	I-am-ness
+viśeṣa	particular
+tā	-ness
+kaivalya	isolation
+draṣṭṛ	seer
+vastu	object
+śūnya	empty
+praṇidhāna	devotion
+samāpatti	absorption
+avidyā	ignorance
+śakti	power
+krama	sequence
+vikalpa	imagination
+ālambana	support
+bhūmi	stage
+vitarka	reasoning
+vipāka	fruition
+anāgata	future
+hāna	removal
+dhāraṇā	concentration
+āvaraṇa	covering
+traya	triad
+kṣaṇa	moment
+anvaya	connection
+pramāṇa	right knowledge
+viparyaya	error
+anumāna	inference
+anupātin	following
+dīrgha	long
+vaśīkāra	mastery
+vīrya	energy
+itara	other
+mṛdu	mild
+adhimātra	intense
+āśaya	store
+anavaccheda	non-limitation
+antarāya	obstacle
+vikṣepa	distraction
+śvāsa	inhalation
+praśvāsa	exhalation
+maitrī	friendliness
+apuṇya	vice
+kṣi	weaken
+grahaṇa	grasping
+grāhya	perceived
+nirbhāsa	shining as
+nirvicāra	without reflection
+vyākhyā	explain
+liṅga	mark
+nirbīja	seedless
+abhiniveśa	clinging to life
+anuśayin	following
+pratiprasava	involution
+aviśeṣa	unspecific
+dṛśi	seeing
+aśuddhi	impurity
+yama	restraint
+niyama	observance
+prāṇāyāma	breath control
+pratyāhāra	withdrawal
+aṅga	limb
+asteya	non-stealing
+brahmacarya	continence
+aparigraha	non-grasping
+samaya	circumstance
+saṃtoṣa	contentment
+pratipakṣa	opposite
+āśraya	substratum
+sthairya	steadiness
+śuddhi	purity
+yogya	fit
+saṃprayoga	contact
+śaithilya	loosening
+ānantya	infinite
+anabhighāta	non-obstruction
+bāhya	external
+ābhyantara	internal
+stambha	suspension
+svarūpa	own nature
+āloka	light
+vyutthāna	emergence
+prādurbhāva	appearance
+ekāgratā	one-pointedness
+ekāgra	one-pointed
+lakṣaṇa	time-mark
+anyatva	difference
+antardhāna	invisibility
+aparānta	death
+vyūha	arrangement
+nivṛtti	cessation
+vinivṛtti	cessation
+prātibha	intuition
+saṃvedana	knowing
+śrotra	ear
+sambandha	relation
+arthavattva	purposiveness
+anyatā	difference
+sarvathā	in every way
+sāmya	equality
+vāsanā	tendency
+citi	consciousness
+anuśāsana	teaching
+avasthāna	abiding
+sārūpya	sameness
+itaratra	at other times
+pañcataya	fivefold
+kliṣṭa	painful
+akliṣṭa	not painful
+pratyakṣa	perception
+mithyājñāna	false knowledge
+anubhū	experience
+asaṃpramoṣa	not slipping away
+yatna	effort
+ādara	care
+nairantarya	without break
+satkāra	reverence
+ānuśravika	scriptural
+vitṛṣṇa	thirstless
+saṃjñā	awareness
+vaitṛṣṇya	thirstlessness
+vicāra	reflection
+ānanda	bliss
+anugama	accompaniment
+samprajñā	cognize
+virāma	cessation
+śeṣa	residue
+bhava	existence
+videha	bodiless
+laya	merging
+tīvra	intense
+saṃvega	ardour
+āsad	come near
+aparāmṛṣṭa	untouched
+niratiśaya	unsurpassed
+jña	knower
+vācaka	word
+praṇava	Om
+japa	repetition
+pratyakcetanā	inner consciousness
+adhigama	attainment
+vyādhi	disease
+styāna	dullness
+avirati	craving
+bhrānti	error
+alabdha	not attaining
+bhūmika	stage
+anavasthita	unsteady
+daurmanasya	despair
+aṅgamejayatva	trembling of body
+sahabhū	accompanying
+pratiṣedha	prevention
+karuṇā	compassion
+muditā	gladness
+upekṣā	equanimity
+prasādana	clarifying
+pracchardana	exhaling
+vidhāraṇa	retaining
+viṣayavat	with objects
+utpad	arise
+nibandhin	binding
+viśokā	sorrowless
+jyotiṣmatī	luminous
+abhiman	desire
+paramāṇu	atom
+maṇi	jewel
+grahītṛ	perceiver
+añjanatā	colouring
+saṃkīrṇa	mixed
+savitarka	with reasoning
+pariśuddhi	purification
+nirvitarka	without reasoning
+savicāra	with reflection
+viṣayatva	object-ness
+paryavasāna	ending
+sabīja	with seed
+vaiśāradya	clarity
+ṛtaṃbharā	truth-bearing
+śruta	scripture
+arthatva	object-ness
+pratibandhin	obstructing
+tanūkaraṇa	attenuating
+uttara	following
+tanu	thin
+vicchid	interrupt
+udāra	active
+anitya	non-eternal
+anātman	non-self
+vāhin	flowing
+vidvas	the wise
+adṛṣṭa	unseen
+āyus	life span
+hlāda	joy
+paritāpa	grief
+tāpa	anguish
+rodha	conflict
+vivekin	discerning
+dṛśya	the seen
+śīla	nature
+apavarga	liberation
+aliṅga	unmanifest
+parvan	stage
+śudh	purify
+anudṛś	look on
+kṛtārtha	fulfilled
+prati	for
+anaṣṭa	not destroyed
+sādhāraṇa	common
+svāmin	owner
+upalabdhi	realisation
+aviplava	unwavering
+upāya	means
+saptadhā	sevenfold
+prānta	final
+yogāṅga	limb of yoga
+anuṣṭhāna	practice
+dīpti	light
+aṣṭan	eight
+avacchid	limit
+sārvabhauma	universal
+bādhana	disturbance
+hiṃsā	injury
+kāray	cause
+anumoday	approve
+saṃnidhi	presence
+vaira	hostility
+ratna	jewel
+upasthāna	coming
+kathaṃtā	the how
+sambodha	knowledge
+jugupsā	disgust
+saṃsarga	contact
+saumanasya	cheerfulness
+anuttama	unsurpassed
+iṣṭadevatā	chosen deity
+prayatna	effort
+viccheda	cessation
+saṃkhyā	number
+paridṛś	observe
+ākṣepin	transcending
+caturtha	fourth
+asaṃprayoga	non-contact
+anukāra	imitation
+vaśya	control
+tāna	flow
+ekatra	together
+viniyoga	application
+antaraṅga	internal
+bahiraṅga	external
+abhibhava	suppression
+praśānta	calm
+vāhitā	flow
+arthatā	object-ness
+udaya	rise
+śānta	subsided
+udita	risen
+udi	rise
+vyapadiś	designate
+dharmin	substratum
+atīta	past
+itaretara	mutual
+adhyāsa	superimposition
+pravibhāga	distinction
+ruta	cry
+sākṣātkaraṇa	direct perception
+sālambana	with support
+viṣayībhū	become an object
+sopakrama	quick
+nirupakrama	slow
+ariṣṭa	omen
+hastin	elephant
+nyāsa	directing
+vyavahita	hidden
+viprakṛṣṭa	distant
+bhuvana	world
+candra	moon
+tārā	star
+nābhi	navel
+cakra	wheel
+kaṇṭha	throat
+kūpa	pit
+kṣudh	hunger
+pipāsā	thirst
+nāḍī	nerve
+mūrdhan	head
+hṛdaya	heart
+saṃvid	knowledge
+atyanta	absolutely
+asaṃkīrṇa	unmixed
+śrāvaṇa	hearing
+vedana	feeling
+ādarśa	sight
+āsvāda	taste
+vārttā	smell
+upasarga	obstacle
+pracāra	passage
+āveśa	entering
+udāna	upward breath
+jala	water
+paṅka	mud
+kaṇṭaka	thorn
+asaṅga	non-contact
+utkrānti	rising up
+samāna	middle breath
+prajvalana	blazing
+laghu	light
+tūla	cotton
+ākāśagamana	moving in the sky
+bahis	outside
+kalpay	imagine
+mahāvidehā	great bodiless
+sthūla	gross
+bhūtajaya	mastery of elements
+aṇiman	minuteness
+lāvaṇya	grace
+vajra	diamond
+saṃhanana	firmness
+manojavitva	speed of mind
+vikaraṇa	organless
+pradhāna	primal nature
+adhiṣṭhātṛ	ruling
+sarvajñātṛ	all-knowing
+sthānin	celestial
+upanimantraṇa	invitation
+smaya	pride
+akaraṇa	not doing
+aniṣṭa	undesirable
+prasaṅga	recurrence
+pratipatti	knowledge
+tāraka	liberating
+akrama	without sequence
+auṣadhi	herb
+mantra	mantra
+āpūra	filling in
+nimitta	cause
+aprayojaka	not moving
+varaṇa	obstacle
+kṣetrika	farmer
+nirmāṇa	creating
+prayojaka	director
+anāśaya	without residue
+aśukla	not white
+akṛṣṇa	not black
+anuguṇa	suited
+abhivyakti	manifestation
+vyavadhā	separate
+ānantarya	continuity
+āśis	will to live
+saṃgrah	hold together
+adhvan	path
+vyakta	manifest
+vivic	separate
+pathin	path
+uparāga	colouring
+apekṣin	requiring
+apariṇāmin	unchanging
+ābhāsa	luminous
+avadhāraṇa	cognition
+atiprasaṅga	endless regress
+apratisaṃkrama	unchanging
+ākāra	form
+āpatti	assuming
+uparakta	coloured
+asaṃkhyeya	countless
+citra	variegated
+saṃhan	combine
+kāritva	acting
+nimna	inclined
+prāgbhāva	tending to
+chidra	gap
+prasaṃkhyāna	highest knowledge
+akusīda	disinterested
+megha	cloud
+mala	impurity
+ape	free from
+samāpti	completion
+pratiyogin	corresponding
+nirgrāhya	perceived
+
+# whole padas that read better as one meaning
+tad+stha+tad+añjanatā	resting on it, coloured by it
+grahītṛ+grahaṇa+grāhya	in knower, knowing, known
+kṛ+artha	fulfilled one
+aparānta+jñāna	knowledge of death
+dharma+megha	cloud of virtue
+īśvara+praṇidhāna	devotion to the Lord
+prasvap+tanu+vicchid+udāra	of dormant, thin, interrupted, active
+sva+rūpa	own nature
+sva+rūpa+śūnya	empty of own form
+sva+rūpa+pratiṣṭhā	grounding in own nature
+sva+rūpa+upalabdhi+hetu	cause of knowing own nature
+bhava+pratyaya	caused by birth
+videha+prakṛti+laya	bodiless and nature-merged one
+sarva+jña+bīja	seed of omniscience
+tad+artha+bhāvanā	meditation on its meaning
+tad+pratiṣedha+artha	for its prevention
+eka+tattva+abhyāsa	practice on one truth
+śabda+artha+jñāna+vikalpa	notion of word, meaning, idea
+viśeṣa+arthatva	having particulars as object
+samādhi+bhāvanā+artha	for cultivating samadhi
+kleśa+tanūkaraṇa+artha	for thinning afflictions
+dṛś+darśana+śakti	seer-power and seeing-power
+eka+ātman+tā	identity
+sva+rasa+vāhin	flowing by own nature
+dṛś+adṛṣṭa+janman+vid	to be felt in seen, unseen births
+draṣṭṛ+dṛśya	seer and seen
+hā+hetu	cause of the avoidable
+bhūta+indriya+ātmaka	made of elements, senses
+bhoga+apavarga+artha	for experience, liberation
+pratyaya+anudṛś	seeing cognitions
+tad+artha	for its sake
+tad+anya+sādhāraṇa+tva	being common to others
+sva+svāmin+śakti	powers of owned and owner
+vitarka+bādhana	harassed by harmful thoughts
+kriyā+phala+āśraya+tva	basis of action and fruit
+janman+kathaṃtā+sambodha	knowledge of how of births
+iṣṭadevatā+saṃprayoga	union with chosen deity
+prayatna+śaithilya+ānantya+samāpatti	relaxed effort, absorption in infinite
+dvaṃdva+anabhighāta	unassailed by opposites
+deśa+bandha	binding to one place
+pratyaya+eka+tāna+tā	unbroken flow of cognition
+śabda+artha+pratyaya	word, meaning and idea
+sarva+bhūta+ruta+jñāna	knowledge of all creatures' cries
+viṣayībhū+tva	not being an object
+siddha+darśana	vision of perfected ones
+sattva+puruṣa	sattva and Purusha
+atyanta+asaṃkīrṇa	utterly distinct
+para+artha+tva	being for another
+sva+artha+saṃyama	samyama on its own end
+śrotra+ākāśa	ear and space
+kāya+ākāśa	body and space
+rūpa+lāvaṇya+bala+vajra+saṃhanana+tva	beauty, grace, strength, diamond-hardness
+sarva+bhāva+adhiṣṭhātṛ+tva	mastery over all states
+sarvajñātṛ+tva	omniscience
+jāti+antara+pariṇāma	change into another species
+nirmāṇa+citta	created mind
+eka+samaya	one time
+citta+antara+dṛś	if seen by another mind
+para+artha	for another
+sarva+artha	all-grasping
+sarva+arthatā+ekāgratā	scattering and one-pointedness
+saṃhan+kāritva	acting in combination
+viśeṣa+darśin	of one who sees the difference
+pratyaya+antara	other cognitions
+kṣaṇa+pratiyogin	corresponding to moments
+pariṇāma+aparānta+nirgrāhya	grasped at the end of change
+puruṣa+artha+śūnya	void of purpose for Purusha
+citi+śakti	power of consciousness
+śabda+ādi+antardhāna	invisibility of sound etc.
+atīta+anāgata	past and future

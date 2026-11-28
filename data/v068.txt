@@ -1,60 +1,91 @@
-V	11.26		The sons of Dhriitarâshtra, and with them The multitude of all these kings of earth, Bhîshma, and Drona, Sûta's royal son, And all the noblest warriors of our hosts,		अमीचत्वांधृतराष्ट्रस्यपुत्राःसर्वेसहैवावनिपालसङ्घैः~।भीष्मोद्रोणःसूतपुत्रस्तथाऽसौसहास्मदीयैरपियोधमुख्यैः~॥ २६ ॥	12
-T	अमी	अमीthose	अमी  (अदस्)pronoun, masculine nominative pluraljener; yonder
-T	च	चand	चconjunctionand; both; also; moreover
-T	त्वां	त्वाम्you	त्वाम्  (त्वद्)pronoun, accusative singularyou
-T	धृतराष्ट्रस्य	धृतराष्ट्रस्यof Dhritarashtra	धृतराष्ट्रस्य  (धृतराष्ट्र)noun, masculine genitive singularwhose empire is firm; a powerful king; name of a Nâga also called Airâvata; name of a Devagandharva sometimes identified with King Dharma
-T	पुत्राः	पुत्राःsons	पुत्राः  (पुत्र)noun, masculine nominative plurala son; child; a species of small venomous animal; (in astrol.) name of the fifth house
-T	सर्वे	सर्वेall	सर्वे  (सर्व)pronoun, masculine nominative pluralwhole; entire; all; every
-T	सहैवावनिपालसङ्घैः	सहwithएवindeedअवनिपाल-संघैःwith king-hosts	सहadverbtogether with; along with; withएवparticleso; just so; exactly so (in the sense of the later evam); indeedअवनिपालfirst part of a compounda kingसंघैः  (संघ)noun, masculine instrumental pluralany collection or assemblage; heap; multitude; quantity
-T	भीष्मो	भीष्मःBhishma	भीष्मः  (भीष्म)noun, masculine nominative singular= bhîshana; death; name of Shiva; a Râkshasa
-T	द्रोणः	द्रोणःDrona	द्रोणः  (द्रोण)noun, masculine nominative singulara lake or large piece of water of 400 poles length; a kind of cloud from which the rain streams forth as from a bucket; a raven or crow; a scorpion
-T	सूतपुत्रस्तथाऽसौ	सूतपुत्रःson of a chiefतथाlikewiseअसौthat	सूतपुत्रः  (सूतपुत्र)noun, masculine nominative singularthe son of a chief; name of Karna; name of Kîcaka; the tribe called Kîcakaतथाadverbin that manner; so; thus; yesअसौ  (अदस्)pronoun, masculine nominative singularjener; yonder
-T	सहास्मदीयैरपि	सहwithअस्मदीयैःourअपिalso	सहadverbtogether with; along with; withअस्मदीयैः  (अस्मदीय)adjective, masculine instrumental pluralour; oursअपिparticlealso; moreover; besides; assuredly
-T	योधमुख्यैः	योध-मुख्यैःfighter-being in	योधfirst part of a compounda fighter; warrior; soldier; battleमुख्यैः  (मुख्य)adjective, masculine instrumental pluralbeing in or coming from or belonging to the mouth or face; being at the head or at the beginning; first; principal
-V	11.27		Into Thy gaping mouths they hurrying rush, Tremendous-toothed and terrible to see; Some caught within the gaps between Thy teeth Are seen, their heads to powder crushed and ground.		वक्त्राणितेत्वरमाणाविशन्तिदंष्ट्राकरालानिभयानकानि~।केचिद्विलग्नादशनान्तरेषुसंदृश्यन्तेचूर्णितैरुत्तमाङ्गैः~॥ २७ ॥	10
-T	वक्त्राणि	वक्त्राणिmouths	वक्त्राणि  (वक्त्र)noun, neuter accusative pluralthe mouth; face; muzzle; snout
-T	ते	तेyour	ते  (त्वद्)pronoun, genitive singularyou
-T	त्वरमाणा	त्वरमाणाःhurrying	त्वरमाणाः  (त्वर्)present participle, masculine nominative pluralto hurry; to make haste; to move with speed
-T	विशन्ति	विशन्तिenter	विशन्ति  (विश्)verb: present 3rd person pluralto enter; to enter in or settle down on; to go into; to pervade
-T	दंष्ट्राकरालानि	दंष्ट्रा-करालानिtusk-dreadful	दंष्ट्रा  (दंष्ट्र)first part of a compounda large tooth; tusk; fangकरालानि  (कराल)adjective, neuter accusative pluralopening wide; cleaving asunder; gaping; having a gaping mouth and projecting teeth
-T	भयानकानि	भयानकानिfearful	भयानकानि  (भयानक)adjective, neuter accusative pluralfearful; terrible; dreadful; formidable
-T	केचिद्विलग्ना	केचिद्someoneविलग्नाःhanged to	केचिद्  (कश्चित्)pronoun, masculine nominative pluralsomeone; something; anyविलग्नाः  (विलग्)participle, masculine nominative pluralto hang to; to cling to; to hold on to
-T	दशनान्तरेषु	दशन-अन्तरेषुin tooth-inners	दशनfirst part of a compoundtootha tooth; a biteअन्तरेषु  (अन्तर)noun, neuter locative pluralthe interior; a hole; opening; the interior part of a thing
-T	संदृश्यन्ते	संदृश्यन्तेare seen together	संदृश्यन्ते  (संदृश्)verb: passive present 3rd person pluralto see together or at the same time; to see well or completely; to behold; to view
-T	चूर्णितैरुत्तमाङ्गैः	चूर्णितैःreduced to powderउत्तमाङ्गैःwith heads	चूर्णितैः  (चूर्णय्)participle, neuter instrumental pluralto reduce to powder or flour; to pulverise; to grind; to poundउत्तमाङ्गैः  (उत्तमाङ्ग)noun, neuter instrumental pluralheadthe highest or chief part of the body; the head
-V	11.28		As river-floods impetuously rush, Hurling their waters into ocean's lap, So fling themselves into Thy flaming mouths, In haste, these mighty men, these lords of earth.		यथानदीनांबहवोऽम्बुवेगाःसमुद्रमेवाभिमुखाद्रवन्ति~।तथातवामीनरलोकवीराःविशन्तिवक्त्राण्यभिविज्वलन्ति~॥ २८ ॥	10
-T	यथा	यथाas	यथाparticleaccording; as; like
-T	नदीनां	नदीनाम्of flowing waters	नदीनाम्  (नदी)noun, feminine genitive pluralflowing water; a river (commonly personified as a female); name of 2 kinds of metre; name of particular fem. stems ending in î or û
-T	बहवोऽम्बुवेगाः	बहवःmanyअम्बु-वेगाःwater-impulses	बहवः  (बहु)adjective, masculine nominative pluralmuch; many; abundant; great in quantityअम्बुfirst part of a compoundwater; a kind of Andropogon; name of a metre (consisting of ninety syllables); the number fourवेगाः  (वेग)noun, masculine nominative pluralviolent agitation; shock; jerk; a stream
-T	समुद्रमेवाभिमुखा	समुद्रम्seaएवindeedअभिमुखाःwith the face directed	समुद्रम्  (समुद्र)noun, masculine accusative singularthe sea; ocean (in Veda also "the aerial waters"); name of the number four; a large Soma vesselएवparticleso; just so; exactly so (in the sense of the later evam); indeedअभिमुखाः  (अभिमुख)adjective, masculine nominative pluralwith the face directed towards; facing
-T	द्रवन्ति	द्रवन्तिrun	द्रवन्ति  (द्रु)verb: present 3rd person pluralto run; to hasten; to flee; to attack
-T	तथा	तथाlikewise	तथाadverbin that manner; so; thus; yes
-T	तवामी	तवyourअमीthose	तव  (त्वद्)pronoun, genitive singularyouअमी  (अदस्)pronoun, masculine nominative pluraljener; yonder
-T	नरलोकवीराः	नर-लोक-वीराःman-world-men	नरfirst part of a compounda man; a male; a person; husbandलोकfirst part of a compoundfree or open space; room; place; scopeवीराः  (वीर)noun, masculine nominative pluralman; hero; chief; mankind
-T	विशन्ति	विशन्तिenter	विशन्ति  (विश्)verb: present 3rd person pluralto enter; to enter in or settle down on; to go into; to pervade
-T	वक्त्राण्यभिविज्वलन्ति	वक्त्राणिmouthsअभिविज्वलन्तिflaming	वक्त्राणि  (वक्त्र)noun, neuter accusative pluralthe mouth; face; muzzle; snoutअभिविज्वलन्ति  (अभिविज्वल्)present participle, neuter accusative pluralto flame or blaze against or opposite to
-V	11.29		As moths with quickened speed will headlong fly Into a flaming light, to fall destroyed, So also these, in haste precipitate, Enter within Thy mouths destroyed to fall.		यथाप्रदीप्तंज्वलनंपतङ्गाःविशन्तिनाशायसमृद्धवेगाः~।तथैवनाशायविशन्तिलोका-स्तवापिवक्त्राणिसमृद्धवेगाः~॥ २९ ॥	14
-T	यथा	यथाas	यथाparticleaccording; as; like
-T	प्रदीप्तं	प्रदीप्तम्flamed forth	प्रदीप्तम्  (प्रदीप्)participle, masculine accusative singularto flame forth; to burst into flames
-T	ज्वलनं	ज्वलनम्fire	ज्वलनम्  (ज्वलन)noun, masculine accusative singularfire; the number 3; corrosive alkali; Plumbago zeylanica
-T	पतङ्गाः	पतंगाःflyings	पतंगाः  (पतंग)noun, masculine nominative pluralflying; any flying insect; a grasshopper; a bee
-T	विशन्ति	विशन्तिenter	विशन्ति  (विश्)verb: present 3rd person pluralto enter; to enter in or settle down on; to go into; to pervade
-T	नाशाय	नाशायfor loss	नाशाय  (नाश)noun, masculine dative singularthe being lost; loss; disappearance; destruction
-T	समृद्धवेगाः	समृद्ध-वेगाःprospered-impulses	समृद्ध  (समृध्)first part of a compound (verb)to succeed well; to prosper; to flourish; to increase or grow greatlyवेगाः  (वेग)noun, masculine nominative pluralviolent agitation; shock; jerk; a stream
-T	तथैव	तथाlikewiseएवindeed	तथाadverbin that manner; so; thus; yesएवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	नाशाय	नाशायfor loss	नाशाय  (नाश)noun, masculine dative singularthe being lost; loss; disappearance; destruction
-T	विशन्ति	विशन्तिenter	विशन्ति  (विश्)verb: present 3rd person pluralto enter; to enter in or settle down on; to go into; to pervade
-T	लोका-	लोका-	
-T	स्तवापि	लोकाःworldsतवyourअपिalso	लोकाः  (लोक)noun, masculine nominative pluralfree or open space; room; place; scopeतव  (त्वद्)pronoun, genitive singularyouअपिparticlealso; moreover; besides; assuredly
-T	वक्त्राणि	वक्त्राणिmouths	वक्त्राणि  (वक्त्र)noun, neuter accusative pluralthe mouth; face; muzzle; snout
-T	समृद्धवेगाः	समृद्ध-वेगाःprospered-impulses	समृद्ध  (समृध्)first part of a compound (verb)to succeed well; to prosper; to flourish; to increase or grow greatlyवेगाः  (वेग)noun, masculine nominative pluralviolent agitation; shock; jerk; a stream
-V	11.30		On every side, all-swallowing, fiery-tongued, Thou lickest up mankind, devouring all; The glory filleth space: the universe Is burning, Vishnu, with Thy blazing rays.		लेलिह्यसेग्रसमानःसमन्ता-ल्लोकान्समग्रान्वदनैर्ज्वलद्भिः~।तेजोभिरापूर्यजगत्समग्रम्भासस्तवोग्राःप्रतपन्तिविष्णो~॥ ३० ॥	9
-T	लेलिह्यसे	लेलिह्यसेyou are licked frequently	लेलिह्यसे  (लेलिह्)verb: passive present 2nd person singularto lick frequently
-T	ग्रसमानः	ग्रसमानःseizing with the mouth	ग्रसमानः  (ग्रस्)present participle, masculine nominative singularto seize with the mouth; to swallow; to eat; to cause to disappear
-T	समन्ता-	समन्ता-	
-T	ल्लोकान्समग्रान्वदनैर्ज्वलद्भिः	समन्तात्all aroundलोकान्worldsसमग्रान्entireवदनैःwith acts of speakingज्वलद्भिःburning brightly	समन्तात्adverball aroundलोकान्  (लोक)noun, masculine accusative pluralfree or open space; room; place; scopeसमग्रान्  (समग्र)adjective, masculine accusative pluralentire; whole; complete; eachवदनैः  (वदन)noun, neuter instrumental pluralthe act of speaking; talking; sounding; the mouthज्वलद्भिः  (ज्वल्)present participle, neuter instrumental pluralto burn brightly; to blaze; to glow; to shine
-T	तेजोभिरापूर्य	तेजोभिःwith splendoursआपूर्यhaving filled	तेजोभिः  (तेजस्)noun, neuter instrumental pluralthe sharp edge (of a knife etc.); point or top of a flame or ray; glow; glareआपूर्य  (आपूरय्)absolutive (having ...)to fill; to inhale
-T	जगत्समग्रम्	जगत्worldसमग्रम्entire	जगत्  (जगन्त्)noun, neuter accusative singularthat which is alive; men and animals; the world; peopleसमग्रम्  (समग्र)adjective, neuter accusative singularentire; whole; complete; each
-T	भासस्तवोग्राः	भासःlightsतवyourउग्राःfierce	भासः  (भास्)noun, feminine nominative plurallight or ray of light; lustre; brightness; an imageतव  (त्वद्)pronoun, genitive singularyouउग्राः  (उग्र)adjective, feminine nominative pluralpowerful; violent; mighty; impetuous
-T	प्रतपन्ति	प्रतपन्तिgive forth heat	प्रतपन्ति  (प्रतप्)verb: present 3rd person pluralto give forth heat; to burn; to glow; to shine (lit. and fig.)
-T	विष्णो	विष्णोO Vishnu	विष्णो  (विष्णु)noun, masculine vocative singularname of one of the principal Hindû deities; name of the month Caitra; name of an author; name of a son of Manu Sâvarna and Bhautya
+V	bg	12.13		He who beareth no ill-will to any being, friendly and compassionate, without attachment and egoism, balanced in pleasure and pain, and forgiving,		अद्वेष्टासर्वभूतानांमैत्रःकरुणएवच~।निर्ममोनिरहङ्कारःसमदुःखसुखःक्षमी~॥ १३ ॥	10
+T	अद्वेष्टा	अद्वेष्टाnot hating	अnegative prefixnotnot; un-; in-द्वेष्टा  (द्वेष्टृ)adjective, masculine nominative singularhatingone who hates or dislikes (comp.); enemy; foe
+T	सर्वभूतानां	सर्व-भूतानाम्of all-beings	सर्वfirst part of a compound (pronoun)all(a)whole; entire; all; everyभूतानाम्  (भूत)noun, masculine genitive pluralbeingthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased person
+T	मैत्रः	मैत्रःfriendly	मैत्रः  (मैत्र)adjective, masculine nominative singularfriendlycoming from or given by or belonging to a friend; friendly; amicable; benevolent
+T	करुण	करुणःcompassionate	करुणः  (करुण)adjective, masculine nominative singularcompassionatemournful; miserable; lamenting; compassionate
+T	एव	एवindeed	एवparticleindeedso; just so; exactly so (in the sense of the later evam); indeed
+T	च	चand	चconjunctionandand; both; also; moreover
+T	निर्ममो	निर्ममःunpossessive	निर्ममः  (निर्मम)adjective, masculine nominative singularunselfishunselfish; free from all wordly connections; indifferent to
+T	निरहङ्कारः	निरहंकारःunconceited	निरहंकारः  (निरहंकार)adjective, masculine nominative singularunconceitedfree from egotism; unselfish; humble
+T	समदुःखसुखः	सम-दुःख-सुखःequal-pain-happiness	समfirst part of a compound (pronoun)sameeven; flat; level; parallelदुःखfirst part of a compoundsorrowuneasiness; pain; sorrow; troubleसुखः  (सुख)noun, masculine nominative singularjoyease; easiness; comfort; prosperity
+T	क्षमी	क्षमीpatient	क्षमी  (क्षमिन्)adjective, masculine nominative singularpatientpatient
+V	bg	12.14		Ever content, harmonious, with the self-controlled, resolute, with mind and Reason dedicated to Me, he, My devotee, is dear to Me.	Manah.Buddhi.	सन्तुष्टःसततंयोगीयतात्मादृढनिश्चयः~।मय्यर्पितमनोबुद्धिर्योमेभक्तःसमेप्रियः~॥ १४ ॥	11
+T	सन्तुष्टः	संतुष्टःcontent	संतुष्टः  (संतुष्)participle, masculine nominative singularrejoiceto feel satisfied; to have great pleasure in
+T	सततं	सततम्always	सततम्adverbalwaysalways
+T	योगी	योगीyogi	योगी  (योगिन्)noun, masculine nominative singularyogina follower of the Yoga system; a Yogin (usually called Yogî) or contemplative saint; devotee; ascetic
+T	यतात्मा	यत-आत्माcontrolled-self	यत  (यम्)first part of a compound (verb)concentrateto sustain; to hold; to support; to raiseआत्मा  (आत्मन्)noun, masculine nominative singularselfthe breath; the soul; principle of life and sensation; the individual soul
+T	दृढनिश्चयः	दृढ-निश्चयःfirm-certainty	दृढfirst part of a compound (adjective)resolutefixed; firm; hard; strongनिश्चयः  (निश्चय)noun, masculine nominative singulardeterminationinquiry; ascertainment; fixed opinion; conviction
+T	मय्यर्पितमनोबुद्धिर्यो	मयिin meअर्पित-मनः-बुद्धिःdirected-mind-intellectयःwho	मयि  (मद्)pronoun, locative singularII; weअर्पित  (अर्पय्)first part of a compound (verb)directto cause to move; to throw; to cast; to cast throughमनः  (मनस्)first part of a compoundmindmind (in its widest sense as applied to all the mental powers); intellect; intelligence; understandingबुद्धिः  (बुद्धि)noun, masculine nominative singularintelligencethe power of forming and retaining conceptions and general notions; intelligence; reason; intellectयः  (यद्)pronoun, masculine nominative singularwhowhat; which; who
+T	मे	मेmy	मे  (मद्)pronoun, genitive singularmineI; we
+T	भक्तः	मद्-भक्तःmy-devotee	मद्first part of a compound (pronoun)II; weभक्तः  (भक्त)noun, masculine nominative singularBhaktaa worshipper; votary (esp. as name of a division of the Shâktas)
+T	स	सhe	स  (तद्)pronoun, masculine nominative singularhe,she,it (pers. pron.)this; gleicher
+T	मे	मेmy	मे  (मद्)pronoun, genitive singularII; we
+T	प्रियः	प्रियःdear	प्रियः  (प्रिय)adjective, masculine nominative singulardearbeloved; dear to; liked; favourite
+V	bg	12.15		He from whom the world doth not shrink away, who doth not shrink away from the world, freed from the anxieties of joy, anger, and fear, he is dear to me.		यस्मान्नोद्विजतेलोकोलोकान्नोद्विजतेचयः~।हर्षामर्षभयोद्वेगैर्मुक्तोयःसचमेप्रियः~॥ १५ ॥	11
+T	यस्मान्नोद्विजते	यस्मात्from whomनnotउद्विजतेis agitated	यस्मात्  (यद्)pronoun, masculine ablative singularwhowhat; which; whoनparticlenotnot; no; nor; neitherउद्विजते  (उद्विज्)verb: present 3rd person singularfearto gush or spring upwards; to be agitated; to grieved or afflicted; to shudder
+T	लोको	लोकःworld	लोकः  (लोक)noun, masculine nominative singularworldfree or open space; room; place; scope
+T	लोकान्नोद्विजते	लोकात्from worldनnotउद्विजतेis agitated	लोकात्  (लोक)noun, masculine ablative singularworldfree or open space; room; place; scopeनparticlenotnot; no; nor; neitherउद्विजते  (उद्विज्)verb: present 3rd person singularfearto gush or spring upwards; to be agitated; to grieved or afflicted; to shudder
+T	च	चand	चconjunctionandand; both; also; moreover
+T	यः	यःwho	यः  (यद्)pronoun, masculine nominative singularwhowhat; which; who
+T	हर्षामर्षभयोद्वेगैर्मुक्तो	हर्ष-अमर्ष-भय-उद्वेगैःwith joy-anger-fear-agitationsमुक्तःfreed	हर्षfirst part of a compoundexcitementbristling; erection (esp. of the hair in a thrill of rapture or delight); joy; pleasureअमर्षfirst part of a compoundangernon-endurance; impatience; indignation; angerभयfirst part of a compoundfearfear; alarm; fear of; terrorउद्वेगैः  (उद्वेग)noun, masculine instrumental pluralagitationtrembling; waving; shaking; agitationमुक्तः  (मुच्)participle, masculine nominative singularget rid ofto loose; to let loose; to release; to liberate from
+T	यः	यःwho	यः  (यद्)pronoun, masculine nominative singularwhowhat; which; who
+T	स	सhe	स  (तद्)pronoun, masculine nominative singularhe,she,it (pers. pron.)this; gleicher
+T	च	चand	चconjunctionandand; both; also; moreover
+T	मे	मेmy	मे  (मद्)pronoun, genitive singularII; we
+T	प्रियः	प्रियःdear	प्रियः  (प्रिय)adjective, masculine nominative singulardearbeloved; dear to; liked; favourite
+V	bg	12.16		He who wants nothing, is pure, expert, passionless, untroubled, renouncing every undertaking, he, My devotee, is dear to Me.		अनपेक्षःशुचिर्दक्षउदासीनोगतव्यथः~।सर्वारम्भपरित्यागीयोमद्भक्तःसमेप्रियः~॥ १६ ॥	10
+T	अनपेक्षः	अनपेक्षःimpartial	अनपेक्षः  (अनपेक्ष)adjective, masculine nominative singularimpartialregardless; careless; indifferent; impartial
+T	शुचिर्दक्ष	शुचिःpureदक्षःdeft	शुचिः  (शुचि)adjective, masculine nominative singularcleanshining; glowing; gleaming; radiantदक्षः  (दक्ष)adjective, masculine nominative singulardeftable; fit; adroit; expert
+T	उदासीनो	उदासीनःneutral	उदासीनः  (उदासीन)adjective, masculine nominative singularunprejudicedsitting apart; indifferent; free from affection; inert
+T	गतव्यथः	गत-व्यथःgone-agitation	गत  (गम्)first part of a compound (verb)disappearto go; to move; to approach; to understandव्यथः  (व्यथा)noun, masculine nominative singularagitationagitation; perturbation; alarm; uneasiness
+T	सर्वारम्भपरित्यागी	सर्व-आरम्भ-परित्यागीall-undertaking-relinquisher	सर्वfirst part of a compound (pronoun)all(a)whole; entire; all; everyआरम्भfirst part of a compoundundertakingundertaking; beginning; a thing begun; originपरित्यागी  (परित्यागिन्)adjective, masculine nominative singularrenouncingleaving; quitting; forsaking; renouncing (mostly ifc.)
+T	यो	यःwho	यः  (यद्)pronoun, masculine nominative singularwhowhat; which; who
+T	मद्भक्तः	मद्-भक्तःmy-devotee	मद्first part of a compound (pronoun)mineI; weभक्तः  (भक्त)noun, masculine nominative singularBhaktaa worshipper; votary (esp. as name of a division of the Shâktas)
+T	स	सhe	स  (तद्)pronoun, masculine nominative singularhe,she,it (pers. pron.)this; gleicher
+T	मे	मेmy	मे  (मद्)pronoun, genitive singularII; we
+T	प्रियः	प्रियःdear	प्रियः  (प्रिय)adjective, masculine nominative singulardearbeloved; dear to; liked; favourite
+V	bg	12.17		He who neither loveth nor hateth, nor grieveth, nor desireth, renouncing good and evil, full of devotion, he is dear to Me.		योनहृष्यतिनद्वेष्टिनशोचतिनकाङ्क्षति~।शुभाशुभपरित्यागीभक्तिमान्यःसमेप्रियः~॥ १७ ॥	14
+T	यो	यःwho	यः  (यद्)pronoun, masculine nominative singularwhowhat; which; who
+T	न	नnot	नparticlenotnot; no; nor; neither
+T	हृष्यति	हृष्यतिrejoices	हृष्यति  (हृष्)verb: present 3rd person singularrejoiceto thrill with rapture; to rejoice; to exult; to be glad or pleased
+T	न	नnot	नparticlenotnot; no; nor; neither
+T	द्वेष्टि	द्वेष्टिhates	द्वेष्टि  (द्विष्)verb: present 3rd person singularhateto hate; to show hatred against; to be hostile or unfriendly; to be a rival or a match for
+T	न	नnot	नparticlenotnot; no; nor; neither
+T	शोचति	शोचतिgrieves	शोचति  (शुच्)verb: present 3rd person singularmournto shine; to gleam; to glow; to burn
+T	न	नnot	नparticlenotnot; no; nor; neither
+T	काङ्क्षति	काङ्क्षतिdesires	काङ्क्षति  (काङ्क्ष्)verb: present 3rd person singulardesireto wish; to desire; to long for; to hope for (with acc.)
+T	शुभाशुभपरित्यागी	शुभ-अशुभ-परित्यागीauspicious-evil-relinquisher	शुभfirst part of a compound (adjective)goodsplendid; bright; beautiful; pleasantअशुभfirst part of a compound (adjective)badnot beautiful or agreeable; disagreeable; inauspicious; badपरित्यागी  (परित्यागिन्)adjective, masculine nominative singularrenouncingleaving; quitting; forsaking; renouncing (mostly ifc.)
+T	भक्तिमान्यः	भक्तिमान्devotedयःwho	भक्तिमान्  (भक्तिमत्)adjective, masculine nominative singulardevoteddevoted toयः  (यद्)pronoun, masculine nominative singularwhowhat; which; who
+T	स	सhe	स  (तद्)pronoun, masculine nominative singularhe,she,it (pers. pron.)this; gleicher
+T	मे	मेmy	मे  (मद्)pronoun, genitive singularmineI; we
+T	प्रियः	प्रियःdear	प्रियः  (प्रिय)adjective, masculine nominative singulardearbeloved; dear to; liked; favourite
+V	bg	12.18		Alike to foe and friend, and also in fame and ignominy, alike in cold and heat, pleasures and pains, destitute of attachment,		समःशत्रौचमित्रेचतथामानपमानयोः~।शीतोष्णसुखदुःखेषुसमःसङ्गविवर्जितः~॥ १८ ॥	10
+T	समः	समःequal	समः  (सम)pronoun, masculine nominative singularimpartialeven; flat; level; parallel
+T	शत्रौ	शत्रौin enemy	शत्रौ  (शत्रु)noun, masculine locative singularenemyan enemy; foe; rival; a hostile king (esp. a neighbouring king as a natural enemy)
+T	च	चand	चconjunctionandand; both; also; moreover
+T	मित्रे	मित्रेin friend	मित्रे  (मित्र)noun, masculine locative singularfrienda friend; companion; name of an Âditya (generally invoked together with Varuna); the sun
+T	च	चand	चconjunctionandand; both; also; moreover
+T	तथा	तथाlikewise	तथाadverbsoin that manner; so; thus; yes
+T	मानपमानयोः	मान-अवमानयोःin honour-dishonours	मानfirst part of a compoundhonoropinion; notion; conception; ideaअवमानयोः  (अवमान)noun, masculine locative dualdishonordisrespect; dishonour; ignominy; contempt
+T	शीतोष्णसुखदुःखेषु	शीत-उष्ण-सुख-दुःखेषुin cold-heat-happiness-pains	शीतfirst part of a compoundcoldnesscold; coldness; cold weather; cold waterउष्णfirst part of a compoundhotnessheat; warmth; the hot season; any hot objectसुखfirst part of a compoundjoyease; easiness; comfort; prosperityदुःखेषु  (दुःख)noun, neuter locative pluralsorrowuneasiness; pain; sorrow; trouble
+T	समः	समःequal	समः  (सम)pronoun, masculine nominative singularimperturbableeven; flat; level; parallel
+T	सङ्गविवर्जितः	सङ्ग-विवर्जितःattachment-avoided	सङ्गfirst part of a compoundattachmentsticking; clinging to; touch; contact withविवर्जितः  (विवर्जय्)participle, masculine nominative singularrefrain fromto exclude; to avoid; to shun; to abandon
+V	bg	12.19		Taking equally praise and reproach, silent, wholly content with what cometh, homeless, firm in mind, full of devotion, that man is dear to Me.		तुल्यनिन्दास्तुतिर्मौनीसन्तुष्टोयेनकेनचित्~।अनिकेतःस्थिरमतिर्भक्तिमान्मेप्रियोनरः~॥ १९ ॥	7
+T	तुल्यनिन्दास्तुतिर्मौनी	तुल्य-निन्दा-स्तुतिःequal-blame-praiseमौनीtaciturn	तुल्यfirst part of a compound (adjective)equalequal to; of the same kind or class or number or value; similar; comparableनिन्दाfirst part of a compoundblameblame; censure; reproach; revilingस्तुतिः  (स्तुति)noun, masculine nominative singularpraisepraise; eulogy; panegyric; commendationमौनी  (मौनिन्)adjective, masculine nominative singulartaciturnobserving silence; silent; taciturn
+T	सन्तुष्टो	संतुष्टःcontent	संतुष्टः  (संतुष्)participle, masculine nominative singularrejoiceto feel satisfied; to have great pleasure in
+T	येनकेनचित्	येनby whichकेनचिद्someone	येन  (यद्)pronoun, neuter instrumental singularwhichwhat; which; whoकेनचिद्  (कश्चित्)pronoun, neuter instrumental singularany(a)someone; something; any
+T	अनिकेतः	अनिकेतःdispossessed	अनिकेतः  (अनिकेत)adjective, masculine nominative singulardispossessedhouseless
+T	स्थिरमतिर्भक्तिमान्मे	स्थिर-मतिःsteady-mindभक्तिमान्devotedमेmy	स्थिरfirst part of a compound (adjective)firmfirm; hard; solid; compactमतिः  (मति)noun, masculine nominative singulardecisiondevotion; prayer; worship; hymnभक्तिमान्  (भक्तिमत्)adjective, masculine nominative singulardevoteddevoted toमे  (मद्)pronoun, genitive singularII; we
+T	प्रियो	प्रियःdear	प्रियः  (प्रिय)adjective, masculine nominative singulardearbeloved; dear to; liked; favourite
+T	नरः	नरःman	नरः  (नर)noun, masculine nominative singularmana man; a male; a person; husband
+V	bg	12.20		They verily who partake of this life-giving wisdom as taught herein, endued with faith, I their supreme Object, devotees, they are surpassingly dear to Me.	Amrita-Dharma.	येतुधर्म्यामृतमिदंयथोक्तंपर्युपासते~।श्रद्दधानामत्परमाभक्तास्तेऽतीवमेप्रियाः~॥ २० ॥	10
+T	ये	येwho	ये  (यद्)pronoun, masculine nominative pluralwhowhat; which; who
+T	तु	तुbut	तुparticlebutdo; now; then; but
+T	धर्म्यामृतमिदं	धर्म्य-अमृतम्righteous-immortalइदम्this	धर्म्यfirst part of a compound (adjective)lawfullegal; legitimate; usual; customaryअमृतम्  (अमृत)noun, neuter accusative singularambrosiacollective body of immortals; world of immortality; heaven; eternityइदम्pronoun, neuter accusative singularthisthis; (near deictic pronoun in Vedic)
+T	यथोक्तं	यथाasउक्तम्said	यथाparticleasaccording; as; likeउक्तम्  (वच्)participle, neuter accusative singulardescribeto speak; to say; to tell; to declare
+T	पर्युपासते	पर्युपासतेworships	पर्युपासते  (पर्युपास्)verb: present 3rd person singularworshipto sit round; to surround; to encompass; to be present at
+T	श्रद्दधाना	श्रद्दधानाःfaithing	श्रद्दधानाः  (श्रद्धा)present participle, masculine nominative pluralbelieveto have faith or faithfulness; to have belief or confidence; to believe; to be true or trustful
+T	मत्परमा	मद्-परमाःmy-supreme	मद्first part of a compound (pronoun)II; weपरमाः  (परम)adjective, masculine nominative pluraldevoted(p)remotest; extreme; last; chief
+T	भक्तास्तेऽतीव	भक्ताःdevoteesतेtheyअतीवvery	भक्ताः  (भक्त)noun, masculine nominative pluralBhaktaa worshipper; votary (esp. as name of a division of the Shâktas)ते  (तद्)pronoun, masculine nominative pluralhe,she,it (pers. pron.)this; gleicherअतीवadverbveryexceedingly; very; excessively; too
+T	मे	मेmy	मे  (मद्)pronoun, genitive singularII; we
+T	प्रियाः	प्रियाःdear	प्रियाः  (प्रिय)adjective, masculine nominative pluraldearbeloved; dear to; liked; favourite

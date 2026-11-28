@@ -1,66 +1,75 @@
-V	6.24		Abandoning without reserve all desires born of the imagination, by the mind curbing in the aggregate of the senses on every side,	Sankalpa.Manah.	सङ्कल्पप्रभावान्कामांस्त्यक्त्वासर्वानशेषतः~।मनसैवेन्द्रियग्रामंविनियम्यसमन्ततः~॥ २४ ॥	5
-T	सङ्कल्पप्रभावान्कामांस्त्यक्त्वा	संकल्प-प्रभवान्intention-originsकामान्desiresत्यक्त्वाhaving abandoned	संकल्पfirst part of a compoundconception or idea or notion formed in the mind or heart; will; volition; desireप्रभवान्  (प्रभव)noun, masculine accusative pluralproduction; source; origin; cause of existence (as father or mother)कामान्  (काम)noun, masculine accusative pluralwish; desire; longing; desire forत्यक्त्वा  (त्यज्)absolutive (having ...)to leave; to abandon; to quit; to leave a place
-T	सर्वानशेषतः	सर्वान्allअशेषतःfully	सर्वान्  (सर्व)pronoun, masculine accusative pluralwhole; entire; all; everyअशेषतः  (अशेषतस्)adverbtotally; without remainder
-T	मनसैवेन्द्रियग्रामं	मनसाwith mindएवindeedइन्द्रिय-ग्रामम्sense-multitude	मनसा  (मनस्)noun, neuter instrumental singularmind (in its widest sense as applied to all the mental powers); intellect; intelligence; understandingएवparticleso; just so; exactly so (in the sense of the later evam); indeedइन्द्रियfirst part of a compoundpower; force; the quality which belongs especially to the mighty Indra; exhibition of powerग्रामम्  (ग्राम)noun, masculine accusative singularan inhabited place; village; hamlet; the collective inhabitants of a place
-T	विनियम्य	विनियम्यhaving restrained	विनियम्य  (विनियम्)absolutive (having ...)to restrain; to check; to control; to keep in check
-T	समन्ततः	समन्ततःall around	समन्ततःadverball around
-V	6.25		Little by little let him gain tranquillity, by means of Reason controlled by steadiness; having made the mind abide in the Self, let him not think of anything.	Buddhi.Manah.	शनैःशनैरुपरमेद्‌बुद्ध्याधृतिगृहीतया~।आत्मसंस्थंमनःकृत्वानकिञ्चिदपिचिन्तयेत्~॥ २५ ॥	9
-T	शनैःशनैरुपरमेद्‌	शनैःquietlyशनैःquietlyउपरमेत्should ceaseबुद्ध्याwith intellect	शनैः  (शनैस्)adverbquietly; softly; gently; graduallyशनैः  (शनैस्)adverbquietly; softly; gently; graduallyउपरमेत्  (उपरम्)verb: present optative 3rd person singularto cease from motion; to stop; to cease from action; to be inactive or quiet (as a quietist)बुद्ध्या  (बुद्धि)noun, feminine instrumental singularthe power of forming and retaining conceptions and general notions; intelligence; reason; intellect
-T	बुद्ध्या	बुद्ध्याwith intellect	बुद्ध्या  (बुद्धि)noun, feminine instrumental singularthe power of forming and retaining conceptions and general notions; intelligence; reason; intellect
-T	धृतिगृहीतया	धृति-गृहीतयाfirmness-grasped	धृतिfirst part of a compoundholding; seizing; keeping; supportingगृहीतया  (ग्रह्)participle, feminine instrumental singularto seize; to take (by the hand); to grasp; to lay hold of
-T	आत्मसंस्थं	आत्म-संस्थम्self-standing together	आत्म  (आत्मन्)first part of a compoundthe breath; the soul; principle of life and sensation; the individual soulसंस्थम्  (संस्थ)adjective, neuter accusative singularstanding together; standing or staying or resting or being in or on; contained in; being in or with
-T	मनः	मनःmind	मनः  (मनस्)noun, neuter accusative singularmind (in its widest sense as applied to all the mental powers); intellect; intelligence; understanding
-T	कृत्वा	कृत्वाhaving done	कृत्वा  (कृ)absolutive (having ...)to make like or similar; to consider equivalent; to reduce anything to; to cause to become
-T	न	नnot	नparticlenot; no; nor; neither
-T	किञ्चिदपि	किंचिद्someoneअपिalso	किंचिद्  (कश्चित्)pronoun, neuter accusative singularsomeone; something; anyअपिparticlealso; moreover; besides; assuredly
-T	चिन्तयेत्	चिन्तयेत्should think of	चिन्तयेत्  (चिन्तय्)verb: present optative 3rd person singularto think; to have a thought or idea; to reflect; to consider
-V	6.26		As often as the wavering and unsteady mind goeth forth, so often reining it in, let him bring it under the control of the Self.	Manah.	यतोयतोनिश्चरतिमनश्चञ्चलमस्थिरम्~।ततस्ततोनियम्यैतदात्मन्येववशंनयेत्~॥ २६ ॥	8
-T	यतो	यतःwhence	यतः  (यतस्)conjunctionfrom which or what; whence; whereof; wherefrom
-T	यतो	यतःwhence	यतः  (यतस्)conjunctionfrom which or what; whence; whereof; wherefrom
-T	निश्चरति	निश्चरतिcomes forth	निश्चरति  (निश्चर्)verb: present 3rd person singularto come forth; to go out; to issue out; to proceed
-T	मनश्चञ्चलमस्थिरम्	मनःmindचञ्चलम्restlessअस्थिरम्unsteady	मनः  (मनस्)noun, neuter nominative singularmind (in its widest sense as applied to all the mental powers); intellect; intelligence; understandingचञ्चलम्  (चञ्चल)adjective, neuter nominative singularmoving to and fro; unsteady; flickering; inconstantअस्थिरम्  (अस्थिर)adjective, neuter nominative singularunsteady; trembling; shaking; not permanent
-T	ततस्ततो	ततःthenततःthen	ततः  (ततस्)adverbfrom that; in consequence of that; for that reason; consequentlyततः  (ततस्)adverbfrom that; in consequence of that; for that reason; consequently
-T	नियम्यैतदात्मन्येव	नियम्यhaving controlledएतत्thisआत्मनिin selfएवindeed	नियम्य  (नियम्)absolutive (having ...)to stop (trans.); to hold back; to detain with; to stop (intrans.)एतत्  (एतद्)pronoun, neuter accusative singularthisआत्मनि  (आत्मन्)noun, masculine locative singularthe breath; the soul; principle of life and sensation; the individual soulएवparticleso; just so; exactly so (in the sense of the later evam); indeed
-T	वशं	वशम्control	वशम्  (वश)noun, masculine accusative singularwill; wish; desire; authority
-T	नयेत्	नयेत्should lead	नयेत्  (नी)verb: present optative 3rd person singularto lead; to guide; to conduct; to direct
-V	6.27		Supreme joy is for this Yogi whose mind ispeaceful, whose passion-nature is calmed, who is sinless and of the nature of the Eternal.	Manah.	प्रशान्तमनसंह्येनंयोगिनंसुखमुत्तमम्~।उपैतिशान्तरजसंब्रह्मभूतमकल्मषम्~॥ २७ ॥	7
-T	प्रशान्तमनसं	प्रशान्त-मनसम्become calm-mind	प्रशान्त  (प्रशम्)first part of a compound (verb)to become calm or tranquil; to be pacified or soothed; to settle down (as dust); to be allayed or extinguishedमनसम्  (मनस्)noun, masculine accusative singularmind (in its widest sense as applied to all the mental powers); intellect; intelligence; understanding
-T	ह्येनं	हिforएनम्him	हिparticlefor; because; on account ofएनम्  (एनद्)pronoun, masculine accusative singularthis; (anaphoric pronoun in Vedic)
-T	योगिनं	योगिनम्yogi	योगिनम्  (योगिन्)noun, masculine accusative singulara follower of the Yoga system; a Yogin (usually called Yogî) or contemplative saint; devotee; ascetic
-T	सुखमुत्तमम्	सुखम्happinessउत्तमम्highest	सुखम्  (सुख)noun, neuter nominative singularease; easiness; comfort; prosperityउत्तमम्  (उत्तम)adjective, neuter nominative singularuppermost; highest; chief; most elevated
-T	उपैति	उपैतिcomes to	उपैति  (उपे)verb: present 3rd person singularto go or come or step near; to approach; to betake one's self to; to arrive at
-T	शान्तरजसं	शान्त-रजसम्calm-passion	शान्त  (शम्)first part of a compound (verb)to toil at; to fatigue one's self; to arrange; to be quietरजसम्  (रजस्)noun, masculine accusative singularthe sphere of vapour or mist; region of clouds; atmosphere; air
-T	ब्रह्मभूतमकल्मषम्	ब्रह्म-भूतम्Brahman-beenअकल्मषम्spotless	ब्रह्म  (ब्रह्मन्)first part of a compoundpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)भूतम्  (भू)participle, masculine accusative singularto be; to become; to come into being; to happenअकल्मषम्  (अकल्मष)adjective, masculine accusative singularspotless; pure
-V	6.28		The Yogî who thus, ever harmonising the self, hath put away sin, he easily enjoyeth the infinite bliss of contact with the Eternal.		युञ्जन्नेवंसदाऽऽत्मानंयोगीविगतकल्मषः~।सुखेनब्रह्मसंस्पर्शमत्यन्तंसुखमश्नुते~॥ २८ ॥	7
-T	युञ्जन्नेवं	युञ्जन्harmonizingएवम्thus	युञ्जन्  (युज्)present participle, masculine nominative singularto yoke or join or fasten or harness (horses or a chariot); to make ready; to prepare; to arrangeएवम्adverbthus; in this way; in such a manner; such
-T	सदाऽऽत्मानं	सदाalwaysआत्मानम्self	सदाadverbalways; ever; every time; continuallyआत्मानम्  (आत्मन्)noun, masculine accusative singularthe breath; the soul; principle of life and sensation; the individual soul
-T	योगी	योगीyogi	योगी  (योगिन्)noun, masculine nominative singulara follower of the Yoga system; a Yogin (usually called Yogî) or contemplative saint; devotee; ascetic
-T	विगतकल्मषः	विगत-कल्मषःgone away-impurity	विगत  (विगम्)first part of a compound (verb)to go asunder; to sever; to separate; to go awayकल्मषः  (कल्मष)noun, masculine nominative singulara particular hell; stain; dirt; dregs
-T	सुखेन	सुखेनeasily	सुखेनadverbeasily; pleasantly
-T	ब्रह्मसंस्पर्शमत्यन्तं	ब्रह्म-संस्पर्शम्Brahman-contactअत्यन्तम्absolute	ब्रह्म  (ब्रह्मन्)first part of a compoundbrahmanpious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)संस्पर्शम्  (संस्पर्श)noun, masculine accusative singularcontactclose or mutual contact; touch; conjunction; mixtureअत्यन्तम्  (अत्यन्त)adjective, neuter accusative singularabsolutebeyond the proper end or limit; excessive; very great; very strong
-T	सुखमश्नुते	सुखम्happinessअश्नुतेattains	सुखम्  (सुख)noun, neuter accusative singularjoyease; easiness; comfort; prosperityअश्नुते  (अश्)verb: present 3rd person singularreachto come to; to reach; to arrive at; to get
-V	6.29		The self, harmonised by yoga, seeth the Self abiding in all beings, all beings in the Self; everywhere he seeth the same.		सर्वभूतस्थमात्मानंसर्वभूतानिचात्मनि~।ईक्षतेयोगयुक्तात्मासर्वत्रसमदर्शनः~॥ २९ ॥	7
-T	सर्वभूतस्थमात्मानं	सर्व-भूत-स्थम्all-being-abidingआत्मानम्self	सर्वfirst part of a compound (pronoun)whole; entire; all; everyभूतfirst part of a compoundthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased personस्थम्  (स्थ)adjective, masculine accusative singularstanding; staying; abiding; being situated inआत्मानम्  (आत्मन्)noun, masculine accusative singularthe breath; the soul; principle of life and sensation; the individual soul
-T	सर्वभूतानि	सर्व-भूतानिall-beings	सर्वfirst part of a compound (pronoun)whole; entire; all; everyभूतानि  (भूत)noun, neuter accusative pluralthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased person
-T	चात्मनि	चandआत्मनिin self	चconjunctionand; both; also; moreoverआत्मनि  (आत्मन्)noun, masculine locative singularthe breath; the soul; principle of life and sensation; the individual soul
-T	ईक्षते	ईक्षतेsees	ईक्षते  (ईक्ष्)verb: present 3rd person singularto see; to look; to view; to behold
-T	योगयुक्तात्मा	योग-युक्त-आत्माyoga-harmonized-self	योगfirst part of a compoundthe act of yoking; joining; attaching; harnessingयुक्त  (युज्)first part of a compound (verb)to yoke or join or fasten or harness (horses or a chariot); to make ready; to prepare; to arrangeआत्मा  (आत्मन्)noun, masculine nominative singularthe breath; the soul; principle of life and sensation; the individual soul
-T	सर्वत्र	सर्वत्रeverywhere	सर्वत्रadverbeverywhere; in every case; always; at all times
-T	समदर्शनः	सम-दर्शनःequal-vision	समfirst part of a compound (pronoun)even; flat; level; parallelदर्शनः  (दर्शन)noun, masculine nominative singularseeing; observing; looking; noticing
-V	6.30		He who seeth Me everywhere, and seeth everything in Me, of him will I never lose hold, and he shall never lose hold of Me.		योमांपश्यतिसर्वत्रसर्वंचमयिपश्यति~।तस्याहंनप्रणश्यामिसचमेनप्रणश्यति~॥ ३० ॥	16
-T	यो	यःwho	यः  (यद्)pronoun, masculine nominative singularwhat; which; who
-T	मां	माम्me	माम्  (मद्)pronoun, accusative singularI; we
-T	पश्यति	पश्यतिsees	पश्यति  (दृश्)verb: present 3rd person singularto behold; to look at; to regard; to consider
-T	सर्वत्र	सर्वत्रeverywhere	सर्वत्रadverbeverywhere; in every case; always; at all times
-T	सर्वं	सर्वम्all	सर्वम्  (सर्व)pronoun, neuter accusative singularwhole; entire; all; every
-T	च	चand	चconjunctionand; both; also; moreover
-T	मयि	मयिin me	मयि  (मद्)pronoun, locative singularI; we
-T	पश्यति	पश्यतिsees	पश्यति  (दृश्)verb: present 3rd person singularto behold; to look at; to regard; to consider
-T	तस्याहं	तस्यhisअहम्I	तस्य  (तद्)pronoun, masculine genitive singularthis; gleicherअहम्  (मद्)pronoun, nominative singularI; we
-T	न	नnot	नparticlenot; no; nor; neither
-T	प्रणश्यामि	प्रणश्यामिI perish	प्रणश्यामि  (प्रणश्)verb: present 1st person singularto be lost; to disappear; to vanish; to flee
-T	स	सhe	स  (तद्)pronoun, masculine nominative singularthis; gleicher
-T	च	चand	चconjunctionand; both; also; moreover
-T	मे	मेmy	मे  (मद्)pronoun, genitive singularI; we
-T	न	नnot	नparticlenot; no; nor; neither
-T	प्रणश्यति	प्रणश्यतिperishes	प्रणश्यति  (प्रणश्)verb: present 3rd person singularto be lost; to disappear; to vanish; to flee
+V	bg	7.8		I the sapidity in waters, O son of Kuntî, I the radiance in moon and sun; the Word of Power in all the Vedas, sound in ether, and virility in men;	The Pranava, the Aum.	रसोऽहमप्सुकौन्तेयप्रभाऽस्मिशशिसूर्ययोः~।प्रणवःसर्ववेदेषुशब्दःखेपौरुषंनृषु~॥ ८ ॥	10
+T	रसोऽहमप्सु	रसःtasteअहम्Iअप्सुin waters	रसः  (रस)noun, masculine nominative singularliquidthe sap or juice of plants; Juice of fruit; any liquid or fluid; the best or finest or prime part of anythingअहम्  (मद्)pronoun, nominative singularI; weअप्सु  (अप्)noun, feminine locative pluralwaterwater
+T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेयnoun, masculine vocative singularArjunametron. from Kuntî; name of Yudhishthira; Bhîmasena; Arjuna
+T	प्रभाऽस्मि	प्रभाlightअस्मिI am	प्रभाnoun, feminine nominative singularlightlight; splendour; radiance; beautiful appearanceअस्मि  (अस्)verb: present 1st person singularbeto be; to live; to exist; to be present
+T	शशिसूर्ययोः	शशि-सूर्ययोःin moon-suns	शशि  (शशिन्)first part of a compoundmoonthe moon; name of the number one; camphor; a kind of metreसूर्ययोः  (सूर्य)noun, masculine locative dualsunthe sun or its deity; a symbolical expression for the number "twelve" (in allusion to the sun in the 12 signs of the zodiac); the swallow-wort
+T	प्रणवः	प्रणवःOm	प्रणवः  (प्रणव)noun, masculine nominative singularOma kind of small drum or tabor; the mystical syllable om; insertion d'un o soit plut￩ soit pur soit termin￩ par m
+T	सर्ववेदेषु	सर्व-वेदेषुin all-Vedas	सर्वfirst part of a compound (pronoun)all(a)whole; entire; all; everyवेदेषु  (वेद)noun, masculine locative pluralVedaknowledge; true or sacred knowledge or lore; knowledge of ritual
+T	शब्दः	शब्दःsound	शब्दः  (शब्द)noun, masculine nominative singularsoundnoise; voice; tone; note
+T	खे	खेin âkâsha	खे  (ख)noun, neuter locative singularâkâshaa cavity; hollow; cave; cavern
+T	पौरुषं	पौरुषम्manhood	पौरुषम्  (पौरुष)noun, neuter nominative singularmanhoodmanhood; virility (opp. to strîtva); manliness; manly strength or courage or deed
+T	नृषु	नृषुin men	नृषु  (नृ)noun, masculine locative pluralmanman; people; human being; a hero
+V	bg	7.9		The pure fragrance of earths and the brilliance in fire am I; the life in all beings am I, and the austerity in ascetics.		पुण्योगन्धःपृथिव्यांचतेजश्चास्मिविभावसौ~।जीवनंसर्वभूतेषुतपश्चास्मितपस्विषु~॥ ९ ॥	10
+T	पुण्यो	पुण्यःholy	पुण्यः  (पुण्य)adjective, masculine nominative singularpleasantauspicious; propitious; fair; pleasant
+T	गन्धः	गन्धःfragrance	गन्धः  (गन्ध)noun, masculine nominative singularsmellsmell; odour; a fragrant substance; fragrance
+T	पृथिव्यां	पृथिव्याम्in earth	पृथिव्याम्  (पृथिवी)noun, feminine locative singularearththe earth or wide world; land; ground; soil
+T	च	चand	चconjunctionandand; both; also; moreover
+T	तेजश्चास्मि	तेजःsplendourचandअस्मिI am	तेजः  (तेजस्)noun, neuter nominative singularluminositythe sharp edge (of a knife etc.); point or top of a flame or ray; glow; glareचconjunctionandand; both; also; moreoverअस्मि  (अस्)verb: present 1st person singularbeto be; to live; to exist; to be present
+T	विभावसौ	विभावसौin fire	विभावसौ  (विभावसु)noun, masculine locative singularfirefire; the sun
+T	जीवनं	जीवनम्life	जीवनम्  (जीवन)noun, neuter nominative singularlifelife; manner of living; living by (instr. or in comp.); livelihood
+T	सर्वभूतेषु	सर्व-भूतेषुin all-beings	सर्वfirst part of a compound (pronoun)all(a)whole; entire; all; everyभूतेषु  (भूत)noun, masculine locative pluralbeingthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased person
+T	तपश्चास्मि	तपःausterityचandअस्मिI am	तपः  (तपस्)noun, neuter nominative singularpenancewarmth; heat; pain; sufferingचconjunctionandand; both; also; moreoverअस्मि  (अस्)verb: present 1st person singularbeto be; to live; to exist; to be present
+T	तपस्विषु	तपस्विषुin ascetics	तपस्विषु  (तपस्विन्)noun, masculine locative pluralascetica kind of plant; Asket; name of a man
+V	bg	7.10		Know Me, O Pârtha! as the eternal seed of all beings. I am the Reason of the Reason-endowed, the splendour of splendid things am I.	Buddhi.Buddhi.	बीजंमांसर्वभूतानांविद्धिपार्थसनातनम्~।बुद्धिर्बुद्धिमतामस्मितेजस्तेजस्विनामहम्~॥ १० ॥	8
+T	बीजं	बीजम्seed	बीजम्  (बीज)noun, neuter accusative singularseedseed (of plants); semen (of men and animals); seed-corn; grain
+T	मां	माम्me	माम्  (मद्)pronoun, accusative singularII; we
+T	सर्वभूतानां	सर्व-भूतानाम्of all-beings	सर्वfirst part of a compound (pronoun)all(a)whole; entire; all; everyभूतानाम्  (भूत)noun, masculine genitive pluralbeingthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased person
+T	विद्धि	विद्धिknow!	विद्धि  (विद्)verb: present imperative 2nd person singularknowto know; to understand; to learn; to be conscious of
+T	पार्थ	पार्थO son of Pritha	पार्थnoun, masculine vocative singularArjunapatr. of Tânva; metron. of Yudhishthira; name of a king of Kashmîra (son of Pangu) and of another man; the tree Terminalia Arjuna
+T	सनातनम्	सनातनम्eternal	सनातनम्  (सनातन)adjective, neuter accusative singulareverlastingperpetual; permanent; everlasting; primeval
+T	बुद्धिर्बुद्धिमतामस्मि	बुद्धिःintellectबुद्धिमताम्wiseअस्मिI am	बुद्धिः  (बुद्धि)noun, feminine nominative singularintelligencethe power of forming and retaining conceptions and general notions; intelligence; reason; intellectबुद्धिमताम्  (बुद्धिमत्)adjective, masculine genitive pluralintelligentendowed with understanding; intelligent; learned; wiseअस्मि  (अस्)verb: present 1st person singularbeto be; to live; to exist; to be present
+T	तेजस्तेजस्विनामहम्	तेजःsplendourतेजस्विनाम्brilliantअहम्I	तेजः  (तेजस्)noun, neuter nominative singularbrilliancethe sharp edge (of a knife etc.); point or top of a flame or ray; glow; glareतेजस्विनाम्  (तेजस्विन्)adjective, masculine genitive pluralbrilliantsharp (the eye); brilliant; splendid; brightअहम्  (मद्)pronoun, nominative singularII; we
+V	bg	7.11		And I the strength of the strong, devoid of desire and passion. In beings I am desire not contrary to duty, O Lord of the Bharatas.	Dharma.	बलंबलवतामस्मिकामरागविवर्जितम्~।धर्माविरुद्धोभूतेषुकामोऽस्मिभरतर्षभ~॥ ११ ॥	7
+T	बलं	बलम्strength	बलम्  (बल)noun, neuter nominative singularstrengthpower; strength; might; vigour
+T	बलवतामस्मि	बलवताम्strongचandअहम्I	बलवताम्  (बलवत्)adjective, masculine genitive pluralstrongpossessing power; powerful; mighty; strongचconjunctionandand; both; also; moreoverअहम्  (मद्)pronoun, nominative singularII; we
+T	कामरागविवर्जितम्	काम-राग-विवर्जितम्desire-passion-avoided	कामfirst part of a compounddesirewish; desire; longing; desire forरागfirst part of a compoundpassionthe act of colouring or dyeing; colour; hue; tintविवर्जितम्  (विवर्जय्)participle, neuter nominative singularget rid ofto exclude; to avoid; to shun; to abandon
+T	धर्माविरुद्धो	धर्म-अविरुद्धःdharma-compatible	धर्मfirst part of a compoundDharmathat which is established or firm; steadfast decree; statute; ordinanceअविरुद्धः  (अविरुद्ध)adjective, masculine nominative singularcompatibleunobstructed; unimpeded; not incompatible with; consistent with (instr. or in comp.)
+T	भूतेषु	भूतेषुin beings	भूतेषु  (भूत)noun, masculine locative pluralbeingthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased person
+T	कामोऽस्मि	कामःdesireअस्मिI am	कामः  (काम)noun, masculine nominative singulardesirewish; desire; longing; desire forअस्मि  (अस्)verb: present 1st person singularbeto be; to live; to exist; to be present
+T	भरतर्षभ	भरत-ऋषभO best of the Bharatas	भरतfirst part of a compoundBhârataname of Agni (kept alive by the care of men); name of a particular Agni (father of Bharata and Bharatî); a priest; an actorऋषभnoun, masculine vocative singularbesta bull (as impregnating the flock); any male animal in general; the best or most excellent of any kind or race; the second of the seven notes of the Hindû gamut
+V	bg	7.12		The natures that are harmonious, active, slothful, these know as from Me; not I in them, but they in me.	Sattvic, rajasic, tamasic, that is, those in whom one of the three qualities, Sattva, Rajah, Tamah, predominates.	येचैवसात्त्विकाभावाराजसास्तामसाश्चये~।मत्तएवेतितान्विद्धिनत्वहंतेषुतेमयि~॥ १२ ॥	14
+T	ये	येwho	ये  (यद्)pronoun, masculine nominative pluralwhowhat; which; who
+T	चैव	चandएवindeed	चconjunctionandand; both; also; moreoverएवparticleindeedso; just so; exactly so (in the sense of the later evam); indeed
+T	सात्त्विका	सात्त्विकाःpure	सात्त्विकाः  (सात्त्विक)adjective, masculine nominative pluralgoodspirited; vigorous; energetic; relating to or endowed with the quality Sattva
+T	भावा	भावाःstates	भावाः  (भाव)noun, masculine nominative pluralstatebecoming; being; existing; occurring
+T	राजसास्तामसाश्च	राजसाःpassionateतामसाःdullचand	राजसाः  (राजस)adjective, masculine nominative pluralrâjasabelonging or relating to the quality rajas; endowed with or influenced by the quality of passionतामसाः  (तामस)adjective, masculine nominative pluraltâmasadark; appertaining to or affected by the quality tamas; ignorant; variousचconjunctionandand; both; also; moreover
+T	ये	येwho	ये  (यद्)pronoun, masculine nominative pluralwhichwhat; which; who
+T	मत्त	मत्तःfrom me	मत्तः  (मद्)pronoun, masculine ablative singularII; we
+T	एवेति	एवindeedइतिthus	एवparticleindeedso; just so; exactly so (in the sense of the later evam); indeedइतिparticlesoin this manner; thus (in its original signification iti refers to something that has been said or thought); so
+T	तान्विद्धि	तान्themविद्धिknow!	तान्  (तद्)pronoun, masculine accusative pluralthisthis; gleicherविद्धि  (विद्)verb: present imperative 2nd person singularknowto know; to understand; to learn; to be conscious of
+T	न	नnot	नparticlenotnot; no; nor; neither
+T	त्वहं	तुbutअहम्I	तुparticlebutdo; now; then; butअहम्  (मद्)pronoun, nominative singularII; we
+T	तेषु	तेषुin them	तेषु  (तद्)pronoun, masculine locative pluralthisthis; gleicher
+T	ते	तेthey	ते  (तद्)pronoun, masculine nominative pluralthisthis; gleicher
+T	मयि	मयिin me	मयि  (मद्)pronoun, locative singularII; we
+V	bg	7.13		All this world, deluded by these natures made by the three qualities, knoweth not Me, above these, imperishable.	Gunas.	त्रिभिर्गुणमयैर्भावैरेभिःसर्वमिदंजगत्~।मोहितंनाभिजानातिमामेभ्यःपरमव्ययम्~॥ १३ ॥	7
+T	त्रिभिर्गुणमयैर्भावैरेभिः	त्रिभिःthreeगुण-मयैःquality-made ofभावैःwith statesएभिःby these	त्रिभिः  (त्रि)number, masculine instrumental pluralthreethreeगुणfirst part of a compoundgunaa single thread or strand of a cord or twine; string or thread; rope; a garlandमयैः  (मय)adjective, masculine instrumental pluralconsisting ofconsisting or made ofभावैः  (भाव)noun, masculine instrumental pluralstatebecoming; being; existing; occurringएभिः  (इदम्)pronoun, masculine instrumental pluralthisthis; (near deictic pronoun in Vedic)
+T	सर्वमिदं	सर्वम्allइदम्this	सर्वम्  (सर्व)pronoun, neuter nominative singularwholewhole; entire; all; everyइदम्pronoun, neuter nominative singularthisthis; (near deictic pronoun in Vedic)
+T	जगत्	जगत्world	जगत्  (जगन्त्)noun, neuter nominative singularuniversethat which is alive; men and animals; the world; people
+T	मोहितं	मोहितम्deluded	मोहितम्  (मोहय्)participle, neuter nominative singularconfuseto stupefy; to bewilder; to confound; to perplex
+T	नाभिजानाति	नnotअभिजानातिknows	नparticlenotnot; no; nor; neitherअभिजानाति  (अभिज्ञा)verb: present 3rd person singularknowto recognize; to perceive; to know; to be or become aware of
+T	मामेभ्यः	माम्meएभ्यःfrom these	माम्  (मद्)pronoun, accusative singularII; weएभ्यः  (इदम्)pronoun, masculine ablative pluralthisthis; (near deictic pronoun in Vedic)
+T	परमव्ययम्	परम्supremeअव्ययम्imperishable	परम्  (पर)pronoun, masculine accusative singularbetterfar; remote; opposite; previousअव्ययम्  (अव्यय)adjective, masculine accusative singularimperishablenot liable to change; imperishable; undecaying; parsimonious
+V	bg	7.14		This divine illusion of Mine, caused by the qualities, is hard to pierce; they who come to Me, they cross over this illusion.	Mâyâ.Gunas.Mâyâ.	दैवीह्येषागुणमयीमममायादुरत्यया~।मामेवयेप्रपद्यन्तेमायामेतांतरन्तिते~॥ १४ ॥	12
+T	दैवी	दैवीdivine	दैवी  (दैव)adjective, feminine nominative singulardivinedivine; sacred to the gods; royal; depending on fate
+T	ह्येषा	हिforएषाthis	हिparticlebecausefor; because; on account ofएषा  (एतद्)pronoun, feminine nominative singularthisthis
+T	गुणमयी	गुण-मयीquality-made of	गुणfirst part of a compoundgunaa single thread or strand of a cord or twine; string or thread; rope; a garlandमयी  (मय)adjective, feminine nominative singularconsisting ofconsisting or made of
+T	मम	ममmy	मम  (मद्)pronoun, genitive singularII; we
+T	माया	मायाillusion	मायाnoun, feminine nominative singularMâyâart; wisdom; extraordinary or supernatural power (only in the earlier language); illusion
+T	दुरत्यया	दुरत्ययाimpassable	दुरत्यया  (दुरत्यय)adjective, feminine nominative singularimpassableinaccessible; inscrutable; unfathomable
+T	मामेव	माम्meएवindeed	माम्  (मद्)pronoun, accusative singularII; weएवparticleindeedso; just so; exactly so (in the sense of the later evam); indeed
+T	ये	येwho	ये  (यद्)pronoun, masculine nominative pluralwhowhat; which; who
+T	प्रपद्यन्ते	प्रपद्यन्तेtake refuge in	प्रपद्यन्ते  (प्रपद्)verb: present 3rd person pluralarriveto fall or drop down from (abl.); to throw one's self down (at a person's feet); to go forwards; to resort to
+T	मायामेतां	मायाम्illusionएताम्this	मायाम्  (माया)noun, feminine accusative singularMâyâart; wisdom; extraordinary or supernatural power (only in the earlier language); illusionएताम्  (एतद्)pronoun, feminine accusative singularthisthis
+T	तरन्ति	तरन्तिovercome	तरन्ति  (तृ)verb: present 3rd person pluralovercometo pass across or over; to cross over (a river); to sail across; to float
+T	ते	तेthey	ते  (तद्)pronoun, masculine nominative pluralhe,she,it (pers. pron.)this; gleicher

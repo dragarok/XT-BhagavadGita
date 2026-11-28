@@ -1,58 +1,4 @@
-V	2.7		My heart is weighed down with the vice of faintness; my mind is confused as to duty. I ask thee which may be the better - that tell me decisively. I am thy disciple, suppliant to Thee; teach me.	Dharma.	कार्पण्यदोषोपहतस्वभावःपृच्छामित्वांधर्मसम्मूढचेताः~।यच्छ्रेयःस्यान्निश्चितंब्रूहितन्मेशिष्यस्तेऽहंशाधिमांत्वांप्रपन्नम्~॥ ७ ॥	13
-T	कार्पण्यदोषोपहतस्वभावः	कार्पण्य-दोष-उपहत-स्वभावःmisery-fault-ruined-own nature	कार्पण्यfirst part of a compoundmiserylowness; miserable state; depressionदोषfirst part of a compoundcalamityfault; vice; deficiency; wantउपहत  (उपहन्)first part of a compound (verb)afflictto beat; to hit at; to strike; to touchस्वभावः  (स्वभाव)noun, masculine nominative singularnaturenative place; own condition or state of being; natural state or constitution; innate or inherent disposition
-T	पृच्छामि	पृच्छामिI ask	पृच्छामि  (प्रच्छ्)verb: present 1st person singularaskto question; to interrogate (acc.); to ask after inquire about (acc.); to ask or interrogate any one (acc.) about anything
-T	त्वां	त्वाम्you	त्वाम्  (त्वद्)pronoun, accusative singularyouyou
-T	धर्मसम्मूढचेताः	धर्म-संमूढ-चेताःdharma-confused-mind	धर्मfirst part of a compoundDharmathat which is established or firm; steadfast decree; statute; ordinanceसंमूढ  (सम्मुह्)first part of a compound (verb)confuseto become quite stupefied or bewildered or unconscious; to become confused or unrecognizable (as the quarters of the sky)चेताः  (चेतस्)noun, masculine nominative singularmindsplendour; consciousness; intelligence; thinking soul
-T	यच्छ्रेयः	यत्whichश्रेयःbetter	यत्  (यद्)pronoun, neuter nominative singularwhichwhat; which; whoश्रेयः  (श्रेयस्)adjective, neuter nominative singularbettermore splendid or beautiful; more excellent or distinguished; superior; preferable
-T	स्यान्निश्चितं	स्यात्should beनिश्चितम्surely	स्यात्  (अस्)verb: present optative 3rd person singularbeto be; to live; to exist; to be presentनिश्चितम्adverbsurelycertainly
-T	ब्रूहि	ब्रूहिtell!	ब्रूहि  (ब्रू)verb: present imperative 2nd person singulartellto speak; to say; to tell; to speak about any person or thing (acc. with or without prati)
-T	तन्मे	तत्thatमेmy	तत्  (तद्)pronoun, neuter accusative singularthisthis; gleicherमे  (मद्)pronoun, genitive singularII; we
-T	शिष्यस्तेऽहं	शिष्यःShishyaतेyourअहम्I	शिष्यः  (शिष्य)noun, masculine nominative singularShishyaa pupil; scholar; passion; angerते  (त्वद्)pronoun, genitive singularyouyouअहम्  (मद्)pronoun, nominative singularII; we
-T	शाधि	शाधिteach!	शाधि  (शास्)verb: present imperative 2nd person singularteachto chastise; to correct; to censure; to punish
-T	मां	माम्me	माम्  (मद्)pronoun, accusative singularII; we
-T	त्वां	त्वाम्you	त्वाम्  (त्वद्)pronoun, accusative singularyouyou
-T	प्रपन्नम्	प्रपन्नम्taken refuge in	प्रपन्नम्  (प्रपद्)participle, masculine accusative singularapproachto fall or drop down from (abl.); to throw one's self down (at a person's feet); to go forwards; to resort to
-V	2.8		For I see not that it would drive away this anguish that withers up my senses, if I should attain unrivalled monarchy on earth, or even the sovereignty of the Shining Ones.		नहिप्रपश्यामिममापनुद्याद्यच्छोकमुच्छोषणमिन्द्रियाणाम्~।अवाप्यभूमावसपत्नमृद्धंराज्यंसुराणामपिचाधिपत्यम्~॥ ८ ॥	9
-T	न	नnot	नparticlenotnot; no; nor; neither
-T	हि	हिfor	हिparticlebecausefor; because; on account of
-T	प्रपश्यामि	प्रपश्यामिI behold	प्रपश्यामि  (प्रपश्)verb: present 1st person singularseeto see before one's eyes; to look at; to observe; to behold
-T	ममापनुद्याद्यच्छोकमुच्छोषणमिन्द्रियाणाम्	ममmyअपनुद्यात्should removeयत्whichशोकम्griefउच्छोषणम्dryingइन्द्रियाणाम्of senses	मम  (मद्)pronoun, genitive singularII; weअपनुद्यात्  (अपनुद्)verb: present optative 3rd person singularremoveto remove; to send away; to drive awayयत्  (यद्)pronoun, neuter nominative singularwhichwhat; which; whoशोकम्  (शोक)noun, masculine accusative singulargriefflame; glow; heat; sorrowउच्छोषणम्  (उच्छोषण)adjective, masculine accusative singulardryingmaking dry; parchingइन्द्रियाणाम्  (इन्द्रिय)noun, neuter genitive pluralsensepower; force; the quality which belongs especially to the mighty Indra; exhibition of power
-T	अवाप्य	अवाप्यhaving attained	अवाप्य  (अवाप्)absolutive (having ...)getto reach; to attain; to obtain; to gain
-T	भूमावसपत्नमृद्धं	भूमौin Earthअसपत्नम्unrivaledऋद्धम्boomed	भूमौ  (भूमि)noun, feminine locative singularEarthearth; territory; country; positionअसपत्नम्  (असपत्न)adjective, neuter accusative singularunrivaledwithout a rivalऋद्धम्  (ऋध्)participle, neuter accusative singularboomto grow; to increase; to prosper; to succeed
-T	राज्यं	राज्यम्kingdom	राज्यम्  (राज्य)noun, neuter accusative singularkingdomroyalty; kingship; sovereignty; empire
-T	सुराणामपि	सुराणाम्of godsअपिalso	सुराणाम्  (सुर)noun, masculine genitive pluralDevaa god; divinity; the image of a god; an idolअपिparticleevenalso; moreover; besides; assuredly
-T	चाधिपत्यम्	चandआधिपत्यम्reign	चconjunctionandand; both; also; moreoverआधिपत्यम्  (आधिपत्य)noun, neuter accusative singularreignsupremacy; sovereignty; power
-V	2.9	Sanjaya said:	Gudâkesha, conqueror of his foes, having thus addressed Hrishîkesha and said to Govinda, "I will not fight!", became silent.		सञ्जयउवाच~।एवमुक्त्वाहृषीकेशंगुडाकेशःपरन्तपः~।नयोत्स्यइतिगोविन्दमुक्त्वातूष्णींबभूवह~॥ ९ ॥	13
-T	सञ्जय	संजयःSanjaya	संजयः  (संजय)noun, masculine nominative singularSamjayaconquest; victory; a kind of military array; name of a chief of the Yakshas
-T	उवाच	उवाचsaid	उवाच  (वच्)verb: perfect 3rd person singularsayto speak; to say; to tell; to declare
-T	एवमुक्त्वा	एवम्thusउक्त्वाhaving said	एवम्adverbsothus; in this way; in such a manner; suchउक्त्वा  (वच्)absolutive (having ...)sayto speak; to say; to tell; to declare
-T	हृषीकेशं	हृषीकेशम्Hrishikesha	हृषीकेशम्  (हृषीकेश)noun, masculine accusative singularKrishnaname of the tenth month; name of a Tîrtha; name of a poet; lord of the senses (said of Manas)
-T	गुडाकेशः	गुडाकेशःGudakesha	गुडाकेशः  (गुडाकेश)noun, masculine nominative singularArjunathe hero Arjuna; Shiva
-T	परन्तपः	परंतपO scorcher of foes	परंतपadjective, masculine vocative singulardestroying foes (said of heroes)
-T	न	नnot	नparticlenotnot; no; nor; neither
-T	योत्स्य	योत्स्येI will fight	योत्स्ये  (युध्)verb: future 1st person singularfightto fight; to wage war; to fight with
-T	इति	इतिthus	इतिparticlesoin this manner; thus (in its original signification iti refers to something that has been said or thought); so
-T	गोविन्दमुक्त्वा	गोविन्दम्Govindaउक्त्वाhaving said	गोविन्दम्  (गोविन्द)noun, masculine accusative singularKrishnaKrishna (or Vishnu); name of the 4th month; a chief herdsman; name of a princeउक्त्वा  (वच्)absolutive (having ...)sayto speak; to say; to tell; to declare
-T	तूष्णीं	तूष्णीम्mutely	तूष्णीम्adverbmutelysilently; quietly
-T	बभूव	बभूवwas	बभूव  (भू)verb: perfect 3rd person singularbecometo be; to become; to come into being; to happen
-T	ह	हindeed	हparticleindeed; a kind of bîja; thus
-V	2.10		Then Hrishîkesha, smiling, as it were, O Bhârata, spake these words to him, despondent, in the midst of the two armies:		तमुवाचहृषीकेशःप्रहसन्निवभारत~।सेनयोरुभयोर्मध्येविषीदन्तमिदंवचः~॥ १० ॥	7
-T	तमुवाच	तम्himउवाचsaid	तम्  (तद्)pronoun, masculine accusative singularhe,she,it (pers. pron.)this; gleicherउवाच  (वच्)verb: perfect 3rd person singularsayto speak; to say; to tell; to declare
-T	हृषीकेशः	हृषीकेशःHrishikesha	हृषीकेशः  (हृषीकेश)noun, masculine nominative singularKrishnaname of the tenth month; name of a Tîrtha; name of a poet; lord of the senses (said of Manas)
-T	प्रहसन्निव	प्रहसन्laughingइवlike	प्रहसन्  (प्रहस्)present participle, masculine nominative singularlaughto burst into laughter; to laugh with (acc.); to laugh at; to mockइवparticleas it werelike; in the same manner as (in this sense = yathâ); as it were; as if
-T	भारत	भारतO Bharata	भारतnoun, masculine vocative singularBhârataactor; fire; a descendant of Bharata; name of the author of RV, V. 27
-T	सेनयोरुभयोर्मध्ये	सेनयोःof armiesउभयोःbothमध्येin middle	सेनयोः  (सेना)noun, feminine genitive dualarmya missile; dart; spear; name of Indra's wife (or his thunderbolt so personified)उभयोः  (उभय)adjective, feminine genitive dualboth(a)both; of both kinds; in both ways; in both mannersमध्ये  (मध्य)noun, neuter locative singularmidstthe middle; midst; centre; inside
-T	विषीदन्तमिदं	विषीदन्तम्being dejectedइदम्this	विषीदन्तम्  (विषद्)present participle, masculine accusative singulardespairto be exhausted or dejected; to despond; to despair; to sink downइदम्pronoun, neuter accusative singularthisthis; (near deictic pronoun in Vedic)
-T	वचः	वचःword	वचः  (वचस्)noun, neuter accusative singularstatementspeech; voice; word; singing
-V	2.11	The Blessed Lord said:	Thou grievest for those that should not be grieved for, yet speakest words of wisdom. The wise grieve neither for the living nor for the dead.	Words that sound wise, but miss the deeper sense of wisdom.	श्रीभगवानुवाच~।अशोच्यानन्वशोचस्त्वंप्रज्ञावादांश्चभाषसे~।गतासूनगतासूंश्चनानुशोचन्तिपण्डिताः~॥ ११ ॥	7
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्रीfirst part of a compoundmisterlight; lustre; radiance; splendourभगवान्  (भगवन्त्)noun, masculine nominative singularKrishnaname of Krishna; name of Shiva; name of a Buddha or a Bodhisattva or a Jina; name of Vishnuउवाच  (वच्)verb: perfect 3rd person singularsayto speak; to say; to tell; to declare
-T	अशोच्यानन्वशोचस्त्वं	अशोच्यान्not to be grievedअन्वशोचःyou grievedत्वम्you	अnegative prefixnotnot; un-; in-शोच्यान्  (शुच्)gerundive (to be ...), masculine accusative pluralmournto shine; to gleam; to glow; to burnअन्वशोचः  (अनुशुच्)verb: imperfect 2nd person singularmournto mourn over; to regret; to bewailत्वम्  (त्वद्)pronoun, nominative singularyouyou
-T	प्रज्ञावादांश्च	प्रज्ञा-वादान्wisdom-talksचand	प्रज्ञाfirst part of a compoundwisdomwisdom; intelligence; knowledge; discriminationवादान्  (वाद)noun, masculine accusative pluralwordsspeech; discourse; talk; utteranceचconjunctionandand; both; also; moreover
-T	भाषसे	भाषसेyou speak	भाषसे  (भाष्)verb: present 2nd person singularspeakto speak; to talk; to say; to tell
-T	गतासूनगतासूंश्च	गतासून्deadअगतासून्not deadचand	गतासून्  (गतासु)adjective, masculine accusative pluraldeadone whose breath has gone; expired; deadअnegative prefixnotnot; un-; in-गतासून्  (गतासु)adjective, masculine accusative pluraldeadone whose breath has gone; expired; deadचconjunctionandand; both; also; moreover
-T	नानुशोचन्ति	नnotअनुशोचन्तिgrieve	नparticlenotnot; no; nor; neitherअनुशोचन्ति  (अनुशुच्)verb: present 3rd person pluralgrieveto mourn over; to regret; to bewail
-T	पण्डिताः	पण्डिताःlearned ones	पण्डिताः  (पण्डित)noun, masculine nominative pluralintellectuala scholar; a learned man; teacher; philosopher
-V	2.12		Nor at any time verily was I not, nor thou, nor these princes of men, nor verily shall we ever cease to be, hereafter.		नत्वेवाहंजातुनासंनत्वंनेमेजनाधिपाः~।नचैवनभविष्यामःसर्वेवयमतःपरम्~॥ १२ ॥	15
+V	bg	2.12		Nor at any time verily was I not, nor thou, nor these princes of men, nor verily shall we ever cease to be, hereafter.		नत्वेवाहंजातुनासंनत्वंनेमेजनाधिपाः~।नचैवनभविष्यामःसर्वेवयमतःपरम्~॥ १२ ॥	15
 T	न	नnot	नparticlenotnot; no; nor; neither
 T	त्वेवाहं	तुbutएवindeedअहम्I	तुparticlenowdo; now; then; butएवparticleindeedso; just so; exactly so (in the sense of the later evam); indeedअहम्  (मद्)pronoun, nominative singularII; we
 T	जातु	जातुever	जातुadverbeverat all; ever; once
@@ -68,3 +14,74 @@ T	भविष्यामः	भविष्यामःwe will be	भवि�
 T	सर्वे	सर्वेall	सर्वे  (सर्व)pronoun, masculine nominative pluralall(a)whole; entire; all; every
 T	वयमतः	वयम्weअतःhence	वयम्  (मद्)pronoun, nominative pluralII; weअतः  (अतस्)adverbnowfrom this; than this; hence; henceforth
 T	परम्	परम्beyond	परम्adverbsubsequentlyafterwards; extremely; further on
+V	bg	2.13		As the dweller in the body experienceth in the body childhood, youth, old age, so passeth he on to another body; the steadfast one grieveth not thereat.		देहिनोऽस्मिन्यथादेहेकौमारंयौवनंजरा~।तथादेहान्तरप्राप्तिर्धीरस्तत्रनमुह्यति~॥ १३ ॥	9
+T	देहिनोऽस्मिन्यथा	देहिनःof embodied oneअस्मिन्in thisयथाas	देहिनः  (देहिन्)noun, masculine genitive singularmana living creature; man; the spirit; soul (enveloped in the body)अस्मिन्  (इदम्)pronoun, neuter locative singularthisthis; (near deictic pronoun in Vedic)यथाparticleasaccording; as; like
+T	देहे	देहेin body	देहे  (देह)noun, neuter locative singularbodyform; shape; mass; bulk (as of a cloud)
+T	कौमारं	कौमारम्childhood	कौमारम्  (कौमार)noun, neuter nominative singularchildhoodchildhood; youth (from birth to the age of five); maidenhood (to the age of sixteen); name of the Varsha ruled by Kumâra
+T	यौवनं	यौवनम्youth	यौवनम्  (यौवन)noun, neuter nominative singularyouthyouth; youthfulness; adolescence; puberty
+T	जरा	जराold age	जराnoun, feminine nominative singularold agethe act of becoming old; old age; digestion; decrepitude
+T	तथा	तथाlikewise	तथाadverbsoin that manner; so; thus; yes
+T	देहान्तरप्राप्तिर्धीरस्तत्र	देह-अन्तर-प्राप्तिःbody-inner-adventधीरःwiseतत्रthere	देहfirst part of a compoundform; shape; mass; bulk (as of a cloud)अन्तरfirst part of a compound (adjective)being in the interior; interior; near; proximateप्राप्तिः  (प्राप्ति)noun, feminine nominative singularadvent; occurrence; reach; rangeधीरः  (धीर)adjective, masculine nominative singularsteady; firm; resolute; courageousतत्रadverbin that place; there (in comp.); thither; to that place
+T	न	नnot	नparticlenotnot; no; nor; neither
+T	मुह्यति	मुह्यतिis deluded	मुह्यति  (मुह्)verb: present 3rd person singularerrto become stupefied or unconscious; to be bewildered or perplexed; to err; to be mistaken
+V	bg	2.14		The contacts of matter, O son of Kuntî, giving cold and heat, pleasure and pain, they come and go, impermanent; endure them bravely, O Bhârata.		मात्रास्पर्शास्तुकौन्तेयशीतोष्णसुखदुःखदाः~।आगमापायिनोऽनित्यास्तांस्तितिक्षस्वभारत~॥ १४ ॥	5
+T	मात्रास्पर्शास्तु	मात्रा-स्पर्शाःmeasure-contactsतुbut	मात्राfirst part of a compoundmeasure (of any kind); quantity; duration; numberस्पर्शाः  (स्पर्श)noun, masculine nominative pluralcontacttouch; contact (fig. applied to the beginning of an eclipse or to any astron. contact)तुparticlebutdo; now; then; but
+T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेयnoun, masculine vocative singularArjunametron. from Kuntî; name of Yudhishthira; Bhîmasena; Arjuna
+T	शीतोष्णसुखदुःखदाः	शीत-उष्ण-सुख-दुःख-दाःcold-heat-happiness-pain-causing	शीतfirst part of a compoundcoldnesscold; coldness; cold weather; cold waterउष्णfirst part of a compoundhotnessheat; warmth; the hot season; any hot objectसुखfirst part of a compoundjoyease; easiness; comfort; prosperityदुःखfirst part of a compoundsufferinguneasiness; pain; sorrow; troubleदाः  (द)adjective, masculine nominative pluralcausinggranting; offering; effecting; producing
+T	आगमापायिनोऽनित्यास्तांस्तितिक्षस्व	आगम-अपायिनःcoming-vanishingअनित्याःnot everlastingतान्themतितिक्षस्वbear!	आगमfirst part of a compoundarrivalarrival; coming; approach; originअपायिनः  (अपायिन्)adjective, masculine nominative pluralvanishinggoing away; departing; vanishing; perishableअनित्याः  (अनित्य)adjective, masculine nominative pluralnot everlasting; transient; occasional; incidentalतान्  (तद्)pronoun, masculine accusative pluralthis; gleicherतितिक्षस्व  (तितिक्ष्)verb: present imperative 2nd person singularto bear; to want to leave; (einer Anschuldigung) trotzen
+T	भारत	भारतO Bharata	भारतnoun, masculine vocative singularBhârataactor; fire; a descendant of Bharata; name of the author of RV, V. 27
+V	bg	2.15		The man whom these torment not, O chief of men, balanced in pain and pleasure, steadfast, he is fitted for immortality.		यंहिनव्यथयन्त्येतेपुरुषंपुरुषर्षभ~।समदुःखसुखंधीरंसोऽमृतत्वायकल्पते~॥ १५ ॥	10
+T	यं	यम्whom	यम्  (यद्)pronoun, masculine accusative singularwhowhat; which; who
+T	हि	हिfor	हिparticlebecausefor; because; on account of
+T	न	नnot	नparticlenotnot; no; nor; neither
+T	व्यथयन्त्येते	व्यथयन्तिafflictएतेthese	व्यथयन्ति  (व्यथय्)verb: present 3rd person pluralafflictto cause to tremble or fall; to cause to swerve from (abl.); to disquiet; to frightenएते  (एतद्)pronoun, masculine nominative pluralhe,she,it (pers. pron.)this
+T	पुरुषं	पुरुषम्person	पुरुषम्  (पुरुष)noun, masculine accusative singularmana man; male; human being (people); a person
+T	पुरुषर्षभ	पुरुष-ऋषभO best of men	पुरुषfirst part of a compoundmana man; male; human being (people); a personऋषभnoun, masculine vocative singularbesta bull (as impregnating the flock); any male animal in general; the best or most excellent of any kind or race; the second of the seven notes of the Hindû gamut
+T	समदुःखसुखं	सम-दुःख-सुखम्equal-pain-happiness	समfirst part of a compound (pronoun)equaleven; flat; level; parallelदुःखfirst part of a compoundpainuneasiness; pain; sorrow; troubleसुखम्  (सुख)noun, masculine accusative singularpleasureease; easiness; comfort; prosperity
+T	धीरं	धीरम्wise	धीरम्  (धीर)adjective, masculine accusative singularcomposedsteady; firm; resolute; courageous
+T	सोऽमृतत्वाय	सःheअमृत-त्वायfor immortalness	सः  (तद्)pronoun, masculine nominative singularhe,she,it (pers. pron.)this; gleicherअमृतfirst part of a compound (adjective)immortalnot dead; immortal; imperishable; beautifulत्वाय  (त्व)noun, neuter dative singularstate(suffix creating abstract nouns)
+T	कल्पते	कल्पतेis fitting	कल्पते  (क्ﾱप्)verb: present 3rd person singularbefitto be well ordered or regulated; to be well managed; to succeed; to bear suitable relation to anything
+V	bg	2.16		The unreal hath no being; the real never ceaseth to be; the truth about both hath been perceived by the seers of the essence of things.	Tattva.	नासतोविद्यतेभावोनाभावोविद्यतेसतः~।उभयोरपिदृष्टोऽन्तस्त्वनयोस्तत्त्वदर्शिभिः~॥ १६ ॥	8
+T	नासतो	नnotअसतःunreal	नparticlenotnot; no; nor; neitherअसतः  (असत्)adjective, neuter genitive singularnonexistentuntrue; wrong; bad; not existing
+T	विद्यते	विद्यतेis known	विद्यते  (विद्)verb: passive present 3rd person singulardetectto find; to discover; to meet or fall in with; to obtain
+T	भावो	भावःstate	भावः  (भाव)noun, masculine nominative singularbeingbecoming; being; existing; occurring
+T	नाभावो	नnotअभावःnonexistence	नparticlenotnot; no; nor; neitherअभावः  (अभाव)noun, masculine nominative singularnonexistencenon-existence; nullity; absence; non-entity
+T	विद्यते	विद्यतेis known	विद्यते  (विद्)verb: passive present 3rd person singulardetectto find; to discover; to meet or fall in with; to obtain
+T	सतः	सतःbeing	सतः  (अस्)present participle, neuter genitive singularexistto be; to live; to exist; to be present
+T	उभयोरपि	उभयोःbothअपिalso	उभयोः  (उभय)adjective, neuter genitive dualboth(a)both; of both kinds; in both ways; in both mannersअपिparticlesurelyalso; moreover; besides; assuredly
+T	दृष्टोऽन्तस्त्वनयोस्तत्त्वदर्शिभिः	दृष्टःseenअन्तःendतुbutअनयोःof theseतत्त्व-दर्शिभिःtruth-seer	दृष्टः  (दृश्)participle, masculine nominative singularseeto behold; to look at; to regard; to considerअन्तः  (अन्त)noun, masculine nominative singularendend; limit; boundary; termतुparticlenowdo; now; then; butअनयोः  (इदम्)pronoun, neuter genitive dualthisthis; (near deictic pronoun in Vedic)तत्त्वfirst part of a compoundtruthtrue or real state; truth; reality; (in phil.) a true principleदर्शिभिः  (दर्शिन्)adjective, masculine instrumental pluralconversant(p)ifc. seeing; looking at; observing; examining
+V	bg	2.17		Know That to be indestructible by whom all this is pervaded. Nor can any work the destruction of that imperishable One.		अविनाशितुतद्विद्धियेनसर्वमिदंततम्~।विनाशमव्ययस्यास्यनकश्चित्कर्तुमर्हति~॥ १७ ॥	9
+T	अविनाशि	अविनाशिnot perishing	अnegative prefixnotnot; un-; in-विनाशि  (विनाशिन्)adjective, neuter accusative singularperishing; undergoing transformation; (mostly ifc.) destructive; destroying
+T	तु	तुbut	तुparticlenowdo; now; then; but
+T	तद्विद्धि	तत्thatविद्धिknow!	तत्  (तद्)pronoun, neuter accusative singularthisthis; gleicherविद्धि  (विद्)verb: present imperative 2nd person singularknowto know; to understand; to learn; to be conscious of
+T	येन	येनby which	येन  (यद्)pronoun, neuter instrumental singularwhichwhat; which; who
+T	सर्वमिदं	सर्वम्allइदम्this	सर्वम्  (सर्व)pronoun, neuter nominative singularall(a)whole; entire; all; everyइदम्pronoun, neuter nominative singularthisthis; (near deictic pronoun in Vedic)
+T	ततम्	ततम्pervaded	ततम्  (तन्)participle, neuter nominative singularexpandto extend; to spread; to be diffused (as light) over; to shine
+T	विनाशमव्ययस्यास्य	विनाशम्destructionअव्ययस्यimperishableअस्यof this	विनाशम्  (विनाश)noun, masculine accusative singulardestructionutter loss; annihilation; perdition; destructionअव्ययस्य  (अव्यय)adjective, neuter genitive singularimperishablenot liable to change; imperishable; undecaying; parsimoniousअस्य  (इदम्)pronoun, neuter genitive singularthisthis; (near deictic pronoun in Vedic)
+T	न	नnot	नparticlenotnot; no; nor; neither
+T	कश्चित्कर्तुमर्हति	कश्चिद्someoneकर्तुम्to doअर्हतिought	कश्चिद्  (कश्चित्)pronoun, masculine nominative singularany(a)someone; something; anyकर्तुम्  (कृ)infinitivecauseto make like or similar; to consider equivalent; to reduce anything to; to cause to becomeअर्हति  (अर्ह्)verb: present 3rd person singularcanto deserve; to merit; to be worthy of; to be allowed to
+V	bg	2.18		These bodies of the embodied One, who is eternal, indestructible and immeasurable, are known as finite. Therefore fight, O Bhârata.		अन्तवन्तइमेदेहानित्यस्योक्ताःशरीरिणः~।अनाशिनोऽप्रमेयस्यतस्माद्युध्यस्वभारत~॥ १८ ॥	8
+T	अन्तवन्त	अन्तवन्तःperishable	अन्तवन्तः  (अन्तवत्)adjective, masculine nominative pluralperishablehaving an end or term; limited; perishable; containing a word which has the meaning of anta
+T	इमे	इमेthese	इमे  (इदम्)pronoun, masculine nominative pluralthisthis; (near deictic pronoun in Vedic)
+T	देहा	देहाःbodies	देहाः  (देह)noun, masculine nominative pluralbodyform; shape; mass; bulk (as of a cloud)
+T	नित्यस्योक्ताः	नित्यस्यeternalउक्ताःsaid	नित्यस्य  (नित्य)adjective, masculine genitive singulareverlastinginnate; native; one's own (opp. to arana); continualउक्ताः  (वच्)participle, masculine nominative pluralsayto speak; to say; to tell; to declare
+T	शरीरिणः	शरीरिणःof man	शरीरिणः  (शरीरिन्)noun, masculine genitive singularmanan embodied being; creature; a man; the soul
+T	अनाशिनोऽप्रमेयस्य	अनाशिनःnot perishingअप्रमेयस्यnot to be measured	अnegative prefixnotnot; un-; in-नाशिनः  (नाशिन्)adjective, masculine genitive singularperishing; perishable; ifc. destroying; removingअnegative prefixnotnot; un-; in-प्रमेयस्य  (प्रमा)gerundive (to be ...), masculine genitive singularto measure; to mete out; to estimate; to form
+T	तस्माद्युध्यस्व	तस्मात्thereforeयुध्यस्वfight!	तस्मात्adverbthereforethereforeयुध्यस्व  (युध्)verb: present imperative 2nd person singularfightto fight; to wage war; to fight with
+T	भारत	भारतO Bharata	भारतnoun, masculine vocative singularBhârataactor; fire; a descendant of Bharata; name of the author of RV, V. 27
+V	bg	2.19		He who regardeth this as a slayer, and he who thinketh he is slain, both of them are ignorant. He slayeth not, nor is he slain.	The dweller in the body.	यएनंवेत्तिहन्तारंयश्चैनंमन्यतेहतम्~।उभौतौनविजानीतोनायंहन्तिनहन्यते~॥ १९ ॥	15
+T	य	यःwho	यः  (यद्)pronoun, masculine nominative singularwhowhat; which; who
+T	एनं	एनम्him	एनम्  (एनद्)pronoun, masculine accusative singularthisthis; (anaphoric pronoun in Vedic)
+T	वेत्ति	वेत्तिknows	वेत्ति  (विद्)verb: present 3rd person singularknowto know; to understand; to learn; to be conscious of
+T	हन्तारं	हन्तारम्killer	हन्तारम्  (हन्तृ)adjective, masculine accusative singularkillerkilling; robber; destroyer
+T	यश्चैनं	यःwhoचandएनम्him	यः  (यद्)pronoun, masculine nominative singularwhowhat; which; whoचconjunctionandand; both; also; moreoverएनम्  (एनद्)pronoun, masculine accusative singularthisthis; (anaphoric pronoun in Vedic)
+T	मन्यते	मन्यतेthinks	मन्यते  (मन्)verb: present 3rd person singularthink ofto think; to believe; to imagine; to suppose
+T	हतम्	हतम्slain	हतम्  (हन्)participle, masculine accusative singularkillto strike; to beat; to pound; to hammer
+T	उभौ	उभौboth	उभौ  (उभ्)pronoun, masculine nominative dualboth(a)both
+T	तौ	तौthey	तौ  (तद्)pronoun, masculine nominative dualhe,she,it (pers. pron.)this; gleicher
+T	न	नnot	नparticlenotnot; no; nor; neither
+T	विजानीतो	विजानीतःunderstand	विजानीतः  (विज्ञा)verb: present 3rd person dualknowto distinguish; to discern; to observe; to investigate
+T	नायं	नnotअयम्this	नparticlenotnot; no; nor; neitherअयम्  (इदम्)pronoun, masculine nominative singularthisthis; (near deictic pronoun in Vedic)
+T	हन्ति	हन्तिslays	हन्ति  (हन्)verb: present 3rd person singularkillto strike; to beat; to pound; to hammer
+T	न	नnot	नparticlenotnot; no; nor; neither
+T	हन्यते	हन्यतेis slain	हन्यते  (हन्)verb: passive present 3rd person singularkillto strike; to beat; to pound; to hammer

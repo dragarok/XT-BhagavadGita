@@ -1,0 +1,405 @@
+# The words of the Yoga Sutras that the Digital Corpus of Sanskrit leaves out or analyses only in
+# part, written for this app in the corpus's terms. tools/build_ys.py reads it; a sutra here is
+# used instead of the corpus's sentence.
+#
+#   = 1.41                                  a sutra, in Vivekananda's numbering
+#   surface<TAB>word ; word ; ...           a printed word of the corpus kind (sandhi kept), and
+#                                           the words it is made of
+#   word = unsandhied lemma[#LemmaId] UPOS features
+#
+# UPOS: NOUN ADJ PRON VERB ADV PART CONJ NUM. Features, comma separated, or - for none:
+#   case Nom Acc Ins Dat Abl Gen Loc Voc, or Cpd for a compound member; Masc Fem Neut; Sg Du Pl;
+#   Part Gdv Conv Inf with Past Pres Fut; Pass; for a finite verb Ind Opt Imp and 1 2 3.
+# As in the corpus, a participle has its verb root as lemma (uktam: vac VERB ...,Part,Past), and
+# the negative prefix is "a a PART -". The LemmaId is the corpus's own for that lemma unless given.
+
+= 1.31
+duḥkhadaurmanasyāṅgamejayatvaśvāsapraśvāsā	duḥkha duḥkha NOUN Cpd ; daurmanasya daurmanasya NOUN Cpd ; aṅgamejayatva aṅgamejayatva NOUN Cpd ; śvāsa śvāsa NOUN Cpd ; praśvāsāḥ praśvāsa NOUN Nom,Masc,Pl
+vikṣepasahabhuvaḥ	vikṣepa vikṣepa NOUN Cpd ; sahabhuvaḥ sahabhū ADJ Nom,Masc,Pl
+
+= 1.34
+pracchardanavidhāraṇābhyāṃ	pracchardana pracchardana NOUN Cpd ; vidhāraṇābhyām vidhāraṇa NOUN Ins,Neut,Du
+vā	vā vā CONJ -
+prāṇasya	prāṇasya prāṇa NOUN Gen,Masc,Sg
+
+= 1.41
+kṣīṇavṛtter	kṣīṇa kṣi VERB Cpd,Part,Past ; vṛtteḥ vṛtti NOUN Gen,Neut,Sg
+abhijātasyeva	abhijātasya abhijan VERB Gen,Masc,Sg,Part,Past ; iva iva PART -
+maṇer	maṇeḥ maṇi NOUN Gen,Masc,Sg
+grahītṛgrahaṇagrāhyeṣu	grahītṛ grahītṛ NOUN Cpd ; grahaṇa grahaṇa NOUN Cpd ; grāhyeṣu grāhya ADJ Loc,Neut,Pl
+tatsthatadañjanatā	tat tad PRON Cpd ; stha stha ADJ Cpd ; tad tad PRON Cpd ; añjanatā añjanatā NOUN Nom,Fem,Sg
+samāpattiḥ	samāpattiḥ samāpatti NOUN Nom,Fem,Sg
+
+= 1.42
+tatra	tatra tatra ADV -
+śabdārthajñānavikalpaiḥ	śabda śabda NOUN Cpd ; artha artha NOUN Cpd ; jñāna jñāna NOUN Cpd ; vikalpaiḥ vikalpa NOUN Ins,Masc,Pl
+saṅkīrṇā	saṅkīrṇā saṃkīrṇa ADJ Nom,Fem,Sg
+savitarkā	savitarkā savitarka ADJ Nom,Fem,Sg
+samāpattiḥ	samāpattiḥ samāpatti NOUN Nom,Fem,Sg
+
+= 1.43
+smṛtipariśuddhau	smṛti smṛti NOUN Cpd ; pariśuddhau pariśuddhi NOUN Loc,Fem,Sg
+svarūpaśūnyevārthamātranirbhāsā	sva sva ADJ Cpd ; rūpa rūpa NOUN Cpd ; śūnyā śūnya ADJ Nom,Fem,Sg ; iva iva PART - ; artha artha NOUN Cpd ; mātra mātra NOUN Cpd ; nirbhāsā nirbhāsa ADJ Nom,Fem,Sg
+nirvitarkā	nirvitarkā nirvitarka ADJ Nom,Fem,Sg
+
+= 1.44
+etayaiva	etayā etad PRON Ins,Fem,Sg ; eva eva PART -
+savicārā	savicārā savicāra ADJ Nom,Fem,Sg
+nirvicārā	nirvicārā nirvicāra ADJ Nom,Fem,Sg
+ca	ca ca CONJ -
+sūkṣmaviṣayā	sūkṣma sūkṣma ADJ Cpd ; viṣayā viṣaya NOUN Nom,Fem,Sg
+vyākhyātā	vyākhyātā vyākhyā VERB Nom,Fem,Sg,Part,Past
+
+= 1.45
+sūkṣmaviṣayatvaṃ	sūkṣma sūkṣma ADJ Cpd ; viṣayatvam viṣayatva NOUN Nom,Neut,Sg
+cāliṅgaparyavasānam	ca ca CONJ - ; a a PART - ; liṅga liṅga NOUN Cpd ; paryavasānam paryavasāna NOUN Nom,Neut,Sg
+
+= 1.46
+tā	tāḥ tad PRON Nom,Fem,Pl
+eva	eva eva PART -
+sabījaḥ	sabījaḥ sabīja ADJ Nom,Masc,Sg
+samādhiḥ	samādhiḥ samādhi NOUN Nom,Masc,Sg
+
+= 1.47
+nirvicāravaiśāradye	nirvicāra nirvicāra ADJ Cpd ; vaiśāradye vaiśāradya NOUN Loc,Neut,Sg
+'dhyātmaprasādaḥ	adhyātma adhyātma NOUN Cpd ; prasādaḥ prasāda NOUN Nom,Masc,Sg
+
+= 1.48
+ṛtambharā	ṛtambharā ṛtaṃbharā NOUN Nom,Fem,Sg
+tatra	tatra tatra ADV -
+prajñā	prajñā prajñā NOUN Nom,Fem,Sg
+
+= 1.49
+śrutānumānaprajñābhyām	śruta śruta NOUN Cpd ; anumāna anumāna NOUN Cpd ; prajñābhyām prajñā NOUN Abl,Fem,Du
+anyaviṣayā	anya anya PRON Cpd ; viṣayā viṣaya NOUN Nom,Fem,Sg
+viśeṣārthatvāt	viśeṣa viśeṣa NOUN Cpd ; arthatvāt arthatva NOUN Abl,Neut,Sg
+
+= 1.50
+tajjaḥ	tat tad PRON Cpd ; jaḥ ja ADJ Nom,Masc,Sg
+saṃskāro	saṃskāraḥ saṃskāra NOUN Nom,Masc,Sg
+'nyasaṃskārapratibandhī	anya anya PRON Cpd ; saṃskāra saṃskāra NOUN Cpd ; pratibandhī pratibandhin ADJ Nom,Masc,Sg
+
+= 1.51
+tasyāpi	tasya tad PRON Gen,Masc,Sg ; api api PART -
+nirodhe	nirodhe nirodha NOUN Loc,Masc,Sg
+sarvanirodhān	sarva sarva PRON Cpd ; nirodhāt nirodha NOUN Abl,Masc,Sg
+nirbījaḥ	nirbījaḥ nirbīja ADJ Nom,Masc,Sg
+samādhiḥ	samādhiḥ samādhi NOUN Nom,Masc,Sg
+
+# the corpus reads one compound, prāntabhūmiprajñā; Vivekananda prints two words
+= 2.27
+tasya	tasya tad PRON Gen,Masc,Sg
+saptadhā	saptadhā saptadhā ADV -
+prāntabhūmiḥ	prānta prānta NOUN Cpd ; bhūmiḥ bhūmi NOUN Nom,Fem,Sg
+prajñā	prajñā prajñā NOUN Nom,Fem,Sg
+
+= 3.3
+tad	tat tad PRON Nom,Neut,Sg
+evārthamātranirbhāsaṃ	eva eva PART - ; artha artha NOUN Cpd ; mātra mātra NOUN Cpd ; nirbhāsam nirbhāsa ADJ Nom,Neut,Sg
+svarūpaśūnyam	sva sva ADJ Cpd ; rūpa rūpa NOUN Cpd ; śūnyam śūnya ADJ Nom,Neut,Sg
+iva	iva iva PART -
+samādhiḥ	samādhiḥ samādhi NOUN Nom,Masc,Sg
+
+= 3.4
+trayam	trayam traya NOUN Nom,Neut,Sg
+ekatra	ekatra ekatra ADV -
+saṃyamaḥ	saṃyamaḥ saṃyama NOUN Nom,Masc,Sg
+
+= 3.5
+tajjayāt	tat tad PRON Cpd ; jayāt jaya NOUN Abl,Masc,Sg
+prajñālokaḥ	prajñā prajñā NOUN Cpd ; ālokaḥ āloka NOUN Nom,Masc,Sg
+
+= 3.6
+tasya	tasya tad PRON Gen,Masc,Sg
+bhūmiṣu	bhūmiṣu bhūmi NOUN Loc,Fem,Pl
+viniyogaḥ	viniyogaḥ viniyoga NOUN Nom,Masc,Sg
+
+= 3.7
+trayam	trayam traya NOUN Nom,Neut,Sg
+antaraṅgaṃ	antaraṅgam antaraṅga ADJ Nom,Neut,Sg
+pūrvebhyaḥ	pūrvebhyaḥ pūrva PRON Abl,Neut,Pl
+
+= 3.8
+tad	tat tad PRON Nom,Neut,Sg
+api	api api PART -
+bahiraṅgaṃ	bahiraṅgam bahiraṅga ADJ Nom,Neut,Sg
+nirbījasya	nirbījasya nirbīja ADJ Gen,Masc,Sg
+
+= 3.9
+vyutthānanirodhasaṃskārayor	vyutthāna vyutthāna NOUN Cpd ; nirodha nirodha NOUN Cpd ; saṃskārayoḥ saṃskāra NOUN Gen,Masc,Du
+abhibhavaprādurbhāvau	abhibhava abhibhava NOUN Cpd ; prādurbhāvau prādurbhāva NOUN Nom,Masc,Du
+nirodhakṣaṇacittānvayo	nirodha nirodha NOUN Cpd ; kṣaṇa kṣaṇa NOUN Cpd ; citta citta NOUN Cpd ; anvayaḥ anvaya NOUN Nom,Masc,Sg
+nirodhapariṇāmaḥ	nirodha nirodha NOUN Cpd ; pariṇāmaḥ pariṇāma NOUN Nom,Masc,Sg
+
+= 3.10
+tasya	tasya tad PRON Gen,Masc,Sg
+praśāntavāhitā	praśānta praśānta ADJ Cpd ; vāhitā vāhitā NOUN Nom,Fem,Sg
+saṃskārāt	saṃskārāt saṃskāra NOUN Abl,Masc,Sg
+
+= 3.11
+sarvārthataikāgratayoḥ	sarva sarva PRON Cpd ; arthatā arthatā NOUN Cpd ; ekāgratayoḥ ekāgratā NOUN Gen,Fem,Du
+kṣayodayau	kṣaya kṣaya NOUN Cpd ; udayau udaya NOUN Nom,Masc,Du
+cittasya	cittasya citta NOUN Gen,Neut,Sg
+samādhipariṇāmaḥ	samādhi samādhi NOUN Cpd ; pariṇāmaḥ pariṇāma NOUN Nom,Masc,Sg
+
+= 3.12
+śāntoditau	śānta śānta ADJ Cpd ; uditau udita ADJ Nom,Masc,Du
+tulyapratyayau	tulya tulya ADJ Cpd ; pratyayau pratyaya NOUN Nom,Masc,Du
+cittasyaikāgratāpariṇāmaḥ	cittasya citta NOUN Gen,Neut,Sg ; ekāgratā ekāgratā NOUN Cpd ; pariṇāmaḥ pariṇāma NOUN Nom,Masc,Sg
+
+= 3.13
+etena	etena etad PRON Ins,Neut,Sg
+bhūtendriyeṣu	bhūta bhūta NOUN Cpd ; indriyeṣu indriya NOUN Loc,Neut,Pl
+dharmalakṣaṇāvasthāpariṇāmā	dharma dharma NOUN Cpd ; lakṣaṇa lakṣaṇa NOUN Cpd ; avasthā avasthā NOUN Cpd ; pariṇāmāḥ pariṇāma NOUN Nom,Masc,Pl
+vyākhyātāḥ	vyākhyātāḥ vyākhyā VERB Nom,Masc,Pl,Part,Past
+
+= 3.15
+kramānyatvaṃ	krama krama NOUN Cpd ; anyatvam anyatva NOUN Nom,Neut,Sg
+pariṇāmānyatve	pariṇāma pariṇāma NOUN Cpd ; anyatve anyatva NOUN Loc,Neut,Sg
+hetuḥ	hetuḥ hetu NOUN Nom,Masc,Sg
+
+= 3.16
+pariṇāmatrayasaṃyamād	pariṇāma pariṇāma NOUN Cpd ; traya traya NOUN Cpd ; saṃyamāt saṃyama NOUN Abl,Masc,Sg
+atītānāgatajñānam	atīta atīta ADJ Cpd ; anāgata anāgata ADJ Cpd ; jñānam jñāna NOUN Nom,Neut,Sg
+
+= 3.17
+śabdārthapratyayānām	śabda śabda NOUN Cpd ; artha artha NOUN Cpd ; pratyayānām pratyaya NOUN Gen,Masc,Pl
+itaretarādhyāsāt	itaretara itaretara PRON Cpd ; adhyāsāt adhyāsa NOUN Abl,Masc,Sg
+saṅkaras	saṅkaraḥ saṃkara NOUN Nom,Masc,Sg
+tatpravibhāgasaṃyamāt	tat tad PRON Cpd ; pravibhāga pravibhāga NOUN Cpd ; saṃyamāt saṃyama NOUN Abl,Masc,Sg
+sarvabhūtarutajñānam	sarva sarva PRON Cpd ; bhūta bhūta NOUN Cpd ; ruta ruta NOUN Cpd ; jñānam jñāna NOUN Nom,Neut,Sg
+
+= 3.19
+pratyayasya	pratyayasya pratyaya NOUN Gen,Masc,Sg
+paracittajñānam	para para PRON Cpd ; citta citta NOUN Cpd ; jñānam jñāna NOUN Nom,Neut,Sg
+
+= 3.20
+na	na na PART -
+ca	ca ca CONJ -
+tat	tat tad PRON Nom,Neut,Sg
+sālambanaṃ	sālambanam sālambana ADJ Nom,Neut,Sg
+tasyāviṣayībhūtatvāt	tasya tad PRON Gen,Masc,Sg ; a a PART - ; viṣayībhūta viṣayībhū VERB Cpd,Part,Past ; tvāt tva NOUN Abl,Neut,Sg
+
+= 3.21
+kāyarūpasaṃyamāt	kāya kāya NOUN Cpd ; rūpa rūpa NOUN Cpd ; saṃyamāt saṃyama NOUN Abl,Masc,Sg
+tadgrāhyaśaktistambhe	tad tad PRON Cpd ; grāhya grāhya ADJ Cpd ; śakti śakti NOUN Cpd ; stambhe stambha NOUN Loc,Masc,Sg
+cakṣuḥprakāśāsaṃprayoge	cakṣuḥ cakṣus NOUN Cpd ; prakāśa prakāśa NOUN Cpd ; a a PART - ; saṃprayoge saṃprayoga NOUN Loc,Masc,Sg
+'ntardhānam	antardhānam antardhāna NOUN Nom,Neut,Sg
+
+= 3.22
+etena	etena etad PRON Ins,Neut,Sg
+śabdādyantardhānam	śabda śabda NOUN Cpd ; ādi ādi NOUN Cpd ; antardhānam antardhāna NOUN Nom,Neut,Sg
+uktam	uktam vac VERB Nom,Neut,Sg,Part,Past
+
+= 3.23
+sopakramaṃ	sopakramam sopakrama ADJ Nom,Neut,Sg
+nirupakramaṃ	nirupakramam nirupakrama ADJ Nom,Neut,Sg
+ca	ca ca CONJ -
+karma	karma karman NOUN Nom,Neut,Sg
+tatsaṃyamād	tat tad PRON Cpd ; saṃyamāt saṃyama NOUN Abl,Masc,Sg
+aparāntajñānam	aparānta aparānta NOUN Cpd ; jñānam jñāna NOUN Nom,Neut,Sg
+ariṣṭebhyo	ariṣṭebhyaḥ ariṣṭa NOUN Abl,Neut,Pl
+vā	vā vā CONJ -
+
+= 3.24
+maitryādiṣu	maitrī maitrī NOUN Cpd ; ādiṣu ādi NOUN Loc,Masc,Pl
+balāni	balāni bala NOUN Nom,Neut,Pl
+
+= 3.25
+baleṣu	baleṣu bala NOUN Loc,Neut,Pl
+hastibalādīni	hasti hastin NOUN Cpd ; bala bala NOUN Cpd ; ādīni ādi NOUN Nom,Neut,Pl
+
+= 3.26
+pravṛttyālokanyāsāt	pravṛtti pravṛtti NOUN Cpd ; āloka āloka NOUN Cpd ; nyāsāt nyāsa NOUN Abl,Masc,Sg
+sūkṣmavyavahitaviprakṛṣṭajñānam	sūkṣma sūkṣma ADJ Cpd ; vyavahita vyavahita ADJ Cpd ; viprakṛṣṭa viprakṛṣṭa ADJ Cpd ; jñānam jñāna NOUN Nom,Neut,Sg
+
+= 3.27
+bhuvanajñānaṃ	bhuvana bhuvana NOUN Cpd ; jñānam jñāna NOUN Nom,Neut,Sg
+sūrye	sūrye sūrya NOUN Loc,Masc,Sg
+saṃyamāt	saṃyamāt saṃyama NOUN Abl,Masc,Sg
+
+= 3.28
+candre	candre candra NOUN Loc,Masc,Sg
+tārāvyūhajñānam	tārā tārā NOUN Cpd ; vyūha vyūha NOUN Cpd ; jñānam jñāna NOUN Nom,Neut,Sg
+
+= 3.29
+dhruve	dhruve dhruva NOUN Loc,Masc,Sg
+tadgatijñānam	tad tad PRON Cpd ; gati gati NOUN Cpd ; jñānam jñāna NOUN Nom,Neut,Sg
+
+= 3.30
+nābhicakre	nābhi nābhi NOUN Cpd ; cakre cakra NOUN Loc,Neut,Sg
+kāyavyūhajñānam	kāya kāya NOUN Cpd ; vyūha vyūha NOUN Cpd ; jñānam jñāna NOUN Nom,Neut,Sg
+
+= 3.31
+kaṇṭhakūpe	kaṇṭha kaṇṭha NOUN Cpd ; kūpe kūpa NOUN Loc,Masc,Sg
+kṣutpipāsānivṛttiḥ	kṣut kṣudh NOUN Cpd ; pipāsā pipāsā NOUN Cpd ; nivṛttiḥ nivṛtti NOUN Nom,Fem,Sg
+
+= 3.32
+kūrmanāḍyāṃ	kūrma kūrma NOUN Cpd ; nāḍyām nāḍī NOUN Loc,Fem,Sg
+sthairyam	sthairyam sthairya NOUN Nom,Neut,Sg
+
+= 3.33
+mūrdhajyotiṣi	mūrdha mūrdhan NOUN Cpd ; jyotiṣi jyotis NOUN Loc,Neut,Sg
+siddhadarśanam	siddha siddha NOUN Cpd ; darśanam darśana NOUN Nom,Neut,Sg
+
+= 3.34
+prātibhād	prātibhāt prātibha NOUN Abl,Neut,Sg
+vā	vā vā CONJ -
+sarvam	sarvam sarva PRON Nom,Neut,Sg
+
+= 3.35
+hṛdaye	hṛdaye hṛdaya NOUN Loc,Neut,Sg
+cittasaṃvit	citta citta NOUN Cpd ; saṃvit saṃvid NOUN Nom,Fem,Sg
+
+= 3.55
+tārakaṃ	tārakam tāraka ADJ Nom,Neut,Sg
+sarvaviṣayaṃ	sarva sarva PRON Cpd ; viṣayam viṣaya NOUN Nom,Neut,Sg
+sarvathāviṣayam	sarvathā sarvathā ADV Cpd ; viṣayam viṣaya NOUN Nom,Neut,Sg
+akramañ	akramam akrama ADJ Nom,Neut,Sg
+ceti	ca ca CONJ - ; iti iti PART -
+vivekajaṃ	viveka viveka NOUN Cpd ; jam ja ADJ Nom,Neut,Sg
+jñānam	jñānam jñāna NOUN Nom,Neut,Sg
+
+# the corpus has su + ābhāsa; svābhāsa is sva + ābhāsa, "self-luminous"
+= 4.18
+na	na na PART -
+tat	tat tad PRON Nom,Neut,Sg
+svābhāsaṃ	sva sva ADJ Cpd ; ābhāsam ābhāsa NOUN Nom,Neut,Sg
+dṛśyatvāt	dṛśya dṛś VERB Cpd,Gdv ; tvāt tva NOUN Abl,Neut,Sg
+
+= 4.20
+cittāntaradṛśye	citta citta NOUN Cpd ; antara antara ADJ Cpd ; dṛśye dṛś VERB Loc,Neut,Sg,Gdv
+buddhibuddher	buddhi buddhi NOUN Cpd ; buddheḥ buddhi NOUN Gen,Fem,Sg
+atiprasaṅgaḥ	atiprasaṅgaḥ atiprasaṅga NOUN Nom,Masc,Sg
+smṛtisaṅkaraś	smṛti smṛti NOUN Cpd ; saṅkaraḥ saṃkara NOUN Nom,Masc,Sg
+ca	ca ca CONJ -
+
+= 4.21
+citer	citeḥ citi#51350 NOUN Gen,Fem,Sg
+apratisaṃkramāyās	apratisaṃkramāyāḥ apratisaṃkrama ADJ Gen,Fem,Sg
+tadākārāpattau	tad tad PRON Cpd ; ākāra ākāra NOUN Cpd ; āpattau āpatti NOUN Loc,Fem,Sg
+svabuddhisaṃvedanam	sva sva ADJ Cpd ; buddhi buddhi NOUN Cpd ; saṃvedanam saṃvedana NOUN Nom,Neut,Sg
+
+= 4.22
+draṣṭṛdṛśyoparaktaṃ	draṣṭṛ draṣṭṛ NOUN Cpd ; dṛśya dṛś VERB Cpd,Gdv ; uparaktam uparakta ADJ Nom,Neut,Sg
+cittaṃ	cittam citta NOUN Nom,Neut,Sg
+sarvārtham	sarva sarva PRON Cpd ; artham artha NOUN Nom,Neut,Sg
+
+= 4.23
+tad	tat tad PRON Nom,Neut,Sg
+asaṃkhyeyavāsanābhiś	asaṃkhyeya asaṃkhyeya ADJ Cpd ; vāsanābhiḥ vāsanā#46967 NOUN Ins,Fem,Pl
+citram	citram citra ADJ Nom,Neut,Sg
+api	api api PART -
+parārthaṃ	para para PRON Cpd ; artham artha NOUN Nom,Neut,Sg
+saṃhatyakāritvāt	saṃhatya saṃhan VERB Cpd ; kāritvāt kāritva NOUN Abl,Neut,Sg
+
+= 4.24
+viśeṣadarśina	viśeṣa viśeṣa NOUN Cpd ; darśinaḥ darśin ADJ Gen,Masc,Sg
+ātmabhāvabhāvanāvinivṛttiḥ	ātma ātman NOUN Cpd ; bhāva bhāva NOUN Cpd ; bhāvanā bhāvanā NOUN Cpd ; vinivṛttiḥ vinivṛtti NOUN Nom,Fem,Sg
+
+= 4.25
+tadā	tadā tadā ADV -
+vivekanimnaṃ	viveka viveka NOUN Cpd ; nimnam nimna ADJ Nom,Neut,Sg
+kaivalyaprāgbhāvaṃ	kaivalya kaivalya NOUN Cpd ; prāgbhāvam prāgbhāva NOUN Nom,Neut,Sg
+cittam	cittam citta NOUN Nom,Neut,Sg
+
+= 4.26
+tacchidreṣu	tat tad PRON Cpd ; chidreṣu chidra NOUN Loc,Neut,Pl
+pratyayāntarāṇi	pratyaya pratyaya NOUN Cpd ; antarāṇi antara ADJ Nom,Neut,Pl
+saṃskārebhyaḥ	saṃskārebhyaḥ saṃskāra NOUN Abl,Masc,Pl
+
+= 4.27
+hānam	hānam hāna NOUN Nom,Neut,Sg
+eṣāṃ	eṣām idam PRON Gen,Masc,Pl
+kleśavad	kleśa kleśa NOUN Cpd ; vat vat PART -
+uktam	uktam vac VERB Nom,Neut,Sg,Part,Past
+
+= 4.28
+prasaṃkhyāne	prasaṃkhyāne prasaṃkhyāna NOUN Loc,Neut,Sg
+'py	api api PART -
+akusīdasya	akusīdasya akusīda ADJ Gen,Masc,Sg
+sarvathā	sarvathā sarvathā ADV -
+vivekakhyāter	viveka viveka NOUN Cpd ; khyāteḥ khyāti NOUN Gen,Fem,Sg
+dharmameghaḥ	dharma dharma NOUN Cpd ; meghaḥ megha NOUN Nom,Masc,Sg
+samādhiḥ	samādhiḥ samādhi NOUN Nom,Masc,Sg
+
+= 4.29
+tataḥ	tataḥ tatas ADV -
+kleśakarmanivṛttiḥ	kleśa kleśa NOUN Cpd ; karma karman NOUN Cpd ; nivṛttiḥ nivṛtti NOUN Nom,Fem,Sg
+
+= 4.31
+tataḥ	tataḥ tatas ADV -
+kṛtārthānāṃ	kṛta kṛ VERB Cpd,Part,Past ; arthānām artha NOUN Gen,Masc,Pl
+pariṇāmakramasamāptir	pariṇāma pariṇāma NOUN Cpd ; krama krama NOUN Cpd ; samāptiḥ samāpti NOUN Nom,Fem,Sg
+guṇānām	guṇānām guṇa NOUN Gen,Masc,Pl
+
+= 4.32
+kṣaṇapratiyogī	kṣaṇa kṣaṇa NOUN Cpd ; pratiyogī pratiyogin ADJ Nom,Masc,Sg
+pariṇāmāparāntanirgrāhyaḥ	pariṇāma pariṇāma NOUN Cpd ; aparānta aparānta NOUN Cpd ; nirgrāhyaḥ nirgrāhya ADJ Nom,Masc,Sg
+kramaḥ	kramaḥ krama NOUN Nom,Masc,Sg
+
+= 4.33
+puruṣārthaśūnyānāṃ	puruṣa puruṣa NOUN Cpd ; artha artha NOUN Cpd ; śūnyānām śūnya ADJ Gen,Masc,Pl
+guṇānāṃ	guṇānām guṇa NOUN Gen,Masc,Pl
+pratiprasavaḥ	pratiprasavaḥ pratiprasava NOUN Nom,Masc,Sg
+kaivalyaṃ	kaivalyam kaivalya NOUN Nom,Neut,Sg
+svarūpapratiṣṭhā	sva sva ADJ Cpd ; rūpa rūpa NOUN Cpd ; pratiṣṭhā pratiṣṭhā NOUN Nom,Fem,Sg
+vā	vā vā CONJ -
+citiśakter	citi citi#51350 NOUN Cpd ; śakteḥ śakti NOUN Gen,Fem,Sg
+iti	iti iti PART -
+
+# Below: sutras the corpus analyses in full but with a wrong form, which the padachheda would
+# show: i-stem ablatives as -yāḥ (khyātyāḥ for khyāteḥ), vidvasaḥ for viduṣaḥ, pathī for
+# panthāḥ, svarūpaḥ for svarūpataḥ, mahā-tva for mahat-tva, saṃyamān for saṃyamāt. Where
+# Vivekananda's text differs from the corpus's (4.15 vibhaktaḥ, 2.28 ā), his is followed.
+
+= 1.16
+tatparaṃ	tat tad PRON Nom,Neut,Sg ; param para PRON Nom,Neut,Sg
+puruṣakhyāter	puruṣa puruṣa NOUN Cpd ; khyāteḥ khyāti NOUN Abl,Fem,Sg
+guṇavaitṛṣṇyam	guṇa guṇa NOUN Cpd ; vaitṛṣṇyam vaitṛṣṇya NOUN Nom,Neut,Sg
+
+= 1.40
+paramāṇuparamamahattvānto	paramāṇu paramāṇu NOUN Cpd ; parama parama ADJ Cpd ; mahat mahat ADJ Cpd ; tva tva NOUN Cpd ; antaḥ anta NOUN Nom,Masc,Sg
+'sya	asya idam PRON Gen,Masc,Sg
+vaśīkāraḥ	vaśīkāraḥ vaśīkāra NOUN Nom,Masc,Sg
+
+= 2.9
+svarasavāhī	sva sva ADJ Cpd ; rasa rasa NOUN Cpd ; vāhī vāhin ADJ Nom,Masc,Sg
+viduṣo	viduṣaḥ vidvas ADJ Gen,Masc,Sg
+'pi	api api PART -
+tathārūḍho	tathā tathā ADV - ; ārūḍhaḥ āruh VERB Nom,Masc,Sg,Part,Past
+'bhiniveśaḥ	abhiniveśaḥ abhiniveśa NOUN Nom,Masc,Sg
+
+= 2.25
+tadabhāvāt	tad tad PRON Cpd ; abhāvāt abhāva NOUN Abl,Masc,Sg
+saṃyogābhāvo	saṃyoga saṃyoga NOUN Cpd ; abhāvaḥ abhāva NOUN Nom,Masc,Sg
+hānaṃ	hānam hāna NOUN Nom,Neut,Sg
+taddṛśeḥ	tad tad PRON Cpd ; dṛśeḥ dṛśi NOUN Gen,Fem,Sg
+kaivalyam	kaivalyam kaivalya NOUN Nom,Neut,Sg
+
+= 2.28
+yogāṅgānuṣṭhānād	yogāṅga yogāṅga NOUN Cpd ; anuṣṭhānāt anuṣṭhāna NOUN Abl,Neut,Sg
+aśuddhikṣaye	aśuddhi aśuddhi NOUN Cpd ; kṣaye kṣaya NOUN Loc,Masc,Sg
+jñānadīptir	jñāna jñāna NOUN Cpd ; dīptiḥ dīpti NOUN Nom,Fem,Sg
+ā	ā ā PART -
+vivekakhyāteḥ	viveka viveka NOUN Cpd ; khyāteḥ khyāti NOUN Abl,Fem,Sg
+
+= 3.43
+kāyākāśayoḥ	kāya kāya NOUN Cpd ; ākāśayoḥ ākāśa NOUN Gen,Neut,Du
+sambandhasaṃyamāl	sambandha sambandha NOUN Cpd ; saṃyamāt saṃyama NOUN Abl,Masc,Sg
+laghutūlasamāpatteś	laghu laghu ADJ Cpd ; tūla tūla NOUN Cpd ; samāpatteḥ samāpatti NOUN Abl,Fem,Sg
+cākāśagamanam	ca ca CONJ - ; ākāśagamanam ākāśagamana NOUN Nom,Neut,Sg
+
+= 4.12
+atītānāgataṃ	atīta atīta ADJ Cpd ; anāgatam anāgata ADJ Nom,Neut,Sg
+svarūpato	svarūpataḥ svarūpatas ADV -
+'sty	asti as VERB Pres,Ind,3,Sg
+adhvabhedād	adhva adhvan NOUN Cpd ; bhedāt bheda NOUN Abl,Masc,Sg
+dharmāṇām	dharmāṇām dharma NOUN Gen,Masc,Pl
+
+= 4.15
+vastusāmye	vastu vastu NOUN Cpd ; sāmye sāmya NOUN Loc,Neut,Sg
+cittabhedāt	citta citta NOUN Cpd ; bhedāt bheda NOUN Abl,Masc,Sg
+tayor	tayoḥ tad PRON Gen,Neut,Du
+vibhaktaḥ	vibhaktaḥ vibhaj VERB Nom,Masc,Sg,Part,Past
+panthāḥ	panthāḥ pathin NOUN Nom,Masc,Sg
