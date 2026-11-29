@@ -1,123 +1,0 @@
-V	bg	7.2		I will declare to thee this knowledge and wisdom in its completeness, which, having known, there is nothing more here needeth to be known.		ज्ञानंतेऽहंसविज्ञानमिदंवक्ष्याम्यशेषतः~।यज्ज्ञात्वानेहभूयोऽन्यज्ज्ञातव्यमवशिष्यते~॥ २ ॥	7
-T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्11knowledge29
-T	तेऽहं	तेfor youअहम्I	ते73you9अहम्21I2
-T	सविज्ञानमिदं	सwithविज्ञानम्realizationइदम्this	स3with114विज्ञानम्11comprehension559इदम्24this28
-T	वक्ष्याम्यशेषतः	वक्ष्यामिI will sayअशेषतःfully	वक्ष्यामि88teach11अशेषतः3wholly649
-T	यज्ज्ञात्वा	यत्whichज्ञात्वाhaving known	यत्24which5ज्ञात्वा14know34
-T	नेह	नnotइहhere	न1not0इह3in this world69
-T	भूयोऽन्यज्ज्ञातव्यमवशिष्यते	भूयःagainअन्यत्otherज्ञातव्यम्to be knownअवशिष्यतेis remained	भूयः3further212अन्यत्17other50ज्ञातव्यम्59know34अवशिष्यते37remain1260
-V	bg	7.3		Among thousands of men scarce one striveth for perfection; of the successful strivers scarce one knoweth Me in essence.		मनुष्याणांसहस्रेषुकश्चिद्यततिसिद्धये~।यततामपिसिद्धानांकश्चिन्मांवेत्तितत्त्वतः~॥ ३ ॥	9
-T	मनुष्याणां	मनुष्याणाम्of humans	मनुष्याणाम्47man457
-T	सहस्रेषु	सहस्रेषुthousand	सहस्रेषु256thousand1584
-T	कश्चिद्यतति	कश्चित्someoneयततिstrives	कश्चित्10any(a)200यतति7strive250
-T	सिद्धये	सिद्धयेfor success	सिद्धये130perfection108
-T	यततामपि	यतताम्strivingअपिalso	यतताम्124strive250अपि1even6
-T	सिद्धानां	सिद्धानाम्succeeded	सिद्धानाम्154succeed1589
-T	कश्चिन्मां	कश्चित्someoneमाम्me	कश्चित्10any(a)200माम्38I2
-T	वेत्ति	वेत्तिknows	वेत्ति7know26
-T	तत्त्वतः	तत्त्वतःfrom truth	तत्त्वतः43truth144
-V	bg	7.4		Earth, water, fire, air, ether, Mind, and Reason also and Egoism - these are the eightfold division of My nature.	Manah.Buddhi.Ahankâra.Prakriti, matter in the widest sense of the term, including all that has extension. The "Higher Prakriti," of the next verse, is sometimes called Daivîprakriti, the Light of the Logos.	भूमिरापोऽनलोवायुःखंमनोबुद्धिरेवच~।अहङ्कारइतीयंमेभिन्नाप्रकृतिरष्टधा~॥ ४ ॥	11
-T	भूमिरापोऽनलो	भूमिःearthआपःwatersअनलःfire	भूमिः12earth554आपः69water647अनलः2fire1223
-T	वायुः	वायुःwind	वायुः2wind384
-T	खं	खम्âkâsha	खम्5âkâsha1326
-T	मनो	मनःmind	मनः5mind32
-T	बुद्धिरेव	बुद्धिःintellectएवindeed	बुद्धिः12Buddhi42एव1indeed4
-T	च	चand	च4and1
-T	अहङ्कार	अहंकारःegoism	अहंकारः2Ahamkâra240
-T	इतीयं	इतिthusइयम्this	इति1so17इयम्63this16
-T	मे	मेmy	मे23I2
-T	भिन्ना	भिन्नाdivided	भिन्ना85divide551
-T	प्रकृतिरष्टधा	प्रकृतिःnatureअष्टधाeightfold	प्रकृतिः12nature78अष्टधा3eightfold1794
-V	bg	7.5		This the inferior. Know My other nature, the higher, the life-element, O mighty-armed, by which the universe is upheld.	Prakriti, matter in the widest sense of the term, including all that has extension. The "Higher Prakriti," of the next verse, is sometimes called Daivîprakriti, the Light of the Logos.	अपरेयमितस्त्वन्यांप्रकृतिंविद्धिमेपराम्~।जीवभूतांमहाबाहोययेदंधार्यतेजगत्~॥ ५ ॥	10
-T	अपरेयमितस्त्वन्यां	अपराotherइयम्thisइतःfrom henceतुbutअन्याम्other	अपरा63168इयम्6316इतः3882तु123अन्याम्7450
-T	प्रकृतिं	प्रकृतिम्nature	प्रकृतिम्36nature78
-T	विद्धि	विद्धिknow!	विद्धि26know26
-T	मे	मेmy	मे23I2
-T	पराम्	पराम्supreme	पराम्74highest30
-T	जीवभूतां	जीव-भूताम्soul-been	जीव0life478भूताम्207become20
-T	महाबाहो	महा-बाहोO mighty-armed	महा8large31बाहो16arm145
-T	ययेदं	ययाby whomइदम्this	यया97which5इदम्17this28
-T	धार्यते	धार्यतेis held	धार्यते37sustain372
-T	जगत्	जगत्world	जगत्5universe118
-V	bg	7.6		Know this to be the womb of all beings. I am the source of the forthgoing of the whole universe and likewise the place of its dissolving.		एतद्योनीनिभूतानिसर्वाणीत्युपधारय~।अहंकृत्स्नस्यजगतःप्रभवःप्रलयस्तथा~॥ ६ ॥	8
-T	एतद्योनीनि	एतद्-योनीनिthis-wombs	एतत्13this22योनीनि50birthplace291
-T	भूतानि	भूतानिbeings	भूतानि50being35
-T	सर्वाणीत्युपधारय	सर्वाणिallइतिthusउपधारयlearn!	सर्वाणि137all(a)24इति1so17उपधारय26learn1294
-T	अहं	अहम्I	अहम्21I2
-T	कृत्स्नस्य	कृत्स्नस्यwhole	कृत्स्नस्य128entire273
-T	जगतः	जगतःof world	जगतः60universe118
-T	प्रभवः	प्रभवःorigin	प्रभवः2origin451
-T	प्रलयस्तथा	प्रलयःdissolutionतथाlikewise	प्रलयः2annihilation548तथा3and25
-V	bg	7.7		There is naught whatsoever higher than I, O Dhananjaya. All this is threaded on Me, as rows of pearls on a string.		मत्तःपरतरंनान्यत्किञ्चिदस्तिधनञ्जय~।मयिसर्वमिदंप्रोतंसूत्रेमणिगणाइव~॥ ७ ॥	10
-T	मत्तः	मत्तःfrom me	मत्तः119I2
-T	परतरं	परतरम्higher	परतरम्18higher2829
-T	नान्यत्किञ्चिदस्ति	नnotअन्यत्otherकिंचित्someoneअस्तिis	न1not0अन्यत्17other50किंचित्17any(a)57अस्ति7exist12
-T	धनञ्जय	धनंजयO Dhananjaya	धनंजय16Arjuna304
-T	मयि	मयिin me	मयि61I2
-T	सर्वमिदं	सर्वम्allइदम्this	सर्वम्17all(a)24इदम्17this28
-T	प्रोतं	प्रोतम्woven	प्रोतम्29weave1447
-T	सूत्रे	सूत्रेin thread	सूत्रे27thread3393
-T	मणिगणा	मणि-गणाःjewel-hosts	मणि0jewel1641गणाः20set673
-T	इव	इवlike	इव1like47
-V	bg	7.8		I the sapidity in waters, O son of Kuntî, I the radiance in moon and sun; the Word of Power in all the Vedas, sound in ether, and virility in men;	The Pranava, the Aum.	रसोऽहमप्सुकौन्तेयप्रभाऽस्मिशशिसूर्ययोः~।प्रणवःसर्ववेदेषुशब्दःखेपौरुषंनृषु~॥ ८ ॥	10
-T	रसोऽहमप्सु	रसःtasteअहम्Iअप्सुin waters	रसः2liquid460अहम्212अप्सु117water647
-T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेय16Arjuna90
-T	प्रभाऽस्मि	प्रभाlightअस्मिI am	प्रभा12light1879अस्मि39be12
-T	शशिसूर्ययोः	शशि-सूर्ययोःin moon-suns	शशि0moon1023सूर्ययोः139sun1036
-T	प्रणवः	प्रणवःOm	प्रणवः2Om1439
-T	सर्ववेदेषु	सर्व-वेदेषुin all-Vedas	सर्व13all(a)19वेदेषु58Veda294
-T	शब्दः	शब्दःsound	शब्दः2sound1022
-T	खे	खेin âkâsha	खे27âkâsha1326
-T	पौरुषं	पौरुषम्manhood	पौरुषम्5manhood1436
-T	नृषु	नृषुin men	नृषु58man1416
-V	bg	7.9		The pure fragrance of earths and the brilliance in fire am I; the life in all beings am I, and the austerity in ascetics.		पुण्योगन्धःपृथिव्यांचतेजश्चास्मिविभावसौ~।जीवनंसर्वभूतेषुतपश्चास्मितपस्विषु~॥ ९ ॥	10
-T	पुण्यो	पुण्यःholy	पुण्यः6pleasant697
-T	गन्धः	गन्धःfragrance	गन्धः2smell1330
-T	पृथिव्यां	पृथिव्याम्in earth	पृथिव्याम्66earth954
-T	च	चand	च4and1
-T	तेजश्चास्मि	तेजःsplendourचandअस्मिI am	तेजः5luminosity189च4and1अस्मि39be12
-T	विभावसौ	विभावसौin fire	विभावसौ22fire3163
-T	जीवनं	जीवनम्life	जीवनम्5life1351
-T	सर्वभूतेषु	सर्व-भूतेषुin all-beings	सर्व13all(a)19भूतेषु58being35
-T	तपश्चास्मि	तपःausterityचandअस्मिI am	तपः5penance71च4and1अस्मि39be12
-T	तपस्विषु	तपस्विषुin ascetics	तपस्विषु58ascetic1356
-V	bg	7.10		Know Me, O Pârtha! as the eternal seed of all beings. I am the Reason of the Reason-endowed, the splendour of splendid things am I.	Buddhi.Buddhi.	बीजंमांसर्वभूतानांविद्धिपार्थसनातनम्~।बुद्धिर्बुद्धिमतामस्मितेजस्तेजस्विनामहम्~॥ १० ॥	8
-T	बीजं	बीजम्seed	बीजम्11seed714
-T	मां	माम्me	माम्38I2
-T	सर्वभूतानां	सर्व-भूतानाम्of all-beings	सर्व13all(a)19भूतानाम्47being35
-T	विद्धि	विद्धिknow!	विद्धि26know26
-T	पार्थ	पार्थO son of Pritha	पार्थ16Arjuna52
-T	सनातनम्	सनातनम्eternal	सनातनम्30everlasting343
-T	बुद्धिर्बुद्धिमतामस्मि	बुद्धिःintellectबुद्धिमताम्wiseअस्मिI am	बुद्धिः12intelligence42बुद्धिमताम्75intelligent715अस्मि39be12
-T	तेजस्तेजस्विनामहम्	तेजःsplendourतेजस्विनाम्brilliantअहम्I	तेजः5brilliance189तेजस्विनाम्75brilliant1360अहम्21I2
-V	bg	7.11		And I the strength of the strong, devoid of desire and passion. In beings I am desire not contrary to duty, O Lord of the Bharatas.	Dharma.	बलंबलवतामस्मिकामरागविवर्जितम्~।धर्माविरुद्धोभूतेषुकामोऽस्मिभरतर्षभ~॥ ११ ॥	7
-T	बलं	बलम्strength	बलम्5strength285
-T	बलवतामस्मि	बलवताम्strongचandअहम्I	बलवताम्75strong1458च4and1अहम्21I2
-T	कामरागविवर्जितम्	काम-राग-विवर्जितम्desire-passion-avoided	काम0desire112राग0passion201विवर्जितम्29get rid of741
-T	धर्माविरुद्धो	धर्म-अविरुद्धःdharma-compatible	धर्म0Dharma164अविरुद्धः6compatible2335
-T	भूतेषु	भूतेषुin beings	भूतेषु58being35
-T	कामोऽस्मि	कामःdesireअस्मिI am	कामः2desire92अस्मि39be12
-T	भरतर्षभ	भरत-ऋषभO best of the Bharatas	भरत0Bhârata262ऋषभ16best302
-V	bg	7.12		The natures that are harmonious, active, slothful, these know as from Me; not I in them, but they in me.	Sattvic, rajasic, tamasic, that is, those in whom one of the three qualities, Sattva, Rajah, Tamah, predominates.	येचैवसात्त्विकाभावाराजसास्तामसाश्चये~।मत्तएवेतितान्विद्धिनत्वहंतेषुतेमयि~॥ १२ ॥	14
-T	ये	येwho	ये31who5
-T	चैव	चandएवindeed	च4and1एव1indeed4
-T	सात्त्विका	सात्त्विकाःpure	सात्त्विकाः28good179
-T	भावा	भावाःstates	भावाः20state54
-T	राजसास्तामसाश्च	राजसाःpassionateतामसाःdullचand	राजसाः28râjasa157तामसाः28tâmasa170च4and1
-T	ये	येwho	ये31which5
-T	मत्त	मत्तःfrom me	मत्तः119I2
-T	एवेति	एवindeedइतिthus	एव1indeed4इति1so17
-T	तान्विद्धि	तान्themविद्धिknow!	तान्68this3विद्धि26know26
-T	न	नnot	न1not0
-T	त्वहं	तुbutअहम्I	तु1but23अहम्21I2
-T	तेषु	तेषुin them	तेषु114this3
-T	ते	तेthey	ते31this3
-T	मयि	मयिin me	मयि61I2
-V	bg	7.13		All this world, deluded by these natures made by the three qualities, knoweth not Me, above these, imperishable.	Gunas.	त्रिभिर्गुणमयैर्भावैरेभिःसर्वमिदंजगत्~।मोहितंनाभिजानातिमामेभ्यःपरमव्ययम्~॥ १३ ॥	7
-T	त्रिभिर्गुणमयैर्भावैरेभिः	त्रिभिःthreeगुण-मयैःquality-made ofभावैःwith statesएभिःby these	त्रिभिः202three321गुण0guna109मयैः92consisting of289भावैः70state54एभिः108this16
-T	सर्वमिदं	सर्वम्allइदम्this	सर्वम्17whole24इदम्17this28
-T	जगत्	जगत्world	जगत्5universe118
-T	मोहितं	मोहितम्deluded	मोहितम्29confuse983
-T	नाभिजानाति	नnotअभिजानातिknows	न1not0अभिजानाति7know503
-T	मामेभ्यः	माम्meएभ्यःfrom these	माम्38I2एभ्यः185this16
-T	परमव्ययम्	परम्supremeअव्ययम्imperishable	परम्46better30अव्ययम्33imperishable94

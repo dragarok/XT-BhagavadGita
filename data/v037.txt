@@ -1,123 +1,0 @@
-V	bg	11.26		The sons of Dhriitarâshtra, and with them The multitude of all these kings of earth, Bhîshma, and Drona, Sûta's royal son, And all the noblest warriors of our hosts,		अमीचत्वांधृतराष्ट्रस्यपुत्राःसर्वेसहैवावनिपालसङ्घैः~।भीष्मोद्रोणःसूतपुत्रस्तथाऽसौसहास्मदीयैरपियोधमुख्यैः~॥ २६ ॥	12
-T	अमी	अमीthose	अमी31185
-T	च	चand	च41
-T	त्वां	त्वाम्you	त्वाम्389
-T	धृतराष्ट्रस्य	धृतराष्ट्रस्यof Dhritarashtra	धृतराष्ट्रस्य321383
-T	पुत्राः	पुत्राःsons	पुत्राः20329
-T	सर्वे	सर्वेall	सर्वे3124
-T	सहैवावनिपालसङ्घैः	सहwithएवindeedअवनिपाल-संघैःwith king-hosts	सह3418एव14अवनिपाल01642संघैः70470
-T	भीष्मो	भीष्मःBhishma	भीष्मः2553
-T	द्रोणः	द्रोणःDrona	द्रोणः2924
-T	सूतपुत्रस्तथाऽसौ	सूतपुत्रःson of a chiefतथाlikewiseअसौthat	सूतपुत्रः23392तथा325असौ10185
-T	सहास्मदीयैरपि	सहwithअस्मदीयैःourअपिalso	सह3418अस्मदीयैः922373अपि16
-T	योधमुख्यैः	योध-मुख्यैःfighter-being in	योध01055मुख्यैः921479
-V	bg	11.27		Into Thy gaping mouths they hurrying rush, Tremendous-toothed and terrible to see; Some caught within the gaps between Thy teeth Are seen, their heads to powder crushed and ground.		वक्त्राणितेत्वरमाणाविशन्तिदंष्ट्राकरालानिभयानकानि~।केचिद्विलग्नादशनान्तरेषुसंदृश्यन्तेचूर्णितैरुत्तमाङ्गैः~॥ २७ ॥	10
-T	वक्त्राणि	वक्त्राणिmouths	वक्त्राणि55728
-T	ते	तेyour	ते239
-T	त्वरमाणा	त्वरमाणाःhurrying	त्वरमाणाः822673
-T	विशन्ति	विशन्तिenter	विशन्ति25252
-T	दंष्ट्राकरालानि	दंष्ट्रा-करालानिtusk-dreadful	दंष्ट्रा0916करालानि98893
-T	भयानकानि	भयानकानिfearful	भयानकानि982975
-T	केचिद्विलग्ना	केचित्someoneविलग्नाःhanged to	केचित्3157विलग्नाः483175
-T	दशनान्तरेषु	दशन-अन्तरेषुin tooth-inners	दशन0tooth1683अन्तरेषु67646
-T	संदृश्यन्ते	संदृश्यन्तेare seen together	संदृश्यन्ते1473286
-T	चूर्णितैरुत्तमाङ्गैः	चूर्णितैःreduced to powderउत्तमाङ्गैःwith heads	चूर्णितैः1812625उत्तमाङ्गैः77head2443
-V	bg	11.28		As river-floods impetuously rush, Hurling their waters into ocean's lap, So fling themselves into Thy flaming mouths, In haste, these mighty men, these lords of earth.		यथानदीनांबहवोऽम्बुवेगाःसमुद्रमेवाभिमुखाद्रवन्ति~।तथातवामीनरलोकवीराःविशन्तिवक्त्राण्यभिविज्वलन्ति~॥ २८ ॥	10
-T	यथा	यथाas	यथा149
-T	नदीनां	नदीनाम्of flowing waters	नदीनाम्1162746
-T	बहवोऽम्बुवेगाः	बहवःmanyअम्बु-वेगाःwater-impulses	बहवः28225अम्बु02123वेगाः20746
-T	समुद्रमेवाभिमुखा	समुद्रम्seaएवindeedअभिमुखाःwith the face directed	समुद्रम्91576एव14अभिमुखाः282290
-T	द्रवन्ति	द्रवन्तिrun	द्रवन्ति251373
-T	तथा	तथाlikewise	तथा325
-T	तवामी	तवyourअमीthose	तव239अमी31185
-T	नरलोकवीराः	नर-लोक-वीराःman-world-men	नर0591लोक0197वीराः201529
-T	विशन्ति	विशन्तिenter	विशन्ति25252
-T	वक्त्राण्यभिविज्वलन्ति	वक्त्राणिmouthsअभिविज्वलन्तिflaming	वक्त्राणि55728अभिविज्वलन्ति1662293
-V	bg	11.29		As moths with quickened speed will headlong fly Into a flaming light, to fall destroyed, So also these, in haste precipitate, Enter within Thy mouths destroyed to fall.		यथाप्रदीप्तंज्वलनंपतङ्गाःविशन्तिनाशायसमृद्धवेगाः~।तथैवनाशायविशन्तिलोका-स्तवापिवक्त्राणिसमृद्धवेगाः~॥ २९ ॥	14
-T	यथा	यथाas	यथा149
-T	प्रदीप्तं	प्रदीप्तम्flamed forth	प्रदीप्तम्722920
-T	ज्वलनं	ज्वलनम्fire	ज्वलनम्92655
-T	पतङ्गाः	पतंगाःflyings	पतंगाः202828
-T	विशन्ति	विशन्तिenter	विशन्ति25252
-T	नाशाय	नाशायfor loss	नाशाय89325
-T	समृद्धवेगाः	समृद्ध-वेगाःprospered-impulses	समृद्ध191035वेगाः20746
-T	तथैव	तथाlikewiseएवindeed	तथा325एव14
-T	नाशाय	नाशायfor loss	नाशाय89325
-T	विशन्ति	विशन्तिenter	विशन्ति25252
-T	लोका-	लोका-	
-T	स्तवापि	लोकाःworldsतवyourअपिalso	लोकाः2051तव239अपि16
-T	वक्त्राणि	वक्त्राणिmouths	वक्त्राणि55728
-T	समृद्धवेगाः	समृद्ध-वेगाःprospered-impulses	समृद्ध191035वेगाः20746
-V	bg	11.30		On every side, all-swallowing, fiery-tongued, Thou lickest up mankind, devouring all; The glory filleth space: the universe Is burning, Vishnu, with Thy blazing rays.		लेलिह्यसेग्रसमानःसमन्ता-ल्लोकान्समग्रान्वदनैर्ज्वलद्भिः~।तेजोभिरापूर्यजगत्समग्रम्भासस्तवोग्राःप्रतपन्तिविष्णो~॥ ३० ॥	9
-T	लेलिह्यसे	लेलिह्यसेyou are licked frequently	लेलिह्यसे2183086
-T	ग्रसमानः	ग्रसमानःseizing with the mouth	ग्रसमानः402602
-T	समन्ता-	समन्ता-	
-T	ल्लोकान्समग्रान्वदनैर्ज्वलद्भिः	समन्तात्all aroundलोकान्worldsसमग्रान्entireवदनैःwith acts of speakingज्वलद्भिःburning brightly	समन्तात्3784लोकान्4251समग्रान्83758वदनैः773090ज्वलद्भिः2792656
-T	तेजोभिरापूर्य	तेजोभिःwith splendoursआपूर्यhaving filled	तेजोभिः77189आपूर्य142404
-T	जगत्समग्रम्	जगत्worldसमग्रम्entire	जगत्11118समग्रम्30758
-T	भासस्तवोग्राः	भासःlightsतवyourउग्राःfierce	भासः69969तव239उग्राः111884
-T	प्रतपन्ति	प्रतपन्तिgive forth heat	प्रतपन्ति252902
-T	विष्णो	विष्णोO Vishnu	विष्णो161015
-V	bg	11.31		Reveal Thy Self; what awful Form art Thou? I worship Thee! Have mercy, God supreme! Thine inner Being I am fain to know; This Thy forth-streaming Life bewilders me.		आख्याहिमेकोभवानुग्ररूपोनमोऽस्तुतेदेववरप्रसीद~।विज्ञातुमिच्छामिभवन्तमाद्यम्नहिप्रजानामितवप्रवृत्तिम्~॥ ३१ ॥	15
-T	आख्याहि	आख्याहिbehold!	आख्याहि261271
-T	मे	मेfor me	मे732
-T	को	कःwho	कः1027
-T	भवानुग्ररूपो	भवान्you, sirउग्र-रूपःfierce-form	भवान्6287उग्र81154रूपः258
-T	नमोऽस्तु	नमःsalutationअस्तुlet it be	नमः5208अस्तु10412
-T	ते	तेfor you	ते739
-T	देववर	देव-वरO best of gods	देव0233वर161795
-T	प्रसीद	प्रसीदbe gracious!	प्रसीद26452
-T	विज्ञातुमिच्छामि	विज्ञातुम्to understandइच्छामिI desire	विज्ञातुम्57213इच्छामि3988
-T	भवन्तमाद्यम्	भवन्तम्you, sirआद्यम्primal	भवन्तम्33287आद्यम्33511
-T	न	नnot	न10
-T	हि	हिfor	हि121
-T	प्रजानामि	प्रजानामिI wisdom	प्रजानामि391438
-T	तव	तवyour	तव239
-T	प्रवृत्तिम्	प्रवृत्तिम्activity	प्रवृत्तिम्36193
-V	bg	11.32		Time am I, laying desolate the world, Made manifest on earth to slay mankind! Not one of all these warriors ranged for strife Escapeth death; thou shalt alone survive.		श्रीभगवानुवाच~।कालोऽस्मिलोकक्षयकृत्प्रवृद्धोलोकान्समाहर्तुमिहप्रवृत्तः~।ऋतेऽपित्वांनभविष्यन्तिसर्वेयेऽवस्थिताःप्रत्यनीकेषुयोधाः~॥ ३२ ॥	13
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री073भगवान्267उवाच4111
-T	कालोऽस्मि	कालःtimeअस्मिI am	कालः2106अस्मि3912
-T	लोकक्षयकृत्प्रवृद्धो	लोक-क्षय-कृत्world-destruction-makingप्रवृद्धःgrown	लोक0197क्षय0619कृत्6354प्रवृद्धः15962
-T	लोकान्समाहर्तुमिह	लोकान्worldsसमाहर्तुम्to bring togetherइहhere	लोकान्4251समाहर्तुम्573341इह369
-T	प्रवृत्तः	प्रवृत्तःengaged	प्रवृत्तः15379
-T	ऋतेऽपि	ऋतेwithoutअपिalso	ऋते3494अपि16
-T	त्वां	त्वाyou	त्वा389
-T	न	नnot	न10
-T	भविष्यन्ति	भविष्यन्तिwill be	भविष्यन्ति14620
-T	सर्वे	सर्वेall	सर्वे3124
-T	येऽवस्थिताः	येwhoअवस्थिताःsituated	ये315अवस्थिताः48153
-T	प्रत्यनीकेषु	प्रत्यनीकेषुin hostile armies	प्रत्यनीकेषु672913
-T	योधाः	योधाःfighters	योधाः203059
-V	bg	11.33		Therefore stand up! win for thyself renown, Conquer thy foes, enjoy the wealth filled realm, By Me they are already overcome, Be thou the outward cause, left-handed one.		तस्मात्त्वमुत्तिष्ठयशोलभस्वजित्वाशत्रून्भुङ्क्ष्वराज्यंसमृद्धम्~।मयैवैतेनिहताःपूर्वमेवनिमित्तमात्रंभवसव्यसाचिन्~॥ ३३ ॥	13
-T	तस्मात्त्वमुत्तिष्ठ	तस्मात्thereforeत्वम्youउत्तिष्ठstand up!	तस्मात्377त्वम्219उत्तिष्ठ26426
-T	यशो	यशःfame	यशः11986
-T	लभस्व	लभस्वobtain!	लभस्व26121
-T	जित्वा	जित्वाhaving conquered	जित्वा14205
-T	शत्रून्भुङ्क्ष्व	शत्रून्enemiesभुङ्क्ष्वenjoy!	शत्रून्42749भुङ्क्ष्व26211
-T	राज्यं	राज्यम्kingdom	राज्यम्11383
-T	समृद्धम्	समृद्धम्prospered	समृद्धम्811035
-T	मयैवैते	मयाby meएवindeedएतेthese	मया712एव14एते3122
-T	निहताः	निहताःstruck	निहताः481413
-T	पूर्वमेव	पूर्वम्beforeएवindeed	पूर्वम्3795एव14
-T	निमित्तमात्रं	निमित्त-मात्रम्butt-element	निमित्त01624मात्रम्5103
-T	भव	भवbe!	भव2620
-T	सव्यसाचिन्	सव्यसाचिन्O Arjuna	सव्यसाचिन्161902
-V	bg	11.34		Drona and Bhîshma and Jayadratha, Karna, and all the other warriors here, Are slain by Me. Destroy them fearlessly. Fight! thou shalt crush thy rivals in the field.		द्रोणंचभीष्मंचजयद्रथंचकर्णंतथाऽन्यानपियोधवीरान्~।मयाहतांस्त्वंजहिमाव्यथिष्ठाःयुद्ध्यस्वजेतासिरणेसपत्नान्~॥ ३४ ॥	18
-T	द्रोणं	द्रोणम्Drona	द्रोणम्9924
-T	च	चand	च41
-T	भीष्मं	भीष्मम्Bhishma	भीष्मम्9553
-T	च	चand	च41
-T	जयद्रथं	जयद्रथम्Sindhushauvira king	जयद्रथम्92640
-T	च	चand	च41
-T	कर्णं	कर्णम्Karna	कर्णम्91305
-T	तथाऽन्यानपि	तथाlikewiseअन्यान्othersअपिalso	तथा325अन्यान्6850अपि16
-T	योधवीरान्	योध-वीरान्fighter-men	योध01055वीरान्421529
-T	मया	मयाby me	मया712
-T	हतांस्त्वं	हतान्slainत्वम्you	हतान्10784त्वम्219
-T	जहि	जहिslay!	जहि2684
-T	मा	माnot	मा1163
-T	व्यथिष्ठाः	व्यथिष्ठाःbe troubled	व्यथिष्ठाः1481533
-T	युद्ध्यस्व	युध्यस्वfight!	युध्यस्व26337
-T	जेतासि	जेतासिyou will conquer	जेतासि64205
-T	रणे	रणेin battle	रणे22989
-T	सपत्नान्	सपत्नान्rivals	सपत्नान्423326

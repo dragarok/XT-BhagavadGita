@@ -1,133 +1,0 @@
-V	bg	9.17		I the Father of this universe, the Mother, the Supporter, the Grandsire, the Holy one to be known, the Word of Power, and also the Rik, Sâma, and Yajur,	Aumkara, the Sacred Word, Aum.The Three Vedas.	पिताऽहमस्यजगतोमाताधातापितामहः~।वेद्यंपवित्रमोङ्कारऋक्सामयजुरेवच~॥ १७ ॥	11
-T	पिताऽहमस्य	पिताfatherअहम्Iअस्यof this	पिता2282अहम्212अस्य10116
-T	जगतो	जगतःof world	जगतः60118
-T	माता	माताmother	माता123021
-T	धाता	धाताsupporter	धाता2930
-T	पितामहः	पितामहःgrandfather	पितामहः2696
-T	वेद्यं	वेद्यम्to be known	वेद्यम्5926
-T	पवित्रमोङ्कार	पवित्रम्purifierओंकारःsound om	पवित्रम्5694ओंकारः22505
-T	ऋक्	ऋक्	
-T	साम	ऋच्praiseसामmetrical hymn	ऋच्121970साम51587
-T	यजुरेव	यजुःreligious reverenceएवindeed	यजुः53046एव14
-T	च	चand	च41
-V	bg	9.18		The Path, Husband, Lord, Witness, Abode, Shelter, Lover, Origin, Dissolution, Foundation, house, Seed imperishable.		गतिर्भर्ताप्रभुःसाक्षीनिवासःशरणंसुहृत्~।प्रभवःप्रलयःस्थानंनिधानंबीजमव्ययम्~॥ १८ ॥	11
-T	गतिर्भर्ता	गतिःgoalभर्ताsupporter	गतिः12117भर्ता21464
-T	प्रभुः	प्रभुःlord	प्रभुः6704
-T	साक्षी	साक्षीEgo	साक्षी2475
-T	निवासः	निवासःabode	निवासः22805
-T	शरणं	शरणम्refuge	शरणम्5750
-T	सुहृत्	सुहृत्well-wisher	सुहृत्2763
-T	प्रभवः	प्रभवःorigin	प्रभवः2451
-T	प्रलयः	प्रलयःdissolution	प्रलयः2548
-T	स्थानं	स्थानम्place	स्थानम्5578
-T	निधानं	निधानम्treasure-house	निधानम्5934
-T	बीजमव्ययम्	बीजम्seedअव्ययम्imperishable	बीजम्5714अव्ययम्1894
-V	bg	9.19		I give heat; I hold back and send forth the rain; immortality and also death, being and non-being am I, Arjuna.	Sat and Asat, the final pair of opposites, beyond which is only the One.	तपाम्यहमहंवर्षंनिगृह्णाम्युत्सृजामिच~।अमृतंचैवमृत्युश्चसदसच्चाहमर्जुन~॥ १९ ॥	8
-T	तपाम्यहमहं	तपामिI heatअहम्Iअहम्I	तपामि39531अहम्212अहम्212
-T	वर्षं	वर्षम्rain	वर्षम्93097
-T	निगृह्णाम्युत्सृजामि	निगृह्णामिI hold downउत्सृजामिI give up	निगृह्णामि391396उत्सृजामि39885
-T	च	चand	च41
-T	अमृतं	अमृतम्immortal	अमृतम्5365
-T	चैव	चandएवindeed	च41एव14
-T	मृत्युश्च	मृत्युःdeathचand	मृत्युः2290च41
-T	सदसच्चाहमर्जुन	सत्beingअसत्unrealचandअहम्Iअर्जुनO Arjuna	सत्15912असत्18360च41अहम्212अर्जुन1693
-V	bg	9.20		The knowers of the three, the Soma-drinkers, the purified from sin, worshipping Me with sacrifice, pray of Me the way to heaven; they, ascending to the holy world of the Ruler of the Shining Ones, eat in heaven the divine feasts of the Shining Ones.	The Three Vedas.	त्रैविद्यामांसोमपाःपूतपापाःयज्ञैरिष्ट्वास्वर्गतिंप्रार्थयन्ते~।तेपुण्यमासाद्यसुरेन्द्रलोकमश्नन्तिदिव्यान्दिविदेवभोगान्~॥ २० ॥	12
-T	त्रैविद्या	त्रैविद्याःfamiliar with tri-vidyâ	त्रैविद्याः282672
-T	मां	माम्me	माम्382
-T	सोमपाः	सोमपाःSoma sacrificers	सोमपाः203400
-T	पूतपापाः	पूत-पापाःpurified-sins	पूत19952पापाः20192
-T	यज्ञैरिष्ट्वा	यज्ञैःwith sacrificesइष्ट्वाhaving sacrificed	यज्ञैः7062इष्ट्वा14174
-T	स्वर्गतिं	स्वःsunगतिम्goal	स्वः33421गतिम्36117
-T	प्रार्थयन्ते	प्रार्थयन्तेwish	प्रार्थयन्ते251456
-T	ते	तेthey	ते313
-T	पुण्यमासाद्य	पुण्यम्holyआसाद्यhaving caused to sit down	पुण्यम्33697आसाद्य142423
-T	सुरेन्द्रलोकमश्नन्ति	सुर-इन्द्र-लोकम्god-god of the atmosphere and-worldअश्नन्तिattain	सुर0776इन्द्र02064लोकम्951अश्नन्ति25270
-T	दिव्यान्दिवि	दिव्यान्divineदिविin heaven	दिव्यान्83191दिवि22680
-T	देवभोगान्	देव-भोगान्god-enjoyments	देव0233भोगान्42173
-V	bg	9.21		They, having enjoyed the spacious heaven-world, their holiness withered, come back tothis world of death. Following the virtues enjoined by the three, desiring desires, they obtain the transitory.	The fruit of their good deeds finished, their reward exhausted.Vedas.	तेतंभुक्त्वास्वर्गलोकंविशालम्क्षीणेपुण्येमर्त्यलोकंविशन्ति~।एवंत्रयीधर्ममनुप्रपन्नाःगतागतंकामकामालभन्ते~॥ २१ ॥	14
-T	ते	तेthey	ते313
-T	तं	तम्him	तम्463
-T	भुक्त्वा	भुक्त्वाhaving enjoyed	भुक्त्वा14211
-T	स्वर्गलोकं	स्वर्ग-लोकम्heaven-world	स्वर्ग0612लोकम्951
-T	विशालम्	विशालम्spacious	विशालम्333181
-T	क्षीणे	क्षीणेdestroyed	क्षीणे157274
-T	पुण्ये	पुण्येin holy	पुण्ये272871
-T	मर्त्यलोकं	मर्त्य-लोकम्mortal-world	मर्त्य01654लोकम्951
-T	विशन्ति	विशन्तिenter	विशन्ति25252
-T	एवं	एवम्thus	एवम्340
-T	त्रयीधर्ममनुप्रपन्नाः	त्रयी-धर्मम्Buddhist triad-dharmaअनुप्रपन्नाःentered	त्रयी02048धर्मम्9107अनुप्रपन्नाः482230
-T	गतागतं	गत-आगतम्gone-come	गत1941आगतम्72424
-T	कामकामा	काम-कामाःdesire-desires	काम0112कामाः2092
-T	लभन्ते	लभन्तेobtain	लभन्ते25121
-V	bg	9.22		To those men who worship Me alone thinking of no other, to those ever harmonious, I bring full security.		अनन्याश्चिन्तयन्तोमांयेजनाःपर्युपासते~।तेषांनित्याभियुक्तानांयोगक्षेमंवहाम्यहम्~॥ २२ ॥	9
-T	अनन्याश्चिन्तयन्तो	अनन्याःnot othersचिन्तयन्तःthinking of	अन्34not15अन्याः3150चिन्तयन्तः82318
-T	मां	माम्me	माम्382
-T	ये	येwho	ये315
-T	जनाः	जनाःpeople	जनाः20137
-T	पर्युपासते	पर्युपासतेworship	पर्युपासते25543
-T	तेषां	तेषाम्their	तेषाम्803
-T	नित्याभियुक्तानां	नित्य-अभियुक्तानाम्eternal-put to for a special	नित्य8162अभियुक्तानाम्1542291
-T	योगक्षेमं	योगक्षेमम्security	योगक्षेमम्113058
-T	वहाम्यहम्	वहामिI carryअहम्I	वहामि393104अहम्212
-V	bg	9.23		Even the devotees of other Shining Ones, who worship full of faith, they also worship Me, O son of Kuntî, though contrary to the ancient rule.		येऽप्यन्यदेवताभक्तायजन्तेश्रद्धयाऽन्विताः~।तेऽपिमामेवकौन्तेययजन्त्यविधिपूर्वकम्~॥ २३ ॥	7
-T	येऽप्यन्यदेवताभक्ता	येwhoअपिalsoअन्य-देवताःother-deitiesभक्ताःdevotees	ये315अपि16अन्य13217देवताः99535भक्ताः20155
-T	यजन्ते	यजन्तेsacrifice	यजन्ते25174
-T	श्रद्धयाऽन्विताः	श्रद्धयाwith faithअन्विताःendowed with	श्रद्धया54295अन्विताः28362
-T	तेऽपि	तेtheyअपिalso	ते313अपि16
-T	मामेव	माम्meएवindeed	माम्382एव14
-T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेय1690
-T	यजन्त्यविधिपूर्वकम्	यजन्तिsacrificeअविधि-पूर्वकम्= "a-vidhana"-preceded by	यजन्ति25174अविधि01613पूर्वकम्30545
-V	bg	9.24		I am indeed the enjoyer of all sacrifices andalso the Lord, but they know Me not in Essence, and hence they fall.		अहंहिसर्वयज्ञानांभोक्ताचप्रभुरेवच~।नतुमामभिजानन्तितत्त्वेनातश्च्यवन्तिते~॥ २४ ॥	12
-T	अहं	अहम्I	अहम्212
-T	हि	हिfor	हि121
-T	सर्वयज्ञानां	सर्व-यज्ञानाम्of all-sacrifices	सर्व1319यज्ञानाम्4762
-T	भोक्ता	भोक्ताenjoyer	भोक्ता61471
-T	च	चand	च41
-T	प्रभुरेव	प्रभुःlordएवindeed	प्रभुः2958एव14
-T	च	चand	च41
-T	न	नnot	न10
-T	तु	तुbut	तु123
-T	मामभिजानन्ति	माम्meअभिजानन्तिknow	माम्382अभिजानन्ति25503
-T	तत्त्वेनातश्च्यवन्ति	तत्त्वेनwith truthअतःhenceच्यवन्तिmove to and fro	तत्त्वेन52144अतः3268च्यवन्ति252629
-T	ते	तेthey	ते313
-V	bg	9.25		They who worship the Shining Ones go to the Shining Ones; to the Ancestors go the Ancestor-worshippers; to the Elements go those who sacrifice to Elementals; but My worshippers come unto Me.	Pitris.Bhutas, Elementals or nature-spirits.	यान्तिदेवव्रतादेवान्पितॄन्यान्तिपितृव्रताः~।भूतानियान्तिभूतेज्यायान्तिमद्याजिनोऽपिमाम्~॥ २५ ॥	11
-T	यान्ति	यान्तिgo	यान्ति25go79
-T	देवव्रता	देव-व्रताःgod-vows	देव0Deva233व्रताः20341
-T	देवान्	देवान्gods	देवान्42Deva171
-T	पितॄन्यान्ति	पितॄन्fathersयान्तिgo	पितॄन्42Pitri282यान्ति25go79
-T	पितृव्रताः	पितृ-व्रताःfather-vows	पितृ0Pitri1632व्रताः20341
-T	भूतानि	भूतानिbeings	भूतानि5535
-T	यान्ति	यान्तिgo	यान्ति2579
-T	भूतेज्या	भूत-इज्याःbeing-sacrifices	भूत076इज्याः201285
-T	यान्ति	यान्तिgo	यान्ति2579
-T	मद्याजिनोऽपि	मद्-याजिनःmy-worshipperअपिalso	मत्132याजिनः28987अपि16
-T	माम्	माम्me	माम्382
-V	bg	9.26		He who offereth to Me with devotion a leaf, a flower, a fruit, water, that I accept from the striving self, offered as it is with devotion.		पत्रंपुष्पंफलंतोयंयोमेभक्त्याप्रयच्छति~।तदहंभक्त्युपहृतमश्नामिप्रयतात्मनः~॥ २६ ॥	11
-T	पत्रं	पत्रम्leaf	पत्रम्11946
-T	पुष्पं	पुष्पम्flower	पुष्पम्112877
-T	फलं	फलम्fruit	फलम्1182
-T	तोयं	तोयम्water	तोयम्111361
-T	यो	यःwho	यः105
-T	मे	मेfor me	मे732
-T	भक्त्या	भक्त्याwith devotion	भक्त्या54227
-T	प्रयच्छति	प्रयच्छतिholds out towards	प्रयच्छति71444
-T	तदहं	तत्thatअहम्I	तत्243अहम्212
-T	भक्त्युपहृतमश्नामि	भक्ति-उपहृतम्devotion-brought nearअश्नामिI attain	भक्ति01093उपहृतम्812483अश्नामि39270
-T	प्रयतात्मनः	प्रयत-आत्मनःof held out towards-self	प्रयत191444आत्मनः327
-V	bg	9.27		Whatsoever thou doest, whatsoever thou eatest, whatsoever thou offerest, whatsoever thou givest, whatsoever thou doest of austerity, O Kaunteya, do thou that as an offering unto Me.		यत्करोषियदश्नासियज्जुहोषिददासियत्~।यत्तपस्यसिकौन्तेयतत्कुरुष्वमदर्पणम्~॥ २७ ॥	9
-T	यत्करोषि	यत्whichकरोषिyou do	यत्245करोषि5113
-T	यदश्नासि	यत्whichअश्नासिyou attain	यत्245अश्नासि51270
-T	यज्जुहोषि	यत्whichजुहोषिyou offer	यत्245जुहोषि51345
-T	ददासि	ददासिyou give	ददासि51207
-T	यत्	यत्which	यत्245
-T	यत्तपस्यसि	यत्whichतपस्यसिyou practice austerities	यत्245तपस्यसि512660
-T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेय16Arjuna90
-T	तत्कुरुष्व	तत्thatकुरुष्वdo!	तत्243कुरुष्व2613
-T	मदर्पणम्	मद्-अर्पणम्my-inserting	मत्132अर्पणम्111254
-V	bg	9.28		Thus shalt thou be liberated from the bonds of action, yielding good and evil fruits; thyself harmonised by the yoga of renunciation, thou shalt come unto Me when set free.		शुभाशुभफलैरेवंमोक्ष्यसेकर्मबन्धनैः~।संन्यासयोगयुक्तात्माविमुक्तोमामुपैष्यसि~॥ २८ ॥	6
-T	शुभाशुभफलैरेवं	शुभ-अशुभ-फलैःwith auspicious-evil-fruitsएवम्thus	शुभ8632अशुभ81140फलैः7782एवम्340
-T	मोक्ष्यसे	मोक्ष्यसेyou will free	मोक्ष्यसे6445
-T	कर्मबन्धनैः	कर्म-बन्धनैःwith action-acts of binding	कर्म08बन्धनैः77549
-T	संन्यासयोगयुक्तात्मा	संन्यास-योग-युक्त-आत्माrenunciation-yoga-harmonized-self	संन्यास01979योग070युक्त1937आत्मा27
-T	विमुक्तो	विमुक्तःliberated	विमुक्तः15292
-T	मामुपैष्यसि	माम्meउपैष्यसिyou will come to	माम्382उपैष्यसि64313

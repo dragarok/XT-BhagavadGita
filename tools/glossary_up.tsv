@@ -1,0 +1,750 @@
+# The Upanishads' own short meanings, read on top of glossary.tsv (a line here wins).
+# lemma<TAB>meaning; lemma:form for one form; compound members joined with + give a whole pada's
+# meaning; @pronoun:gender:number sets a pronoun's seven case forms (see tools/gloss.py). After
+# editing, run tools/write_data.py. Meanings follow Hume's translation where the dictionary's first
+# sense is not the one these texts use.
+
+# people and gods
+naciketas	Naciketas
+naciketa	Naciketas
+yama	Yama
+vaivasvata	Yama, son of Vivasvat
+vājaśravas	Vajashravas
+uśant	desiring
+auddālaki	son of Uddalaka
+āruṇi	Aruni
+gautama	Gautama
+aṅgiras	Angiras
+aṅgir	Angir
+atharvan	Atharvan
+atharva	Atharvan
+bhāradvāja	Bharadvaja
+satyavāha	Satyavaha
+śaunaka	Shaunaka
+śvetāśvatara	Shvetashvatara
+kapila	red (Kapila)
+savitṛ	Savitri, the sun
+prajāpati	Prajapati
+indra	Indra
+aditi	Aditi
+vasu	the bright one
+viṣṇu	Vishnu
+svayambhu	the Self-existent
+sādhya	the Sadhyas
+hara	Hara (Shiva)
+giritra	protector of the mountain
+giriśanta	mountain-dweller
+maheśvara	the great Lord
+
+# the teaching's words
+amṛta	immortal
+akṣara	imperishable
+kṣara	perishable
+brahma	Brahman
+praṇava	Om
+oṃ	Om
+vidyā	knowledge
+avidyā	ignorance
+tattva	reality
+yoni	source
+guhā	secret place
+pāśa	fetter
+bhāva	being
+sat	being
+asat	non-being
+sattva	nature
+artha	object
+pratyañc	inward
+adhyātma	of the self
+haṃsa	swan
+pradhāna	primal matter
+ajā	the unborn (she-goat)
+māyin	magician
+śakti	power
+kalā	part
+anīśa	powerless
+anīśā	helplessness
+aṇu	minute
+aṇīyas	subtler
+mahīyas	greater
+jyāyas	greater
+sūkṣmatara	subtler
+bṛhat	vast
+bṛhanta	vast
+mātra	measure
+vara	boon
+preyas	the pleasant
+śreyas	the good
+vitta	wealth
+yogakṣema	getting and keeping
+sāmparāya	the hereafter
+svarga	heaven
+svargya	heavenly
+nāciketa	the Naciketas fire
+triṇāciketa	who has lit the Naciketas fire thrice
+iṣṭāpūrta	sacrifice and good works
+pūrta	merit
+sarvavedasa	the all-giving sacrifice
+dakṣiṇā	sacrificial gift
+kratu	will
+akratu	free from desire
+manyu	anger
+dhātu	senses
+prasāda	grace
+sṛṅkā	chain
+vāha	chariot
+śvobhāva	ephemeral
+ajīryatā	the unageing
+madāmada	rejoicing and not rejoicing
+gahvareṣṭha	dwelling in the depth
+durdarśa	hard to see
+urugāya	widely sung
+gāya	sung
+stoma	praise
+saṃgraha	brief
+saṃdhi	union
+apyaya	dissolution
+gocara	range
+pragraha	reins
+pragrahavat	holding the reins
+rathin	rider of the chariot
+ayukta	undisciplined
+avaśya	uncontrolled
+vaśya	controlled
+amanaska	unmindful
+samanaska	mindful
+kāṣṭhā	goal
+agrya	sharp
+duratyaya	hard to cross
+dhārā	edge
+asparśa	touchless
+arasa	tasteless
+aliṅga	without mark
+parāñc	outward
+vipaścit	wise
+medhā	intellect
+medhāvin	wise
+śruta	learning
+pravacana	teaching
+jīva	living self
+madhvad	honey-eater
+araṇi	fire-stick
+araṇī	fire-stick
+uttarāraṇi	upper fire-stick
+haviṣmat	offering oblations
+vimṛtyu	deathless
+viraja	stainless
+muñja	rush grass
+iṣīkā	stalk
+utkramaṇa	going out
+anuśāsana	teaching
+etāvat	so much
+dhāraṇā	steady holding
+pṛthagbhāva	separateness
+cākṣuṣa	of the eye
+diva	day
+śuciṣad	dwelling in brightness
+vediṣad	sitting at the altar
+hotṛ	priest
+duroṇa	house
+nṛṣad	dwelling in men
+vāmana	the dwarf
+nāḍī	channel
+mūrdhan	crown of the head
+
+# the Mundaka's words
+parāvara	higher and lower
+mahāśāla	great householder
+śikṣā	phonetics
+kalpa	ritual
+vyākaraṇa	grammar
+nirukta	etymology
+jyotiṣa	astronomy
+chandas	metre
+yajurveda	Yajur Veda
+sāmaveda	Sama Veda
+atharvaveda	Atharva Veda
+ṛgveda	Rig Veda
+gotra	family
+adreśya	invisible
+ūrṇanābhi	spider
+ūrṇanābha	spider
+mantra	hymn
+tretā	the three Vedas
+niyatam	constantly
+samindh	kindle
+havyavāhana	fire
+ājyabhāga	the butter portions
+antareṇa	between
+pratipāday	offer
+darśa	new-moon rite
+cāturmāsya	four-month rite
+āgrayaṇa	first-fruits rite
+vaiśvadeva	offering to all the gods
+avidhi	disregard of rule
+kālī	Kali, the black one
+karālī	Karali, the terrible
+manojavā	Manojava, swift as thought
+sulohitā	Sulohita, the very red
+sudhūmravarṇā	Sudhumravarna, smoke-coloured
+sphuliṅginī	Sphulingini, the sparkling
+viśvarucī	Vishvaruci, all-shining
+lelāyamānā	flickering
+lelāy	flicker
+varcas	radiance
+plava	boat
+adṛḍha	unsafe
+jaṅghan	stagger about
+karmin	men of ritual
+cyu	fall
+nāka	heaven
+pṛṣṭha	top
+hīnatara	lower
+bhaikṣa	alms
+caryā	life
+nirveda	disgust
+śrotriya	versed in the Veda
+visphuliṅga	spark
+abhyantara	inner
+parjanya	rain-god
+retas	seed
+yoṣitā	woman
+sāman	Saman chant
+yajus	Yajus formula
+dīkṣā	consecration
+vayas	bird
+aupaniṣada	of the Upanishads
+upāsā	meditation
+lakṣya	target
+nābhi	hub
+saṃhan	joined
+kośa	sheath
+rukma	golden
+ativādin	who speaks beyond
+krīḍā	play
+nidhāna	treasure
+saṃvibhā	intend
+ekībhū	become one
+pratidevatā	their deities
+śirovrata	the head-vow
+śraddhayat	having faith
+suparṇa	bird
+pippala	fig
+parāmṛta	beyond death
+parimuc	be freed
+
+# the Shvetashvatara's words
+sukhetara	pleasure and pain
+sampratiṣṭhā	established
+vyavasthā	order
+niyati	necessity
+trivṛt	threefold
+pratyarā	counter-spoke
+vega	rush
+parva	division
+ājīva	subsisting
+udgā	sing
+lī	merge
+tatpara	intent on that
+yojana	union
+nivṛtti	ceasing
+prahāṇi	ending
+dehabheda	the body's dissolution
+aiśvarya	lordship
+bhogya	the enjoyed
+nirmathana	friction
+srotas	stream
+sava	impulse
+svar	heaven
+hotra	worship
+vayunāvid	knowing the ways
+śloka	verse
+abhimanth	kindle by friction
+abhiyuj	be directed
+atiric	overflow
+prasava	impulse
+kṣip	destroy
+unnam	upright
+saṃniveśay	lead into
+uḍupa	boat
+prapīḍay	restrain
+ceṣṭā	movement
+nāsikā	nostril
+ucchvas	breathe out
+duṣṭa	vicious
+dhāray	restrain
+śarkarā	pebbles
+āśraya	shelter
+anukūla	pleasing
+pīḍana	offending
+nivāta	windless
+āśrayaṇa	resort
+khadyota	firefly
+sphaṭikā	crystal
+puraḥsara	forerunner
+laghu	lightness
+lolupa	craving
+svara	voice
+sauṣṭhava	grace
+purīṣa	excrement
+bimba	mirror
+upalip	smear
+dhmā	cleanse by fire
+tadvat	so
+pradiś	quarter
+oṣadhī	plant
+jālavat	holder of the net
+gopā	protector
+viśvatobāhu	with arms everywhere
+viśvataspād	with feet everywhere
+dham	forge
+kāśin	revealing
+śaṃtama	most kindly
+iṣu	arrow
+yathānikāyam	body by body
+stambh	stand firm
+uttaratara	beyond
+anāmaya	free from ill
+āśaya	abiding
+pravartaka	mover
+aṅgula	finger's breadth
+atiruh	grow beyond
+karṇa	ear
+dhātṛ	creator
+vañc	totter
+pataṃga	moth
+harita	green
+ṛtu	season
+anuśī	lie beside
+avayava	part
+dvipad	two-footed
+catuṣpada	four-footed
+maṇḍa	cream
+hṛdistha	dwelling in the heart
+bhīru	the fearful
+toka	children
+tanaya	offspring
+riṣ	harm
+vīra	hero
+bhāmita	in anger
+sadam	always
+hvā	invoke
+ādhipatya	lordship
+anaḍuh	draught ox
+pācay	ripen
+pariṇāmay	transform
+anvaya	joined with
+triguṇa	of three qualities
+ahaṃkāra	I-sense
+vāla	hair
+napuṃsaka	neuter
+saṃkalpanā	intention
+grāsa	food
+anuga	following
+anukrama	in order
+abhisamprapad	attain
+ākhyā	name
+tanu	body
+vinivartay	turn away
+ākṛti	form
+prapañca	the manifold world
+bhaga	fortune
+kārya	body
+svābhāvika	natural
+īśitṛ	ruler
+janitṛ	begetter
+adhyakṣa	overseer
+cetṛ	perceiver
+sāṃkhya	Sankhya, discernment
+salila	water
+kṣetrajña	knower of the field
+sthiti	continuance
+prahi	send forth
+niravadya	faultless
+carman	skin
+veṣṭay	roll up
+prabhāva	power
+atyāśramin	those beyond the life stages
+saṃgha	company
+purākalpa	a former age
+pracoday	proclaim
+
+# where the dictionary's first sense is not these texts' sense
+yuj	yoke
+īś	rule
+guh	hide
+vī	go away
+varṇa	colour
+śiva	kindly
+juṣ	delight in
+ādi	beginning
+īḍ	praise
+aśva	horse
+vṛt	live
+tṛtīya	third
+saptama	seventh
+mud	rejoice
+nicāy	perceive
+ci	build
+dhruva	constant
+tanū	body
+ṛta	truth
+kḷp	frame
+abhikḷp	conceive
+kalpay	divide
+kha	space
+pratirūpa	likeness
+vidyut	lightning
+saṃniviś	settle
+variṣṭha	best
+somya	dear one
+ṛc	verse
+gṛha	house
+namas	homage
+bhūyas	more
+jana	people
+mahiman	greatness
+vijñāna	understanding
+vijñānavat	discerning
+pathin	path
+duḥkha	sorrow
+prajā	offspring
+saṃyuj	join
+pariveṣṭitṛ	encompasser
+paśu	animal
+pā:pāhi	protect
+aś:aśnan	eating
+adhī	know
+atyantam	utterly
+brahmacarya	chaste study
+ālambana	support
+jantu	creature
+setu	bridge
+tāraka	deliverer
+manīṣā	mind
+goptṛ	protector
+āhuti	oblation
+samidh	fuel
+soma	Soma
+vareṇya	adorable
+śara	arrow
+dhī	thought
+anila	wind
+kumāra	boy
+sasya	grain
+svasti	good fortune
+atiga	gone beyond
+tvādṛś	like you
+āyus	life span
+abhidhyai	meditate on
+atisṛj	pass over
+viṣvañc	in all directions
+paṇḍita	learned
+pramad	be careless
+adhruva	unstable
+pravṛh	draw out
+mahīy	be glorified
+durga	hard to tread
+arpay	fix
+visraṃs	fall away
+saṃdṛś	behold
+apramatta	vigilant
+prāh	declare
+upasad	approach
+raśmi	ray
+adhivāsa	dwelling
+niṣṭhā	established in
+sarūpa	of like form
+homa	oblation
+saṃnidhā	place
+āve	be woven
+kriyāvat	active
+kṛtātman	self-disciplined
+vādin	speaker
+saṃstha	abiding
+liṅga	mark
+prasū	bring forth
+vipra	sage
+pūrvya	ancient
+viśvatas	everywhere
+āditya	sun
+ayana	way
+māyā	illusion
+kalila	chaos
+sraṣṭṛ	creator
+viniyojay	assign
+kāra	maker
+guṇin	possessor of qualities
+karaṇa	organ
+jakṣ	eat
+tata	father
+vaiśvānara	the universal fire
+āśā	hope
+sūnṛta	pleasant
+vṛj	take away
+namasya	worthy of homage
+aśanāyā	hunger
+bhaj	share in
+vidvas	knowing
+praṇoday	send
+uparudh	press
+āyatana	abode
+rāmā	lovely maiden
+īdṛśa	such
+paricāray	serve
+jaray	wear away
+ku	earth
+samparī	go round
+vivic	discern
+manda	the dull
+abhīpsin	desiring
+lolup	tempt
+dram	run about
+pratibhā	appear
+mānin	thinking oneself
+tarkay	reason
+āpaneya	to be reached
+praṣṭṛ	questioner
+śevadhi	treasure
+anantya	infinity
+samparigrah	grasp
+anavastha	unsettled
+samāhita	composed
+kṣatra	the warrior class
+odana	rice
+upasecana	sauce
+parārdha	the highest
+utthā	arise
+śrāvay	recite
+śrāddha	rite for the dead
+vitṛd	bore through
+anvi	follow
+maithuna	sexual union
+udi	rise
+āsic	pour
+anuṣṭhā	attend to
+sthāṇu	the motionless
+anusami	follow
+nirmā	build
+nirdiś	describe
+avāñc	downward
+udyam	upraised
+viceṣṭ	stir
+samaś	attain
+prabhid	cut
+abhiniḥsṛ	go out
+jyeṣṭha	eldest
+abhinand	delight in
+abhiman	think
+praveday	know
+anubhū	enjoy
+upavas	live
+prayā	go
+parīkṣ	examine
+abhigam	approach
+paratas	beyond
+dhārin	upholder
+sic	pour
+āvis	manifest
+samarpay	fix
+nimiṣ	blink
+lokin	inhabitant
+saṃdhā	fit
+āyam	draw
+netṛ	leader
+paścāt	behind
+dakṣiṇatas	to the south
+uttareṇa	to the north
+vidhū	shake off
+sāmya	sameness
+yāna	path
+ākram	tread
+pañcadhā	fivefold
+saṃviś	enter
+bhūti	prosperity
+akāma	desireless
+ativṛt	go beyond
+paryāp	fulfilled
+pravilī	dissolve
+pramāda	carelessness
+upāya	means
+samprāp	attain
+nadī	river
+vihā	leave
+pāpa	evil
+pāpman	evil
+ātapa	light
+vijugups	shrink from
+vidhāv	run after
+antarikṣa	mid-air
+vidhi	rule
+paripaś	behold
+puṇya	merit
+samprasū	come forth
+vyadh	hit
+prasṛ	stretch out
+pariṣvaj	cling to
+bhrāmay	whirl
+preritṛ	mover
+vivarjay	free from
+tiryañc	across
+abhāva	absence
+pratipaś	look
+pratīkṣā	hope
+saṃgata	company
+hantṛ	slayer
+nemi	rim
+vālukā	sand
+pṛthvī	earth
+samutthā	arise
+ātmaka	made of
+ārogya	health
+mūtra	urine
+mṛdā	clay
+prasamīkṣ	see
+dīpa	lamp
+saṃkuñc	draw in
+pāda	foot
+īśanī	ruling
+anādimat	beginningless
+śukla	white
+sthāvara	the unmoving
+javana	swift
+grahītṛ	grasper
+vettṛ	knower
+daṇḍa	staff
+nīla	dark blue
+bīja	seed
+nirguṇa	without qualities
+brahmarṣi	sage
+divā	by day
+pratimā	likeness
+yaśas	glory
+dakṣiṇa	right
+agre	in the beginning
+saṃhṛ	withdraw
+upabhoktṛ	enjoyer
+saṃcar	wander
+ravi	sun
+samanvita	endowed
+śatadhā	a hundredfold
+sparśana	touch
+dṛṣṭi	sight
+sthāna	state
+parimuh	be bewildered
+vivṛt	revolve
+parivṛt	revolve
+same	unite
+ārabh	begin
+kṣaya	end
+bhava	origin
+daivata	deity
+abhyadhika	greater
+pavitra	purifying
+
+# the Isha and the Mandukya
+īś:īśā	by the Lord
+vas:vāsyam	to be enveloped
+jagatī	the moving world
+gṛdh:gṛdhaḥ	covet
+svid	indeed
+vai	verily
+nāma	by name
+kiṃca	at all
+u	indeed
+pre	depart
+anuśās	teach
+apara:aparā	lower
+guru	teacher
+kṛṣṇa	black
+prakāś	shine forth
+asurya	devilish
+mātariśvan	Matarishvan, the wind
+ṛṣ	speed
+svayaṃbhū	self-existent
+yāthātathya	as things are
+sambhūti	becoming
+asaṃbhūti	non-becoming
+asaṃbhava	non-origin
+pātra	vessel
+apidhā	cover
+pūṣan	Pushan
+prājāpatya	son of Prajapati
+vyūh	spread apart
+samūh	gather
+kalyāṇatama	fairest
+rai	wealth
+supatha	good path
+vayuna	way
+yu	keep away
+enas	sin
+bhūyiṣṭha	most ample
+ukti	utterance
+vidh	offer
+avraṇa	without scar
+vicakṣ	explain
+prajña	conscious
+aprajña	unconscious
+bahis	outward
+ubhayatas	both ways
+ghana	mass
+avyavahārya	beyond all dealing
+agrāhya	ungraspable
+pratyaya	awareness
+sāra	essence
+advaita	non-dual
+upaśama	cessation
+suṣupta	deep sleep
+jāgarita	waking
+taijasa	the brilliant
+prājña	the knowing one
+oṃkāra	the syllable Om
+akāra	the letter a
+ukāra	the letter u
+makāra	the letter m
+apīti	merging
+utkarṣa	exaltation
+utkṛṣ	exalt
+ubhayatva	being between both
+ādimattva	being first
+saṃtati	continuity
+samāna	equal
+mi	measure
+amātra	without measure
+āpti	obtaining
+ekonaviṃśati	nineteen
+dvitīya	second
+catuṣpād	four-quartered
+sthūla	gross
+pravivikta	exquisite
+ānandamaya	made of bliss
+ānanda	bliss
+antaryāmin	inner controller
+ekonaviṃśati+mukha	nineteen-mouthed
+cetas+mukha	whose mouth is thought
+saptan+aṅga	seven-limbed
+sthūla+bhuj	enjoyer of the gross
+pravivikta+bhuj	enjoyer of the exquisite
+ānanda+bhuj	enjoyer of bliss
+prajñāna+ghana	a mass of cognition
+eka+ātman+pratyaya+sāra	whose essence is the awareness of the one Self
+prapañca+upaśama	cessation of the world
+jāgarita+sthāna	whose place is waking
+svapna+sthāna	whose place is dream
+suṣupta+sthāna	whose place is deep sleep
+brahman+vid	knowing Brahman
+pāda:pādaḥ	quarter
+pāda:pādāḥ	quarters
+svap:suptaḥ	asleep
+eka+ṛṣi	sole seer
+adhi	as regards
+vid:vit	knower
+sarva+vid	all-knowing
+viśva+vid	all-knowing
+ātman+vid	knowers of the Self
+bhū:bhuvi	on earth
+yoga+vidhi	the rule of yoga
+brahman+pura	the city of Brahman
+kutaścid	from anywhere
+kva	where
+vi	apart

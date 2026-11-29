@@ -1,154 +1,0 @@
-V	av	5.3		In spite of being in front of your eyes, all this, being insubstantial, does not exist in you, spotless as you are. It is an appearance like the snake in a rope, so you can go to your rest.		प्रत्यक्षमप्यवस्तुत्वाद्विश्वंनास्त्यमलेत्वयि~।रज्जुसर्पइवव्यक्तमेवमेवलयंव्रज~॥ ३ ॥	9
-T	प्रत्यक्षमप्यवस्तुत्वाद्	प्रत्यक्षम्visibleअपिalsoअवस्तु-त्वात्from unreality	प्रत्यक्षम्182912अपि16अवस्तु01688त्वात्4338
-T	विश्वं	विश्वम्universe	विश्वम्1863
-T	नास्त्यमले	नnotअस्तिisअमलेstainless	न10अस्ति712अमले109648
-T	त्वयि	त्वयिin you	त्वयि619
-T	रज्जुसर्प	रज्जु-सर्पःrope-snake	रज्जु0778सर्पः21582
-T	इव	इवlike	इव147
-T	व्यक्तमेवमेव	व्यक्तम्manifestएवम्thusएवindeed	व्यक्तम्183211एवम्340एव14
-T	लयं	लयम्dissolution	लयम्9229
-T	व्रज	व्रजgo!	व्रज26386
-V	av	5.4		Equal in pain and in pleasure, equal in hope and in disappointment, equal in life and in death, and complete as you are, you can go to your rest.		समदुःखसुखःपूर्णआशानैराश्ययोःसमः~।समजीवितमृत्युःसन्नेवमेवलयंव्रज~॥ ४ ॥	8
-T	समदुःखसुखः	सम-दुःख-सुखःsame in pain and pleasure	सम13123दुःख0101सुखः253
-T	पूर्ण	पूर्णःfull	पूर्णः15448
-T	आशानैराश्ययोः	आशा-नैराश्ययोःin hope and despair	आशा01207नैराश्ययोः249690
-T	समः	समःsame	समः10113
-T	समजीवितमृत्युः	सम-जीवित-मृत्युःsame in life and death	सम13123जीवित01057मृत्युः2290
-T	सन्नेवमेव	सन्beingएवम्thusएवindeed	सन्4012एवम्340एव14
-T	लयं	लयम्dissolution	लयम्9229
-T	व्रज	व्रजgo!	व्रज26386
-V	av	6.1	Ashtavakra:	I am infinite like space, and the natural world is like a jar. To know this is knowledge, and then there is neither renunciation, acceptance or cessation of it.		अष्टावक्रउवाच~।आकाशवदनन्तोऽहंघटवत्प्रकृतंजगत्~।इतिज्ञानंतथैतस्यनत्यागोनग्रहोलयः~॥ १ ॥	14
-T	अष्टावक्र	अष्टावक्रःAshtavakra	अष्टावक्रः2186
-T	उवाच	उवाचsaid	उवाच4111
-T	आकाशवदनन्तोऽहं	आकाश-वत्space-likeअनन्तःendlessअहम्I	आकाश01056वत्372अनन्तः6500अहम्212
-T	घटवत्	घट-वत्jar-like	घट01640वत्372
-T	प्रकृतं	प्रकृतम्produced	प्रकृतम्292894
-T	जगत्	जगन्त्world	जगन्त्5264
-T	इति	इतिthus	इति117
-T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्529
-T	तथैतस्य	तथाlikewiseएतस्यof this	तथा325एतस्य4522
-T	न	नnot	न10
-T	त्यागो	त्यागःrelinquishment	त्यागः2119
-T	न	नnot	न10
-T	ग्रहो	ग्रहःgrasping	ग्रहः2675
-T	लयः	लयःdissolution	लयः2229
-V	av	6.2		I am like the ocean, and the multiplicity of objects is comparable to a wave. To know this is knowledge, and then there is neither renunciation, acceptance or cessation of it.		महोदधिरिवाहंसप्रपञ्चोवीचिसंनिभः~।इतिज्ञानंतथैतस्यनत्यागोनग्रहोलयः~॥ २ ॥	12
-T	महोदधिरिवाहं	महोदधिःgreat oceanइवlikeअहम्I	महोदधिः23020इव147अहम्212
-T	स	सःhe	सः103
-T	प्रपञ्चो	प्रपञ्चःworld-appearance	प्रपञ्चः22924
-T	वीचिसंनिभः	वीचि-संनिभःwave-like	वीचि01686संनिभः61557
-T	इति	इतिthus	इति117
-T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्529
-T	तथैतस्य	तथाlikewiseएतस्यof this	तथा325एतस्य4522
-T	न	नnot	न10
-T	त्यागो	त्यागःrelinquishment	त्यागः2119
-T	न	नnot	न10
-T	ग्रहो	ग्रहःgrasping	ग्रहः2675
-T	लयः	लयःdissolution	लयः2229
-V	av	6.3		I am like the mother of pearl, and the imagined world is like the silver. To know this is knowledge, and then there is neither renunciation, acceptance or cessation of it.		अहंसशुक्तिसङ्काशोरूप्यवद्विश्वकल्पना~।इतिज्ञानंतथैतस्यनत्यागोनग्रहोलयः~॥ ३ ॥	13
-T	अहं	अहम्I	अहम्212
-T	स	सःhe	सः103
-T	शुक्तिसङ्काशो	शुक्ति-संकाशःoyster shell-like	शुक्ति01659संकाशः23265
-T	रूप्यवद्	रूप्य-वत्silver-like	रूप्य02019वत्372
-T	विश्वकल्पना	विश्व-कल्पनाimagining of the universe	विश्व8477कल्पना12400
-T	इति	इतिthus	इति117
-T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्529
-T	तथैतस्य	तथाlikewiseएतस्यof this	तथा325एतस्य4522
-T	न	नnot	न10
-T	त्यागो	त्यागःrelinquishment	त्यागः2119
-T	न	नnot	न10
-T	ग्रहो	ग्रहःgrasping	ग्रहः2675
-T	लयः	लयःdissolution	लयः2229
-V	av	6.4		Alternatively, I am in all beings, and all beings are in me. To know this is knowledge, and then there is neither renunciation, acceptance or cessation of it.		अहंवासर्वभूतेषुसर्वभूतान्यथोमयि~।इतिज्ञानंतथैतस्यनत्यागोनग्रहोलयः~॥ ४ ॥	13
-T	अहं	अहम्I	अहम्212
-T	वा	वाor	वा414
-T	सर्वभूतेषु	सर्व-भूतेषुin all-beings	सर्व1319भूतेषु6735
-T	सर्वभूतान्यथो	सर्व-भूतानिall-beingsअथोnow	सर्व1319भूतानि5035अथो31937
-T	मयि	मयिin me	मयि612
-T	इति	इतिthus	इति117
-T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्529
-T	तथैतस्य	तथाlikewiseएतस्यof this	तथा325एतस्य4522
-T	न	नnot	न10
-T	त्यागो	त्यागःrelinquishment	त्यागः2119
-T	न	नnot	न10
-T	ग्रहो	ग्रहःgrasping	ग्रहः2675
-T	लयः	लयःdissolution	लयः2229
-V	av	7.1	Janaka:	It is in the infinite ocean of myself that the world bark wanders here and there, driven by its own inner wind. I am not upset by that.		जनकउवाच~।मय्यनन्तमहाम्भोधौविश्वपोतइतस्ततः~।भ्रमतिस्वान्तवातेननममास्त्यसहिष्णुता~॥ १ ॥	9
-T	जनक	जनकःJanaka	जनकः2319
-T	उवाच	उवाचsaid	उवाच4111
-T	मय्यनन्तमहाम्भोधौ	मयिin meअनन्त-महा-अम्भोधौin infinite great ocean	मयि612अनन्त8161महा831अम्भोधौ22307
-T	विश्वपोत	विश्व-पोतःship of the universe	विश्व8477पोतः21434
-T	इतस्ततः	इतःfrom hereततःthen	इतः3882ततः346
-T	भ्रमति	भ्रमतिwanders	भ्रमति7973
-T	स्वान्तवातेन	स्वान्त-वातेनwith wind of the mind	स्वान्त02068वातेन44732
-T	न	नnot	न10
-T	ममास्त्यसहिष्णुता	ममmyअस्तिisअसहिष्णु-ताimpatience	मम232अस्ति712असहिष्णु82107ता1275
-V	av	7.2		Let the world wave rise or vanish of its own nature in the infinite ocean of myself. There is no increase or diminution to me from it.		मय्यनन्तमहाम्भोधौजगद्वीचिःस्वभावतः~।उदेतुवस्तमायातुनमेवृद्धिर्नचक्षतिः~॥ २ ॥	10
-T	मय्यनन्तमहाम्भोधौ	मयिin meअनन्त-महा-अम्भोधौin infinite great ocean	मयि612अनन्त8161महा831अम्भोधौ22307
-T	जगद्वीचिः	जगत्-वीचिःworld-wave	जगत्0118वीचिः2745
-T	स्वभावतः	स्वभावात्from own nature	स्वभावात्35180
-T	उदेतु	उदेतुlet it arise	उदेतु104427
-T	वस्तमायातु	वःyourतम्himआयातुlet it come	वः1259तम्463आयातु104308
-T	न	नnot	न10
-T	मे	ममmy	मम232
-T	वृद्धिर्न	वृद्धिःgrowthनnot	वृद्धिः121018न10
-T	च	चand	च41
-T	क्षतिः	क्षतिःloss	क्षतिः121322
-V	av	7.3		It is in the infinite ocean of myself that the imagination called the world takes place. I am supremely peaceful and formless, and as such I remain.		मय्यनन्तमहाम्भोधौविश्वंनामविकल्पना~।अतिशान्तोनिराकारएतदेवाहमास्थितः~॥ ३ ॥	7
-T	मय्यनन्तमहाम्भोधौ	मयिin meअनन्त-महा-अम्भोधौin infinite great ocean	मयि612अनन्त8161महा831अम्भोधौ22307
-T	विश्वं	विश्वम्universe	विश्वम्1863
-T	नाम	नामindeed	नाम31737
-T	विकल्पना	विकल्पनाimagining	विकल्पना121000
-T	अतिशान्तो	अतिveryशान्तःcalm	अति100265शान्तः1589
-T	निराकार	निराकारःformless	निराकारः6687
-T	एतदेवाहमास्थितः	एतत्thisएवindeedअहम्Iआस्थितःresorted to	एतत्2422एव14अहम्212आस्थितः15135
-V	av	7.4		My true nature is not contained in objects, nor does any object exist in it, for it is infinite and spotless. So it is unattached, desireless and at peace, and as such I remain.		नात्माभावेषुनोभावस्तत्रानन्तेनिरञ्जने~।इत्यसक्तोऽस्पृहःशान्तएतदेवाहमास्थितः~॥ ४ ॥	9
-T	नात्मा	नnotआत्माself	न10आत्मा27
-T	भावेषु	भावेषुin states	भावेषु5854
-T	नो	नोnot	नो1773
-T	भावस्	भावःstate	भावः254
-T	तत्रानन्ते	तत्रthereअनन्तेendless	तत्र380अनन्ते109500
-T	निरञ्जने	निरञ्जनेspotless	निरञ्जने109443
-T	इत्यसक्तोऽस्पृहः	इतिthusअसक्तःnot clungअस्पृहःfree of longing	इति117अ34not15सक्तः15122अस्पृहः62372
-T	शान्त	शान्तःcalm	शान्तः1589
-T	एतदेवाहमास्थितः	एतत्thisएवindeedअहम्Iआस्थितःresorted to	एतत्2422एव14अहम्212आस्थितः15135
-V	av	7.5		Truly I am but pure consciousness, and the world is like a conjuror's show, so how could I imagine there is anything there to take up or reject?		अहोचिन्मात्रमेवाहमिन्द्रजालोपमंजगत्~।अतोममकथंकुत्रहेयोपादेयकल्पना~॥ ५ ॥	8
-T	अहो	अहोoh	अहो76141
-T	चिन्मात्रमेवाहमिन्द्रजालोपमं	चित्-मात्रम्pure consciousnessएवindeedअहम्Iइन्द्रजाल-उपमम्like a magic show	चित्0166मात्रम्5103एव14अहम्212इन्द्रजाल01191उपमम्18889
-T	जगत्	जगन्त्world	जगन्त्5264
-T	अतो	अतःhence	अतः3268
-T	मम	ममmy	मम232
-T	कथं	कथम्how	कथम्3124
-T	कुत्र	कुत्रwhere	कुत्र3419
-T	हेयोपादेयकल्पना	हेय-उपादेय-कल्पनाnotion of rejecting and accepting	हेय19129उपादेय19519कल्पना12400
-V	av	8.1	Ashtavakra:	Bondage is when the mind longs for something, grieves about something, rejects something, holds on to something, is pleased about something or displeased about something.		अष्टावक्रउवाच~।तदाबन्धोयदाचित्तंकिंचिद्वाञ्छतिशोचति~।किंचिन्मुञ्चतिगृह्णातिकिंचिद्धृष्यतिकुप्यति~॥ १ ॥	14
-T	अष्टावक्र	अष्टावक्रःAshtavakra	अष्टावक्रः2186
-T	उवाच	उवाचsaid	उवाच4111
-T	तदा	तदाthen	तदा385
-T	बन्धो	बन्धःbondage	बन्धः2154
-T	यदा	यदाwhen	यदा486
-T	चित्तं	चित्तम्mind	चित्तम्560
-T	किंचिद्	किंचित्someone	किंचित्2457
-T	वाञ्छति	वाञ्छतिdesires	वाञ्छति7998
-T	शोचति	शोचतिgrieves	शोचति7231
-T	किंचिन्	किंचित्someone	किंचित्2457
-T	मुञ्चति	मुञ्चतिfrees	मुञ्चति745
-T	गृह्णाति	गृह्णातिgrasps	गृह्णाति7188
-T	किंचिद्धृष्यति	किंचित्someoneहृष्यतिrejoices	किंचित्2457हृष्यति7346
-T	कुप्यति	कुप्यतिis angry	कुप्यति7524
-V	av	8.2		Liberation is when the mind does not long for anything, grieve about anything, reject anything, or hold on to anything, and is not pleased about anything or displeased about anything.		तदामुक्तिर्यदाचित्तंनवाञ्छतिनशोचति~।नमुञ्चतिनगृह्णातिनहृष्यतिनकुप्यति~॥ २ ॥	15
-T	तदा	तदाthen	तदा385
-T	मुक्तिर्यदा	मुक्तिःliberationयदाwhen	मुक्तिः12458यदा486
-T	चित्तं	चित्तम्mind	चित्तम्560
-T	न	नnot	न10
-T	वाञ्छति	वाञ्छतिdesires	वाञ्छति7998
-T	न	नnot	न10
-T	शोचति	शोचतिgrieves	शोचति7231
-T	न	नnot	न10
-T	मुञ्चति	मुञ्चतिfrees	मुञ्चति745
-T	न	नnot	न10
-T	गृह्णाति	गृह्णातिgrasps	गृह्णाति7188
-T	न	नnot	न10
-T	हृष्यति	हृष्यतिrejoices	हृष्यति7346
-T	न	नnot	न10
-T	कुप्यति	कुप्यतिis angry	कुप्यति7524

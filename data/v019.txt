@@ -1,117 +1,0 @@
-V	bg	5.15		The Lord accepteth neither the evil-doing noryet the well-doing of any. Wisdom is enveloped by unwisdom; therewith mortals are deluded.		नादत्तेकस्यचित्पापंनचैवसुकृतंविभुः~।अज्ञानेनावृतंज्ञानंतेनमुह्यन्तिजन्तवः~॥ १५ ॥	11
-T	नादत्ते	नnotआदत्तेtakes	न1not0आदत्ते7take1274
-T	कस्यचित्पापं	कस्यचित्someoneपापम्sin	कस्यचित्45any(a)57पापम्11evildoing192
-T	न	नnot	न1not0
-T	चैव	चandएवindeed	च4and1एव1indeed4
-T	सुकृतं	सुकृतम्good deed	सुकृतम्11merit3385
-T	विभुः	विभुःmighty	विभुः6mighty739
-T	अज्ञानेनावृतं	अज्ञानेनwith ignoranceआवृतम्covered	अज्ञानेन52ignorance167आवृतम्29envelop241
-T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्5knowledge29
-T	तेन	तेनtherefore	तेन3therefore2090
-T	मुह्यन्ति	मुह्यन्तिare deluded	मुह्यन्ति25err83
-T	जन्तवः	जन्तवःbeings	जन्तवः20being2638
-V	bg	5.16		Verily, in whom unwisdom is destroyed by the wisdom of the Self, in them wisdom, shining as the sun, reveals the Supreme.		ज्ञानेनतुतदज्ञानंयेषांनाशितमात्मनः~।तेषामादित्यवज्ज्ञानंप्रकाशयतितत्परम्~॥ १६ ॥	8
-T	ज्ञानेन	ज्ञानेनwith knowledge	ज्ञानेन52knowledge29
-T	तु	तुbut	तु1but23
-T	तदज्ञानं	तत्thatअज्ञानम्ignorance	तत्17that3अज्ञानम्5ignorance167
-T	येषां	येषाम्whose	येषाम्80who5
-T	नाशितमात्मनः	नाशितम्destroyedआत्मनःof self	नाशितम्29destroy1392आत्मनः32self7
-T	तेषामादित्यवज्ज्ञानं	तेषाम्theirआदित्य-वत्Aditya-likeज्ञानम्knowledge	तेषाम्80he,she,it (pers. pron.)3आदित्य0sun827वत्3like72ज्ञानम्5knowledge29
-T	प्रकाशयति	प्रकाशयतिillumines	प्रकाशयति7light699
-T	तत्परम्	तत्thatपरम्supreme	तत्24this3परम्24highest30
-V	bg	5.17		Thinking on That, merged in That, established in That, solely devoted to That, they go whence there is no return, their sins dispelled by wisdom.		तद्बुद्धयस्तदात्मानस्तन्निष्ठास्तत्परायणाः~।गच्छन्त्यपुनरावृत्तिंज्ञाननिर्धूतकल्मषाः~॥ १७ ॥	3
-T	तद्बुद्धयस्तदात्मानस्तन्निष्ठास्तत्परायणाः	तद्-बुद्धयःthat-intellectsतद्-आत्मानःthat-selvesतद्-निष्ठाःthat-pathsतद्-परायणाःthat-devoted tos	तत्13that3बुद्धयः20intelligence42तत्13that3आत्मानः20nature7तत्13that3निष्ठाः20firmness2810तत्13that3परायणाः20aim447
-T	गच्छन्त्यपुनरावृत्तिं	गच्छन्तिgoअपुनरावृत्तिम्freedom from rebirth	गच्छन्ति25enter (a state)41अपुनरावृत्तिम्36freedom from rebirth2267
-T	ज्ञाननिर्धूतकल्मषाः	ज्ञान-निर्धूत-कल्मषाःknowledge-removed-impurities	ज्ञान0knowledge56निर्धूत19remove2786कल्मषाः20evildoing662
-V	bg	5.18		Sages look equally on a Brâhmana adornedwith learning and humility, a cow, an elephant, and even a dog and an outcaste.	Shvapâka, the lowest class of outcastes.	विद्याविनयसम्पन्नेब्राह्मणेगविहस्तिनि~।शुनिचैवश्वपाकेचपण्डिताःसमदर्शिनः~॥ १८ ॥	10
-T	विद्याविनयसम्पन्ने	विद्या-विनय-सम्पन्नेlearning-discipline-endowmented	विद्या0eruditeness488विनय0discipline2044सम्पन्ने118endow1578
-T	ब्राह्मणे	ब्राह्मणेin brahmin	ब्राह्मणे22Brahmin967
-T	गवि	गविin cow	गवि246cow1335
-T	हस्तिनि	हस्तिनिin elephant	हस्तिनि22elephant1603
-T	शुनि	शुनिin dog	शुनि22dog3259
-T	चैव	चandएवindeed	च4and1एव1indeed4
-T	श्वपाके	श्वपाकेin Shvapâka	श्वपाके22Shvapâka3260
-T	च	चand	च4and1
-T	पण्डिताः	पण्डिताःlearned ones	पण्डिताः20initiate542
-T	समदर्शिनः	सम-दर्शिनःequal-seer	सम13same123दर्शिनः28seeing534
-V	bg	5.19		Even here on earth everything is overcome by those whose mind remains balanced; the Eternal is incorruptible and balanced; therefore they are established in the Eternal.	Manah.	इहैवतैर्जितःसर्गोयेषांसाम्येस्थितंमनः~।निर्दोषंहिसमंब्रह्मतस्माद्ब्रह्मणितेस्थिताः~॥ १९ ॥	14
-T	इहैव	इहhereएवindeed	इह3in this world69एव1indeed4
-T	तैर्जितः	तैःby themजितःconquered	तैः108he,she,it (pers. pron.)3जितः15overcome205
-T	सर्गो	सर्गःcreation	सर्गः2metempsychosis574
-T	येषां	येषाम्whose	येषाम्80who5
-T	साम्ये	साम्येin equilibrium	साम्ये27equilibrium762
-T	स्थितं	स्थितम्stood	स्थितम्29stay39
-T	मनः	मनःmind	मनः5mind32
-T	निर्दोषं	निर्दोषम्flawless	निर्दोषम्18flawless2785
-T	हि	हिfor	हि1because21
-T	समं	समम्equal	समम्17balanced113
-T	ब्रह्म	ब्रह्मBrahman	ब्रह्म5brahman33
-T	तस्माद्ब्रह्मणि	तस्मात्thereforeब्रह्मणिin Brahman	तस्मात्3therefore77ब्रह्मणि27brahman33
-T	ते	तेthey	ते31he,she,it (pers. pron.)3
-T	स्थिताः	स्थिताःstood	स्थिताः48stay39
-V	bg	5.20		With Reason firm, unperplexed, the knower of the Eternal established in the Eternal, neither rejoiceth on obtaining what is pleasant, nor sorroweth on obtaining what is unpleasant.	Buddhi.	नप्रहृष्येत्प्रियंप्राप्यनोद्विजेत्प्राप्यचाप्रियम्~।स्थिरबुद्धिरसंमूढोब्रह्मविद्ब्रह्मणिस्थितः~॥ २० ॥	8
-T	न	नnot	न1not0
-T	प्रहृष्येत्प्रियं	प्रहृष्येत्should rejoiceप्रियम्dear	प्रहृष्येत्53rejoice1452प्रियम्30pleasant127
-T	प्राप्य	प्राप्यhaving attained	प्राप्य14get74
-T	नोद्विजेत्प्राप्य	नnotउद्विजेत्should be agitatedप्राप्यhaving attained	न1not0उद्विजेत्53grieve516प्राप्य14get74
-T	चाप्रियम्	चandअप्रियम्disagreeable	च4and1अप्रियम्18disagreeable1243
-T	स्थिरबुद्धिरसंमूढो	स्थिर-बुद्धिःsteady-intellectअसंमूढःundeluded	स्थिर8calm808बुद्धिः2mind42असंमूढः6unbaffled868
-T	ब्रह्मविद्ब्रह्मणि	ब्रह्म-वित्Brahman-knowब्रह्मणिin Brahman	ब्रह्म0brahman33वित्6conversant(p)176ब्रह्मणि27brahman33
-T	स्थितः	स्थितःstood	स्थितः15stay39
-V	bg	5.21		He, whose self is unattached to external contacts and findeth joy in the Self, having the self harmonised with the Eternal by yoga, enjoys imperishable bliss.		बाह्यस्पर्शेष्वसक्तात्माविन्दत्यात्मनियत्सुखम्~।सब्रह्मयोगयुक्तात्मासुखमक्षयमश्नुते~॥ २१ ॥	6
-T	बाह्यस्पर्शेष्वसक्तात्मा	बाह्य-स्पर्शेषुin being outside-contactsअसक्त-आत्माnot clung-self	बाह्य8797स्पर्शेषु58767अ34not15सक्त19122आत्मा27
-T	विन्दत्यात्मनि	विन्दतिknowsआत्मनिin self	विन्दति7find158आत्मनि22self7
-T	यत्सुखम्	यत्whichसुखम्happiness	यत्24which5सुखम्11joy53
-T	स	सhe	स10he,she,it (pers. pron.)3
-T	ब्रह्मयोगयुक्तात्मा	ब्रह्म-योग-युक्त-आत्माBrahman-yoga-harmonized-self	ब्रह्म0brahman33योग0yoga70युक्त19unite37आत्मा2self7
-T	सुखमक्षयमश्नुते	सुखम्happinessअक्षयम्undecayingअश्नुतेattains	सुखम्11joy53अक्षयम्30undecaying849अश्नुते7reach508
-V	bg	5.22		The delights that are contact-born, they are verily wombs of pain, for they have beginning and ending, O Kaunteya; not in them may rejoice the wise.		येहिसंस्पर्शजाभोगादुःखयोनयएवते~।आद्यन्तवन्तःकौन्तेयनतेषुरमतेबुधः~॥ २२ ॥	13
-T	ये	येwho	ये31who5
-T	हि	हिfor	हि1because21
-T	संस्पर्शजा	संस्पर्श-जाःcontact-born	संस्पर्श0contact1752जाः28produced95
-T	भोगा	भोगाःenjoyments	भोगाः20enjoyment173
-T	दुःखयोनय	दुःख-योनयःpain-wombs	दुःख0trouble101योनयः20origin291
-T	एव	एवindeed	एव1indeed4
-T	ते	तेthey	ते31he,she,it (pers. pron.)3
-T	आद्यन्तवन्तः	आदि-अन्तवन्तःbeginning-perishable	आदि0beginning303अन्तवन्तः28limited1238
-T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेय16Arjuna90
-T	न	नnot	न1not0
-T	तेषु	तेषुin them	तेषु114this3
-T	रमते	रमतेdelights	रमते7delight338
-T	बुधः	बुधःwise one	बुधः6wise332
-V	bg	5.23		He who is able to endure here on earth, ere he be liberated from the body, the force born from desire and passion, he is harmonised, he is a happy man.		शक्नोतीहैवयःसोढुंप्राक्शरीरविमोक्षणात्~।कामक्रोधोद्भवंवेगंसयुक्तःससुखीनरः~॥ २३ ॥	12
-T	शक्नोतीहैव	शक्नोतिis ableइहhereएवindeed	शक्नोति7can561इह3in this world69एव1even4
-T	यः	यःwho	यः10who5
-T	सोढुं	सोढुम्to endure	सोढुम्57endure1585
-T	प्राक्	प्राक्	
-T	शरीरविमोक्षणात्	प्राक्earlierशरीरविमोक्षणात्from death	प्राक्3earlier1725शरीरविमोक्षणात्43death3237
-T	कामक्रोधोद्भवं	काम-क्रोध-उद्भवम्desire-anger-arising	काम0desire112क्रोध0anger594उद्भवम्33produced2459
-T	वेगं	वेगम्impulse	वेगम्9rush746
-T	स	सhe	स10he,she,it (pers. pron.)3
-T	युक्तः	युक्तःharmonized	युक्तः15to practice Yoga37
-T	स	सhe	स10he,she,it (pers. pron.)3
-T	सुखी	सुखीhappy	सुखी6happy149
-T	नरः	नरःman	नरः2man224
-V	bg	5.24		He who is happy within, who rejoiceth within, who is illuminated within, that Yogî, becoming the Eternal, goeth to the Peace of the Eternal.	Nirvâna.	योऽन्तःसुखोऽन्तरारामस्तथान्तर्ज्योतिरेवयः~।सयोगीब्रह्मनिर्वाणंब्रह्मभूतोऽधिगच्छति~॥ २४ ॥	6
-T	योऽन्तःसुखोऽन्तरारामस्तथान्तर्ज्योतिरेव	यःwhoअन्तःwithinसुखःhappinessअन्तर-आरामःinner-delightतथाlikewiseअन्तःwithinज्योतिःlightएवindeed	यः10who5अन्तः3inside152सुखः6content(p)1590अन्तर8interior597आरामः2delight512तथा3and25अन्तः3inside152ज्योतिः2light436एव1indeed4
-T	यः	यःwho	यः10who5
-T	स	सhe	स10he,she,it (pers. pron.)3
-T	योगी	योगीyogi	योगी2yogin48
-T	ब्रह्मनिर्वाणं	ब्रह्म-निर्वाणम्Brahman-nirvana	ब्रह्म0brahman33निर्वाणम्11Nirvâna688
-T	ब्रह्मभूतोऽधिगच्छति	ब्रह्म-भूतःBrahman-beenअधिगच्छतिattains	ब्रह्म0brahman33भूतः15become20अधिगच्छति7reach269
-V	bg	5.25		Rishis, their sins destroyed, their duality removed, their selves controlled, intent upon the welfare of all beings, obtain the Peace of the Eternal.	Nirvâna.	लभन्तेब्रह्मनिर्वाणमृषयःक्षीणकल्मषाः~।छिन्नद्वैधायतात्मानःसर्वभूतहितेरताः~॥ २५ ॥	7
-T	लभन्ते	लभन्तेobtain	लभन्ते25get121
-T	ब्रह्मनिर्वाणमृषयः	ब्रह्म-निर्वाणम्Brahman-nirvanaऋषयःsages	ब्रह्म0brahman33निर्वाणम्11Nirvâna688ऋषयः20Rishi220
-T	क्षीणकल्मषाः	क्षीण-कल्मषाःvanished-impurities	क्षीण19vanish274कल्मषाः20sin662
-T	छिन्नद्वैधा	छिन्न-द्वैधाःcut-dualisms	छिन्न19cut off276द्वैधाः20dualism2735
-T	यतात्मानः	यत-आत्मानःcontrolled-selves	यत19concentrate251आत्मानः20self7
-T	सर्वभूतहिते	सर्व-भूत-हितेin all-being-welfare	सर्व13all(a)19भूत0being76हिते27benefit1604
-T	रताः	रताःdelighted	रताः48delight338
-V	bg	5.26		The Peace of the Eternal lies near to those who know themselves, who are disjoined from desire and passion, subdued in nature, of subdued thoughts.	Nirvâna.	कामक्रोधवियुक्तानांयतीनांयतचेतसाम्~।अभितोब्रह्मनिर्वाणंवर्ततेविदितात्मनाम्~॥ २६ ॥	7
-T	कामक्रोधवियुक्तानां	काम-क्रोध-वियुक्तानाम्desire-anger-abandoned	काम0desire112क्रोध0anger594वियुक्तानाम्154abandon1521
-T	यतीनां	यतीनाम्of ascetics	यतीनाम्47ascetic984
-T	यतचेतसाम्	यत-चेतसाम्of controlled-minds	यत19concentrate251चेतसाम्47mind136
-T	अभितो	अभितःall around	अभितः3around2285
-T	ब्रह्मनिर्वाणं	ब्रह्म-निर्वाणम्Brahman-nirvana	ब्रह्म0brahman33निर्वाणम्5Nirvâna688
-T	वर्तते	वर्ततेabides	वर्तते7exist140
-T	विदितात्मनाम्	विदित-आत्मनाम्of known-selves	विदित19know26आत्मनाम्47self7

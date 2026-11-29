@@ -1,147 +1,0 @@
-V	av	18.47		The man who is free from doubts and whose mind is free does not bother about means of liberation. Whether seeing, hearing, feeling smelling or tasting, he lives at ease.		नमुक्तिकारिकांधत्तेनिःशङ्कोयुक्तमानसः~।पश्यञ्छृण्वन्स्पृशञ्जिघ्रन्नश्नन्नास्तेयथासुखम्~॥ ४७ ॥	9
-T	न	नnot	न10
-T	मुक्तिकारिकां	मुक्ति-कारिकाम्liberation-performer	मुक्ति02008कारिकाम्362534
-T	धत्ते	धत्तेputs	धत्ते71379
-T	निःशङ्को	निःशङ्कःfearless	निःशङ्कः62756
-T	युक्तमानसः	युक्त-मानसःwith mind composed	युक्त1937मानसः2249
-T	पश्यञ्छृण्वन्	पश्यन्seeingशृण्वन्hearing	पश्यन्4018शृण्वन्4055
-T	स्पृशञ्	स्पृशन्touching	स्पृशन्40580
-T	जिघ्रन्नश्नन्नास्ते	जिघ्रन्smellingअश्नन्eatingआस्तेsits	जिघ्रन्40527अश्नन्40270आस्ते7125
-T	यथासुखम्	यथासुखम्as it pleases	यथासुखम्3261
-V	av	18.48		He whose mind is pure and undistracted from the simple hearing of the Truth sees neither something to do nor something to avoid nor a cause for indifference.		वस्तुश्रवणमात्रेणशुद्धबुद्धिर्निराकुलः~।नैवाचारमनाचारमौदास्यंवाप्रपश्यति~॥ ४८ ॥	5
-T	वस्तुश्रवणमात्रेण	वस्तु-श्रवण-मात्रेणwith just hearing the truth	वस्तु0416श्रवण02055मात्रेण52103
-T	शुद्धबुद्धिर्निराकुलः	शुद्ध-बुद्धिःpure in mindनिराकुलःuntroubled	शुद्ध81748बुद्धिः242निराकुलः6938
-T	नैवाचारमनाचारमौदास्यं	नnotएवindeedआचारम्conductअनाचारम्misconductऔदास्यम्indifference	न10एव14आचारम्9872अनाचारम्92209औदास्यम्112508
-T	वा	वाor	वा414
-T	प्रपश्यति	प्रपश्यतिbeholds	प्रपश्यति7703
-V	av	18.49		The straightforward person does whatever arrives to be done, good or bad, for his actions are like those of a child.		यदायत्कर्तुमायातितदातत्कुरुतेऋजुः~।शुभंवाप्यशुभंवापितस्यचेष्टाहिबालवत्~॥ ४९ ॥	13
-T	यदा	यदाwhen	यदा486
-T	यत्	यत्which	यत्245
-T	कर्तुमायाति	कर्तुम्to doआयातिcomes	कर्तुम्5713आयाति7308
-T	तदा	तदाthen	तदा385
-T	तत्कुरुते	तत्thatकुरुतेdoes	तत्243कुरुते713
-T	ऋजुः	ऋजुःupright	ऋजुः62494
-T	शुभं	शुभम्auspicious	शुभम्301026
-T	वाप्यशुभं	वाorअपिalsoअशुभम्evil	वा414अपि16अशुभम्30366
-T	वापि	वाorअपिalso	वा414अपि16
-T	तस्य	तस्यhis	तस्य453
-T	चेष्टा	चेष्टाactivity	चेष्टा12823
-T	हि	हिfor	हि121
-T	बालवत्	बाल-वत्child-like	बाल0588वत्372
-V	av	18.50		By inner freedom one attains happiness, by inner freedom one reaches the Supreme, by inner freedom one comes to absence of thought, by inner freedom to the Ultimate State.		स्वातन्त्र्यात्सुखमाप्नोतिस्वातन्त्र्याल्लभतेपरम्~।स्वातन्त्र्यान्निर्वृतिंगच्छेत्स्वातन्त्र्यात्परमंपदम्~॥ ५० ॥	11
-T	स्वातन्त्र्यात्	स्वातन्त्र्यात्from freedom	स्वातन्त्र्यात्43769
-T	सुखमाप्नोति	सुखम्happinessआप्नोतिobtains	सुखम्1153आप्नोति7134
-T	स्वातन्त्र्याल्	स्वातन्त्र्यात्from freedom	स्वातन्त्र्यात्43769
-T	लभते	लभतेobtains	लभते7121
-T	परम्	परम्supreme	परम्2430
-T	स्वातन्त्र्यान्	स्वातन्त्र्यात्from freedom	स्वातन्त्र्यात्43769
-T	निर्वृतिं	निर्वृतिम्bliss	निर्वृतिम्36941
-T	गच्छेत्	गच्छेत्should go	गच्छेत्5341
-T	स्वातन्त्र्यात्	स्वातन्त्र्यात्from freedom	स्वातन्त्र्यात्43769
-T	परमं	परमम्supreme	परमम्3098
-T	पदम्	पदम्abode	पदम्11210
-V	av	18.51		When one sees oneself as neither the doer nor the reaper of the consequences, then all mind waves come to an end.		अकर्तृत्वमभोक्तृत्वंस्वात्मनोमन्यतेयदा~।तदाक्षीणाभवन्त्येवसमस्ताश्चित्तवृत्तयः~॥ ५१ ॥	9
-T	अकर्तृत्वमभोक्तृत्वं	अकर्तृ-त्वम्doershipअभोक्तृ-त्वम्enjoyership	अ34not15कर्तृ0836त्वम्538अ34not15भोक्तृ01948त्वम्538
-T	स्वात्मनो	स्व-आत्मनःof own-self	स्व843आत्मनः327
-T	मन्यते	मन्यतेthinks	मन्यते768
-T	यदा	यदाwhen	यदा486
-T	तदा	तदाthen	तदा385
-T	क्षीणा	क्षीणाःdestroyed	क्षीणाः140274
-T	भवन्त्येव	भवन्तिareएवindeed	भवन्ति2520एव14
-T	समस्ताश्	समस्ताःwhole	समस्ताः1111574
-T	चित्तवृत्तयः	चित्त-वृत्तयःactivities of the mind	चित्त0111वृत्तयः69293
-V	av	18.52		The spontaneous unassumed behaviour of the wise is noteworthy, but not the deliberate, intentional stillness of the fool.		उच्छृङ्खलाप्यकृतिकास्थितिर्धीरस्यराजते~।नतुसस्पृहचित्तस्यशान्तिर्मूढस्यकृत्रिमा~॥ ५२ ॥	8
-T	उच्छृङ्खलाप्यकृतिका	उच्छृङ्खलाunbridledअपिalsoअकृतिकाuncontrived	उच्छृङ्खला562439अपि16अकृतिका562152
-T	स्थितिर्धीरस्य	स्थितिःsteadinessधीरस्यwise	स्थितिः12300धीरस्य4966
-T	राजते	राजतेreigns	राजते7726
-T	न	नnot	न10
-T	तु	तुbut	तु123
-T	सस्पृहचित्तस्य	सwithस्पृहा-चित्तस्यof longing-mind	स3114स्पृहा0350चित्तस्य3260
-T	शान्तिर्मूढस्य	शान्तिःpeaceमूढस्यof the fool	शान्तिः12194मूढस्य6583
-T	कृत्रिमा	कृत्रिमाartificial	कृत्रिमा56898
-V	av	18.53		The wise who are rid of imagination, unbound and with unfettered awareness may enjoy themselves in the midst of many goods, or alternatively go off to mountain caves.		विलसन्तिमहाभोगैर्विशन्तिगिरिगह्वरान्~।निरस्तकल्पनाधीराअबद्धामुक्तबुद्धयः~॥ ५३ ॥	7
-T	विलसन्ति	विलसन्तिgleam	विलसन्ति253176
-T	महाभोगैर्विशन्ति	महा-भोगैःwith great-enjoymentsविशन्तिenter	महा831भोगैः70173विशन्ति25252
-T	गिरिगह्वरान्	गिरि-गह्वरान्mountain caveses	गिरि01655गह्वरान्422588
-T	निरस्तकल्पना	निरस्त-कल्पनाःfrees of imaginings	निरस्त191401कल्पनाः202524
-T	धीरा	धीराःwise	धीराः2866
-T	अबद्धा	अबद्धाःnot bound	अ34not15बद्धाः48331
-T	मुक्तबुद्धयः	मुक्त-बुद्धयःthe free in minds	मुक्त1945बुद्धयः2042
-V	av	18.54		There is no attachment in the heart of a wise man whether he sees or pays homage to a learned brahmin, a celestial being, a holy place, a woman, a king or a friend.		श्रोत्रियंदेवतांतीर्थमङ्गनांभूपतिंप्रियम्~।दृष्ट्वासम्पूज्यधीरस्यनकापिहृदिवासना~॥ ५४ ॥	12
-T	श्रोत्रियं	श्रोत्रियम्learned brahmin	श्रोत्रियम्93258
-T	देवतां	देवताम्deity	देवताम्36535
-T	तीर्थमङ्गनां	तीर्थम्holy placeअङ्गनाम्woman	तीर्थम्112665अङ्गनाम्362160
-T	भूपतिं	भूपतिम्king	भूपतिम्91470
-T	प्रियम्	प्रियम्dear	प्रियम्33127
-T	दृष्ट्वा	दृष्ट्वाhaving seen	दृष्ट्वा1418
-T	सम्पूज्य	सम्पूज्यhaving saluted deferentially	सम्पूज्य143354
-T	धीरस्य	धीरस्यwise	धीरस्य4966
-T	न	नnot	न10
-T	कापि	काwhoअपिalso	का6327अपि16
-T	हृदि	हृदिin heart	हृदि27301
-T	वासना	वासनाlatent desire	वासना12636
-V	av	18.55		A yogi is not in the least put out even when humiliated by the ridicule of servants, sons, wives, grandchildren or other relatives.		भृत्यैःपुत्रैःकलत्रैश्चदौहित्रैश्चापिगोत्रजैः~।विहस्यधिक्कृतोयोगीनयातिविकृतिंमनाक्~॥ ५५ ॥	14
-T	भृत्यैः	भृत्यैःwith servants	भृत्यैः702992
-T	पुत्रैः	पुत्रैःwith sons	पुत्रैः70329
-T	कलत्रैश्	कलत्रैःwith wifes	कलत्रैः771307
-T	च	चand	च41
-T	दौहित्रैश्	दौहित्रैःwith daughter's sons	दौहित्रैः702725
-T	चापि	चandअपिalso	च41अपि16
-T	गोत्रजैः	गोत्र-जैःkinsmen	गोत्र01973जैः9295
-T	विहस्य	विहस्यhaving laughed loudly	विहस्य143197
-T	धिक्कृतो	धिक्कृतःscorned	धिक्कृतः62737
-T	योगी	योगीyogi	योगी248
-T	न	नnot	न10
-T	याति	यातिgoes	याति779
-T	विकृतिं	विकृतिम्change	विकृतिम्363123
-T	मनाक्	मनाक्a little	मनाक्31647
-V	av	18.56		Even when pleased he is not pleased, not suffering even when in pain. Only those like him can know the wonderful state of such a man.		संतुष्टोऽपिनसंतुष्टःखिन्नोऽपिनचखिद्यते~।तस्याश्चर्यदशांतांतांतादृशाएवजानते~॥ ५६ ॥	13
-T	संतुष्टोऽपि	संतुष्टःcontentअपिalso	संतुष्टः15389अपि16
-T	न	नnot	न10
-T	संतुष्टः	संतुष्टःcontent	संतुष्टः15389
-T	खिन्नोऽपि	खिन्नःdistressedअपिalso	खिन्नः15431अपि16
-T	न	नnot	न10
-T	च	चand	च41
-T	खिद्यते	खिद्यतेis distressed	खिद्यते37431
-T	तस्याश्चर्यदशां	तस्यhisआश्चर्य-दशाम्wondrous state	तस्य453आश्चर्य81714दशाम्36920
-T	तां	ताम्her	ताम्743
-T	तां	ताम्her	ताम्743
-T	तादृशा	तादृशाःsuch	तादृशाः28912
-T	एव	एवindeed	एव14
-T	जानते	जानतेknow	जानते2534
-V	av	18.57		It is the sense of responsibility which is samsara. The wise who are of the form of emptiness, formless, unchanging and spotless see no such thing.		कर्तव्यतैवसंसारोनतांपश्यन्तिसूरयः~।शून्याकारानिराकारानिर्विकारानिरामयाः~॥ ५७ ॥	10
-T	कर्तव्यतैव	कर्तव्य-ताdonenessएवindeed	कर्तव्य1913ता1275एव14
-T	संसारो	संसारःworldly existence	संसारः2256
-T	न	नnot	न10
-T	तां	ताम्her	ताम्743
-T	पश्यन्ति	पश्यन्तिsee	पश्यन्ति2518
-T	सूरयः	सूरयःsages	सूरयः203394
-T	शून्याकारा	शून्य-आकाराःempty in forms	शून्य8605आकाराः201270
-T	निराकारा	निराकाराःformless	निराकाराः28687
-T	निर्विकारा	निर्विकाराःchangeless	निर्विकाराः28375
-T	निरामयाः	निरामयाःuntroubled	निरामयाः281402
-V	av	18.58		Even when doing nothing the fool is agitated by restlessness, while a skilful man remains undisturbed even when doing what there is to do.		अकुर्वन्नपिसंक्षोभाद्व्यग्रःसर्वत्रमूढधीः~।कुर्वन्नपितुकृत्यानिकुशलोहिनिराकुलः~॥ ५८ ॥	11
-T	अकुर्वन्नपि	अकुर्वान्not actingअपिalso	अकुर्वान्62148अपि16
-T	संक्षोभाद्	संक्षोभात्from upheaval	संक्षोभात्353268
-T	व्यग्रः	व्यग्रःdistracted	व्यग्रः61532
-T	सर्वत्र	सर्वत्रeverywhere	सर्वत्र3105
-T	मूढधीः	मूढ-धीःthe deluded	मूढ1983धीः2279
-T	कुर्वन्नपि	कुर्वन्doingअपिalso	कुर्वन्4013अपि16
-T	तु	तुbut	तु123
-T	कृत्यानि	कृत्यानिduties	कृत्यानि55667
-T	कुशलो	कुशलःskilful	कुशलः61315
-T	हि	हिfor	हि121
-T	निराकुलः	निराकुलःuntroubled	निराकुलः6938
-V	av	18.59		Happy he stands, happy he sits, happy sleeps and happy he comes and goes. Happy he speaks, and happy he eats. Such is the life of a man at peace.		सुखमास्तेसुखंशेतेसुखमायातियातिच~।सुखंवक्तिसुखंभुङ्क्तेव्यवहारेऽपिशान्तधीः~॥ ५९ ॥	12
-T	सुखमास्ते	सुखम्happilyआस्तेsits	सुखम्3182आस्ते7125
-T	सुखं	सुखम्happily	सुखम्3182
-T	शेते	शेतेlies down	शेते71548
-T	सुखमायाति	सुखम्happilyआयातिcomes	सुखम्3182आयाति7308
-T	याति	यातिgoes	याति779
-T	च	चand	च41
-T	सुखं	सुखम्happily	सुखम्3182
-T	वक्ति	वक्तिsays	वक्ति711
-T	सुखं	सुखम्happily	सुखम्3182
-T	भुङ्क्ते	भुङ्क्तेenjoys	भुङ्क्ते7211
-T	व्यवहारेऽपि	व्यवहारेin worldly activityअपिalso	व्यवहारे221021अपि16
-T	शान्तधीः	शान्त-धीःthe calm in mind	शान्त1989धीः2279

@@ -1,120 +1,0 @@
-V	bg	15.6		Nor doth the sun lighten there, nor moon, nor fire; having gone thither they return not; that is My supreme abode.		नतद्भासयतेसूर्योनशशाङ्कोनपावकः~।यद्गत्वाननिवर्तन्तेतद्धामपरमंमम~॥ ६ ॥	13
-T	न	नnot	न1not0
-T	तद्भासयते	तत्thatभासयतेlights	तत्24that3भासयते7light1468
-T	सूर्यो	सूर्यःsun	सूर्यः2sun1036
-T	न	नnot	न1not0
-T	शशाङ्को	शशाङ्कःmoon	शशाङ्कः2moon1544
-T	न	नnot	न1not0
-T	पावकः	पावकःfire	पावकः2fire950
-T	यद्गत्वा	यत्whichगत्वाhaving gone	यत्24which5गत्वा14go41
-T	न	नnot	न1not0
-T	निवर्तन्ते	निवर्तन्तेturn back	निवर्तन्ते25return328
-T	तद्धाम	तत्thatधामabode	तत्17that3धाम5domain684
-T	परमं	परमम्supreme	परमम्18best98
-T	मम	ममmy	मम23I2
-V	bg	15.7		A portion of Mine own Self, transformed in the world of life into an immortal Spirit, draweth round itself the senses of which the mind is the sixth, veiled in matter.	Jîva, a life, individualised from the Universal Spirit.Manah.Prakriti.	ममैवांशोजीवलोकेजीवभूतःसनातनः~।मनःषष्ठानीन्द्रियाणिप्रकृतिस्थानिकर्षति~॥ ७ ॥	7
-T	ममैवांशो	ममmyएवindeedअंशःpart	मम23I2एव1indeed4अंशः2part1209
-T	जीवलोके	जीव-लोकेin soul-world	जीव0being478लोके22world51
-T	जीवभूतः	जीव-भूतःsoul-been	जीव0being478भूतः15become20
-T	सनातनः	सनातनःeternal	सनातनः6everlasting343
-T	मनःषष्ठानीन्द्रियाणि	मनः-षष्ठानिmind-sixthइन्द्रियाणिsenses	मनः0Manas32षष्ठानि98sixth3263इन्द्रियाणि55sense organ64
-T	प्रकृतिस्थानि	प्रकृति-स्थानिnature-abiding	प्रकृति0Prakriti239स्थानि98located104
-T	कर्षति	कर्षतिpulls	कर्षति7pull2557
-V	bg	15.8		When the Lord acquireth a body and when He abandoneth it, He seizeth these and goeth with them, as the wind takes fragrances from their retreats	The senses and the mind.	शरीरंयदवाप्नोतियच्चाप्युत्क्रामतीश्वरः~।गृहित्वैतानिसंयातिवायुर्गन्धानिवाशयात्~॥ ८ ॥	6
-T	शरीरं	शरीरम्body	शरीरम्11body177
-T	यदवाप्नोति	यत्whichअवाप्नोतिattains	यत्24which5अवाप्नोति7get169
-T	यच्चाप्युत्क्रामतीश्वरः	यत्whichचandअपिalsoउत्क्रामतिleavesईश्वरःLord	यत्24which5च4and1अपि1besides6उत्क्रामति7leave1290ईश्वरः2îshvara187
-T	गृहित्वैतानि	गृहीत्वाhaving graspedएतानिthese	गृहीत्वा14take188एतानि9522
-T	संयाति	संयातिgoes	संयाति7go1559
-T	वायुर्गन्धानिवाशयात्	वायुःwindगन्धान्fragrancesइवlikeआशयात्from vessel	वायुः2wind384गन्धान्42smell1330इव1like47आशयात्35vessel219
-V	bg	15.9		Enshrined in the ear, the eye, the touch, the taste and the smell, and in the mind also, He enjoyeth the objects of the senses	Manah.	श्रोत्रंचक्षुःस्पर्शनंचरसनंघ्राणमेवच~।अधिष्ठायमनश्चायंविषयानुपसेवते~॥ ९ ॥	10
-T	श्रोत्रं	श्रोत्रम्hearing	श्रोत्रम्11hearing1554
-T	चक्षुः	चक्षुःeye	चक्षुः11visual perception370
-T	स्पर्शनं	स्पर्शनम्touch	स्पर्शनम्11touch3412
-T	च	चand	च4and1
-T	रसनं	रसनम्taste	रसनम्11taste3063
-T	घ्राणमेव	घ्राणम्smellएवindeed	घ्राणम्11smell2609एव1indeed4
-T	च	चand	च4and1
-T	अधिष्ठाय	अधिष्ठायhaving reposed on	अधिष्ठाय14repose on1220
-T	मनश्चायं	मनःmindचandअयम्this	मनः11Manas32च4and1अयम्10this16
-T	विषयानुपसेवते	विषयान्sense-objectsउपसेवतेpartakes	विषयान्42object of sense146उपसेवते7partake2480
-V	bg	15.10		The deluded do not perceive (Him) when He departeth or stayeth or enjoyeth, swayed by the qualities; the wisdom-eyed perceive.	Gunas.	उत्क्रामन्तंस्थितंवापिभुञ्जानंवागुणान्वितम्~।विमूढानानुपश्यन्तिपश्यन्तिज्ञानचक्षुषः~॥ १० ॥	10
-T	उत्क्रामन्तं	उत्क्रामन्तम्leaving	उत्क्रामन्तम्123leave1290
-T	स्थितं	स्थितम्stood	स्थितम्72stay39
-T	वापि	वाorअपिalso	वा4or14अपि1besides6
-T	भुञ्जानं	भुञ्जानम्enjoying	भुञ्जानम्123enjoy211
-T	वा	वाor	वा4or14
-T	गुणान्वितम्	गुण-अन्वितम्quality-endowed with	गुण0guna109अन्वितम्33endowed362
-T	विमूढा	विमूढाःbewildered	विमूढाः48confuse230
-T	नानुपश्यन्ति	नnotअनुपश्यन्तिsee	न1not0अनुपश्यन्ति25notice644
-T	पश्यन्ति	पश्यन्तिsee	पश्यन्ति25observe18
-T	ज्ञानचक्षुषः	ज्ञान-चक्षुषःknowledge-eyes	ज्ञान0knowledge56चक्षुषः20eye370
-V	bg	15.11		Yogîs also, struggling, perceive Him, established in the Self; but though struggling, the unintelligent perceive Him not, their selves untrained.		यतन्तोयोगिनश्चैनंपश्यन्त्यात्मन्यवस्थितम्~।यतन्तोऽप्यकृतात्मानोनैनंपश्यन्त्यचेतसः~॥ ११ ॥	6
-T	यतन्तो	यतन्तःstriving	यतन्तः82strive250
-T	योगिनश्चैनं	योगिनःyogisचandएनम्him	योगिनः20yogin48च4and1एनम्46this91
-T	पश्यन्त्यात्मन्यवस्थितम्	पश्यन्तिseeआत्मनिin selfअवस्थितम्situated	पश्यन्ति25see18आत्मनि22self7अवस्थितम्72stay153
-T	यतन्तोऽप्यकृतात्मानो	यतन्तःstrivingअपिalsoअकृतात्मानःunripe	यतन्तः82strive250अपि1even6अकृतात्मानः28unripe2151
-T	नैनं	नnotएनम्him	न1not0एनम्46this91
-T	पश्यन्त्यचेतसः	पश्यन्तिseeअचेतसःsenseless	पश्यन्ति25observe18अचेतसः28imprudent850
-V	bg	15.12		That splendour issuing from the sun that enlighteneth the whole world, that which is in the moon and in fire, that splendour know as from Me.		यदादित्यगतंतेजोजगद्भासयतेऽखिलम्~।यच्चन्द्रमसियच्चाग्नौतत्तेजोविद्धिमामकम्~॥ १२ ॥	8
-T	यदादित्यगतं	यत्whichआदित्य-गतम्Aditya-gone	यत्17which5आदित्य0sun827गतम्29situate41
-T	तेजो	तेजःsplendour	तेजः5light189
-T	जगद्भासयतेऽखिलम्	जगत्worldभासयतेlightsअखिलम्entire	जगत्11universe118भासयते7light1468अखिलम्30whole638
-T	यच्चन्द्रमसि	यत्whichचन्द्रमसिin moon	यत्17which5चन्द्रमसि22moon2614
-T	यच्चाग्नौ	यत्whichचandअग्नौin fire	यत्17which5च4and1अग्नौ22fire184
-T	तत्तेजो	तत्thatतेजःsplendour	तत्24that3तेजः11light189
-T	विद्धि	विद्धिknow!	विद्धि26know26
-T	मामकम्	मामकम्mine	मामकम्30mine980
-V	bg	15.13		Permeating the soil, I support beings by my vital energy, and having become the delicious Soma I nourish all plants.	"Having become the watery moon" is the accepted translation. Soma is a liquid, drawn from the Soma-plant. "Having become sap" is a probable translation.	गामाविश्यचभूतानिधारयाम्यहमोजसा~।पुष्णामिचौषधीःसर्वाःसोमोभूत्वारसात्मकः~॥ १३ ॥	10
-T	गामाविश्य	गाम्Earthआविश्यhaving entered	गाम्241Earth1335आविश्य14enter513
-T	च	चand	च4and1
-T	भूतानि	भूतानिbeings	भूतानि55being35
-T	धारयाम्यहमोजसा	धारयामिI holdअहम्Iओजसाwith strength	धारयामि39support372अहम्21I2ओजसा52strength2506
-T	पुष्णामि	पुष्णामिI foster	पुष्णामि39foster2876
-T	चौषधीः	चandओषधीःplants	च4and1ओषधीः99plant2507
-T	सर्वाः	सर्वाःall	सर्वाः144all(a)24
-T	सोमो	सोमःSoma	सोमः2Soma3399
-T	भूत्वा	भूत्वाhaving been	भूत्वा14become20
-T	रसात्मकः	रस-आत्मकःtaste-of the nature of	रस0liquid637आत्मकः6consisting of425
-V	bg	15.14		I, having become the Fire of Life, take possession of the bodies of breathing things, and united with the life-breaths, I digest the four kinds of food.	Vaisvânara.Prâna and Apâna.	अहंवैश्वानरोभूत्वाप्राणिनांदेहमाश्रितः~।प्राणापानसमायुक्तःपचाम्यन्नंचतुर्विधम्~॥ १४ ॥	8
-T	अहं	अहम्I	अहम्21I2
-T	वैश्वानरो	वैश्वानरःfire	वैश्वानरः2fire3209
-T	भूत्वा	भूत्वाhaving been	भूत्वा14become20
-T	प्राणिनां	प्राणिनाम्of beings	प्राणिनाम्47being2951
-T	देहमाश्रितः	देहम्bodyआश्रितःresorted to	देहम्9body65आश्रितः15dwell242
-T	प्राणापानसमायुक्तः	प्राण-अपान-समायुक्तःbreath-out-breath-connected	प्राण0prâna (coll.)492अपान0apâna1178समायुक्तः15connect3337
-T	पचाम्यन्नं	पचामिI cookअन्नम्food	पचामि39cook1418अन्नम्11food858
-T	चतुर्विधम्	चतुर्विधम्fourfold	चतुर्विधम्30quadruple905
-V	bg	15.15		And I am seated in the hearts of all, and from Me memory and wisdom and their absence. And that which is to be known in all the Vedas am I; and I indeed the Veda-knower and the author of the Vedanta.		सर्वस्यचाहंहृदिसन्निविष्टोमत्तःस्मृतिर्ज्ञानमपोहनंच~।वेदैश्चसर्वैरहमेववेद्योवेदान्तकृद्वेदविदेवचाहम्~॥ १५ ॥	12
-T	सर्वस्य	सर्वस्यall	सर्वस्य45each(a)24
-T	चाहं	चandअहम्I	च4and1अहम्21I2
-T	हृदि	हृदिin heart	हृदि27heart301
-T	सन्निविष्टो	संनिविष्टःentered	संनिविष्टः15enter3290
-T	मत्तः	मत्तःfrom me	मत्तः119I2
-T	स्मृतिर्ज्ञानमपोहनं	स्मृतिःmemoryज्ञानम्knowledgeअपोहनम्judgment	स्मृतिः12memory581ज्ञानम्5knowledge29अपोहनम्5judgment2271
-T	च	चand	च4and1
-T	वेदैश्च	वेदैःwith Vedasचand	वेदैः70Veda294च4and1
-T	सर्वैरहमेव	सर्वैःallअहम्Iएवindeed	सर्वैः108all(a)24अहम्21I2एव1indeed4
-T	वेद्यो	वेद्यःto be known	वेद्यः91know26
-T	वेदान्तकृद्वेदविदेव	वेदान्त-कृत्Vedânta-makingवेद-वित्Veda-knowएवindeed	वेदान्त0Vedânta1799कृत्6making354वेद0Veda489वित्6conversant(p)176एव1indeed4
-T	चाहम्	चandअहम्I	च4and1अहम्21I2
-V	bg	15.16		There are two Energies in this world, the destructible and the indestructible; the destructible is all beings, the unchanging is called the indestructible.	Purusha.	द्वाविमौपुरुषौलोकेक्षरश्चाक्षरएवच~।क्षरःसर्वाणिभूतानिकूटस्थोऽक्षरउच्यते~॥ १६ ॥	11
-T	द्वाविमौ	द्वौtwoइमौthese	द्वौ204two1376इमौ161this16
-T	पुरुषौ	पुरुषौpeople	पुरुषौ94Purusha81
-T	लोके	लोकेin world	लोके22world51
-T	क्षरश्चाक्षर	क्षरःperishableचandअक्षरःimperishable	क्षरः6perishable671च4and1अक्षरः6imperishable306
-T	एव	एवindeed	एव1indeed4
-T	च	चand	च4and1
-T	क्षरः	क्षरःperishable	क्षरः6perishable671
-T	सर्वाणि	सर्वाणिall	सर्वाणि137all(a)24
-T	भूतानि	भूतानिbeings	भूतानि50being35
-T	कूटस्थोऽक्षर	कूटस्थःunchangingअक्षरःimperishable	कूटस्थः6highest666अक्षरः6imperishable306
-T	उच्यते	उच्यतेis said	उच्यते37call11
-V	bg	15.17		The highest Energy is verily Another, declared as the Supreme Self, He who, pervading all, sustaineth the three worlds, the indestructible Lord.	Purusha.	उत्तमःपुरुषस्त्वन्यःपरमात्मेत्युदाहृतः~।योलोकत्रयमाविश्यबिभर्त्यव्ययईश्वरः~॥ १७ ॥	7
-T	उत्तमः	उत्तमःhighest	उत्तमः6highest311
-T	पुरुषस्त्वन्यः	पुरुषःpersonतुbutअन्यःother	पुरुषः2Purusha81तु1but23अन्यः10another(a)50
-T	परमात्मेत्युदाहृतः	परमात्माSupreme Selfइतिthusउदाहृतःdeclared	परमात्मा2supreme spirit446इति1so17उदाहृतः15call312
-T	यो	यःwho	यः10who5
-T	लोकत्रयमाविश्य	लोकत्रयम्three worldsआविश्यhaving entered	लोकत्रयम्11Triloka992आविश्य14enter513
-T	बिभर्त्यव्यय	बिभर्तिsupportsअव्ययःimperishable	बिभर्ति7support2990अव्ययः6imperishable94
-T	ईश्वरः	ईश्वरःLord	ईश्वरः2îshvara187

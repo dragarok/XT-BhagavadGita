@@ -1,202 +1,0 @@
-V	av	20.3		There is no knowledge or ignorance, no 'me', 'this' or 'mine', no bondage, no liberation and no property of self-nature.		क्वविद्याक्वचवाविद्याक्वाहंक्वेदंममक्ववा~।क्वबन्धःक्वचवामोक्षःस्वरूपस्यक्वरूपिता~॥ ३ ॥	19
-T	क्व	क्वwhere	क्व310
-T	विद्या	विद्याlearning	विद्या12488
-T	क्व	क्वwhere	क्व310
-T	च	चand	च41
-T	वाविद्या	वाorअविद्याignorance	वा414अविद्या12399
-T	क्वाहं	क्वwhereअहम्I	क्व310अहम्212
-T	क्वेदं	क्वwhereइदम्this	क्व310इदम्1728
-T	मम	ममmy	मम232
-T	क्व	क्वwhere	क्व310
-T	वा	वाor	वा414
-T	क्व	क्वwhere	क्व310
-T	बन्धः	बन्धःbondage	बन्धः2154
-T	क्व	क्वwhere	क्व310
-T	च	चand	च41
-T	वा	वाor	वा414
-T	मोक्षः	मोक्षःliberation	मोक्षः2128
-T	स्वरूपस्य	स्वरूपस्यof own nature	स्वरूपस्य60768
-T	क्व	क्वwhere	क्व310
-T	रूपिता	रूपि-ताhaving form	रूपि8557ता1275
-V	av	20.4		For him who is always free from individual characteristics there is no antecedent causal action, no liberation during life, and no fulfilment at death.		क्वप्रारब्धानिकर्माणिजीवन्मुक्तिरपिक्ववा~।क्वतद्विदेहकैवल्यंनिर्विशेषस्यसर्वदा~॥ ४ ॥	11
-T	क्व	क्वwhere	क्व310
-T	प्रारब्धानि	प्रारब्धानिbegun	प्रारब्धानि1321455
-T	कर्माणि	कर्माणिactions	कर्माणि508
-T	जीवन्मुक्तिरपि	जीवन्मुक्तिःliberation while livingअपिalso	जीवन्मुक्तिः121353अपि16
-T	क्व	क्वwhere	क्व310
-T	वा	वाor	वा414
-T	क्व	क्वwhere	क्व310
-T	तद्	तत्that	तत्173
-T	विदेहकैवल्यं	विदेह-कैवल्यम्bodiless aloneness	विदेह81080कैवल्यम्5368
-T	निर्विशेषस्य	निर्विशेषस्यunqualified	निर्विशेषस्य492801
-T	सर्वदा	सर्वदाalways	सर्वदा3159
-V	av	20.5		For me free from individuality, there is no doer and no reaper of the consequences, no cessation of action, no arising of thought, no immediate object, and no idea of results.		क्वकर्ताक्वचवाभोक्तानिष्क्रियंस्फुरणंक्ववा~।क्वापरोक्षंफलंवाक्वनिःस्वभावस्यमेसदा~॥ ५ ॥	17
-T	क्व	क्वwhere	क्व310
-T	कर्ता	कर्ताdoer	कर्ता2221
-T	क्व	क्वwhere	क्व310
-T	च	चand	च41
-T	वा	वाor	वा414
-T	भोक्ता	भोक्ताenjoyer	भोक्ता2971
-T	निष्क्रियं	निष्क्रियम्actionless	निष्क्रियम्18945
-T	स्फुरणं	स्फुरणम्flashing	स्फुरणम्51598
-T	क्व	क्वwhere	क्व310
-T	वा	वाor	वा414
-T	क्वापरोक्षं	क्वwhereअपरोक्षम्direct	क्व310अपरोक्षम्182261
-T	फलं	फलम्fruit	फलम्582
-T	वा	वाor	वा414
-T	क्व	क्वwhere	क्व310
-T	निःस्वभावस्य	निःस्वभावस्यwithout substance	निःस्वभावस्य491393
-T	मे	ममmy	मम232
-T	सदा	सदाalways	सदा3196
-V	av	20.6		There is no world, no seeker for liberation, no yogi, no seer, no-one bound and no-one liberated. I remain in my own non-dual nature.		क्वलोकःक्वमुमुक्षुर्वाक्वयोगीज्ञानवान्क्ववा~।क्वबद्धःक्वचवामुक्तःस्वस्वरूपेऽहमद्वये~॥ ६ ॥	16
-T	क्व	क्वwhere	क्व310
-T	लोकः	लोकःworld	लोकः251
-T	क्व	क्वwhere	क्व310
-T	मुमुक्षुर्वा	मुमुक्षुःseeker of liberationवाor	मुमुक्षुः6459वा414
-T	क्व	क्वwhere	क्व310
-T	योगी	योगीyogi	योगी248
-T	ज्ञानवान्	ज्ञानवान्wise	ज्ञानवान्6677
-T	क्व	क्वwhere	क्व310
-T	वा	वाor	वा414
-T	क्व	क्वwhere	क्व310
-T	बद्धः	बद्धःbound	बद्धः15331
-T	क्व	क्वwhere	क्व310
-T	च	चand	च41
-T	वा	वाor	वा414
-T	मुक्तः	मुक्तःfreed	मुक्तः1545
-T	स्वस्वरूपेऽहमद्वये	स्व-स्वरूपेin own-own natureअहम्Iअद्वयेnon-dual	स्व843स्वरूपे27768अहम्212अद्वये112641
-V	av	20.7		There is no emanation or return, no goal, means, seeker or achievement. I remain in my own non-dual nature.		क्वसृष्टिःक्वचसंहारःक्वसाध्यंक्वचसाधनम्~।क्वसाधकःक्वसिद्धिर्वास्वस्वरूपेऽहमद्वये~॥ ७ ॥	15
-T	क्व	क्वwhere	क्व310
-T	सृष्टिः	सृष्टिःcreation	सृष्टिः123396
-T	क्व	क्वwhere	क्व310
-T	च	चand	च41
-T	संहारः	संहारःdissolution	संहारः23318
-T	क्व	क्वwhere	क्व310
-T	साध्यं	साध्यम्to be straightened	साध्यम्59760
-T	क्व	क्वwhere	क्व310
-T	च	चand	च41
-T	साधनम्	साधनम्means	साधनम्51586
-T	क्व	क्वwhere	क्व310
-T	साधकः	साधकःseeker	साधकः23374
-T	क्व	क्वwhere	क्व310
-T	सिद्धिर्वा	सिद्धिःsuccessवाor	सिद्धिः12108वा414
-T	स्वस्वरूपेऽहमद्वये	स्व-स्वरूपेin own-own natureअहम्Iअद्वयेnon-dual	स्व843स्वरूपे27768अहम्212अद्वये112641
-V	av	20.8		For I am forever unblemished; there is no judge, no standard, nothing to judge, and no judgement.		क्वप्रमाताप्रमाणंवाक्वप्रमेयंक्वचप्रमा~।क्वकिंचित्क्वनकिंचिद्वासर्वदाविमलस्यमे~॥ ८ ॥	18
-T	क्व	क्वwhere	क्व310
-T	प्रमाता	प्रमाताknower	प्रमाता62928
-T	प्रमाणं	प्रमाणम्measure	प्रमाणम्5706
-T	वा	वाor	वा414
-T	क्व	क्वwhere	क्व310
-T	प्रमेयं	प्रमेयम्to be measured	प्रमेयम्59705
-T	क्व	क्वwhere	क्व310
-T	च	चand	च41
-T	प्रमा	प्रमाmeasure	प्रमा121720
-T	क्व	क्वwhere	क्व310
-T	किंचित्	किंचित्someone	किंचित्1757
-T	क्व	क्वwhere	क्व310
-T	न	नnot	न10
-T	किंचिद्	किंचित्someone	किंचित्1757
-T	वा	वाor	वा414
-T	सर्वदा	सर्वदाalways	सर्वदा3159
-T	विमलस्य	विमलस्यstainless	विमलस्य491519
-T	मे	ममmy	मम232
-V	av	20.9		For I am forever actionless; there is no distraction or one-pointedness of mind, no lack of understanding, no stupidity, no joy and no sorrow.		क्वविक्षेपःक्वचैकाग्र्यंक्वनिर्बोधःक्वमूढता~।क्वहर्षःक्वविषादोवासर्वदानिष्क्रियस्यमे~॥ ९ ॥	16
-T	क्व	क्वwhere	क्व310
-T	विक्षेपः	विक्षेपःdistraction	विक्षेपः2463
-T	क्व	क्वwhere	क्व310
-T	चैकाग्र्यं	चandऐकाग्र्यम्one-pointedness	च41ऐकाग्र्यम्51302
-T	क्व	क्वwhere	क्व310
-T	निर्बोधः	निर्बोधःignorance	निर्बोधः22790
-T	क्व	क्वwhere	क्व310
-T	मूढता	मूढ-ताdeludedness	मूढ1983ता1275
-T	क्व	क्वwhere	क्व310
-T	हर्षः	हर्षःjoy	हर्षः2584
-T	क्व	क्वwhere	क्व310
-T	विषादो	विषादःdejection	विषादः21013
-T	वा	वाor	वा414
-T	सर्वदा	सर्वदाalways	सर्वदा3159
-T	निष्क्रियस्य	निष्क्रियस्यactionless	निष्क्रियस्य49945
-T	मे	ममmy	मम232
-V	av	20.10		For I am always free from deliberations; there is neither conventional truth nor absolute truth, no happiness and no suffering.		क्वचैषव्यवहारोवाक्वचसापरमार्थता~।क्वसुखंक्वचवादुःखंनिर्विमर्शस्यमेसदा~॥ १० ॥	17
-T	क्व	क्वwhere	क्व310
-T	चैष	चandएषthis	च41एष1022
-T	व्यवहारो	व्यवहारःworldly activity	व्यवहारः21021
-T	वा	वाor	वा414
-T	क्व	क्वwhere	क्व310
-T	च	चand	च41
-T	सा	साshe	सा633
-T	परमार्थता	परम-अर्थ-ताultimate truth	परम8409अर्थ0115ता1275
-T	क्व	क्वwhere	क्व310
-T	सुखं	सुखम्happiness	सुखम्553
-T	क्व	क्वwhere	क्व310
-T	च	चand	च41
-T	वा	वाor	वा414
-T	दुःखं	दुःखम्pain	दुःखम्597
-T	निर्विमर्शस्य	निर्विमर्शस्यunreflecting	निर्विमर्शस्य492800
-T	मे	ममmy	मम232
-T	सदा	सदाalways	सदा3196
-V	av	20.11		For I am forever pure; there is no illusion, no samsara, no attachment or detachment, no living being and no God.		क्वमायाक्वचसंसारःक्वप्रीतिर्विरतिःक्ववा~।क्वजीवःक्वचतद्ब्रह्मसर्वदाविमलस्यमे~॥ ११ ॥	17
-T	क्व	क्वwhere	क्व310
-T	माया	मायाillusion	माया12479
-T	क्व	क्वwhere	क्व310
-T	च	चand	च41
-T	संसारः	संसारःworldly existence	संसारः2256
-T	क्व	क्वwhere	क्व310
-T	प्रीतिर्विरतिः	प्रीतिःloveविरतिःcessation	प्रीतिः12964विरतिः121522
-T	क्व	क्वwhere	क्व310
-T	वा	वाor	वा414
-T	क्व	क्वwhere	क्व310
-T	जीवः	जीवःsoul	जीवः22647
-T	क्व	क्वwhere	क्व310
-T	च	चand	च41
-T	तद्ब्रह्म	तत्thatब्रह्मBrahman	तत्173ब्रह्म533
-T	सर्वदा	सर्वदाalways	सर्वदा3159
-T	विमलस्य	विमलस्यstainless	विमलस्य491519
-T	मे	ममmy	मम232
-V	av	20.12		For I am forever immovable and indivisible, established in myself; there is no activity or inactivity, no liberation and no bondage.		क्वप्रवृत्तिर्निर्वृत्तिर्वाक्वमुक्तिःक्वचबन्धनम्~।कूटस्थनिर्विभागस्यस्वस्थस्यममसर्वदा~॥ १२ ॥	11
-T	क्व	क्वwhere	क्व310
-T	प्रवृत्तिर्निर्वृत्तिर्वा	प्रवृत्तिःactivityनिर्वृत्तिःcessationवाor	प्रवृत्तिः12193निर्वृत्तिः12942वा414
-T	क्व	क्वwhere	क्व310
-T	मुक्तिः	मुक्तिःliberation	मुक्तिः12458
-T	क्व	क्वwhere	क्व310
-T	च	चand	च41
-T	बन्धनम्	बन्धनम्bondage	बन्धनम्5549
-T	कूटस्थनिर्विभागस्य	कूटस्थ-निर्विभागस्यunchanging, undivided	कूटस्थ82034निर्विभागस्य492799
-T	स्वस्थस्य	स्वस्थस्यself-abiding	स्वस्थस्य49476
-T	मम	ममmy	मम232
-T	सर्वदा	सर्वदाalways	सर्वदा3159
-V	av	20.13		For I am blessed and without limitation; there is no initiation or scripture, no disciple or teacher and no goal of human existence.		क्वोपदेशःक्ववाशास्त्रंक्वशिष्यःक्वचवागुरुः~।क्वचास्तिपुरुषार्थोवानिरुपाधेःशिवस्यमे~॥ १३ ॥	17
-T	क्वोपदेशः	क्वwhereउपदेशःteaching	क्व310उपदेशः2655
-T	क्व	क्वwhere	क्व310
-T	वा	वाor	वा414
-T	शास्त्रं	शास्त्रम्scripture	शास्त्रम्5467
-T	क्व	क्वwhere	क्व310
-T	शिष्यः	शिष्यःpupil	शिष्यः21025
-T	क्व	क्वwhere	क्व310
-T	च	चand	च41
-T	वा	वाor	वा414
-T	गुरुः	गुरुःteacher	गुरुः2432
-T	क्व	क्वwhere	क्व310
-T	चास्ति	चandअस्तिis	च41अस्ति712
-T	पुरुषार्थो	पुरुष-अर्थःgoal of life	पुरुष0259अर्थः244
-T	वा	वाor	वा414
-T	निरुपाधेः	निरुपाधेःwithout attributes	निरुपाधेः492779
-T	शिवस्य	शिवस्यof happiness	शिवस्य323245
-T	मे	ममmy	मम232
-V	av	20.14		There is no being or non-being, no unity or dualism. What more is there to say? Nothing arises out of me.		क्वचास्तिक्वचवानास्तिक्वास्तिचैकंक्वचद्वयम्~।बहुनात्रकिमुक्तेनकिंचिन्नोत्तिष्ठतेमम~॥ १४ ॥	16
-T	क्व	क्वwhere	क्व310
-T	चास्ति	चandअस्तिis	च41अस्ति712
-T	क्व	क्वwhere	क्व310
-T	च	चand	च41
-T	वा	वाor	वा414
-T	नास्ति	नnotअस्तिis	न10अस्ति712
-T	क्वास्ति	क्वwhereअस्तिis	क्व310अस्ति712
-T	चैकं	चandएकम्one	च41एकम्13159
-T	क्व	क्वwhere	क्व310
-T	च	चand	च41
-T	द्वयम्	द्वयम्twofold	द्वयम्52731
-T	बहुनात्र	बहुनाmanyअत्रhere	बहुना96225अत्र3198
-T	किमुक्तेन	किम्whatउक्तेनsaid	किम्1727उक्तेन14111
-T	किंचिन्	किंचित्someone	किंचित्1757
-T	नोत्तिष्ठते	नnotउत्तिष्ठतेstands up	न10उत्तिष्ठते7426
-T	मम	ममmy	मम232

@@ -1,126 +1,0 @@
-V	bg	2.72		This is the Eternal state, O son of Prithâ. Having attained thereto, none is bewildered. Who, even at the death-hour, is established therein, he goeth to the Nirvâna of the Eternal.		एषाब्राह्मीस्थितिःपार्थनैनांप्राप्यविमुह्यति~।स्थित्वाऽस्यामन्तकालेऽपिब्रह्मनिर्वाणमृच्छति~॥ ७२ ॥	10
-T	एषा	एषाthis	एषा6322
-T	ब्राह्मी	ब्राह्मीrelating to Brahma	ब्राह्मी562972
-T	स्थितिः	स्थितिःsteadiness	स्थितिः12300
-T	पार्थ	पार्थO son of Pritha	पार्थ1652
-T	नैनां	नnotएनाम्it	न10एनाम्7491
-T	प्राप्य	प्राप्यhaving attained	प्राप्य1474
-T	विमुह्यति	विमुह्यतिis bewildered	विमुह्यति7230
-T	स्थित्वाऽस्यामन्तकालेऽपि	स्थित्वाhaving stoodअस्याम्in thisअन्त-कालेin end-timeअपिalso	स्थित्वा1439अस्याम्18416अन्त0606काले22106अपि16
-T	ब्रह्म	ब्रह्मBrahman	ब्रह्म5brahman33
-T	निर्वाणमृच्छति	ब्रह्म-निर्वाणम्Brahman-nirvanaऋच्छतिgoes	ब्रह्म0247निर्वाणम्11688ऋच्छति71298
-V	bg	3.1	Arjuna said:	If it be thought by Thee that knowledge is superior to action, O Janârdana, why dost Thou, O Keshava, enjoin on me this terrible action?		अर्जुनउवाच~।ज्यायसीचेत्कर्मणस्तेमताबुद्धिर्जनार्दन~।तत्किंकर्मणिघोरेमांनियोजयसिकेशव~॥ १ ॥	12
-T	अर्जुन	अर्जुनःArjuna	अर्जुनः2Arjuna87
-T	उवाच	उवाचsaid	उवाच41say11
-T	ज्यायसी	ज्यायसीsuperior	ज्यायसी561354
-T	चेत्कर्मणस्ते	चेत्ifकर्मणःfrom actionतेyour	चेत्4371कर्मणः438ते239
-T	मता	मताthought	मता8568
-T	बुद्धिर्जनार्दन	बुद्धिःintellectजनार्दनO Janardana	बुद्धिः1242जनार्दन16Krishna390
-T	तत्किं	तत्thatकिम्what	तत्243किम्3why361
-T	कर्मणि	कर्मणिin action	कर्मणि278
-T	घोरे	घोरेterrible	घोरे112904
-T	मां	माम्me	माम्382
-T	नियोजयसि	नियोजयसिyou put	नियोजयसि511400
-T	केशव	केशवO Keshava	केशव16Krishna402
-V	bg	3.2		With these perplexing words Thou only confusest my understanding; therefore tell me with certainty the one way by which I may reach bliss.	Buddhi.	व्यामिश्रेणेववाक्येनबुद्धिंमोहयसीवमे~।तदेकंवदनिश्चित्ययेनश्रेयोऽहमाप्नुयाम्~॥ २ ॥	10
-T	व्यामिश्रेणेव	व्यामिश्रेणmixed togetherएवindeed	व्यामिश्रेण963223एव14
-T	वाक्येन	वाक्येनwith word	वाक्येन52731
-T	बुद्धिं	बुद्धिम्intellect	बुद्धिम्3642
-T	मोहयसीव	मोहयसिyou deludeइवlike	मोहयसि51983इव147
-T	मे	मेmy	मे232
-T	तदेकं	तत्thatएकम्one	तत्243एकम्20559
-T	वद	वदspeak!	वद26462
-T	निश्चित्य	निश्चित्यhaving ascertained	निश्चित्य14246
-T	येन	येनby which	येन1025
-T	श्रेयोऽहमाप्नुयाम्	श्रेयःbetterअहम्Iआप्नुयाम्I should obtain	श्रेयः11754अहम्212आप्नुयाम्127134
-V	bg	3.3	The Blessed Lord said:	In this world there is a twofold path, as I before said, O sinless one: that of yoga by knowledge, of the Sânkhyas; and that of yoga by action, of the Yogis.		श्रीभगवानुवाच~।लोकेऽस्मिन्द्विविधानिष्ठापुराप्रोक्तामयाऽनघ~।ज्ञानयोगेनसाङ्ख्यानांकर्मयोगेनयोगिनाम्~॥ ३ ॥	10
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री073भगवान्267उवाच4111
-T	लोकेऽस्मिन्द्विविधा	लोकेin worldअस्मिन्in thisद्विविधाtwofold	लोके2251अस्मिन्12616द्विविधा562733
-T	निष्ठा	निष्ठाpath	निष्ठा12835
-T	पुरा	पुराof old	पुरा3796
-T	प्रोक्ता	प्रोक्ताdeclared	प्रोक्ता85126
-T	मयाऽनघ	मयाby meअनघO sinless one	मया712अनघ84833
-T	ज्ञानयोगेन	ज्ञान-योगेनwith knowledge-yoga	ज्ञान056योगेन4436
-T	साङ्ख्यानां	सांख्यानाम्of Sankhyas	सांख्यानाम्473371
-T	कर्मयोगेन	कर्म-योगेनwith action-yoga	कर्म08योगेन4436
-T	योगिनाम्	योगिनाम्of yogis	योगिनाम्4748
-V	bg	3.4		Man winneth not freedom from action by abstaining from activity, nor by mere renunciation doth he rise to perfection.		नकर्मणामनारम्भान्नैष्कर्म्यंपुरुषोऽश्नुते~।नचसंन्यसनादेवसिद्धिंसमधिगच्छति~॥ ४ ॥	8
-T	न	नnot	न10
-T	कर्मणामनारम्भान्नैष्कर्म्यं	कर्मणाम्of actionsअनारम्भात्from absence of beginningनैष्कर्म्यम्inactivity	कर्मणाम्628अनारम्भात्352212नैष्कर्म्यम्112819
-T	पुरुषोऽश्नुते	पुरुषःpersonअश्नुतेattains	पुरुषः281अश्नुते7508
-T	न	नnot	न10
-T	च	चand	च41
-T	संन्यसनादेव	संन्यसनात्from throwing downएवindeed	संन्यसनात्433291एव14
-T	सिद्धिं	सिद्धिम्success	सिद्धिम्36108
-T	समधिगच्छति	समधिगच्छतिgoes towards together	समधिगच्छति73330
-V	bg	3.5		Nor can anyone, even for an instant, remain really actionless; for helplessly is everyone driven to action by the qualities born of nature.	Gunas.Prakriti.	नहिकश्चित्क्षणमपिजातुतिष्ठत्यकर्मकृत्~।कार्यतेह्यवशःकर्मसर्वःप्रकृतिजैर्गुणैः~॥ ५ ॥	10
-T	न	नnot	न10
-T	हि	हिfor	हि121
-T	कश्चित्क्षणमपि	कश्चित्someoneक्षणम्killingअपिalso	कश्चित्10200क्षणम्9899अपि16
-T	जातु	जातुever	जातु3596
-T	तिष्ठत्यकर्मकृत्	तिष्ठतिstandsअकर्म-कृत्not action-making	तिष्ठति739अ34not15कर्म08कृत्6354
-T	कार्यते	कार्यतेis made someone do something	कार्यते37896
-T	ह्यवशः	हिforअवशःhelpless	हि121अवशः6505
-T	कर्म	कर्मaction	कर्म118
-T	सर्वः	सर्वःall	सर्वः1024
-T	प्रकृतिजैर्गुणैः	प्रकृति-जैःnature-bornगुणैःwith qualities	प्रकृति0239जैः9295गुणैः70102
-V	bg	3.6		Who sitteth, controlling the organs of action, but dwelling in his mind on the objects of the senses, that bewildered man is called a hypocrite.	Manah.	कर्मेन्द्रियाणिसंयम्ययआस्तेमनसास्मरन्~।इन्द्रियार्थान्विमूढात्मामिथ्याचारःसउच्यते~॥ ६ ॥	10
-T	कर्मेन्द्रियाणि	कर्मेन्द्रियाणिorgans of action	कर्मेन्द्रियाणि551306
-T	संयम्य	संयम्यhaving restrained	संयम्य14471
-T	य	यःwho	यः105
-T	आस्ते	आस्तेsits	आस्ते7125
-T	मनसा	मनसाwith mind	मनसा5232
-T	स्मरन्	स्मरन्remembering	स्मरन्40232
-T	इन्द्रियार्थान्विमूढात्मा	इन्द्रिय-अर्थान्sense-purposesविमूढ-आत्माbewildered-self	इन्द्रिय0100अर्थान्4244विमूढ19230आत्मा27
-T	मिथ्याचारः	मिथ्याinvertedlyआचारःconduct	मिथ्या31122आचारः2872
-T	स	सःhe	सः103
-T	उच्यते	उच्यतेis said	उच्यते3711
-V	bg	3.7		But who, controlling the senses by the mind, O Arjuna, with the organs of action without attachment, performeth yoga by action, he is worthy.	Manah.Karma-Yoga is the consecration of physical energy on the divine Altar; i.e., the using of one's organs of action simply in service, in obedience to Law and Duty.	यस्त्विन्द्रियाणिमनसानियम्यारभतेऽर्जुन~।कर्मेन्द्रियैःकर्मयोगमसक्तःसविशिष्यते~॥ ७ ॥	7
-T	यस्त्विन्द्रियाणि	यःwhoतुbutइन्द्रियाणिsenses	यः105तु123इन्द्रियाणि5564
-T	मनसा	मनसाwith mind	मनसा5232
-T	नियम्यारभतेऽर्जुन	नियम्यhaving controlledआरभतेlaysअर्जुनO Arjuna	नियम्य14209आरभते71279अर्जुन16Arjuna93
-T	कर्मेन्द्रियैः	कर्मेन्द्रियैःwith Karmendriyas	कर्मेन्द्रियैः77Karmendriya1306
-T	कर्मयोगमसक्तः	कर्म-योगम्action-yogaअसक्तःnot clung	कर्म08योगम्936अ34not15सक्तः15122
-T	स	सhe	स103
-T	विशिष्यते	विशिष्यतेis excelled	विशिष्यते37465
-V	bg	3.8		Perform thou right action, for, action is superior to inaction, and, inactive, even the maintenance of thy body would not be possible.	Regulated, prescribed as a duty; or, regularly.	नियतंकुरुकर्मत्वंकर्मज्यायोह्यकर्मणः~।शरीरयात्राऽपिचतेनप्रसिध्येदकर्मणः~॥ ८ ॥	12
-T	नियतं	नियतम्controlled	नियतम्81209
-T	कुरु	कुरुdo!	कुरु2613
-T	कर्म	कर्मaction	कर्म118
-T	त्वं	त्वम्you	त्वम्219
-T	कर्म	कर्मaction	कर्म58
-T	ज्यायो	ज्यायःsuperior	ज्यायः181354
-T	ह्यकर्मणः	हिforअकर्मणःfrom inaction	हि121अकर्मणः43420
-T	शरीरयात्राऽपि	शरीर-यात्राbody-goingअपिalso	शरीर0358यात्रा121832अपि16
-T	च	चand	च41
-T	ते	तेyour	ते239
-T	न	नnot	न10
-T	प्रसिध्येदकर्मणः	प्रसिध्येत्should be accomplishedअकर्मणःof not action	प्रसिध्येत्532941अ34not15कर्मणः328
-V	bg	3.9		The world is bound by action, unless performed for the sake of sacrifice; for that sake, free from attachment, O son of Kuntî, perform thou action.		यज्ञार्थात्कर्मणोऽन्यत्रलोकोऽयंकर्मबन्धनः~।तदर्थंकर्मकौन्तेयमुक्तसङ्गःसमाचर~॥ ९ ॥	8
-T	यज्ञार्थात्कर्मणोऽन्यत्र	यज्ञ-अर्थात्from sacrifice-purposeकर्मणःfrom actionअन्यत्रelsewhere	यज्ञ0202अर्थात्4344कर्मणः438अन्यत्र31796
-T	लोकोऽयं	लोकःworldअयम्this	लोकः251अयम्1016
-T	कर्मबन्धनः	कर्म-बन्धनःaction-act of binding	कर्म08बन्धनः2549
-T	तदर्थं	तद्-अर्थम्that-purpose	तत्133अर्थम्944
-T	कर्म	कर्मaction	कर्म118
-T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेय16Arjuna90
-T	मुक्तसङ्गः	मुक्त-सङ्गःfreed-attachment	मुक्त1945सङ्गः2147
-T	समाचर	समाचरperform!	समाचर261033
-V	bg	3.10		Having in ancient times emanated mankind together with sacrifice, the Lord of emanation said: "By this shall ye propagate; be this to you the giver of desire;	Prajâpati.Kâmadhuk, the cow of Indra, from which each could milk what he wished for; hence the giver of desired objects.	सहयज्ञाःप्रजाःसृष्ट्वापुरोवाचप्रजापतिः~।अनेनप्रसविष्यध्वमेषवोऽस्त्विष्टकामधुक्~॥ १० ॥	8
-T	सहयज्ञाः	सहwithयज्ञाःsacrifices	सह3418यज्ञाः9962
-T	प्रजाः	प्रजाःcreatures	प्रजाः99955
-T	सृष्ट्वा	सृष्ट्वाhaving created	सृष्ट्वा14577
-T	पुरोवाच	पुराof oldउवाचsaid	पुरा3796उवाच4111
-T	प्रजापतिः	प्रजापतिःPrajapati	प्रजापतिः2Prajapati1437
-T	अनेन	अनेनby this	अनेन7816
-T	प्रसविष्यध्वमेष	प्रसविष्यध्वम्you will set in motionएषthis	प्रसविष्यध्वम्2162942एष1022
-T	वोऽस्त्विष्टकामधुक्	वःyourअस्तुlet it beइष्ट-कामधुक्desired-cow of plenty	वः1259अस्तु10412इष्ट1988कामधुक्2501311
-V	bg	3.11		"With this nourish ye the Shining Ones, andmay the Shining Ones nourish you; thus nourishing one another ye shall reap the supremest good.		देवान्भावयतानेनतेदेवाभावयन्तुवः~।परस्परंभावयन्तःश्रेयःपरमवाप्स्यथ~॥ ११ ॥	9
-T	देवान्भावयतानेन	देवान्godsभावयतnourish!अनेनby this	देवान्42171भावयत303455अनेन7816
-T	ते	तेthey	ते313
-T	देवा	देवाःgods	देवाः20171
-T	भावयन्तु	भावयन्तुlet them nourish	भावयन्तु222455
-T	वः	वःyou	वः2829
-T	परस्परं	परस्परम्mutual	परस्परम्461421
-T	भावयन्तः	भावयन्तःnourishing	भावयन्तः82455
-T	श्रेयः	श्रेयःbetter	श्रेयः11754
-T	परमवाप्स्यथ	परम्supremeअवाप्स्यथyou will attain	परम्2430अवाप्स्यथ216169

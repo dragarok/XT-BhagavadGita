@@ -1,133 +1,0 @@
-V	bg	3.38		As a flame is enveloped by smoke, as a mirror by dust, as an embryo is wrapped by the amnion, so This is enveloped by it.	The universe: "This" as opposed to "That" the Eternal. Some say "This" stands for knowledge.	धूमेनाऽव्रियतेवह्निर्यथाऽऽदर्शोमलेनच~।यथोल्बेनावृतोगर्भस्तथातेनेदमावृतम्~॥ ३८ ॥	7
-T	धूमेनाऽव्रियते	धूमेनwith smokeआव्रियतेis covered	धूमेन44smoke685आव्रियते37envelop241
-T	वह्निर्यथाऽऽदर्शो	वह्निःfireयथाasआदर्शःmirror	वह्निः2fire1499यथा149आदर्शः2mirror2391
-T	मलेन	मलेनwith dust	मलेन44dust3014
-T	च	चand	च41
-T	यथोल्बेनावृतो	यथाasउल्बेनwith chorionआवृतःcovered	यथा149उल्बेन44chorion2489आवृतः15241
-T	गर्भस्तथा	गर्भःfetusतथाlikewise	गर्भः2fetus1331तथा325
-T	तेनेदमावृतम्	तेनby himइदम्thisआवृतम्covered	तेन783इदम्1728आवृतम्29241
-V	bg	3.39		Enveloped is wisdom by this constant enemy of the wise in the form of desire, which is insatiable as a flame.		आवृतंज्ञानमेतेनज्ञानिनोनित्यवैरिणा~।कामरूपेणकौन्तेयदुष्पूरेणानलेनच~॥ ३९ ॥	8
-T	आवृतं	आवृतम्covered	आवृतम्29241
-T	ज्ञानमेतेन	ज्ञानम्knowledgeएतेनby this	ज्ञानम्5knowledge29एतेन78this22
-T	ज्ञानिनो	ज्ञानिनःwise	ज्ञानिनः28320
-T	नित्यवैरिणा	नित्य-वैरिणाeternal-hostile	नित्य8continual162वैरिणा105hostile1019
-T	कामरूपेण	काम-रूपेणwith desire-form	काम0112रूपेण4458
-T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेय16Arjuna90
-T	दुष्पूरेणानलेन	दुष्पूरेणdifficult to be filledअनलेनwith fire	दुष्पूरेण1051368अनलेन44fire1223
-T	च	चand	च4and1
-V	bg	3.40		The senses, the mind and the Reason are said to be its seat; by these enveloping wisdom, it bewilders the dweller in the body.	Manah.Buddhi.	इन्द्रियाणिमनोबुद्धिरस्याधिष्ठानमुच्यते~।एतैर्विमोहयत्येषज्ञानमावृत्यदेहिनम्~॥ ४० ॥	6
-T	इन्द्रियाणि	इन्द्रियाणिsenses	इन्द्रियाणि50Indriya64
-T	मनो	मनःmind	मनः5Manas32
-T	बुद्धिरस्याधिष्ठानमुच्यते	बुद्धिःintellectअस्यof thisअधिष्ठानम्standing byउच्यतेis said	बुद्धिः12Buddhi42अस्य4516अधिष्ठानम्51221उच्यते3711
-T	एतैर्विमोहयत्येष	एतैःby theseविमोहयतिconfoundsएषthis	एतैः18922विमोहयति71520एष1022
-T	ज्ञानमावृत्य	ज्ञानम्knowledgeआवृत्यhaving covered	ज्ञानम्1129आवृत्य14241
-T	देहिनम्	देहिनम्embodied one	देहिनम्9222
-V	bg	3.41		Therefore, O best of the Bhâratas, mastering first the senses, do thou slay this thing of sin, destructive of wisdom and knowledge.		तस्मात्त्वमिन्द्रियाण्यादौनियम्यभरतर्षभ~।पाप्मानंप्रजहिह्येनंज्ञानविज्ञाननाशनम्~॥ ४१ ॥	7
-T	तस्मात्त्वमिन्द्रियाण्यादौ	तस्मात्thereforeत्वम्youइन्द्रियाणिsensesआदौfirst	तस्मात्377त्वम्219इन्द्रियाणि5564आदौ31099
-T	नियम्य	नियम्यhaving controlled	नियम्य14209
-T	भरतर्षभ	भरत-ऋषभO best of the Bharatas	भरत0262ऋषभ16302
-T	पाप्मानं	पाप्मानम्hurtful	पाप्मानम्332864
-T	प्रजहि	प्रजहिहिcast off!एनम्him	प्रजहिहि26963एनम्4691
-T	ह्येनं	हिforएनम्him	हि121एनम्4691
-T	ज्ञानविज्ञाननाशनम्	ज्ञान-विज्ञान-नाशनम्knowledge-realization-destroying	ज्ञान056विज्ञान0415नाशनम्331391
-V	bg	3.42		It is said that the senses are great; greater than the senses is the mind: greater than the mind is the Reason; but what is greater than the Reason, is He.	Manah.Manah.Buddhi.Buddhi.The Supreme.	इन्द्रियाणिपराण्याहुरिन्द्रियेभ्यःपरंमनः~।मनसस्तुपराबुद्धिर्योबुद्धेःपरतस्तुसः~॥ ४२ ॥	10
-T	इन्द्रियाणि	इन्द्रियाणिsenses	इन्द्रियाणि55Indriya64
-T	पराण्याहुरिन्द्रियेभ्यः	पराणिsupremeआहुःsaidइन्द्रियेभ्यःfrom senses	पराणि9530आहुः87271इन्द्रियेभ्यः17364
-T	परं	परम्supreme	परम्1730
-T	मनः	मनःmind	मनः5Manas32
-T	मनसस्तु	मनसःfrom mindतुbut	मनसः43Manas32तु123
-T	परा	पराsupreme	परा6330
-T	बुद्धिर्यो	बुद्धिःintellectयःwho	बुद्धिः12Buddhi42यः105
-T	बुद्धेः	बुद्धेःfrom intellect	बुद्धेः129Buddhi42
-T	परतस्तु	परतःfartherतुbut	परतः32830तु123
-T	सः	सःhe	सः103
-V	bg	3.43		Thus understanding Him as greater than the Reason, restraining the self by the Self, slay thou, O mighty-armed, the enemy in the form of desire, difficult to overcome.	Buddhi.	एवंबुद्धेःपरंबुध्वासंस्तभ्यात्मानमात्मना~।जहिशत्रुंमहाबाहोकामरूपंदुरासदम्~॥ ४३ ॥	10
-T	एवं	एवम्thus	एवम्340
-T	बुद्धेः	बुद्धेःfrom intellect	बुद्धेः129Buddhi42
-T	परं	परम्supreme	परम्4630
-T	बुध्वा	बुद्ध्वाhaving understood	बुद्ध्वा14333
-T	संस्तभ्यात्मानमात्मना	संस्तभ्यhaving made firmआत्मानम्selfआत्मनाwith self	संस्तभ्य143308आत्मानम्97आत्मना447
-T	जहि	जहिslay!	जहि2684
-T	शत्रुं	शत्रुम्enemy	शत्रुम्9enemy749
-T	महाबाहो	महा-बाहोO mighty-armed	महा831बाहो16145
-T	कामरूपं	काम-रूपम्desire-form	काम0desire112रूपम्9appearance58
-T	दुरासदम्	दुरासदम्invincible	दुरासदम्33invincible2695
-V	bg	4.1	The Blessed Lord said:	This imperishable yoga I declared to Vivasvân; Vivasvân taught it to Manu; Manu to Ikshvâku told it.		श्रीभगवानुवाच~।इमंविवस्वतेयोगंप्रोक्तवानहमव्ययम्~।विवस्वान्मनवेप्राहमनुरिक्ष्वाकवेऽब्रवीत्~॥ १ ॥	8
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री073भगवान्267उवाच4111
-T	इमं	इमम्this	इमम्4616
-T	विवस्वते	विवस्वतेfor Vivasvan	विवस्वते891007
-T	योगं	योगम्yoga	योगम्936
-T	प्रोक्तवानहमव्ययम्	प्रोक्तवान्declaredअहम्Iअव्ययम्imperishable	प्रोक्तवान्15126अहम्212अव्ययम्3394
-T	विवस्वान्मनवे	विवस्वान्Vivasvanमनवेfor Manu	विवस्वान्21007मनवे89975
-T	प्राह	प्राहcalled	प्राह41453
-T	मनुरिक्ष्वाकवेऽब्रवीत्	मनुःManuइक्ष्वाकवेfor manअब्रवीत्told	मनुः2975इक्ष्वाकवे892429अब्रवीत्110226
-V	bg	4.2		This, handed on down the line, the King-Sages knew. This yoga by great efflux of time decayed in the world, O Parantapa.		एवंपरम्पराप्राप्तमिमंराजर्षयोविदुः~।सकालेनेहमहतायोगोनष्टःपरन्तप~॥ २ ॥	10
-T	एवं	एवम्thus	एवम्340
-T	परम्पराप्राप्तमिमं	परंपरा-प्राप्तम्uninterrupted row-attainedइमम्this	परंपरा02832प्राप्तम्7274इमम्4616
-T	राजर्षयो	राजर्षयःroyal Rishis	राजर्षयः201491
-T	विदुः	विदुःknew	विदुः8726
-T	स	सhe	स103
-T	कालेनेह	कालेनwith timeइहhere	कालेन44106इह369
-T	महता	महताgreat	महता10531
-T	योगो	योगःyoga	योगः236
-T	नष्टः	नष्टःperished	नष्टः15280
-T	परन्तप	परंतपO scorcher of foes	परंतप84234
-V	bg	4.3		This same ancient yoga hath been to-day declared to thee by Me, for thou art My devotee and My friend; it is the supreme Secret.		सएवाऽयंमयातेऽद्ययोगःप्रोक्तःपुरातनः~।भक्तोऽसिमेसखाचेतिरहस्यंह्येतदुत्तमम्~॥ ३ ॥	13
-T	स	सःhe	सः103
-T	एवाऽयं	एवindeedअयम्this	एव14अयम्1016
-T	मया	मयाby me	मया712
-T	तेऽद्य	तेfor youअद्यtoday	ते739अद्य3359
-T	योगः	योगःyoga	योगः236
-T	प्रोक्तः	प्रोक्तःdeclared	प्रोक्तः15126
-T	पुरातनः	पुरातनःbelonging to the past	पुरातनः62874
-T	भक्तोऽसि	भक्तःdevoteeअसिyou are	भक्तः2155असि5112
-T	मे	मेmy	मे232
-T	सखा	सखाfriend	सखा2473
-T	चेति	चandइतिthus	च41इति117
-T	रहस्यं	रहस्यम्secret	रहस्यम्53066
-T	ह्येतदुत्तमम्	हिforएतत्thisउत्तमम्highest	हि121एतत्1722उत्तमम्18311
-V	bg	4.4	Arjuna said:	Later was Thy birth, earlier the birth of Vivasvân; how then am I to understand that Thou declaredst it in the beginning?		अर्जुनउवाच~।अपरंभवतोजन्मपरंजन्मविवस्वतः~।कथमेतद्विजानीयांत्वमादौप्रोक्तवानिति~॥ ४ ॥	11
-T	अर्जुन	अर्जुनःArjuna	अर्जुनः2Arjuna87
-T	उवाच	उवाचsaid	उवाच4111
-T	अपरं	अपरम्other	अपरम्17168
-T	भवतो	भवतःyou, sir	भवतः49287
-T	जन्म	जन्मbirth	जन्म596
-T	परं	परम्supreme	परम्1730
-T	जन्म	जन्मbirth	जन्म5reincarnation96
-T	विवस्वतः	विवस्वतःof Vivasvan	विवस्वतः321007
-T	कथमेतद्विजानीयां	कथम्howएतत्thisविजानीयाम्I should understand	कथम्3124एतत्2422विजानीयाम्127213
-T	त्वमादौ	त्वम्youआदौfirst	त्वम्21you9आदौ3first1099
-T	प्रोक्तवानिति	प्रोक्तवान्declaredइतिthus	प्रोक्तवान्15tell126इति117
-V	bg	4.5	The Blessed Lord said:	Many births have been left behind by Me and by thee, O Arjuna. I know them all, but thou knowest not thine, O Parantapa.		श्रीभगवानुवाच~।बहूनिमेव्यतीतानिजन्मानितवचार्जुन~।तान्यहंवेदसर्वाणिनत्वंवेत्थपरन्तप~॥ ५ ॥	14
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री073भगवान्267उवाच4111
-T	बहूनि	बहूनिmany	बहूनि115225
-T	मे	मेmy	मे232
-T	व्यतीतानि	व्यतीतानिpassed away	व्यतीतानि1323213
-T	जन्मानि	जन्मानिbirths	जन्मानि5096
-T	तव	तवyour	तव239
-T	चार्जुन	चandअर्जुनO Arjuna	च4and1अर्जुन16Arjuna93
-T	तान्यहं	तानिthoseअहम्I	तानि953अहम्212
-T	वेद	वेदI knew	वेद19126
-T	सर्वाणि	सर्वाणिall	सर्वाणि9524
-T	न	नnot	न10
-T	त्वं	त्वम्you	त्वम्219
-T	वेत्थ	वेत्थyou knew	वेत्थ19226
-T	परन्तप	परंतपO scorcher of foes	परंतप84234
-V	bg	4.6		Though unborn, the imperishable Self, and also the Lord of all beings, brooding over naturewhich is Mine own, yet I am born through My own Power.	Mâyâ, the power of thought that produces form, which is transient and therefore unreal compared with the eternal Reality; hence Mâyâ comes to be taken as the power of producing illusion.	अजोऽपिसन्नव्ययात्माभूतानामीश्वरोऽपिसन्~।प्रकृतिंस्वामधिष्टायसम्भवाम्यात्ममायया~॥ ६ ॥	7
-T	अजोऽपि	अजःunbornअपिalso	अजः6498अपि16
-T	सन्नव्ययात्मा	सन्beingअव्यय-आत्माimperishable-self	सन्4012अव्यय81932आत्मा27
-T	भूतानामीश्वरोऽपि	भूतानाम्of beingsईश्वरःLordअपिalso	भूतानाम्6235ईश्वरः2187अपि16
-T	सन्	सन्being	सन्4012
-T	प्रकृतिं	प्रकृतिम्nature	प्रकृतिम्3678
-T	स्वामधिष्टाय	स्वाम्ownअधिष्ठायhaving stood upon	स्वाम्79257अधिष्ठाय141220
-T	सम्भवाम्यात्ममायया	सम्भवामिI come into beingआत्म-माययाwith self-illusion	सम्भवामि39572आत्म07मायया54720
-V	bg	4.7		Whenever there is decay of righteousness, O Bhârata, and there is exaltation of unrighteousness, then I Myself come forth;	Dharma.Adharma, the opposite of dharma, all that is disorderly, against the nature of things.	यदायदाहिधर्मस्यग्लानिर्भवतिभारत~।अभ्युत्थानमधर्मस्यतदाऽऽत्मानंसृजाम्यहम्~॥ ७ ॥	9
-T	यदा	यदाwhen	यदा486
-T	यदा	यदाwhen	यदा486
-T	हि	हिfor	हि121
-T	धर्मस्य	धर्मस्यof dharma	धर्मस्य32107
-T	ग्लानिर्भवति	ग्लानिःexhaustionभवतिis	ग्लानिः122605भवति720
-T	भारत	भारतO Bharata	भारत1699
-T	अभ्युत्थानमधर्मस्य	अभ्युत्थानम्rising from a seatअधर्मस्यof adharma	अभ्युत्थानम्52302अधर्मस्य32499
-T	तदाऽऽत्मानं	तदाthenआत्मानम्self	तदा385आत्मानम्97
-T	सृजाम्यहम्	सृजामिI createअहम्I	सृजामि39577अहम्212

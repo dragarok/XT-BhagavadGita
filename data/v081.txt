@@ -1,140 +1,0 @@
-V	av	8.3		Bondage is when the mind is tangled in one of the senses, and liberation is when the mind is not tangled in any of the senses.		तदाबन्धोयदाचित्तंसक्तंकास्वपिदृष्टिषु~।तदामोक्षोयदाचित्तमसक्तंसर्वदृष्टिषु~॥ ३ ॥	12
-T	तदा	तदाthen	तदा385
-T	बन्धो	बन्धःbondage	बन्धः2154
-T	यदा	यदाwhen	यदा486
-T	चित्तं	चित्तम्mind	चित्तम्560
-T	सक्तं	सक्तम्clung	सक्तम्29122
-T	कास्वपि	कासुin whomअपिalso	कासु28727अपि16
-T	दृष्टिषु	दृष्टिषुin views	दृष्टिषु117Weltanschauung277
-T	तदा	तदाthen	तदा385
-T	मोक्षो	मोक्षःliberation	मोक्षः2128
-T	यदा	यदाwhen	यदा486
-T	चित्तमसक्तं	चित्तम्mindअसक्तम्not clung	चित्तम्560अ34not15सक्तम्29122
-T	सर्वदृष्टिषु	सर्व-दृष्टिषुin all-views	सर्व1319दृष्टिषु117277
-V	av	8.4		When there is no 'me' that is liberation, and when there is 'me' there is bondage. Considering this earnestly, do not hold on and do not reject.		यदानाहंतदामोक्षोयदाहंबन्धनंतदा~।मत्वेतिहेलयाकिंचित्मागृहाणविमुञ्चमा~॥ ४ ॥	14
-T	यदा	यदाwhen	यदा486
-T	नाहं	नnotअहम्I	न10अहम्212
-T	तदा	तदाthen	तदा385
-T	मोक्षो	मोक्षःliberation	मोक्षः2128
-T	यदाहं	यदाwhenअहम्I	यदा486अहम्212
-T	बन्धनं	बन्धनम्bondage	बन्धनम्5549
-T	तदा	तदाthen	तदा385
-T	मत्वेति	मत्वाhaving thoughtइतिthus	मत्वा1468इति117
-T	हेलया	हेलयाwith ease	हेलया543442
-T	किंचित्	किंचित्someone	किंचित्2457
-T	मा	माnot	मा1163
-T	गृहाण	गृहाणgrasp!	गृहाण26188
-T	विमुञ्च	विमुञ्चliberate!	विमुञ्च26292
-T	मा	माnot	मा1163
-V	av	9.1	Ashtavakra:	Knowing when the dualism of things done and undone has been put to rest, or the person for whom they occur has, then you can here and now go beyond renunciation and obligations by indifference to such things.		अष्टावक्रउवाच~।कृताकृतेचद्वन्द्वानिकदाशान्तानिकस्यवा~।एवंज्ञात्वेहनिर्वेदाद्भवत्यागपरोऽव्रती~॥ १ ॥	14
-T	अष्टावक्र	अष्टावक्रःAshtavakra	अष्टावक्रः2186
-T	उवाच	उवाचsaid	उवाच4111
-T	कृताकृते	कृत-अकृतेdone and undone	कृत1913अकृते112496
-T	च	चand	च41
-T	द्वन्द्वानि	द्वंद्वानिdualities	द्वंद्वानि50439
-T	कदा	कदाwhen	कदा32129
-T	शान्तानि	शान्तानिcalm	शान्तानि13289
-T	कस्य	कस्यwhose	कस्य4527
-T	वा	वाor	वा414
-T	एवं	एवम्thus	एवम्340
-T	ज्ञात्वेह	ज्ञात्वाhaving knownइहhere	ज्ञात्वा1434इह369
-T	निर्वेदाद्	निर्वेदात्from indifference	निर्वेदात्35943
-T	भव	भवbe!	भव2620
-T	त्यागपरोऽव्रती	त्याग-परःintent on renunciationअव्रतीfree of vows	त्याग0818परः1030अव्रती62339
-V	av	9.2		Rare indeed, my son, is the lucky man whose observation of the world's behaviour has led to the extinction of his thirst for living, thirst for pleasure and thirst for knowledge.		कस्यापितातधन्यस्यलोकचेष्टावलोकनात्~।जीवितेच्छाबुभुक्षाचबुभुत्सोपशमःगताः~॥ २ ॥	9
-T	कस्यापि	कस्यwhoseअपिalso	कस्य4527अपि16
-T	तात	तातO dear son	तात16391
-T	धन्यस्य	धन्यस्यblessed	धन्यस्य49441
-T	लोकचेष्टावलोकनात्	लोक-चेष्टा-अवलोकनात्from watching people's ways	लोक0197चेष्टा0823अवलोकनात्432327
-T	जीवितेच्छा	जीवित-इच्छाwill to live	जीवित01057इच्छा12495
-T	बुभुक्षा	बुभुक्षाwish to enjoy	बुभुक्षा121770
-T	च	चand	च41
-T	बुभुत्सोपशमः	बुभुत्साwish to knowउपशमःcalm	बुभुत्सा121090उपशमः22477
-T	गताः	गताःgone	गताः4841
-V	av	9.3		All this is impermanent and spoilt by the three sorts of pain. Recognising it to be insubstantial, comtemptible and only fit for rejection, one attains peace.		अनित्यंसर्वमेवेदंतापत्रितयदूषितम्~।असारंनिन्दितंहेयमितिनिश्चित्यशाम्यति~॥ ३ ॥	8
-T	अनित्यं	अनित्यम्not everlasting	अनित्यम्18854
-T	सर्वमेवेदं	सर्वम्allएवindeedइदम्this	सर्वम्1724एव14इदम्1728
-T	तापत्रितयदूषितम्	ताप-त्रितय-दूषितम्spoilt by the three afflictions	ताप01107त्रितय01684दूषितम्292716
-T	असारं	असारम्worthless	असारम्182365
-T	निन्दितं	निन्दितम्blamed	निन्दितम्29537
-T	हेयमिति	हेयम्to be cast offइतिthus	हेयम्59129इति117
-T	निश्चित्य	निश्चित्यhaving ascertained	निश्चित्य14246
-T	शाम्यति	शाम्यतिis calm	शाम्यति789
-V	av	9.4		When was that age or time of life when the dualism of extremes did not exist for men? Abandoning them, a person who is happy to take whatever comes attains perfection.		कोऽसौकालोवयःकिंवायत्रद्वन्द्वानिनोनृणाम्~।तान्युपेक्ष्ययथाप्राप्तवर्तीसिद्धिमवाप्नुयात्~॥ ४ ॥	12
-T	कोऽसौ	कःwhoअसौthat	कः1027असौ10185
-T	कालो	कालःtime	कालः2106
-T	वयः	वयःage	वयः53095
-T	किं	किम्what	किम्1727
-T	वा	वाor	वा414
-T	यत्र	यत्रwhere	यत्र4151
-T	द्वन्द्वानि	द्वंद्वानिdualities	द्वंद्वानि50439
-T	नो	नःour	नः1252
-T	नृणाम्	नॄणाम्of men	नॄणाम्471416
-T	तान्युपेक्ष्य	तानिthoseउपेक्ष्यhaving looked at	तानि953उपेक्ष्य142487
-T	यथाप्राप्तवर्ती	यथाasप्राप्त-वर्तीattained-abiding	यथा149प्राप्त1974वर्ती61498
-T	सिद्धिमवाप्नुयात्	सिद्धिम्successअवाप्नुयात्should attain	सिद्धिम्36108अवाप्नुयात्53169
-V	av	9.5		Who does not end up with indifference to such things and attain peace when he has seen the differences of opinions among the great sages, saints and yogis?		नानामतंमहर्षीणांसाधूनांयोगिनांतथा~।दृष्ट्वानिर्वेदमापन्नःकोनशाम्यतिमानवः~॥ ५ ॥	12
-T	नाना	नानाvarious	नाना3349
-T	मतं	मतम्opinion	मतम्5718
-T	महर्षीणां	महा-ऋषीणाम्of great-sages	महा831ऋषीणाम्47220
-T	साधूनां	साधूनाम्righteous	साधूनाम्75761
-T	योगिनां	योगिनाम्of yogis	योगिनाम्4748
-T	तथा	तथाlikewise	तथा325
-T	दृष्ट्वा	दृष्ट्वाhaving seen	दृष्ट्वा1418
-T	निर्वेदमापन्नः	निर्वेदम्indifferenceआपन्नःcome	निर्वेदम्9943आपन्नः15877
-T	को	कःwho	कः1027
-T	न	नnot	न10
-T	शाम्यति	शाम्यतिis calm	शाम्यति789
-T	मानवः	मानवःman	मानवः2719
-V	av	9.6		Is he not a guru who, endowed with dispassion and equanimity, achieves full knowledge of the nature of consciousness, and leads others out of samsara?		कृत्वामूर्तिपरिज्ञानंचैतन्यस्यनकिंगुरुः~।निर्वेदसमतायुक्त्यायस्तारयतिसंसृतेः~॥ ६ ॥	10
-T	कृत्वा	कृत्वाhaving done	कृत्वा1413
-T	मूर्तिपरिज्ञानं	मूर्ति-परिज्ञानम्form-knowledge	मूर्ति01708परिज्ञानम्112836
-T	चैतन्यस्य	चैतन्यस्यof consciousness	चैतन्यस्य601347
-T	न	नnot	न10
-T	किं	किम्what	किम्2427
-T	गुरुः	गुरुःteacher	गुरुः2432
-T	निर्वेदसमतायुक्त्या	निर्वेद-सम-ता-युक्त्याwith dispassion, equanimity, reasoning	निर्वेद01771सम13123ता075युक्त्या543052
-T	यस्	यःwho	यः105
-T	तारयति	तारयतिsaves	तारयति72662
-T	संसृतेः	संसृत्याःfrom worldly life	संसृत्याः1291565
-V	av	9.7		If you would just see the transformations of the elements as nothing more than the elements, then you would immediately be freed from all bonds and established in your own nature.		पश्यभूतविकारांस्त्वंभूतमात्रान्यथार्थतः~।तत्क्षणाद्बन्धनिर्मुक्तःस्वरूपस्थोभविष्यसि~॥ ७ ॥	9
-T	पश्य	पश्यsee!	पश्य26139
-T	भूतविकारांस्	भूत-विकारान्changeses of the elements	भूत076विकारान्42736
-T	त्वं	त्वम्you	त्वम्219
-T	भूतमात्रान्	भूत-मात्रान्only the elementses	भूत076मात्रान्42103
-T	यथार्थतः	यथार्थात्true	यथार्थात्1341484
-T	तत्क्षणाद्	तद्-क्षणात्from at once	तत्133क्षणात्35899
-T	बन्धनिर्मुक्तः	बन्ध-निर्मुक्तःbondage-loosened	बन्ध0395निर्मुक्तः151410
-T	स्वरूपस्थो	स्व-रूप-स्थःabiding in own nature	स्व843रूप0160स्थः6104
-T	भविष्यसि	भविष्यसिyou will be	भविष्यसि6420
-V	av	9.8		One's inclinations are samsara. Knowing this, abandon them. The renunciation of them is the renunciation of it. Now you can remain as you are.		वासनाएवसंसारइतिसर्वाविमुञ्चताः~।तत्त्यागोवासनात्यागात्स्थितिरद्ययथातथा~॥ ८ ॥	12
-T	वासना	वासनाlatent desire	वासना12636
-T	एव	एवindeed	एव14
-T	संसार	संसारःworldly existence	संसारः2256
-T	इति	इतिthus	इति117
-T	सर्वा	सर्वाःall	सर्वाः14424
-T	विमुञ्च	विमुञ्चliberate!	विमुञ्च26292
-T	ताः	ताःthem	ताः1443
-T	तत्त्यागो	तद्-त्यागःthat-relinquishment	तत्133त्यागः2119
-T	वासनात्यागात्	वासना-त्यागात्from latent desire-relinquishment	वासना0636त्यागात्35119
-T	स्थितिरद्य	स्थितिःsteadinessअद्यtoday	स्थितिः12300अद्य3359
-T	यथा	यथाas	यथा149
-T	तथा	तथाlikewise	तथा325
-V	av	10.1	Ashtavakra:	Abandoning desire, the enemy, along with gain, itself so full of loss, and the good deeds which are the cause of the other two - practice indifference to everything.		अष्टावक्रउवाच~।विहायवैरिणंकाममर्थंचानर्थसङ्कुलम्~।धर्ममप्येतयोर्हेतुंसर्वत्रानादरंकुरु~॥ १ ॥	9
-T	अष्टावक्र	अष्टावक्रःAshtavakra	अष्टावक्रः2186
-T	उवाच	उवाचsaid	उवाच4111
-T	विहाय	विहायhaving abandoned	विहाय14253
-T	वैरिणं	वैरिणम्enemy	वैरिणम्331019
-T	काममर्थं	कामम्desireअर्थम्purpose	कामम्992अर्थम्944
-T	चानर्थसङ्कुलम्	चandअनर्थ-संकुलम्loss-full	च41अनर्थ01139संकुलम्333267
-T	धर्ममप्येतयोर्हेतुं	धर्मम्dharmaअपिalsoएतयोःof theseहेतुम्cause	धर्मम्9107अपि16एतयोः18622हेतुम्9215
-T	सर्वत्रानादरं	सर्वत्रeverywhereअनादरम्disregard	सर्वत्र3105अनादरम्92211
-T	कुरु	कुरुdo!	कुरु2613
-V	av	10.2		Look on such things as friends, land, money, property, wife, and bequests as nothing but a dream or a three or five-day conjuror's show.		स्वप्नेन्द्रजालवत्पश्यदिनानित्रीणिपञ्चवा~।मित्रक्षेत्रधनागारदारदायादिसम्पदः~॥ २ ॥	7
-T	स्वप्नेन्द्रजालवत्	स्वप्न-इन्द्रजाल-वत्like a dream or magic show	स्वप्न0410इन्द्रजाल01191वत्372
-T	पश्य	पश्यsee!	पश्य26139
-T	दिनानि	दिनानिdays	दिनानि552686
-T	त्रीणि	त्रीणिthree	त्रीणि178321
-T	पञ्च	पञ्चfive	पञ्च178691
-T	वा	वाor	वा414
-T	मित्रक्षेत्रधनागारदारदायादिसम्पदः	मित्र-क्षेत्र-धन-आगार-दार-दाय-आदि-संपदःfriends, land, wealth, house, wife, gifts and richeses	मित्र0589क्षेत्र0617धन01194आगार01713दार0782दाय01829आदि0303संपदः99298

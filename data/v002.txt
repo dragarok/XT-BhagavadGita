@@ -1,109 +1,0 @@
-V	bg	1.13		Then conches and kettledrums, tabors and drums and cowhorns, suddenly blared forth, and the sound was tumultuous.		ततःशङ्खाश्चभेर्यश्चपणवानकगोमुखाः~।सहसैवाभ्यहन्यन्तसशब्दस्तुमुलोऽभवत्~॥ १३ ॥	7
-T	ततः	ततःthen	ततः3then46
-T	शङ्खाश्च	शङ्खाःconchesचand	शङ्खाः20conch562च4and1
-T	भेर्यश्च	भेर्यःkettlesचand	भेर्यः69kettle2993च4and1
-T	पणवानकगोमुखाः	पणव-आनक-गोमुखाःdrum-Ânaka-gomukhas	पणव0drum1673आनक0Ânaka1644गोमुखाः20gomukha2599
-T	सहसैवाभ्यहन्यन्त	सहसाforciblyएवindeedअभ्यहन्यन्तwere beated	सहसा3forcibly1736एव1indeed4अभ्यहन्यन्त297beat2295
-T	स	सhe	स10he,she,it (pers. pron.)3
-T	शब्दस्तुमुलोऽभवत्	शब्दःsoundतुमुलःnoisyअभवत्was	शब्दः2sound1022तुमुलः6noisy1357अभवत्110become20
-V	bg	1.14		Then, stationed in their great war-chariot, yoked to white horses, Mâdhava and the son of Pându blew their divine conches.	Shri Krishna.Arjuna.	ततःश्वेतैर्हयैर्युक्तेमहतिस्यन्दनेस्थितौ~।माधवःपाण्डवश्चैवदिव्यौशङ्खौप्रदध्मतुः~॥ १४ ॥	10
-T	ततः	ततःthen	ततः3then46
-T	श्वेतैर्हयैर्युक्ते	श्वेतैःwhiteहयैःwith horsesयुक्तेharmonized	श्वेतैः92white3262हयैः70horse3430युक्ते118yoke37
-T	महति	महतिgreat	महति109large31
-T	स्यन्दने	स्यन्दनेin chariot	स्यन्दने22chariot3415
-T	स्थितौ	स्थितौstood	स्थितौ155stand39
-T	माधवः	माधवःMadhava	माधवः2Krishna3022
-T	पाण्डवश्चैव	पाण्डवःson of Panduचandएवindeed	पाण्डवः2Pândava544च4and1एव1indeed4
-T	दिव्यौ	दिव्यौdivine	दिव्यौ164divine191
-T	शङ्खौ	शङ्खौconches	शङ्खौ121conch562
-T	प्रदध्मतुः	प्रदध्मतुःblew	प्रदध्मतुः301blow2923
-V	bg	1.15		Pânchajanya by Hrishîkesha, and Devadatta by Dhananjaya. Vrikodara of terrible deeds blew his mighty conch, Paundra;	Pânchajanya, Shri Krishna's conch, was made from the bones of the giant Panchajana, slain by him. The title Hrishîkesha is "Lord of the senses." Dhananjaya, the "conqueror of wealth," is a title often given to Arjuna, whose conch is the "God-given."Bhîma; the meaning of the name of his conch is doubtful.	पाञ्चजन्यंहृषीकेशोदेवदत्तंधनञ्जयः~।पौण्ड्रंदध्मौमहाशङ्खंभीमकर्मावृकोदरः~॥ १५ ॥	9
-T	पाञ्चजन्यं	पाञ्चजन्यम्Pâncajanya	पाञ्चजन्यम्9Pâncajanya2858
-T	हृषीकेशो	हृषीकेशःHrishikesha	हृषीकेशः2Krishna585
-T	देवदत्तं	देवदत्तम्Devadatta	देवदत्तम्9Devadatta2720
-T	धनञ्जयः	धनंजयःDhananjaya	धनंजयः2Arjuna928
-T	पौण्ड्रं	पौण्ड्रम्Paundra	पौण्ड्रम्9Paundra2888
-T	दध्मौ	दध्मौblew	दध्मौ41blow929
-T	महाशङ्खं	महा-शङ्खम्great-conch	महा8large31शङ्खम्9conch562
-T	भीमकर्मा	भीम-कर्माBhima-action	भीम8terrific1810कर्मा2action8
-T	वृकोदरः	वृकोदरःBhîmasena	वृकोदरः2Bhîmasena3200
-V	bg	1.16		The King Yudhishthira, the son of Kuntî, blew Anantavijaya; Nakula and Sahadeva, Sughosha and Manipushpaka.	The conches of the remaining three brothers were named respectively "endless victory," "honey-tone," and "jewel-blossom."	अनन्तविजयंराजाकुन्तीपुत्रोयुधिष्ठिरः~।नकुलःसहदेवश्चसुघोषमणिपुष्पकौ~॥ १६ ॥	7
-T	अनन्तविजयं	अनन्तविजयम्Anantavijaya	अनन्तविजयम्9Anantavijaya2196
-T	राजा	राजाking	राजा2king725
-T	कुन्तीपुत्रो	कुन्ती-पुत्रःPrithâ-son	कुन्ती0Prithâ1905पुत्रः2son329
-T	युधिष्ठिरः	युधिष्ठिरःYudhishthira	युधिष्ठिरः2Yudhishthira3055
-T	नकुलः	नकुलःNakula	नकुलः2Nakula2744
-T	सहदेवश्च	सहदेवःSahadevaचand	सहदेवः2Sahadeva3366च4and1
-T	सुघोषमणिपुष्पकौ	सुघोष-मणिपुष्पकौSughosha-Manipushpakas	सुघोष0Sughosha1662मणिपुष्पकौ121Manipushpaka3005
-V	bg	1.17		And Kâshya, of the great bow and Shikhandî, the mighty car-warrior, Drishtadyumna and Virâta and Sâtyaki, the unconquered.	The King of Kâshi, the modern Benares.	काश्यश्चपरमेष्वासःशिखण्डीचमहारथः~।धृष्टद्युम्नोविराटश्चसात्यकिश्चापराजितः~॥ १७ ॥	8
-T	काश्यश्च	काश्यःKâshyaचand	काश्यः2Kâshya2537च4and1
-T	परमेष्वासः	परम-इष्वासःsupreme-archer	परम8excellent409इष्वासः2archer1286
-T	शिखण्डी	शिखण्डीShikhandin	शिखण्डी2Shikhandin3243
-T	च	चand	च4and1
-T	महारथः	महा-रथःgreat-chariot	महा8mighty31रथः2warrior555
-T	धृष्टद्युम्नो	धृष्टद्युम्नःDhrishtadyumna	धृष्टद्युम्नः2Dhrishtadyumna2741
-T	विराटश्च	विराटःVirâtaचand	विराटः2Virâta1524च4and1
-T	सात्यकिश्चापराजितः	सात्यकिःYuyudhânaचandअपराजितःunbeaten	सात्यकिः2Yuyudhâna3373च4and1अपराजितः6unbeaten2257
-V	bg	1.18		Drupada and the Draupadeyas, O Lord of earth, and Saubhadra, the mighty-armed, on all sides their several conches blew.		द्रुपदोद्रौपदेयाश्चसर्वशःपृथिवीपते~।सौभद्रश्चमहाबाहुःशङ्खान्दध्मुःपृथक्पृथक्~॥ १८ ॥	8
-T	द्रुपदो	द्रुपदःDrupada	द्रुपदः2Drupada1374
-T	द्रौपदेयाश्च	द्रौपदेयाःDraupadeyasचand	द्रौपदेयाः20Draupadeya1375च4and1
-T	सर्वशः	सर्वशःwholly	सर्वशः3everywhere344
-T	पृथिवीपते	पृथिवीपतेO king	पृथिवीपते16king2884
-T	सौभद्रश्च	सौभद्रःAbhimanyuचand	सौभद्रः2Abhimanyu1594च4and1
-T	महाबाहुः	महा-बाहुःmighty-armed	महा8large31बाहुः2arm145
-T	शङ्खान्दध्मुः	शङ्खान्conchesदध्मुःblew	शङ्खान्42conch562दध्मुः87blow929
-T	पृथक्पृथक्	पृथक्separatelyपृथक्separately	पृथक्3each266पृथक्3each266
-V	bg	1.19		That tumultuous uproar rent the hearts of the sons of Dhritarâshtra, filling the earth and sky with sound.		सघोषोधार्तराष्ट्राणांहृदयानिव्यदारयत्~।नभश्चपृथिवींचैवतुमुलोव्यनुनादयन्~॥ १९ ॥	10
-T	स	सhe	स10this3
-T	घोषो	घोषःsound	घोषः2sound2608
-T	धार्तराष्ट्राणां	धार्तराष्ट्राणाम्of sons of Dhritarashtra	धार्तराष्ट्राणाम्47Dhârtarâshtra373
-T	हृदयानि	हृदयानिhearts	हृदयानि55heart1046
-T	व्यदारयत्	व्यदारयत्pierced	व्यदारयत्110pierce3144
-T	नभश्च	नभःskyचand	नभः11sky1385च4and1
-T	पृथिवीं	पृथिवीम्earth	पृथिवीम्36Earth954
-T	चैव	चandएवindeed	च4and1एव1indeed4
-T	तुमुलो	तुमुलःnoisy	तुमुलः6noisy1357
-T	व्यनुनादयन्	व्यनुनादयन्resounding	व्यनुनादयन्40resound3216
-V	bg	1.20		Then, beholding the sons of Dhritarâshtra standing arrayed, and flight of missiles about to begin, he whose crest is an ape, the son of Pându, took up his bow,		अथव्यवस्थितान्दृष्ट्वाधार्तराष्ट्रान्कपिध्वजः~।प्रवृत्तेशस्त्रसम्पातेधनुरुद्यम्यपाण्डवः~॥ २० ॥	7
-T	अथ	अथnow	अथ3then131
-T	व्यवस्थितान्दृष्ट्वा	व्यवस्थितान्stayedदृष्ट्वाhaving seen	व्यवस्थितान्107stay747दृष्ट्वा14see18
-T	धार्तराष्ट्रान्कपिध्वजः	धार्तराष्ट्रान्sons of Dhritarashtraकपिध्वजःArjuna	धार्तराष्ट्रान्42Dhârtarâshtra373कपिध्वजः2Arjuna2515
-T	प्रवृत्ते	प्रवृत्तेengaged	प्रवृत्ते118begin379
-T	शस्त्रसम्पाते	शस्त्र-सम्पातेin weapon-collision	शस्त्र0weapon788सम्पाते22collision3353
-T	धनुरुद्यम्य	धनुःbowउद्यम्यhaving raised	धनुः11bow1377उद्यम्य14raise888
-T	पाण्डवः	पाण्डवःson of Pandu	पाण्डवः2Pândava544
-V	bg	1.21	Arjuna said:	And spake this word to Hrishîkesha, O Lord of Earth: In the midst, between the two armies, stay my chariot, O Achyuta,	The changeless, the immovable.	हृषीकेशंतदावाक्यमिदमाहमहीपते~।अर्जुनउवाच~।सेनयोरुभयोर्मध्येरथंस्थापयमेऽच्युत~॥ २१ ॥	10
-T	हृषीकेशं	हृषीकेशम्Hrishikesha	हृषीकेशम्9Krishna585
-T	तदा	तदाthen	तदा3then85
-T	वाक्यमिदमाह	वाक्यम्wordइदम्thisआहsaid	वाक्यम्11statement731इदम्24this28आह41say271
-T	महीपते	महीपतेO king	महीपते16king3019
-T	अर्जुन	अर्जुनःArjuna	अर्जुनः2Arjuna87
-T	उवाच	उवाचsaid	उवाच41say11
-T	सेनयोरुभयोर्मध्ये	सेनयोःof armiesउभयोःbothमध्येin middle	सेनयोः120army765उभयोः167both(a)428मध्ये27midst288
-T	रथं	रथम्chariot	रथम्9chariot555
-T	स्थापय	स्थापयput!	स्थापय26put1597
-T	मेऽच्युत	मेmyअच्युतO Achyuta	मे23mine2अच्युत16Krishna825
-V	bg	1.22		That I may behold these standing, longing for battle, with whom I must strive in this outbreaking war,		यावदेतान्निरीक्षेऽहंयोद्‌धुकामानवस्थितान्~।कैर्मयासहयोद्धव्यमस्मिन्रणसमुद्यमे~॥ २२ ॥	5
-T	यावदेतान्निरीक्षेऽहं	यावत्as long asएतान्theseनिरीक्षेI watchअहम्I	यावत्4so792एतान्68he,she,it (pers. pron.)22निरीक्षे39watch2777अहम्21I2
-T	योद्‌धुकामानवस्थितान्	योद्धु-कामान्fighting-desiresअवस्थितान्situated	योद्धु01812कामान्4292अवस्थितान्107153
-T	कैर्मया	कैःby whomमयाby me	कैः108who27मया71I2
-T	सह	सहwith	सह3with418
-T	योद्धव्यमस्मिन्रणसमुद्यमे	योद्धव्यम्to be foughtअस्मिन्in thisरण-समुद्यमेin battle-battle	योद्धव्यम्59fight337अस्मिन्126this16रण0battle1766समुद्यमे22battle3349
-V	bg	1.23		And gaze on those here gathered together ready to fight, desirous of pleasing in battle the evil-minded son of Dhritarâshtra.		योत्स्यमानानवेक्षेऽहंयएतेऽत्रसमागताः~।धार्तराष्ट्रस्यदुर्बुद्धेर्युद्धेप्रियचिकीर्षवः~॥ २३ ॥	7
-T	योत्स्यमानानवेक्षेऽहं	योत्स्यमानान्about to fightअवेक्षेI seeअहम्I	योत्स्यमानान्231fight337अवेक्षे39see1263अहम्21I2
-T	य	येwho	ये31who5
-T	एतेऽत्र	एतेtheseअत्रhere	एते31he,she,it (pers. pron.)22अत्र3here198
-T	समागताः	समागताःmet	समागताः48meet3333
-T	धार्तराष्ट्रस्य	धार्तराष्ट्रस्यof son of Dhritarashtra	धार्तराष्ट्रस्य32Duryodhana373
-T	दुर्बुद्धेर्युद्धे	दुर्बुद्धेःstupidयुद्धेin battle	दुर्बुद्धेः49stupid2703युद्धे27battle382
-T	प्रियचिकीर्षवः	प्रिय-चिकीर्षवःdear-wanting	प्रिय8wanted598चिकीर्षवः28wanting1345
-V	bg	1.24	Sanjaya said:	Thus addressed by Gudâkesha, Hrishîkesha, O Bhârata, having stayed that best of chariots in the midst, between the two armies,	The lord of sleep, Arjuna.	सञ्जयउवाच~।एवमुक्तोहृषीकेशोगुडाकेशेनभारत~।सेनयोरुभयोर्मध्येस्थापयित्वारथोत्तमम्~॥ २४ ॥	9
-T	सञ्जय	संजयO Sanjaya	संजय16Samjaya804
-T	उवाच	उवाचsaid	उवाच41say11
-T	एवमुक्तो	एवम्thusउक्तःsaid	एवम्3so40उक्तः15address11
-T	हृषीकेशो	हृषीकेशःHrishikesha	हृषीकेशः2Krishna585
-T	गुडाकेशेन	गुडाकेशेनwith Gudakesha	गुडाकेशेन44Arjuna1333
-T	भारत	भारतO Bharata	भारत16Bhârata99
-T	सेनयोरुभयोर्मध्ये	सेनयोःof armiesउभयोःbothमध्येin middle	सेनयोः120army765उभयोः167both(a)428मध्ये27midst288
-T	स्थापयित्वा	स्थापयित्वाhaving put	स्थापयित्वा14put1597
-T	रथोत्तमम्	रथ-उत्तमम्chariot-highest	रथ0chariot1625उत्तमम्33best311

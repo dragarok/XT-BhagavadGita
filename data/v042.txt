@@ -1,102 +1,0 @@
-V	bg	13.5		Rishis have sung in manifold ways, in many various chants, and in decisive Brahma-sûtra verses full of reasonings.	Short terse sayings, concerning the Eternal.	ऋषिभिर्बहुधागीतंछन्दोभिर्विविधैःपृथक्~।ब्रह्मसूत्रपदैश्चैवहेतुमद्भिर्विनिश्चितैः~॥ ५ ॥	6
-T	ऋषिभिर्बहुधा	ऋषिभिःwith sagesबहुधाvariously	ऋषिभिः70Rishi220बहुधा3variously1116
-T	गीतं	गीतम्sung	गीतम्29sing2589
-T	छन्दोभिर्विविधैः	छन्दोभिःwith hymnsविविधैःvarious	छन्दोभिः77Veda907विविधैः150manifold1008
-T	पृथक्	पृथक्separately	पृथक्3each266
-T	ब्रह्मसूत्रपदैश्चैव	ब्रह्मसूत्र-पदैःwith sacred thread worn over-abodesचandएवindeed	ब्रह्मसूत्र02075पदैः77verse210च4and1एव1indeed4
-T	हेतुमद्भिर्विनिश्चितैः	हेतुमद्भिःreasonableविनिश्चितैःconcluded	हेतुमद्भिः150reasonable3441विनिश्चितैः181conclude1515
-V	bg	13.6		The great Elements, Individuality, Reason, and also the unmanifested, the ten senses and the one, and the five pastures of the senses;	AhankaraBuddhi.The five organs of knowledge, or senses, the five organs of action, the mind, and the object cognised by each of the five senses.	महाभूतान्यहङ्कारोबुद्धिरव्यक्तमेवच~।इन्द्रियाणिदशैकंचपञ्चचेन्द्रियगोचराः~॥ ६ ॥	8
-T	महाभूतान्यहङ्कारो	महाभूतानिgreat elementsअहंकारःegoism	महाभूतानि50mahâbhûta3016अहंकारः2Ahamkâra240
-T	बुद्धिरव्यक्तमेव	बुद्धिःintellectअव्यक्तम्unmanifestएवindeed	बुद्धिः12Buddhi42अव्यक्तम्5Prakriti506एव14
-T	च	चand	च41
-T	इन्द्रियाणि	इन्द्रियाणिsenses	इन्द्रियाणि5064
-T	दशैकं	दशtenएकम्one	दश1312680एकम्13159
-T	च	चand	च41
-T	पञ्च	पञ्चfive	पञ्च131691
-T	चेन्द्रियगोचराः	चandइन्द्रिय-गोचराःsense-being within the range of	च41इन्द्रिय0100गोचराः28903
-V	bg	13.7		Desire, aversion, pleasure, pain, combination, intelligence, firmness; these, briefly described, constitute the Field and its modifications.	The body.	इच्छाद्वेषःसुखंदुःखंसङ्घातश्चेतनाधृतिः~।एतत्क्षेत्रंसमासेनसविकारमुदाहृतम्~॥ ७ ॥	9
-T	इच्छा	इच्छाdesire	इच्छा12495
-T	द्वेषः	द्वेषःhatred	द्वेषः2323
-T	सुखं	सुखम्happiness	सुखम्553
-T	दुःखं	दुःखम्pain	दुःखम्597
-T	सङ्घातश्चेतना	संघातःstrikingचेतनाconsciousness	संघातः23274चेतना121088
-T	धृतिः	धृतिःfirmness	धृतिः12223
-T	एतत्क्षेत्रं	एतत्thisक्षेत्रम्field	एतत्1722क्षेत्रम्5275
-T	समासेन	समासेनbriefly	समासेन3801
-T	सविकारमुदाहृतम्	सwithविकारम्change of formउदाहृतम्declared	स3114विकारम्5736उदाहृतम्29312
-V	bg	13.8		Humility, unpretentiousness, harmlessness, forgiveness, rectitude, service of the teacher, purity, steadfastness, self-control.		अमानित्वमदम्भित्वमहिंसाक्षान्तिरार्जवम्~।आचार्योपासनंशौचंस्थैर्यमात्मविनिग्रहः~॥ ८ ॥	5
-T	अमानित्वमदम्भित्वमहिंसा	अमानि-त्वम्not thinkingnessअदम्भि-त्वम्not acting deceitfullynessअहिंसाnon-violence	अ34not15मानि83024त्वम्538अ34not15दम्भि82679त्वम्538अहिंसा12403
-T	क्षान्तिरार्जवम्	क्षान्तिःpatienceआर्जवम्uprightness	क्षान्तिः121324आर्जवम्5653
-T	आचार्योपासनं	आचार्य-उपासनम्teacher-act of sitting	आचार्य01061उपासनम्52485
-T	शौचं	शौचम्purity	शौचम्5469
-T	स्थैर्यमात्मविनिग्रहः	स्थैर्यम्firmnessआत्म-विनिग्रहःself-separation	स्थैर्यम्51039आत्म07विनिग्रहः21510
-V	bg	13.9		Dispassion towards the objects of the senses, and also absence of egoism, insight into the pain and evil of birth, death, old age and sickness,		इन्द्रियार्थेषुवैराग्यमनहङ्कारएवच~।जन्ममृत्युजराव्याधिदुःखदोषानुदर्शनम्~॥ ९ ॥	5
-T	इन्द्रियार्थेषु	इन्द्रिय-अर्थेषुin sense-purposes	इन्द्रिय0100अर्थेषु5844
-T	वैराग्यमनहङ्कार	वैराग्यम्dispassionअनहंकारःnon-egotism	वैराग्यम्5254अनहंकारः22207
-T	एव	एवindeed	एव14
-T	च	चand	च41
-T	जन्ममृत्युजराव्याधिदुःखदोषानुदर्शनम्	जन्म-मृत्यु-जरा-व्याधि-दुःख-दोष-अनुदर्शनम्birth-death-old age-disorder-pain-fault-consideration	जन्म096मृत्यु0602जरा0634व्याधि01092दुःख0101दोष0807अनुदर्शनम्52227
-V	bg	13.10		Unattachment, absence of self-identification with son, wife or home, and constant balance of mind in wished-for and unwished-for events,		असक्तिरनभिष्वङ्गःपुत्रदारगृहादिषु~।नित्यंचसमचित्तत्वमिष्टानिष्टोपपत्तिषु~॥ १० ॥	5
-T	असक्तिरनभिष्वङ्गः	असक्तिःbeing detached fromअनभिष्वङ्गःnon-conformity	असक्तिः122358अनभिष्वङ्गः22198
-T	पुत्रदारगृहादिषु	पुत्र-दार-गृह-आदिषुin son-wife-assistant-beginnings	पुत्र01060दार0782गृह01702आदिषु67116
-T	नित्यं	नित्यम्always	नित्यम्3110
-T	च	चand	च41
-T	समचित्तत्वमिष्टानिष्टोपपत्तिषु	सम-चित्त-त्वम्equal-mindnessइष्ट-अनिष्ट-उपपत्तिषुin desired-unwished-happenings	सम13123चित्त0111त्वम्538इष्ट1988अनिष्ट81202उपपत्तिषु1172472
-V	bg	13.11		Unflinching devotion to Me by yoga, withoutother objects, resort to sequestered places, absence of enjoyment in the company of men,		मयिचानन्ययोगेनभक्तिरव्यभिचारिणी~।विविक्तदेशसेवित्वमरतिर्जनसंसदि~॥ ११ ॥	4
-T	मयि	मयिin me	मयि612
-T	चानन्ययोगेन	चandअनन्य-योगेनwith not other-yoga	च41अन्34not15अन्य13217योगेन4436
-T	भक्तिरव्यभिचारिणी	भक्तिःdevotionअव्यभिचारिणीnot going astray	भक्तिः12227अ34not15व्यभिचारिणी561535
-T	विविक्तदेशसेवित्वमरतिर्जनसंसदि	विविक्त-देश-सेवि-त्वम्separated-place-goingnessअरतिःdissatisfactionजन-संसदिin person-assembly	विविक्त82006देश0406सेवि81593त्वम्538अरतिः122309जन0819संसदि663302
-V	bg	13.12		Constancy in the wisdom of the Self, understanding of the object of essential wisdom; that is declared to be the Wisdom; all against it is ignorance.	Adhyâtma; see vii, 29.	अध्यात्मज्ञाननित्यत्वंतत्त्वज्ञानार्थदर्शनम्~।एतज्ज्ञानमितिप्रोक्तमज्ञानंयदतोऽन्यथा~॥ १२ ॥	5
-T	अध्यात्मज्ञाननित्यत्वं	अध्यात्म-ज्ञान-नित्य-त्वम्inner Self-knowledge-eternalness	अध्यात्म0414ज्ञान056नित्य8162त्वम्538
-T	तत्त्वज्ञानार्थदर्शनम्	तत्त्व-ज्ञान-अर्थ-दर्शनम्truth-knowledge-purpose-vision	तत्त्व0183ज्ञान056अर्थ0115दर्शनम्5532
-T	एतज्ज्ञानमिति	एतत्thisज्ञानम्knowledgeइतिthus	एतत्1722ज्ञानम्529इति117
-T	प्रोक्तमज्ञानं	प्रोक्तमज्ञानं	
-T	यदतोऽन्यथा	यत्whichअतःhenceअन्यथाotherwise	यत्175अतः3268अन्यथा31150
-V	bg	13.13		I will declare that which ought to be known, that which being known immortality is enjoyed - the beginningless supreme Eternal, called neither being nor non-being.		ज्ञेयंयत्तत्प्रवक्ष्यामियज्ज्ञात्वाऽमृतमश्नुते~।अनादिमत्परंब्रह्मनसत्तन्नासदुच्यते~॥ १३ ॥	7
-T	ज्ञेयं	ज्ञेयम्to be known	ज्ञेयम्5934
-T	यत्तत्प्रवक्ष्यामि	यत्whichतत्thatप्रवक्ष्यामिI will declare	यत्175तत्243प्रवक्ष्यामि88126
-T	यज्ज्ञात्वाऽमृतमश्नुते	यत्whichज्ञात्वाhaving knownअमृतम्immortalअश्नुतेattains	यत्245ज्ञात्वा1434अमृतम्11365अश्नुते7508
-T	अनादिमत्परं	अनादिमत्having no beginningपरम्supreme	अनादिमत्301840परम्2430
-T	ब्रह्म	ब्रह्मBrahman	ब्रह्म1133
-T	न	नnot	न10
-T	सत्तन्नासदुच्यते	सत्beingतत्thatनnotअसत्unrealउच्यतेis said	सत्15912तत्173न10असत्18360उच्यते3711
-V	bg	13.14		Everywhere That hath hands and feet, everywhere eyes, heads, and mouths; all-hearing, He dwelleth in the world, enveloping all,		सर्वतःपाणिपादंतत्सर्वतोऽक्षिशिरोमुखम्~।सर्वतःश्रुतिमल्लोकेसर्वमावृत्यतिष्ठति~॥ १४ ॥	7
-T	सर्वतः	सर्वतःeverywhere	सर्वतः3299
-T	पाणिपादं	सर्वतःeverywhereपाणि-पादम्hand-foot	सर्वतः3299पाणि02066पादम्51428
-T	तत्सर्वतोऽक्षिशिरोमुखम्	तत्thatसर्वतःeverywhereअक्षि-शिरः-मुखम्eye-head-face	तत्173सर्वतः3299अक्षि0837शिरः01024मुखम्5721
-T	सर्वतः	सर्वतःeverywhere	सर्वतः3299
-T	श्रुतिमल्लोके	सर्वतःeverywhereश्रुतिमत्having earsलोकेin world	सर्वतः3299श्रुतिमत्181838लोके2251
-T	सर्वमावृत्य	सर्वम्allआवृत्यhaving covered	सर्वम्2424आवृत्य14241
-T	तिष्ठति	तिष्ठतिstands	तिष्ठति739
-V	bg	13.15		Shining with all sense-faculties without any senses; unattached supporting everything and free from qualities enjoying qualities;	Gunas.Gunas.	सर्वेन्द्रियगुणाभासंसर्वेन्द्रियविवर्जितम्~।असक्तंसर्वभृच्चैवनिर्गुणंगुणभोक्तृच~॥ १५ ॥	7
-T	सर्वेन्द्रियगुणाभासं	सर्व-इन्द्रिय-गुण-आभासम्all-sense-quality-splendour	सर्व1319इन्द्रिय0100गुण0109आभासम्5651
-T	सर्वेन्द्रियविवर्जितम्	सर्व-इन्द्रिय-विवर्जितम्all-sense-avoided	सर्व1319इन्द्रिय0100विवर्जितम्29741
-T	असक्तं	असक्तम्not clung	अ34not15सक्तम्29122
-T	सर्वभृच्चैव	सर्व-भृत्all-bearingचandएवindeed	सर्व1319भृत्181075च41एव14
-T	निर्गुणं	निर्गुणम्having no qualities	निर्गुणम्182780
-T	गुणभोक्तृ	गुण-भोक्तृquality-enjoyer	गुण0109भोक्तृ181095
-T	च	चand	च41
-V	bg	13.16		Without and within all beings, immovable and also movable; by reason of His subtlety imperceptible; at hand and far away is That.		बहिरन्तश्चभूतानामचरंचरमेवच~।सूक्ष्मत्वात्तदविज्ञेयंदूरस्थंचान्तिकेचतत्~॥ १६ ॥	9
-T	बहिरन्तश्च	बहिःforthअन्तःwithinचand	बहिः3454अन्तः3152च41
-T	भूतानामचरं	भूतानाम्of beingsअचरम्immovable	भूतानाम्6235अचरम्182161
-T	चरमेव	चरम्movingएवindeed	चरम्182616एव14
-T	च	चand	च41
-T	सूक्ष्मत्वात्तदविज्ञेयं	सूक्ष्म-त्वात्from subtlenessतत्thatअविज्ञेयम्not to be understood	सूक्ष्म8490त्वात्4338तत्173अ34not15विज्ञेयम्59213
-T	दूरस्थं	दूर-स्थम्distant-abiding	दूर81778स्थम्18104
-T	चान्तिके	चandअन्तिकेin vicinity	च41अन्तिके272252
-T	च	चand	च41
-T	तत्	तत्that	तत्173
-V	bg	13.17		Not divided amid beings, and yet seateddistributively; that is to be known as the supporter of beings; He devours and He generates.		अविभक्तंचभूतेषुविभक्तमिवचस्थितम्~।भूतभर्तृचतज्ज्ञेयंग्रसिष्णुप्रभविष्णुच~॥ १७ ॥	12
-T	अविभक्तं	अविभक्तम्undivided	अविभक्तम्181262
-T	च	चand	च41
-T	भूतेषु	भूतेषुin beings	भूतेषु6735
-T	विभक्तमिव	विभक्तम्dividedइवlike	विभक्तम्291005इव147
-T	च	चand	च41
-T	स्थितम्	स्थितम्stood	स्थितम्2939
-T	भूतभर्तृ	भूत-भर्तृbeing-supporter	भूत076भर्तृ181739
-T	च	चand	च41
-T	तज्ज्ञेयं	तत्thatज्ञेयम्to be known	तत्173ज्ञेयम्5934
-T	ग्रसिष्णु	ग्रसिष्णुaccustomed to swallow	ग्रसिष्णु181696
-T	प्रभविष्णु	प्रभविष्णु= prec	प्रभविष्णु181615
-T	च	चand	च41

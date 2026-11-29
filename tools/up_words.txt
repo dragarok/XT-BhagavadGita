@@ -1,0 +1,618 @@
+# The Isha and Mandukya Upanishads are not in the Digital Corpus of Sanskrit: every word was
+# analysed for this app in the corpus's terms (lemma, part of speech, case, gender, number; the
+# corpus's dictionary gives the meanings).
+#
+# = isha N/k, mandukya N/k: verse (Isha) or section (Mandukya) N, its printed line k; then a line
+#   per printed word of the corpus kind (sandhi kept, words spaced as the corpus spaces them):
+#   surface<TAB>word ; word ; ...     word = unsandhied lemma[#LemmaId] UPOS features|-
+# features: Nom Acc Ins Dat Abl Gen Loc Voc Cpd, Masc Fem Neut, Sg Du Pl, Part Gdv Conv Inf,
+#   Past Pres Fut Impf Aor, Pass, Ind Opt Imp, 1 2 3 (tools/build_ys.py, FEATS)
+#
+# As in the corpus: a participle, gerund or gerundive has its verb as lemma (tyaktena: tyaj), a
+# prefixed verb is one lemma (anupaś, vijugups, parigā); a compound is split member by member, Cpd
+# on all but the last, the last with the gender it agrees in; a negative word the corpus's
+# dictionary has is one lemma (avidyā, akāya, asaṃbhūti, advaita), otherwise the prefix is
+# "a a PART -" ("an" before a vowel: anejat); a comparative or superlative is its own lemma
+# (javīyas, kalyāṇatama); the pronouns are tad idam etad adas yad ka (who?) mad tvad. The perfect
+# and the aorist are Past (veda, āhuḥ, abhūt, paryagāt), the imperfect Impf (vyadadhāt, āpnuvan);
+# gṛdhaḥ after mā, an injunctive, is Past with no mood (the corpus's Mood=Jus has no feature here);
+# yatra, SCONJ in the corpus, is ADV. The LemmaId is the corpus's own for the lemma unless one is
+# given: #id picks the right one of a lemma's dictionary entries (amṛta#31887 'immortality', the
+# noun; aś#156119 'to reach', not 'to eat').
+#
+# The text is Sanskrit Wikisource's (Isha without its peace chant, opening Om and colophon;
+# Mandukya without its peace chant and "hariḥ om", but with its first word om), the Vedic
+# candrabindu written as anusvara (idaṃ, śataṃ, vidyāyāṃ, tāṃs te). Isha's lines are its
+# half-verses; Mandukya's are Wikisource's lines, broken at a clause where a line runs on into the
+# next sentence (5, 7). A surface keeps Wikisource's spelling of a nasal (kiñca, oṅkāra,
+# sambhūti, bhasmāṃtaṃ; the lemma is the corpus's: kiṃca, oṃkāra). isha 18/2 nama uktiṃ (namaḥ-ukti,
+# with the Vedic hiatus) is two printed words, as the Rigveda (1.189.1) is printed, so that the
+# Devanagari is नम उक्तिं. Where the words read otherwise than Wikisource:
+#   mandukya 1/1, 7/2, 7/3  a line ends where Wikisource runs on: -m at the pause, not -ṃ
+#   mandukya 6/1  sarveśvara eṣa: Wikisource keeps the visarga before the vowel (सर्वेश्वरः एष)
+
+= isha 1/1
+īśā	īśā īś#156137 NOUN Ins,Masc,Sg
+vāsyam	vāsyam vas#157303 VERB Nom,Neut,Sg,Gdv
+idaṃ	idam idam PRON Nom,Neut,Sg
+sarvaṃ	sarvam sarva PRON Nom,Neut,Sg
+yat	yat yad PRON Nom,Neut,Sg
+kiñca	kiñca kiṃca ADV -
+jagatyāṃ	jagatyām jagatī NOUN Loc,Fem,Sg
+jagat	jagat jagant NOUN Nom,Neut,Sg
+
+= isha 1/2
+tena	tena tad PRON Ins,Neut,Sg
+tyaktena	tyaktena tyaj VERB Ins,Neut,Sg,Part,Past
+bhuñjīthā	bhuñjīthāḥ bhuj VERB Pres,Opt,2,Sg
+mā	mā mā PART -
+gṛdhaḥ	gṛdhaḥ gṛdh VERB Past,2,Sg
+kasya	kasya ka PRON Gen,Masc,Sg
+svid	svid svid PART -
+dhanam	dhanam dhana NOUN Nom,Neut,Sg
+
+= isha 2/1
+kurvann	kurvan kṛ VERB Nom,Masc,Sg,Pres,Part
+eveha	eva eva PART - ; iha iha ADV -
+karmāṇi	karmāṇi karman NOUN Acc,Neut,Pl
+jijīviṣec	jijīviṣet jijīviṣ VERB Pres,Opt,3,Sg
+chataṃ	śatam śata NUM Acc,Neut,Sg
+samāḥ	samāḥ samā NOUN Acc,Fem,Pl
+
+= isha 2/2
+evaṃ	evam evam ADV -
+tvayi	tvayi tvad PRON Loc,Sg
+nānyatheto	na na PART - ; anyathā anyathā ADV - ; itas itas ADV -
+'sti	asti as VERB Pres,Ind,3,Sg
+na	na na PART -
+karma	karma karman NOUN Nom,Neut,Sg
+lipyate	lipyate lip VERB Pres,Ind,3,Sg,Pass
+nare	nare nara NOUN Loc,Masc,Sg
+
+= isha 3/1
+asuryā	asuryāḥ asurya ADJ Nom,Masc,Pl
+nāma	nāma nāma ADV -
+te	te tad PRON Nom,Masc,Pl
+lokā	lokāḥ loka NOUN Nom,Masc,Pl
+andhena	andhena andha ADJ Ins,Neut,Sg
+tamasāvṛtāḥ	tamasā tamas NOUN Ins,Neut,Sg ; āvṛtāḥ āvṛ VERB Nom,Masc,Pl,Part,Past
+
+= isha 3/2
+tāṃs	tān tad PRON Acc,Masc,Pl
+te	te tad PRON Nom,Masc,Pl
+pretyābhigacchanti	pretya pre VERB Conv ; abhigacchanti abhigam VERB Pres,Ind,3,Pl
+ye	ye yad PRON Nom,Masc,Pl
+ke	ke ka PRON Nom,Masc,Pl
+cātmahano	ca ca CONJ - ; ātma ātman NOUN Cpd ; hanaḥ han#166068 ADJ Nom,Masc,Pl
+janāḥ	janāḥ jana NOUN Nom,Masc,Pl
+
+= isha 4/1
+anejad	an an PART - ; ejat ej VERB Nom,Neut,Sg,Pres,Part
+ekaṃ	ekam eka NUM Nom,Neut,Sg
+manaso	manasaḥ manas NOUN Abl,Neut,Sg
+javīyo	javīyaḥ javīyas ADJ Nom,Neut,Sg
+nainad	na na PART - ; enat enad PRON Acc,Neut,Sg
+devā	devāḥ deva NOUN Nom,Masc,Pl
+āpnuvan	āpnuvan āp VERB Impf,Ind,3,Pl
+pūrvam	pūrvam pūrvam ADV -
+arṣat	arṣat ṛṣ VERB Nom,Neut,Sg,Pres,Part
+
+= isha 4/2
+tad	tat tad PRON Nom,Neut,Sg
+dhāvato	dhāvataḥ dhāv VERB Acc,Masc,Pl,Pres,Part
+'nyān	anyān anya PRON Acc,Masc,Pl
+atyeti	atyeti atī VERB Pres,Ind,3,Sg
+tiṣṭhat	tiṣṭhat sthā VERB Nom,Neut,Sg,Pres,Part
+tasminn	tasmin tad PRON Loc,Neut,Sg
+apo	apaḥ ap NOUN Acc,Fem,Pl
+mātariśvā	mātariśvā mātariśvan NOUN Nom,Masc,Sg
+dadhāti	dadhāti dhā VERB Pres,Ind,3,Sg
+
+= isha 5/1
+tad	tat tad PRON Nom,Neut,Sg
+ejati	ejati ej VERB Pres,Ind,3,Sg
+tan	tat tad PRON Nom,Neut,Sg
+naijati	na na PART - ; ejati ej VERB Pres,Ind,3,Sg
+tad	tat tad PRON Nom,Neut,Sg
+dūre	dūre dūra#86145 NOUN Loc,Neut,Sg
+tad	tat tad PRON Nom,Neut,Sg
+v	u u PART -
+antike	antike antika NOUN Loc,Neut,Sg
+
+= isha 5/2
+tad	tat tad PRON Nom,Neut,Sg
+antar	antar antar ADV -
+asya	asya idam PRON Gen,Neut,Sg
+sarvasya	sarvasya sarva PRON Gen,Neut,Sg
+tad	tat tad PRON Nom,Neut,Sg
+u	u u PART -
+sarvasyāsya	sarvasya sarva PRON Gen,Neut,Sg ; asya idam PRON Gen,Neut,Sg
+bāhyataḥ	bāhyatas bāhyatas ADV -
+
+= isha 6/1
+yas	yaḥ yad PRON Nom,Masc,Sg
+tu	tu tu PART -
+sarvāṇi	sarvāṇi sarva PRON Acc,Neut,Pl
+bhūtāny	bhūtāni bhūta NOUN Acc,Neut,Pl
+ātmany	ātmani ātman NOUN Loc,Masc,Sg
+evānupaśyati	eva eva PART - ; anupaśyati anupaś VERB Pres,Ind,3,Sg
+
+= isha 6/2
+sarvabhūteṣu	sarva sarva PRON Cpd ; bhūteṣu bhūta NOUN Loc,Neut,Pl
+cātmānaṃ	ca ca CONJ - ; ātmānam ātman NOUN Acc,Masc,Sg
+tato	tatas tatas ADV -
+na	na na PART -
+vijugupsate	vijugupsate vijugups VERB Pres,Ind,3,Sg
+
+= isha 7/1
+yasmin	yasmin yad PRON Loc,Masc,Sg
+sarvāṇi	sarvāṇi sarva PRON Nom,Neut,Pl
+bhūtāny	bhūtāni bhūta NOUN Nom,Neut,Pl
+ātmaivābhūd	ātmā ātman NOUN Nom,Masc,Sg ; eva eva PART - ; abhūt bhū VERB Past,Ind,3,Sg
+vijānataḥ	vijānataḥ vijñā VERB Gen,Masc,Sg,Pres,Part
+
+= isha 7/2
+tatra	tatra tatra ADV -
+ko	kaḥ ka PRON Nom,Masc,Sg
+mohaḥ	mohaḥ moha NOUN Nom,Masc,Sg
+kaḥ	kaḥ ka PRON Nom,Masc,Sg
+śoka	śokaḥ śoka NOUN Nom,Masc,Sg
+ekatvam	ekatvam ekatva NOUN Acc,Neut,Sg
+anupaśyataḥ	anupaśyataḥ anupaś VERB Gen,Masc,Sg,Pres,Part
+
+= isha 8/1
+sa	saḥ tad PRON Nom,Masc,Sg
+paryagāc	paryagāt parigā VERB Past,Ind,3,Sg
+chukram	śukram śukra ADJ Nom,Neut,Sg
+akāyam	akāyam akāya ADJ Nom,Neut,Sg
+avraṇam	avraṇam avraṇa ADJ Nom,Neut,Sg
+asnāviraṃ	asnāviram asnāvira ADJ Nom,Neut,Sg
+śuddham	śuddham śudh VERB Nom,Neut,Sg,Part,Past
+apāpaviddham	apāpaviddham apāpaviddha ADJ Nom,Neut,Sg
+
+= isha 8/2
+kavir	kaviḥ kavi NOUN Nom,Masc,Sg
+manīṣī	manīṣī manīṣin ADJ Nom,Masc,Sg
+paribhūḥ	paribhūḥ paribhū ADJ Nom,Masc,Sg
+svayambhūr	svayambhūḥ svayaṃbhū ADJ Nom,Masc,Sg
+yāthātathyato	yāthātathyataḥ yāthātathya NOUN Abl,Neut,Sg
+'rthān	arthān artha NOUN Acc,Masc,Pl
+vyadadhāc	vyadadhāt vidhā VERB Impf,Ind,3,Sg
+chāśvatībhyaḥ	śāśvatībhyaḥ śāśvata ADJ Dat,Fem,Pl
+samābhyaḥ	samābhyaḥ samā NOUN Dat,Fem,Pl
+
+= isha 9/1
+andhaṃ	andham andha ADJ Acc,Neut,Sg
+tamaḥ	tamaḥ tamas NOUN Acc,Neut,Sg
+praviśanti	praviśanti praviś VERB Pres,Ind,3,Pl
+ye	ye yad PRON Nom,Masc,Pl
+'vidyām	avidyām avidyā NOUN Acc,Fem,Sg
+upāsate	upāsate upās VERB Pres,Ind,3,Pl
+
+= isha 9/2
+tato	tatas tatas ADV -
+bhūya	bhūyas bhūyas ADV -
+iva	iva iva PART -
+te	te tad PRON Nom,Masc,Pl
+tamo	tamaḥ tamas NOUN Acc,Neut,Sg
+ya	ye yad PRON Nom,Masc,Pl
+u	u u PART -
+vidyāyāṃ	vidyāyām vidyā NOUN Loc,Fem,Sg
+ratāḥ	ratāḥ ram VERB Nom,Masc,Pl,Part,Past
+
+= isha 10/1
+anyad	anyat anya PRON Acc,Neut,Sg
+evāhur	eva eva PART - ; āhuḥ ah VERB Past,Ind,3,Pl
+vidyayānyad	vidyayā vidyā NOUN Ins,Fem,Sg ; anyat anya PRON Acc,Neut,Sg
+āhur	āhuḥ ah VERB Past,Ind,3,Pl
+avidyayā	avidyayā avidyā NOUN Ins,Fem,Sg
+
+= isha 10/2
+iti	iti iti PART -
+śuśruma	śuśruma śru VERB Past,Ind,1,Pl
+dhīrāṇāṃ	dhīrāṇām dhīra#42685 ADJ Gen,Masc,Pl
+ye	ye yad PRON Nom,Masc,Pl
+nas	naḥ mad PRON Dat,Pl
+tad	tat tad PRON Acc,Neut,Sg
+vicacakṣire	vicacakṣire vicakṣ VERB Past,Ind,3,Pl
+
+= isha 11/1
+vidyāṃ	vidyām vidyā NOUN Acc,Fem,Sg
+cāvidyāṃ	ca ca CONJ - ; avidyām avidyā NOUN Acc,Fem,Sg
+ca	ca ca CONJ -
+yas	yaḥ yad PRON Nom,Masc,Sg
+tad	tat tad PRON Acc,Neut,Sg
+vedobhayaṃ	veda vid VERB Past,Ind,3,Sg ; ubhayam ubhaya ADJ Acc,Neut,Sg
+saha	saha saha ADV -
+
+= isha 11/2
+avidyayā	avidyayā avidyā NOUN Ins,Fem,Sg
+mṛtyuṃ	mṛtyum mṛtyu NOUN Acc,Masc,Sg
+tīrtvā	tīrtvā tṛ VERB Conv
+vidyayāmṛtam	vidyayā vidyā NOUN Ins,Fem,Sg ; amṛtam amṛta#31887 NOUN Acc,Neut,Sg
+aśnute	aśnute aś#156119 VERB Pres,Ind,3,Sg
+
+= isha 12/1
+andhaṃ	andham andha ADJ Acc,Neut,Sg
+tamaḥ	tamaḥ tamas NOUN Acc,Neut,Sg
+praviśanti	praviśanti praviś VERB Pres,Ind,3,Pl
+ye	ye yad PRON Nom,Masc,Pl
+'sambhūtim	asambhūtim asaṃbhūti NOUN Acc,Fem,Sg
+upāsate	upāsate upās VERB Pres,Ind,3,Pl
+
+= isha 12/2
+tato	tatas tatas ADV -
+bhūya	bhūyas bhūyas ADV -
+iva	iva iva PART -
+te	te tad PRON Nom,Masc,Pl
+tamo	tamaḥ tamas NOUN Acc,Neut,Sg
+ya	ye yad PRON Nom,Masc,Pl
+u	u u PART -
+sambhūtyāṃ	sambhūtyām sambhūti NOUN Loc,Fem,Sg
+ratāḥ	ratāḥ ram VERB Nom,Masc,Pl,Part,Past
+
+= isha 13/1
+anyad	anyat anya PRON Acc,Neut,Sg
+evāhuḥ	eva eva PART - ; āhuḥ ah VERB Past,Ind,3,Pl
+sambhavād	sambhavāt sambhava NOUN Abl,Masc,Sg
+anyad	anyat anya PRON Acc,Neut,Sg
+āhur	āhuḥ ah VERB Past,Ind,3,Pl
+asambhavāt	asambhavāt asaṃbhava NOUN Abl,Masc,Sg
+
+= isha 13/2
+iti	iti iti PART -
+śuśruma	śuśruma śru VERB Past,Ind,1,Pl
+dhīrāṇāṃ	dhīrāṇām dhīra#42685 ADJ Gen,Masc,Pl
+ye	ye yad PRON Nom,Masc,Pl
+nas	naḥ mad PRON Dat,Pl
+tad	tat tad PRON Acc,Neut,Sg
+vicacakṣire	vicacakṣire vicakṣ VERB Past,Ind,3,Pl
+
+= isha 14/1
+sambhūtiṃ	sambhūtim sambhūti NOUN Acc,Fem,Sg
+ca	ca ca CONJ -
+vināśaṃ	vināśam vināśa NOUN Acc,Masc,Sg
+ca	ca ca CONJ -
+yas	yaḥ yad PRON Nom,Masc,Sg
+tad	tat tad PRON Acc,Neut,Sg
+vedobhayaṃ	veda vid VERB Past,Ind,3,Sg ; ubhayam ubhaya ADJ Acc,Neut,Sg
+saha	saha saha ADV -
+
+= isha 14/2
+vināśena	vināśena vināśa NOUN Ins,Masc,Sg
+mṛtyuṃ	mṛtyum mṛtyu NOUN Acc,Masc,Sg
+tīrtvā	tīrtvā tṛ VERB Conv
+sambhūtyāmṛtam	sambhūtyā sambhūti NOUN Ins,Fem,Sg ; amṛtam amṛta#31887 NOUN Acc,Neut,Sg
+aśnute	aśnute aś#156119 VERB Pres,Ind,3,Sg
+
+= isha 15/1
+hiraṇmayena	hiraṇmayena hiraṇmaya ADJ Ins,Neut,Sg
+pātreṇa	pātreṇa pātra NOUN Ins,Neut,Sg
+satyasyāpihitaṃ	satyasya satya NOUN Gen,Neut,Sg ; apihitam apidhā VERB Nom,Neut,Sg,Part,Past
+mukham	mukham mukha NOUN Nom,Neut,Sg
+
+= isha 15/2
+tat	tat tad PRON Acc,Neut,Sg
+tvaṃ	tvam tvad PRON Nom,Sg
+pūṣann	pūṣan pūṣan NOUN Voc,Masc,Sg
+apāvṛṇu	apāvṛṇu apāvṛ VERB Pres,Imp,2,Sg
+satyadharmāya	satya satya NOUN Cpd ; dharmāya dharma NOUN Dat,Masc,Sg
+dṛṣṭaye	dṛṣṭaye dṛṣṭi NOUN Dat,Fem,Sg
+
+= isha 16/1
+pūṣann	pūṣan pūṣan NOUN Voc,Masc,Sg
+ekarṣe	eka eka NUM Cpd ; ṛṣe ṛṣi NOUN Voc,Masc,Sg
+yama	yama yama NOUN Voc,Masc,Sg
+sūrya	sūrya sūrya NOUN Voc,Masc,Sg
+prājāpatya	prājāpatya prājāpatya ADJ Voc,Masc,Sg
+vyūha	vyūha vyūh VERB Pres,Imp,2,Sg
+raśmīn	raśmīn raśmi NOUN Acc,Masc,Pl
+samūha	samūha samūh VERB Pres,Imp,2,Sg
+tejaḥ	tejaḥ tejas NOUN Acc,Neut,Sg
+
+= isha 16/2
+yat	yat yad PRON Nom,Neut,Sg
+te	te tvad PRON Gen,Sg
+rūpaṃ	rūpam rūpa NOUN Nom,Neut,Sg
+kalyāṇatamaṃ	kalyāṇatamam kalyāṇatama ADJ Nom,Neut,Sg
+tat	tat tad PRON Acc,Neut,Sg
+te	te tvad PRON Gen,Sg
+paśyāmi	paśyāmi paś VERB Pres,Ind,1,Sg
+yo	yaḥ yad PRON Nom,Masc,Sg
+'sāv	asau adas PRON Nom,Masc,Sg
+asau	asau adas PRON Nom,Masc,Sg
+puruṣaḥ	puruṣaḥ puruṣa NOUN Nom,Masc,Sg
+so	saḥ tad PRON Nom,Masc,Sg
+'ham	aham mad PRON Nom,Sg
+asmi	asmi as VERB Pres,Ind,1,Sg
+
+= isha 17/1
+vāyur	vāyuḥ vāyu NOUN Nom,Masc,Sg
+anilam	anilam anila NOUN Acc,Masc,Sg
+amṛtam	amṛtam amṛta#31884 ADJ Acc,Masc,Sg
+athedaṃ	atha atha ADV - ; idam idam PRON Nom,Neut,Sg
+bhasmāṃtaṃ	bhasma bhasman NOUN Cpd ; antam anta NOUN Nom,Neut,Sg
+śarīram	śarīram śarīra NOUN Nom,Neut,Sg
+
+= isha 17/2
+om	om oṃ INTJ -
+krato	krato kratu NOUN Voc,Masc,Sg
+smara	smara smṛ VERB Pres,Imp,2,Sg
+kṛtaṃ	kṛtam kṛ VERB Acc,Neut,Sg,Part,Past
+smara	smara smṛ VERB Pres,Imp,2,Sg
+krato	krato kratu NOUN Voc,Masc,Sg
+smara	smara smṛ VERB Pres,Imp,2,Sg
+kṛtaṃ	kṛtam kṛ VERB Acc,Neut,Sg,Part,Past
+smara	smara smṛ VERB Pres,Imp,2,Sg
+
+= isha 18/1
+agne	agne agni NOUN Voc,Masc,Sg
+naya	naya nī VERB Pres,Imp,2,Sg
+supathā	supathā supatha NOUN Ins,Masc,Sg
+rāye	rāye rai NOUN Dat,Masc,Sg
+asmān	asmān mad PRON Acc,Masc,Pl
+viśvāni	viśvāni viśva ADJ Acc,Neut,Pl
+deva	deva deva NOUN Voc,Masc,Sg
+vayunāni	vayunāni vayuna#170816 NOUN Acc,Neut,Pl
+vidvān	vidvān vid VERB Nom,Masc,Sg,Past,Part
+
+= isha 18/2
+yuyodhy	yuyodhi yu VERB Pres,Imp,2,Sg
+asmaj	asmat mad PRON Abl,Pl
+juhurāṇam	juhurāṇam hvṛ VERB Acc,Neut,Sg,Pres,Part
+eno	enaḥ enas NOUN Acc,Neut,Sg
+bhūyiṣṭhāṃ	bhūyiṣṭhām bhūyiṣṭha ADJ Acc,Fem,Sg
+te	te tvad PRON Dat,Sg
+nama	namas namas NOUN Cpd
+uktiṃ	uktim ukti NOUN Acc,Fem,Sg
+vidhema	vidhema vidh VERB Pres,Opt,1,Pl
+
+= mandukya 1/1
+om	om oṃ INTJ -
+ity	iti iti PART -
+etad	etat etad PRON Nom,Neut,Sg
+akṣaram	akṣaram akṣara#5484 NOUN Nom,Neut,Sg
+idaṃ	idam idam PRON Nom,Neut,Sg
+sarvaṃ	sarvam sarva PRON Nom,Neut,Sg
+tasyopavyākhyānam	tasya tad PRON Gen,Neut,Sg ; upavyākhyānam upavyākhyāna NOUN Nom,Neut,Sg
+
+= mandukya 1/2
+bhūtaṃ	bhūtam bhū VERB Nom,Neut,Sg,Part,Past
+bhavad	bhavat bhū VERB Nom,Neut,Sg,Pres,Part
+bhaviṣyad	bhaviṣyat bhū VERB Nom,Neut,Sg,Fut,Part
+iti	iti iti PART -
+sarvam	sarvam sarva PRON Nom,Neut,Sg
+oṅkāra	oṅkāraḥ oṃkāra NOUN Nom,Masc,Sg
+eva	eva eva PART -
+
+= mandukya 1/3
+yac	yat yad PRON Nom,Neut,Sg
+cānyat	ca ca CONJ - ; anyat anya PRON Nom,Neut,Sg
+trikālātītaṃ	tri tri NUM Cpd ; kāla kāla NOUN Cpd ; atītam atī VERB Nom,Neut,Sg,Part,Past
+tad	tat tad PRON Nom,Neut,Sg
+apy	api api PART -
+oṅkāra	oṅkāraḥ oṃkāra NOUN Nom,Masc,Sg
+eva	eva eva PART -
+
+= mandukya 2/1
+sarvaṃ	sarvam sarva PRON Nom,Neut,Sg
+hy	hi hi PART -
+etad	etat etad PRON Nom,Neut,Sg
+brahmāyam	brahma brahman NOUN Nom,Neut,Sg ; ayam idam PRON Nom,Masc,Sg
+ātmā	ātmā ātman NOUN Nom,Masc,Sg
+brahma	brahma brahman NOUN Nom,Neut,Sg
+so	saḥ tad PRON Nom,Masc,Sg
+'yam	ayam idam PRON Nom,Masc,Sg
+ātmā	ātmā ātman NOUN Nom,Masc,Sg
+catuṣpāt	catuṣpāt catuṣpād ADJ Nom,Masc,Sg
+
+= mandukya 3/1
+jāgaritasthāno	jāgarita jāgarita NOUN Cpd ; sthānaḥ sthāna NOUN Nom,Masc,Sg
+bahiṣprajñaḥ	bahis bahis ADV - ; prajñaḥ prajña#151307 ADJ Nom,Masc,Sg
+saptāṅga	sapta saptan NUM Cpd ; aṅgaḥ aṅga NOUN Nom,Masc,Sg
+ekonaviṃśatimukhaḥ	ekonaviṃśati ekonaviṃśati NUM Cpd ; mukhaḥ mukha NOUN Nom,Masc,Sg
+
+= mandukya 3/2
+sthūlabhug	sthūla sthūla ADJ Cpd ; bhuk bhuj#50567 ADJ Nom,Masc,Sg
+vaiśvānaraḥ	vaiśvānaraḥ vaiśvānara NOUN Nom,Masc,Sg
+prathamaḥ	prathamaḥ prathama ADJ Nom,Masc,Sg
+pādaḥ	pādaḥ pāda NOUN Nom,Masc,Sg
+
+= mandukya 4/1
+svapnasthāno	svapna svapna NOUN Cpd ; sthānaḥ sthāna NOUN Nom,Masc,Sg
+'ntaḥprajñaḥ	antar antar ADV - ; prajñaḥ prajña#151307 ADJ Nom,Masc,Sg
+saptāṅga	sapta saptan NUM Cpd ; aṅgaḥ aṅga NOUN Nom,Masc,Sg
+ekonaviṃśatimukhaḥ	ekonaviṃśati ekonaviṃśati NUM Cpd ; mukhaḥ mukha NOUN Nom,Masc,Sg
+
+= mandukya 4/2
+praviviktabhuk	pravivikta pravivikta ADJ Cpd ; bhuk bhuj#50567 ADJ Nom,Masc,Sg
+taijaso	taijasaḥ taijasa ADJ Nom,Masc,Sg
+dvitīyaḥ	dvitīyaḥ dvitīya ADJ Nom,Masc,Sg
+pādaḥ	pādaḥ pāda NOUN Nom,Masc,Sg
+
+= mandukya 5/1
+yatra	yatra yatra ADV -
+supto	suptaḥ svap VERB Nom,Masc,Sg,Part,Past
+na	na na PART -
+kañcana	kañcana kaścana PRON Acc,Masc,Sg
+kāmaṃ	kāmam kāma NOUN Acc,Masc,Sg
+kāmayate	kāmayate kāmay VERB Pres,Ind,3,Sg
+
+= mandukya 5/2
+na	na na PART -
+kañcana	kañcana kaścana PRON Acc,Masc,Sg
+svapnaṃ	svapnam svapna NOUN Acc,Masc,Sg
+paśyati	paśyati paś VERB Pres,Ind,3,Sg
+tat	tat tad PRON Nom,Neut,Sg
+suṣuptam	suṣuptam suṣupta NOUN Nom,Neut,Sg
+
+= mandukya 5/3
+suṣuptasthāna	suṣupta suṣupta NOUN Cpd ; sthānaḥ sthāna NOUN Nom,Masc,Sg
+ekībhūtaḥ	ekībhūtaḥ ekībhū VERB Nom,Masc,Sg,Part,Past
+prajñānaghana	prajñāna prajñāna NOUN Cpd ; ghanaḥ ghana NOUN Nom,Masc,Sg
+
+= mandukya 5/4
+evānandamayo	eva eva PART - ; ānandamayaḥ ānandamaya ADJ Nom,Masc,Sg
+hy	hi hi PART -
+ānandabhuk	ānanda ānanda NOUN Cpd ; bhuk bhuj#50567 ADJ Nom,Masc,Sg
+cetomukhaḥ	cetas cetas NOUN Cpd ; mukhaḥ mukha NOUN Nom,Masc,Sg
+prājñas	prājñaḥ prājña ADJ Nom,Masc,Sg
+tṛtīyaḥ	tṛtīyaḥ tṛtīya ADJ Nom,Masc,Sg
+pādaḥ	pādaḥ pāda NOUN Nom,Masc,Sg
+
+= mandukya 6/1
+eṣa	eṣaḥ etad PRON Nom,Masc,Sg
+sarveśvara	sarva sarva PRON Cpd ; īśvaraḥ īśvara NOUN Nom,Masc,Sg
+eṣa	eṣaḥ etad PRON Nom,Masc,Sg
+sarvajña	sarva sarva PRON Cpd ; jñaḥ jña ADJ Nom,Masc,Sg
+eṣo	eṣaḥ etad PRON Nom,Masc,Sg
+'ntaryāmy	antaryāmī antaryāmin NOUN Nom,Masc,Sg
+eṣa	eṣaḥ etad PRON Nom,Masc,Sg
+yoniḥ	yoniḥ yoni NOUN Nom,Masc,Sg
+sarvasya	sarvasya sarva PRON Gen,Neut,Sg
+
+= mandukya 6/2
+prabhavāpyayau	prabhava prabhava NOUN Cpd ; apyayau apyaya NOUN Nom,Masc,Du
+hi	hi hi PART -
+bhūtānām	bhūtānām bhūta NOUN Gen,Neut,Pl
+
+= mandukya 7/1
+nāntaḥprajñaṃ	na na PART - ; antar antar ADV - ; prajñam prajña#151307 ADJ Acc,Masc,Sg
+na	na na PART -
+bahiṣprajñaṃ	bahis bahis ADV - ; prajñam prajña#151307 ADJ Acc,Masc,Sg
+nobhayataḥprajñaṃ	na na PART - ; ubhayatas ubhayatas ADV - ; prajñam prajña#151307 ADJ Acc,Masc,Sg
+na	na na PART -
+prajñānaghanaṃ	prajñāna prajñāna NOUN Cpd ; ghanam ghana NOUN Acc,Masc,Sg
+na	na na PART -
+prajñaṃ	prajñam prajña#151307 ADJ Acc,Masc,Sg
+nāprajñam	na na PART - ; aprajñam aprajña ADJ Acc,Masc,Sg
+
+= mandukya 7/2
+adṛṣṭam	adṛṣṭam adṛṣṭa ADJ Acc,Masc,Sg
+avyavahāryam	avyavahāryam avyavahārya ADJ Acc,Masc,Sg
+agrāhyam	agrāhyam agrāhya ADJ Acc,Masc,Sg
+alakṣaṇam	alakṣaṇam alakṣaṇa ADJ Acc,Masc,Sg
+
+= mandukya 7/3
+acintyam	acintyam acintya ADJ Acc,Masc,Sg
+avyapadeśyam	avyapadeśyam avyapadeśya ADJ Acc,Masc,Sg
+ekātmapratyayasāraṃ	eka eka NUM Cpd ; ātma ātman NOUN Cpd ; pratyaya pratyaya NOUN Cpd ; sāram sāra#112959 NOUN Acc,Masc,Sg
+prapañcopaśamam	prapañca prapañca NOUN Cpd ; upaśamam upaśama NOUN Acc,Masc,Sg
+
+= mandukya 7/4
+śāntaṃ	śāntam śam VERB Acc,Masc,Sg,Part,Past
+śivam	śivam śiva#132711 ADJ Acc,Masc,Sg
+advaitaṃ	advaitam advaita ADJ Acc,Masc,Sg
+caturthaṃ	caturtham caturtha ADJ Acc,Masc,Sg
+manyante	manyante man VERB Pres,Ind,3,Pl
+
+= mandukya 7/5
+sa	saḥ tad PRON Nom,Masc,Sg
+ātmā	ātmā ātman NOUN Nom,Masc,Sg
+sa	saḥ tad PRON Nom,Masc,Sg
+vijñeyaḥ	vijñeyaḥ vijñā VERB Nom,Masc,Sg,Gdv
+
+= mandukya 8/1
+so	saḥ tad PRON Nom,Masc,Sg
+'yam	ayam idam PRON Nom,Masc,Sg
+ātmādhyakṣaram	ātmā ātman NOUN Nom,Masc,Sg ; adhi adhi ADP - ; akṣaram akṣara#5484 NOUN Acc,Neut,Sg
+oṅkāro	oṅkāraḥ oṃkāra NOUN Nom,Masc,Sg
+'dhimātraṃ	adhi adhi ADP - ; mātram mātra NOUN Acc,Neut,Sg
+pādā	pādāḥ pāda NOUN Nom,Masc,Pl
+mātrā	mātrāḥ mātrā NOUN Nom,Fem,Pl
+mātrāś	mātrāḥ mātrā NOUN Nom,Fem,Pl
+ca	ca ca CONJ -
+pādā	pādāḥ pāda NOUN Nom,Masc,Pl
+
+= mandukya 8/2
+akāra	akāraḥ akāra NOUN Nom,Masc,Sg
+ukāro	ukāraḥ ukāra NOUN Nom,Masc,Sg
+makāra	makāraḥ makāra NOUN Nom,Masc,Sg
+iti	iti iti PART -
+
+= mandukya 9/1
+jāgaritasthāno	jāgarita jāgarita NOUN Cpd ; sthānaḥ sthāna NOUN Nom,Masc,Sg
+vaiśvānaro	vaiśvānaraḥ vaiśvānara NOUN Nom,Masc,Sg
+'kāraḥ	akāraḥ akāra NOUN Nom,Masc,Sg
+prathamā	prathamā prathama ADJ Nom,Fem,Sg
+mātrāpter	mātrā mātrā NOUN Nom,Fem,Sg ; āpteḥ āpti NOUN Abl,Fem,Sg
+ādimattvād	ādimattvāt ādimattva NOUN Abl,Neut,Sg
+
+= mandukya 9/2
+vāpnoti	vā vā CONJ - ; āpnoti āp VERB Pres,Ind,3,Sg
+ha	ha ha PART -
+vai	vai vai PART -
+sarvān	sarvān sarva PRON Acc,Masc,Pl
+kāmān	kāmān kāma NOUN Acc,Masc,Pl
+ādiś	ādiḥ ādi NOUN Nom,Masc,Sg
+ca	ca ca CONJ -
+bhavati	bhavati bhū VERB Pres,Ind,3,Sg
+ya	yaḥ yad PRON Nom,Masc,Sg
+evaṃ	evam evam ADV -
+veda	veda vid VERB Past,Ind,3,Sg
+
+= mandukya 10/1
+svapnasthānas	svapna svapna NOUN Cpd ; sthānaḥ sthāna NOUN Nom,Masc,Sg
+taijasa	taijasaḥ taijasa ADJ Nom,Masc,Sg
+ukāro	ukāraḥ ukāra NOUN Nom,Masc,Sg
+dvitīyā	dvitīyā dvitīya ADJ Nom,Fem,Sg
+mātrotkarṣāt	mātrā mātrā NOUN Nom,Fem,Sg ; utkarṣāt utkarṣa NOUN Abl,Masc,Sg
+
+= mandukya 10/2
+ubhayatvād	ubhayatvāt ubhayatva NOUN Abl,Neut,Sg
+votkarṣati	vā vā CONJ - ; utkarṣati utkṛṣ VERB Pres,Ind,3,Sg
+ha	ha ha PART -
+vai	vai vai PART -
+jñānasantatiṃ	jñāna jñāna NOUN Cpd ; santatim saṃtati NOUN Acc,Fem,Sg
+samānaś	samānaḥ samāna#29763 ADJ Nom,Masc,Sg
+ca	ca ca CONJ -
+bhavati	bhavati bhū VERB Pres,Ind,3,Sg
+
+= mandukya 10/3
+nāsyābrahmavit	na na PART - ; asya idam PRON Gen,Masc,Sg ; a a PART - ; brahma brahman NOUN Cpd ; vit vid#122659 ADJ Nom,Masc,Sg
+kule	kule kula NOUN Loc,Neut,Sg
+bhavati	bhavati bhū VERB Pres,Ind,3,Sg
+ya	yaḥ yad PRON Nom,Masc,Sg
+evaṃ	evam evam ADV -
+veda	veda vid VERB Past,Ind,3,Sg
+
+= mandukya 11/1
+suṣuptasthānaḥ	suṣupta suṣupta NOUN Cpd ; sthānaḥ sthāna NOUN Nom,Masc,Sg
+prājño	prājñaḥ prājña ADJ Nom,Masc,Sg
+makāras	makāraḥ makāra NOUN Nom,Masc,Sg
+tṛtīyā	tṛtīyā tṛtīya ADJ Nom,Fem,Sg
+mātrā	mātrā mātrā NOUN Nom,Fem,Sg
+miter	miteḥ miti#133002 NOUN Abl,Fem,Sg
+apīter	apīteḥ apīti NOUN Abl,Fem,Sg
+vā	vā vā CONJ -
+
+= mandukya 11/2
+minoti	minoti mi VERB Pres,Ind,3,Sg
+ha	ha ha PART -
+vā	vai vai PART -
+idaṃ	idam idam PRON Acc,Neut,Sg
+sarvam	sarvam sarva PRON Acc,Neut,Sg
+apītiś	apītiḥ apīti NOUN Nom,Fem,Sg
+ca	ca ca CONJ -
+bhavati	bhavati bhū VERB Pres,Ind,3,Sg
+ya	yaḥ yad PRON Nom,Masc,Sg
+evaṃ	evam evam ADV -
+veda	veda vid VERB Past,Ind,3,Sg
+
+= mandukya 12/1
+amātraś	amātraḥ amātra ADJ Nom,Masc,Sg
+caturtho	caturthaḥ caturtha ADJ Nom,Masc,Sg
+'vyavahāryaḥ	avyavahāryaḥ avyavahārya ADJ Nom,Masc,Sg
+prapañcopaśamaḥ	prapañca prapañca NOUN Cpd ; upaśamaḥ upaśama NOUN Nom,Masc,Sg
+śivo	śivaḥ śiva#132711 ADJ Nom,Masc,Sg
+'dvaita	advaitaḥ advaita ADJ Nom,Masc,Sg
+
+= mandukya 12/2
+evam	evam evam ADV -
+oṅkāra	oṅkāraḥ oṃkāra NOUN Nom,Masc,Sg
+ātmaiva	ātmā ātman NOUN Nom,Masc,Sg ; eva eva PART -
+saṃviśaty	saṃviśati saṃviś VERB Pres,Ind,3,Sg
+ātmanātmānaṃ	ātmanā ātman NOUN Ins,Masc,Sg ; ātmānam ātman NOUN Acc,Masc,Sg
+ya	yaḥ yad PRON Nom,Masc,Sg
+evaṃ	evam evam ADV -
+veda	veda vid VERB Past,Ind,3,Sg

@@ -1,0 +1,1655 @@
+mundaka-head.txt	8
+C	1	9	Preparation for the knowledge of Brahma	प्रथममुण्डके प्रथमः खण्डः
+C	2	13	All the ceremonies of religion scrupulously to be practised	प्रथममुण्डके द्वितीयः खण्डः
+C	3	10	The Doctrine of Brahma-Ātman	द्वितीयमुण्डके प्रथमः खण्डः
+C	4	11	The pantheistic Brahma	द्वितीयमुण्डके द्वितीयः खण्डः
+C	5	10	The Way to Brahma	तृतीयमुण्डके प्रथमः खण्डः
+C	6	11	Desires as the cause of rebirth	तृतीयमुण्डके द्वितीयः खण्डः
+F	0 13 25 36 48 60
+X	0 226 438
+mundaka-g.txt	143
+particle
+noun, masculine nominative singular
+first part of a compound
+noun, neuter nominative singular
+adverb
+conjunction
+verb: present 3rd person singular
+noun, masculine nominative plural
+pronoun, masculine nominative singular
+pronoun, neuter nominative singular
+adjective, neuter nominative singular
+verb: present 3rd person plural
+noun, masculine accusative singular
+adjective, masculine nominative singular
+adjective, masculine nominative plural
+noun, feminine nominative plural
+pronoun, neuter accusative singular
+pronoun, masculine nominative plural
+negative prefix
+noun, feminine nominative singular
+noun, neuter instrumental singular
+first part of a compound (pronoun)
+past participle, neuter nominative singular
+pronoun, masculine accusative singular
+first part of a compound (verb)
+noun, neuter accusative singular
+verb: perfect 3rd person singular
+past participle, masculine nominative singular
+pronoun, masculine genitive singular
+adjective, neuter accusative singular
+noun, neuter locative singular
+past participle, masculine nominative plural
+noun, feminine locative singular
+absolutive (having ...)
+noun, feminine accusative singular
+noun, masculine dative singular
+noun, neuter ablative singular
+adjective, masculine accusative singular
+noun, masculine instrumental plural
+present participle, masculine nominative plural
+first part of a compound (adjective)
+noun, masculine ablative singular
+noun, masculine locative singular
+present participle, masculine nominative singular
+pronoun, masculine ablative singular
+noun, neuter nominative plural
+verb: passive present 3rd person singular
+adjective, masculine vocative singular
+gerundive (to be ...), masculine nominative singular
+noun, feminine instrumental singular
+noun, masculine accusative plural
+noun, masculine nominative dual
+noun, neuter genitive singular
+pronoun, feminine nominative singular
+pronoun, neuter locative singular
+verb: present 2nd person plural
+verb: present imperative 2nd person singular
+verb: present optative 3rd person singular
+noun, masculine genitive singular
+number, masculine nominative plural
+number, neuter nominative singular
+present participle, feminine nominative plural
+pronoun, feminine accusative singular
+pronoun, masculine instrumental plural
+pronoun, masculine instrumental singular
+adjective, feminine accusative singular
+noun, feminine accusative plural
+past participle, feminine nominative plural
+past participle, neuter locative singular
+present participle, neuter nominative singular
+pronoun, feminine nominative plural
+pronoun, masculine locative plural
+pronoun, masculine locative singular
+adjective, masculine genitive singular
+adjective, masculine instrumental singular
+adjective, masculine locative singular
+adjective, neuter ablative singular
+adjective, neuter genitive singular
+adjective, neuter locative singular
+first part of a compound (number)
+noun, feminine genitive plural
+noun, masculine dative plural
+noun, masculine genitive plural
+noun, masculine instrumental singular
+noun, masculine locative plural
+noun, neuter accusative dual
+noun, neuter nominative dual
+past participle, masculine accusative singular
+past participle, masculine instrumental singular
+present participle, masculine accusative singular
+present participle, masculine locative plural
+pronoun, genitive plural
+pronoun, masculine accusative plural
+pronoun, masculine dative singular
+pronoun, neuter accusative plural
+verb: optative 3rd person singular
+verb: passive present 3rd person plural
+verb: perfect 3rd person plural
+adjective, feminine nominative plural
+adjective, feminine nominative singular
+adjective, masculine accusative plural
+adjective, masculine dative singular
+adjective, masculine genitive plural
+adjective, masculine nominative dual
+adjective, neuter ablative plural
+adjective, neuter instrumental singular
+gerundive (to be ...), feminine nominative dual
+gerundive (to be ...), neuter accusative singular
+gerundive (to be ...), neuter nominative singular
+interjection
+noun, feminine accusative dual
+noun, feminine locative plural
+noun, feminine nominative dual
+noun, masculine ablative plural
+noun, masculine accusative dual
+noun, masculine instrumental dual
+noun, neuter accusative plural
+noun, neuter genitive plural
+noun, neuter locative plural
+number, feminine nominative dual
+number, masculine accusative singular
+number, masculine nominative dual
+number, masculine nominative singular
+past participle, masculine ablative singular
+past participle, masculine accusative plural
+past participle, masculine dative singular
+past participle, masculine locative singular
+past participle, neuter accusative singular
+past participle, neuter instrumental singular
+past participle, neuter nominative plural
+preposition
+present participle, masculine ablative singular
+present participle, neuter accusative singular
+pronoun, dative plural
+pronoun, feminine accusative plural
+pronoun, feminine instrumental singular
+pronoun, masculine genitive dual
+pronoun, masculine genitive plural
+pronoun, neuter ablative singular
+pronoun, neuter instrumental singular
+pronoun, neuter nominative plural
+pronoun, nominative plural
+verb: perfect 3rd person dual
+mundaka-x00.txt	227
+1227 1254 1283 1312 1332 1479 1510 1606 1623 1691 1759 1785 1837 1879 1909 1963 2028 2091 2138 2183 2298 2355 2401 2443 2481 2600 2701 2749 2777 2820 2844 2886 2917 3089 3170 3246 3304 3353 3515 3575 3629 3689 3790 3861 3893 3944 4008 4047 4070 4148 4182 4298 4359 4504 4557 4632 4688 4786 4871 4932 4990 5019 5063 5134 5189 5314 5402 5459 5510 5575 5609 5741 5786 5873 5921 5954 5999 6093 6254 6339 6446 6504 6578 6694 6771 6838 6921 6944 7013 7075 7228 7286 7392 7438 7515 7596 7732 7794 7917 8054 8097 8126 8189 8225 8262 8298 8323 8421 8456 8560 8611 8715 8753 8810 8878 8967 9030 9059 9106 9178 9239 9284 9434 9515 9586 9627 9686 9785 9878 10052 10123 10186 10269 10329 10431 10495 10592 10656 10747 10810 10884 10961 11045 11127 11212 11279 11300 11413 11494 11567 11655 11722 11782 11834 11868 11939 12006 12088 12158 12252 12386 12455 12509 12662 12812 12925 12981 13077 13184 13233 13281 13345 13408 13462 13548 13657 13737 13801 13882 13947 14049 14110 14172 14340 14380 14477 14638 14759 14804 14851 14909 15028 15093 15174 15226 15314 15356 15529 15555 15594 15682 15775 15858 15949 15999 16161 16217 16244 16256 16353 16421 16489 16531 16594 16673 16724 16775 16802 16882 16940 16972 17009 17052 17103 17132 17175
+0	तद्this; gleicher
+1	यद्what; which; who
+2	and; both; also; moreover
+3	एतद्this
+4	ब्रह्मन्pious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)
+5	for; because; on account of
+6	आत्मन्the breath; the soul; principle of life and sensation; the individual soul
+7	not; un-; in-
+8	विद्to know; to understand; to learn; to be conscious of
+9	so; just so; exactly so (in the sense of the later evam); indeed
+10	not; no; nor; neither
+11	लोकfree or open space; room; place; scope
+12	सर्वwhole; entire; all; every
+13	whole; entire; all; every
+14	इदम्this; (near deictic pronoun in Vedic)
+15	प्राणthe breath of life; breath; respiration; life
+16	पुरुषa man; male; human being (people); a person
+17	कामwish; desire; longing; desire for
+18	सत्यtruth; sincerity; vow; dogma
+19	in this manner; thus (in its original signification iti refers to something that has been said or thought); so
+20	कर्मन्act; action; performance; business
+21	तपस्warmth; heat; pain; suffering
+22	परfar; remote; opposite; previous
+23	where; wherein; wherever; whither
+24	मनस्mind (in its widest sense as applied to all the mental powers); intellect; intelligence; understanding
+25	रूपany outward appearance or phenomenon or colour (often pl.); form; shape; phantom shapes
+26	विश्वall; every; every one; whole
+27	सप्तन्seven
+28	[ibc.] good-; [ibc.] very; quite; fein
+29	according; as; like
+30	this; (near deictic pronoun in Vedic)
+31	अन्यother; another
+32	ऋषिa singer of sacred hymns; an inspired poet or sage; any person who alone or with others invokes the deities in rhythmical speech or song of a sacred character
+33	चर्[alchemy]; [alchemy] grâs karnâ; to observe (a vow); (Kuh) weiden
+34	पश्to see; to see with the spiritual eye; to compose; to consider
+35	भूto be; to become; to come into being; to happen
+36	विद्knowing; understanding; a knower
+37	सूर्यthe sun or its deity; a symbolical expression for the number "twelve" (in allusion to the sun in the 12 signs of the zodiac); the swallow-wort
+38	in that place; there (in comp.); thither; to that place
+39	in this place; here; to this place; in this world
+40	अमृतnot dead; immortal; imperishable; beautiful
+41	देवa deity; god; (rarely applied to) evil demons; the gods as the heavenly or shining ones
+42	निधाto put or lay down; to deposit; to lay up; to preserve
+43	मयconsisting or made of
+44	वच्to speak; to say; to tell; to declare
+45	विद्याknowledge; science; learning; scholarship
+46	also; moreover; besides; assuredly
+47	do; now; then; but
+48	in many ways or parts or forms or directions; variously; manifoldly; much
+49	indeed; a kind of bîja; thus
+50	offering Soma; a Somya-offerer; consisting of or containing or connected with or belonging to Soma; Soma-loving
+51	अक्षरthe syllable om; a vowel; a sound; a word
+52	अन्नfood or victuals; boiled rice; bread corn; food in a mystical sense (or the lowest form in which the supreme soul is manifested)
+53	अस्to be; to live; to exist; to be present
+54	एवso; just so; exactly so (in the sense of the later evam); indeed
+55	गम्to go; to move; to approach; to understand
+56	जन्to come into existence; to grow (as plants); to be born as; to be by birth or nature
+57	ज्योतिस्light; brightness (of the sky); fire; flash of lightning
+58	दिव्यdivine; heavenly; celestial; supernatural
+59	धीरintelligent; skillful; versed in; einsichtig
+60	नnot; no; nor; neither
+61	परमremotest; extreme; last; chief
+62	भाto shine; to shine forth; to show one's self; to be splendid
+63	लभ्to take; to seize; to catch; to meet with
+64	वरिष्ठmost preferable among (gen. or comp.); better than (abl.); chief (in a bad sense) = worst; most wicked
+65	विभाto shine or gleam forth; to come to light; to become visible; to appear
+66	शुभ्रradiant; shining; beautiful; splendid
+67	a hiding-place; cave; cavern; (fig.) the heart
+68	either - or; on the one side - on the other side; optionally
+69	in that manner; so; thus; yes
+70	knowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)
+71	name of one of the seven tongues of fire
+72	the act of distinguishing or discerning; understanding; comprehending; recognizing
+73	the earth or wide world; land; ground; soil
+74	when; at what time; whenever
+75	अक्षरimperishable; unalterable
+76	अग्निfire; sacrificial fire (of three kinds); the number three; the god of fire
+77	अङ्गिरस्name of a Rishi; a star in Ursa Major; name of Agni; descendants of Angiras or of Agni (mostly personifications of luminous objects)
+78	अमृतcollective body of immortals; world of immortality; heaven; eternity
+79	आहुतिoffering oblations with fire to the deities; any solemn rite accompanied with oblations
+80	ओषधिa herb; plant; simple; any medicinal herb
+81	क्षिto destroy; to corrupt; to ruin; to make an end of (acc.)
+82	ग्रन्थिa knot; tie; knot of a cord; knot tied in the end of a garment for keeping money (Pancat.)
+83	ग्रह्to seize; to take (by the hand); to grasp; to lay hold of
+84	चक्षुस्faculty of seeing; sight; a look; the eye
+85	ज्ञknowing; familiar with (chiefly in comp.); intelligent; having a soul
+86	त्वद्you
+87	नामन्a characteristic mark or sign; form; nature; kind
+88	प्रजाprocreation; propagation; birth; offspring
+89	ब्रह्मन्one who Prays; a devot or religious man; a Brâhman who is a knower of Vedic texts or spells; one versed in sacred knowledge
+90	मन्to think; to believe; to imagine; to suppose
+91	मुह्to become stupefied or unconscious; to be bewildered or perplexed; to err; to be mistaken
+92	वाच्speech; voice; talk; language
+93	विज्ञाto distinguish; to discern; to observe; to investigate
+94	विमुच्to unloose; to unharness; to unyoke; to take off (clothes)
+95	विशुध्to become perfectly pure (esp. in ritual sense); to become clear (said of the senses); (in alg.) to remain naught
+96	सत्त्वbeing; existence; reality; true essence
+97	सम्भूto be or come together; to assemble; to meet; to be joined or united with (instr. with or without saha)
+98	हुto sacrifice (esp. pour butter into the fire); to offer or present an oblation (acc. or gen.) to (dat.) or in; to sacrifice to
+99	a particle of emphasis and affirmation
+100	according to rule; duly
+101	at that time; then; in that case (often used redundantly)
+102	before; formerly; of old; soon
+103	far; remote; opposite; previous
+104	remotest; extreme; last; chief
+105	richtig; angemessen
+106	self; one's self (applicable to all persons); of or by one's self spontaneously; voluntarily
+107	speech; voice; talk; language
+108	that which is or exists; any living being; a spirit (good or evil); the ghost of a deceased person
+109	the breath of life; breath; respiration; life
+110	the moon; the most excellent among; the number "one"; a lovely or agreeable phenomenon of any kind
+111	अणुfine; minute; emaciated
+112	अतस्from this; than this; hence; henceforth
+113	अथर्वन्a priest who has to do with fire and Soma
+114	अन्तरात्मन्the soul; the internal feelings; the heart or mind
+115	अन्तर्within; between; amongst; in the middle
+116	अन्धblind; dark
+117	अपरthe other; another; future; next
+118	अर्चय्to venerate; to adore; to worship; to illuminate
+119	अर्चिस्ray of light; flame; light; lustre
+120	अर्थaim; purpose; cause; motive
+121	अविद्याignorance; spiritual ignorance; (in Vedânta phil.) illusion (personified as Mâyâ); ignorance together with non-existence
+122	अव्ययnot liable to change; imperishable; undecaying; parsimonious
+123	आवेto weave on to; to interweave; to string; to sew loosely
+124	इto go; to walk; to flow; to blow
+125	ईशmaster; lord; the supreme spirit; name of Shiva
+126	उपसद्to sit upon (acc.); to sit near to; to approach (esp. respectfully); to revere
+127	उपेto go or come or step near; to approach; to betake one's self to; to arrive at
+128	ऋच्praise; verse; a sacred verse recited in praise of a deity (in contradistinction to the Sâman or verses which were sung and to the Yajus or sacrificial words)
+129	एto come near or towards; to go near; to approach; to come back
+130	एकone; alone; happening only once; single of its kind
+131	कर्तृone who makes or does or acts or effects; a doer; maker; agent
+132	कामय्to desire; to wish; to be anxious as to
+133	कृto make like or similar; to consider equivalent; to reduce anything to; to cause to become
+134	कृतात्मन्one whose spirit is disciplined
+135	क्रियावत्one who performs an action; active; busy; understanding business
+136	गुहाa hiding-place; cave; cavern; (fig.) the heart
+137	चिto arrange in order; to heap up; to pile up; to construct (a sacrificial altar)
+138	चित्तattending; observing; thinking; reflecting
+139	चेतस्splendour; consciousness; intelligence; thinking soul
+140	जिto win or aquire; to conquer (in a battle); to defeat; to surpass
+141	ज्ञाto know; to have knowledge; to become acquainted with; to perceive
+142	ततस्from that; in consequence of that; for that reason; consequently
+143	तृto pass across or over; to cross over (a river); to sail across; to float
+144	दूरremoteness (in space and time); a long way; distance
+145	द्विtwo
+146	धनुस्a bow; a measure of length = 4 Hastas or 1/2000 Gavyûti; (geom.) an Arc or past of a circle
+147	धामन्dwelling-place; house; abode; domain (esp. seat of the gods)
+148	ध्याto think of; to imagine; to contemplate; to meditate on
+149	नमस्bow; obeisance; reverential salutation; adoration (by gesture or word)
+150	निष्कलwithout parts; undivided; waned; diminished
+151	निष्ठाstate; condition; position; firmness
+152	नीto lead; to guide; to conduct; to direct
+153	पथिन्a road; a way
+154	परिपश्to look over; to survey; to perceive; to behold
+155	पृथिवीthe earth or wide world; land; ground; soil
+156	प्रतिष्ठाstanding still; resting; remaining; steadfastness
+157	प्रतिष्ठाto stand; to stay; to abide; to dwell
+158	प्रभूto come forth; to spring up; to arise or originate from (abl.); to appear
+159	प्रशम्to become calm or tranquil; to be pacified or soothed; to settle down (as dust); to be allayed or extinguished
+160	प्राह्to announce; to declare; to utter; to express
+161	बहुmuch; many; abundant; great in quantity
+162	ब्रह्मचर्यstudy of the Veda; the state of an unmarried religious student; a state of continence and chastity; Vedic studentship
+163	भारद्वाजpatr. from Bharadvâja; name of various men (esp. of supposed authors of hymns); name of a Vedic school; the planet Mars
+164	भूतthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased person
+165	महिमन्greatness; might; power; majesty
+166	यज्to worship; to adore; to honour (esp. with sacrifice or oblations); to consecrate
+167	यतिa disposer; an ascetic; devotee; one who has restrained his passions and abandoned the world
+168	योनिthe womb; uterus; vulva; vagina
+169	रश्मिa string; rope; cord; trace
+170	रागthe act of colouring or dyeing; colour; hue; tint
+171	लक्ष्यan object aimed at; prize; an aim; butt
+172	वद्to speak; to say; to tell; to talk with
+173	वायुwind; air (as one of the 5 elements); the god of the wind; breathing
+174	विज्ञानthe act of distinguishing or discerning; understanding; comprehending; recognizing
+175	विरजfree from dust; clean; pure; free from the menstrual excretion
+176	विवृto uncover; to spread out; to open; to display
+177	विश्to enter; to enter in or settle down on; to go into; to pervade
+178	वीto pass through; to traverse; to go apart; to diverge
+179	वृक्षa tree; any tree bearing visible flowers and fruit; the trunk of a tree; a coffin
+180	वृत्to turn; to turn round; to revolve; to roll
+181	व्यध्to pierce; to transfix; to hit; to strike
+182	शरa sort of reed or grass; Saccharum sara Linn. (used for arrows) = Erianthus munja Jesw. = Saccharum munja Roxb. = Saccharum ciliare Anders.; an arrow; shaft
+183	शोकflame; glow; heat; sorrow
+184	श्रोत्रthe organ of hearing; ear; auricle; the act of hearing or listening to
+185	श्रोत्रियa Brâhman versed in the Veda; theologian; divine; a Brâhman of the third degree (standing between the Brâhmana and Anûcâna)
+186	संनिधाto put or place down near together; to put down near or into; to deposit in; to place or put upon
+187	सत्यtrue; real; actual; genuine
+188	समानsame; identical; alike; equal
+189	समिध्firewood; fuel; a log of wood; faggot
+190	समुद्रthe sea; ocean (in Veda also "the aerial waters"); name of the number four; a large Soma vessel
+191	सम्प्रसूto bring forth; to beget; to create
+192	सुकृतa good or righteous deed; meritorious act; virtue; a benefit
+193	सूक्ष्मminute; small; fine; thin
+194	सोमjuice; extract; (esp.) the juice of the Soma plant; the Soma plant itself
+195	स्यन्द्to run; to flow
+196	हृदयthe heart (or region of the heart as the seat of feelings and sensations); soul; mind (as the seat of mental operations); the heart or interior of the body
+197	(Vergleichspartikel)
+198	(prep.) up to; (prep.) until; ah!
+199	a chariot; car; esp. a two-wheeled war-chariot (lighter and swifter than the anas)
+200	a deity; god; (rarely applied to) evil demons; the gods as the heavenly or shining ones
+201	a female deity; goddess; name of nymph beloved by the sun; name of an Apsaras
+202	a guest; a person entitled to hospitality; name of Agni; name of an attendant on Soma
+203	a particle; also; further; on the other hand
+204	a sort of reed or grass; Saccharum sara Linn. (used for arrows) = Erianthus munja Jesw. = Saccharum munja Roxb. = Saccharum ciliare Anders.; an arrow; shaft
+205	a word of solemn affirmation and respectful assent
+206	according to the time
+207	always
+208	an auspicious and inceptive particle (not easily expressed in English); now; then; moreover
+209	as often; how many or often; as many as (= Lat. quot); because
+210	asking alms; begging; mendicancy; anything obtained by begging
+211	becoming; being; existing; occurring
+212	before; forward; in or from the front; in the first place
+213	being outside (a door); situated without (abl. or comp.); outer; exterior
+214	black colour; ink or blacking; abuse; censure
+215	by name i.e. named; called; indeed; certainly
+216	certainly; invariably
+217	desire of being able to effect anything; wish to accomplish; learning; art
+218	end of the Veda (= "complete knowledge of the Veda")
+219	end; limit; boundary; term
+220	ever; always; indeed; certainly
+221	existence; being; wellbeing; thriving
+222	faith; confidence; trustfulness; faithfulness
+223	fine; minute; emaciated
+224	firewood; fuel; a log of wood; faggot
+225	from behind; behind; in the rear; backwards
+mundaka-x01.txt	213
+1142 1188 1220 1281 1310 1359 1391 1520 1554 1612 1651 1698 1775 1805 1852 1995 2041 2095 2131 2197 2206 2268 2325 2361 2450 2460 2482 2520 2582 2672 2722 2817 2839 3000 3148 3163 3210 3257 3294 3340 3374 3414 3463 3502 3568 3674 3706 3754 3819 3895 4000 4053 4092 4150 4189 4248 4345 4431 4507 4555 4605 4672 4729 4809 4987 5030 5103 5235 5255 5327 5400 5444 5574 5651 5731 5780 5893 5975 6052 6163 6239 6305 6349 6383 6416 6457 6619 6693 6778 6868 6961 7007 7112 7172 7236 7312 7384 7479 7546 7667 7753 7833 7918 8000 8038 8073 8134 8187 8239 8337 8357 8435 8580 8630 8701 8766 8856 8903 9041 9099 9180 9236 9291 9330 9381 9528 9617 9732 9834 9913 10067 10154 10214 10272 10333 10461 10587 10735 10853 10940 11035 11129 11271 11362 11450 11550 11708 11827 11860 11959 12138 12215 12278 12322 12372 12433 12482 12630 12720 12870 12955 13028 13104 13202 13304 13364 13464 13561 13624 13698 13747 13779 13849 13892 13936 13967 14024 14071 14171 14279 14366 14438 14541 14623 14683 14749 14873 14931 14965 15065 15115 15181 15301 15476 15581 15660 15719 15826 15900 15935 16020 16148 16197 16346 16457 16594 16651 16766 16821 16888 16969 17057
+226	further away; further on; towards; above
+227	furthermore; after; upward
+228	gold; iron; a kind of collyrium; the Nâgakesara flower
+229	great; large; big; huge
+230	happiness; joy; enjoyment; sensual pleasure
+231	homage; adoration; worship
+232	ignorance; spiritual ignorance; (in Vedânta phil.) illusion (personified as Mâyâ); ignorance together with non-existence
+233	in 5 ways or parts; fivefold
+234	in this matter; in this respect; in this place; here
+235	inconceivable; surpassing thought
+236	knowledge; science; learning; scholarship
+237	like; in the same manner as (in this sense = yathâ); as it were; as if
+238	lofty; tall; great; vast
+239	most excellent; pre-eminent; first; chief
+240	name of one of the 7 tongues of Agni; Methonica Superba; name of one of the Mâtris attending on Skanda; name of a river in Krauncadvîpa
+241	name of one of the seven tongues of Agni
+242	name of one of the seven tongues of Agni or fire
+243	northward; on the left side of
+244	not liable to change; imperishable; undecaying; parsimonious
+245	now
+246	one of the seven tongues and nine Samidhs of Agni; sword
+247	one; alone; happening only once; single of its kind
+248	power; strength; might; vigour
+249	putting or throwing down; laying aside; resignation; abandonment of (gen. or comp.)
+250	rice
+251	shining; blazing
+252	sweet; savoury; dainty; delicate
+253	the act of becoming old; old age; digestion; decrepitude
+254	the body; bodily frame; solid parts of the body; any solid body (opp. to udaka etc.)
+255	the good or right; virtue; purity; good work
+256	the hair of the head; the mane (of a horse or lion); a kind of perfume; name of a mineral
+257	the hand; a hoof
+258	the heart (or region of the heart as the seat of feelings and sensations); soul; mind (as the seat of mental operations); the heart or interior of the body
+259	the sun or its deity; a symbolical expression for the number "twelve" (in allusion to the sun in the 12 signs of the zodiac); the swallow-wort
+260	therefore
+261	therefore; there; in this way; afterwards
+262	thus; in this way; in such a manner; such
+263	together with; along with; with
+264	tranquillity; rest; equanimity; quietism
+265	truth; sincerity; vow; dogma
+266	well-being; fortune; luck; success
+267	without; with the exception of ...; between
+268	worship; devotion; prayer; praise
+269	अकामwithout desire or wish; unintentional; reluctant
+270	अग्निहोत्रoblation to Agni (chiefly of milk); the sacred fire; Agnihotra[-Milch]
+271	अङ्गिर्Angir
+272	अजnot born; existing from all eternity
+273	अतिवादिन्very talkative; one who outtalks
+274	अतिवृत्to pass beyond; to surpass; to cross; to get over
+275	अथर्वname of Brahmâ's eldest son (to whom he revealed the Brahmavidyâ); the Atharvaveda
+276	अथर्ववेदname of the fourth Veda
+277	अदृढnot firm; not decided
+278	अद्to eat; to consume; to devour; to live upon
+279	अद्रेश्यinvisible
+280	अधस्below; down; in the lower region; beneath
+281	अधिगम्to go up to; to approach; to overtake; to approach for sexual intercourse
+282	अधिवासan inhabitant; a neighbour; one who dwells above; a habitation
+283	अधीto turn the mind towards; to observe; to understand; to study
+284	अनीशाpowerlessness; helplessness
+285	अनुभाto shine after another (acc.)
+286	अनुभूto enclose; to embrace; to be after; to attain
+287	अनृतfalsehood; lying; cheating; agriculture
+288	अन्तरthe interior; a hole; opening; the interior part of a thing
+289	अन्तरिक्षthe intermediate space between heaven and earth; (in the Veda) the middle of the three spheres or regions of life; the atmosphere or sky; the air
+290	अन्तिकvicinity; proximity
+291	अन्वितgone along with; joined; attended; accompanied by
+292	अपानthat of the five vital airs which goes downwards and out at the anus; the anus; name of a Sâman; ventris crepitus
+293	अप्water
+294	अप्रमत्तnot careless; careful; attentive; vigilant
+295	अभिगम्to go near to; to approach; to follow; to cohabit
+296	अभिचाकश्to contemplate
+297	अभिजन्to be born for or to; to claim as one's birthright; to be born or produced; to be reproduced or born again
+298	अभिनन्द्to please; to rejoice at; to salute; to welcome
+299	अभिमन्to think of; to long for; to desire; to intend to injure
+300	अभिवच्to say; to tell; to speak
+301	अभिवद्to address or salute with reverence; to declare with reference to; to express by; to name
+302	अभ्यन्तरinterior; being inside of; included in; initiated in
+303	अमूर्तformless; shapeless; unembodied; not forming one body
+304	अरthe spoke or radius of a wheel; the spoke of an altar formed like a wheel; a spoke of the timewheel
+305	अरण्यa foreign or distant land; a wilderness; desert; forest
+306	अलिङ्गhaving no marks; (in Gr.) having no gender
+307	अवरbelow; low; mean; unimportant
+308	अविधि= "a-vidhana"
+309	अश्to eat; to consume
+310	अष्टादशन्eighteen
+311	अस्तsetting (as of the sun or of luminaries); the western mountain (behind which the sun is supposed to set); (in astron.) the seventh lunar mansion
+312	अस्त्रa missile weapon; bolt; arrow; a weapon in general
+313	आक्रम्to step or go near to; to come towards; to approach; to visit
+314	आग्रयणoblation consisting of first-fruits at the end of the rainy season
+315	आचर्to come near to (acc.); to approach; to lead hither (as a path); to address
+316	आज्यभागthe butter portions
+317	आतुरsuffering; sick (in body or mind); diseased or pained by (in comp.); desirous of (Inf.)
+318	आदाto take; to accept; to receive from; to seize
+319	आप्to reach; to overtake; to meet with; to fall upon
+320	आयम्to stretch; to lengthen out; to extend; to stretch (a bow)
+321	आयाto come near or towards; to arrive; to approach; to reach
+322	आविश्to go or drive in or towards; to approach; to enter; to take possession of
+323	आविस्before the eyes; openly; manifestly; evidently
+324	इन्द्रियpower; force; the quality which belongs especially to the mighty Indra; exhibition of power
+325	इष्टापूर्तthe merit of sacred rites etc. stored up in heaven
+326	उपवस्to abide or dwell with or at; to stay; to wait; to wait for
+327	उपायcoming near; approach; arrival; that by which one reaches one's aim
+328	उपास्to employ; to use; to make subservient; to sit by the side of
+329	ऊर्णनाभिa spider
+330	ऋग्वेदthe Rigveda
+331	एकीभूto become one; to be blended or combined
+332	एज्to stir; to move; to tremble; to shake
+333	एनद्this; (anaphoric pronoun in Vedic)
+334	औपनिषदcontained or taught in an Upanishad; follower of the Upanishads; Vedântin
+335	कwho?; what?
+336	कर्मिन्acting; active; busy; performing a religious action
+337	कलाa small part of anything; any single part or portion of a whole; a sixteenth part; a digit or one-sixteenth of the moon's diameter
+338	कल्पlaw; rule; practice; alternative
+339	कविa thinker; intelligent man; man of understanding; leader
+340	कालtime; the proper time or season for; a spot; tense
+341	कुतस्from whom?; from where? whence?; whereto? in which direction?; where?
+342	कुलa herd; troop; flock; assemblage
+343	कृतार्थone who has attained an end or object or has accomplished a purpose or desire; successful; satisfied; contented
+344	कृत्making; doing; performing; accomplishing
+345	कोशa cask; vessel for holding liquids; (metaphorically) cloud; a pail
+346	क्रतुplan; design; intention; resolution
+347	क्रीडाsport; play; pastime; amusement
+348	खa cavity; hollow; cave; cavern
+349	गिरिa mountain; hill; rock; elevation
+350	गुरुany venerable or respectable person; a spiritual parent or preceptor (from whom a youth receives the initiatory Mantra or prayer)
+351	गोत्रprotection or shelter for cows; cow-pen; cow-shed; stable for cattle
+352	गोप्तृone who conceals anything (in comp.); one who preserves or protects or defends or cherishes
+353	चरmoving; locomotive (as animals opposed to plants); forming the retinue of any one; movable
+354	चर्याgoing about; wandering; walking or roaming about; visiting
+355	चातुर्मास्यbeginning of a season of 4 months; name of the 3 sacrifices performed at the beginning of the 3 seasons of 4 months
+356	च्युto move to and fro; to shake about; to stir; to move from one's place
+357	छन्दस्desire; longing for; will; intention
+358	छिद्to cut off; to amputate; to hew; to chop
+359	जङ्घन्to hit intensively; schlagen; to slay
+360	जिह्वाthe tongue; the tongue or tongues of Agni; various forms of flame (3 are named); the tongue of a balance
+361	जुष्to be pleased or satisfied or favourable; to like; to be fond of delight in (acc. or gen.); to enjoy to like
+362	ज्ञानknowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)
+363	ज्योतिषthe science of the movements of the heavenly bodies and divisions of time dependant thereon
+364	तत्त्वtrue or real state; truth; reality; (in phil.) a true principle
+365	तनूperson; self (often used like a reflexive noon); form or manifestation; the body
+366	तमस्darkness; gloom; the darkness of hell; hell or a particular division of hell
+367	तारकname of a Daitya; conquered by Indra with the assistance of Skanda; name of an enemy of Vishnu; name of a friend of Sîmanta
+368	तृप्to enjoy; to satisfy; to become satiated or satisfied; to be pleased with
+369	त्रेताtriad; triplet; the 3 sacred fires; the 2nd Yuga (or silver age)
+370	दक्षिणतस्from the right or south; on the right side or southward from (gen.)
+371	दक्षिणाa prolific cow; good milch-cow; a fee or present to the officiating priest (consisting originally of a cow); Donation to the priest
+372	दर्शthe moon when just become visible; day of new moon; halfmonthly sacrifice performed on that day; view
+373	दिव्the sky; heaven
+374	दिश्quarter or region pointed at; direction; cardinal point (four in number); quarter
+375	दीक्षाpreparation or consecration for a religious ceremony; undertaking religious observances for a particular purpose and the observances themselves; dedication
+376	दीप्to blaze; to flare; to shine; to be luminous or illustrious
+377	दृश्to behold; to look at; to regard; to consider
+378	दोषfault; vice; deficiency; want
+379	द्वारdoor; gate; passage; entrance
+380	धारिन्bearing; wearing; holding; possessing
+381	धीरsteady; firm; resolute; courageous
+382	नदीflowing water; a river (commonly personified as a female); name of 2 kinds of metre; name of particular fem. stems ending in î or û
+383	नाकvault of heaven; firmament; sky (generally conceived as threefold); the sun
+384	नाडीthe tubular stalk of any plant or any tubular organ (as a vein or artery of the body); any pipe or tube; a flute; the box of a wheel
+385	नाभिthe navel; centre; central point; point of junction or of departure
+386	नित्यinnate; native; one's own (opp. to arana); continual
+387	निधानputting or laying down; depositing; keeping; preserving
+388	निमज्ज्to sink down; to dive; to sink or plunge or penetrate into; to bathe in
+389	निमिष्to shut the eyelids; to wink; to fall asleep; to be shut (said of the eyelids)
+390	निरञ्जनunpainted; spotless; pure; simple
+391	निरुक्तexplanation or etymological interpretation of a word; name of several wks
+392	निर्वेदdespair; complete indifference; disregard of worldly objects; loathing
+393	निशाto sharpen; to whet; to excite; to strengthen
+394	निश्चिto ascertain; to investigate; to decide; to settle
+395	नेतृbringer; offerer; leader; guide
+396	पञ्चदशन्15
+397	पण्डितa scholar; a learned man; teacher; philosopher
+398	पतिhusband; master; lord; ruler
+399	पदa step; pace; stride; a footstep
+400	पद्foot; one fourth
+401	परतस्farther; far off; afterwards; behind
+402	परामृतone who is beyond death
+403	परावरcause and effect; motive and consequence; the whole extent of an idea; totality
+404	परावरhanded down from earlier to later times; traditional; each successive; distant and near
+405	परिमुच्to unloose; to set free; to liberate; to deliver from (abl.)
+406	परिष्वज्to embrace; to clasp; to occupy; to nestle
+407	परीto go about; to move in a circle; (trans.) to go or flow round (acc.); to circumambulate
+408	परीक्ष्to look round; to inspect carefully; to try; to examine
+409	पर्जन्यa raincloud; Indra; the 'raingod'
+410	पर्याप्to reach; to obtain; to attain; to gain
+411	पशुcattle; kine; a domestic animal (as opp. to mriga); a mere animal in sacred things i.e. an uninitiated person
+412	पश्यseeing; beholding; rightly understanding
+413	पाणिthe hand; a hoof
+414	पादthe foot (of men and animals); the foot or leg of an inanimate object; column; pillar
+415	पापevil; misfortune; ill-luck; trouble
+416	पाप्मन्evil; unhappiness; misfortune; calamity
+417	पारthe further bank or shore or boundary; any bank or shore; the opposite side; the end or limit of anything
+418	पावकname of a particular Agni (in the Purânas said to be a son of Agni Abhimânin and Svâhâ or of Antardhâna and Shikhandinî); fire; a saint; Premna Spinosa
+419	पिप्पलa berry (esp. of the Peepal tree); sensual enjoyment; water; the sleeve of a coat
+420	पुंस्a man; a male being; (in gram.) a masculine; a human being
+421	पुण्यauspicious; propitious; fair; pleasant
+422	पुत्रa son; child; a species of small venomous animal; (in astrol.) name of the fifth house
+423	पुनर्back; home; in an opposite direction; again and again
+424	पुरa town; a stronghold
+425	पूto make clean or clear or pure or bright; to cleanse; to purify; to purge
+426	पृष्ठthe back (as the prominent part of an animal); the hinder part or rear of anything; the upper side; surface
+427	पौर्णमासfull moon sacrifice
+428	प्रच्छ्to question; to interrogate (acc.); to ask after inquire about (acc.); to ask or interrogate any one (acc.) about anything
+429	प्रजन्to be born or produced; to spring up from (abl.); to become an embryo; to be born again
+430	प्रणवa kind of small drum or tabor; the mystical syllable om; insertion d'un o soit plut￩ soit pur soit termin￩ par m
+431	प्रतिदेवताa corresponding deity
+432	प्रतिपादय्to convey or lead to; to procure; to cause to partake of (2 acc.); to bestow on
+433	प्रथमfirst; earliest; primary; original
+434	प्रमादintoxication; madness; insanity; negligence
+435	प्रमुह्to become bewildered or infatuated; to faint; to swoon
+436	प्रयाto go forth; to set out; to progress; to advance towards or against
+437	प्रवचनspeaking; talking; recitation; oral instruction
+mundaka-x02.txt	115
+564 635 710 780 881 948 1060 1143 1217 1272 1337 1415 1513 1582 1633 1702 1773 1829 1879 1944 1964 2043 2110 2151 2279 2388 2511 2583 2690 2762 2813 2878 3048 3108 3223 3287 3324 3372 3493 3560 3627 3717 3847 3940 4021 4082 4114 4166 4246 4324 4408 4587 4643 4746 4797 4876 4941 5013 5082 5187 5266 5341 5407 5486 5541 5588 5661 5706 5808 5871 5918 5972 6146 6281 6326 6398 6564 6672 6833 6976 7106 7209 7277 7409 7493 7566 7598 7638 7666 7759 7839 7939 7988 8059 8093 8181 8223 8386 8545 8609 8672 8750 8823 8966 9048 9115 9172 9243 9287 9416 9468 9516 9564 9590
+438	प्रवच्to proclaim; to announce; to praise; to commend
+439	प्रवद्to speak out; to pronounce; to proclaim; to declare
+440	प्रविलीto become dissolved; to melt or vanish away
+441	प्रवेदय्to know or understand right; to make known; to communicate; to announce
+442	प्रसादclearness; brightness; pellucidnees; purity
+443	प्रसृto move forwards; to advance ("for" or "against"); to proceed (lit. and fig.); to spring up
+444	प्राण्to breathe in; to inhale; to breathe; to blow (as the wind)
+445	प्राप्to attain to; to reach; to arrive at; to meet with
+446	प्रियbeloved; dear to; liked; favourite
+447	प्लवa kind of aquatic bird; a frog; a monkey; sheep
+448	बालa child; boy (esp. one under 5 years); (in law) a minor; a fool
+449	ब्राह्मणone who has divine knowledge (sometimes applied to Agni); a Brâhman
+450	भगवत्possessing fortune; fortunate; prosperous; happy
+451	भावbecoming; being; existing; occurring
+452	भास्light or ray of light; lustre; brightness; an image
+453	भिद्to split; to cleave; to break; to cut or rend asunder
+454	भुवनa being; living creature; man; mankind
+455	भूErde; the act of arising; space; world
+456	भ्राज्to shine; to beam; to sparkle; to glitter
+457	मद्I; we
+458	मनुष्यa man; human being; a man (as opp. to woman); a husband
+459	मन्त्रspeech; sacred text; a prayer; a Vedic hymn
+460	महत्great; large; big; huge
+461	महाशालa great Vatica Robusta; the possessor of a large house; a great householder; name of a son of Janamejaya
+462	मूर्धन्the forehead; head in general; skull; (fig.) the highest or first part of anything
+463	मृत्युdeath; dying; Death personified; the god of disease (sometimes identified with Yama or with Vishnu)
+464	मेधाmental vigour or power; intelligence; prudence; wisdom
+465	यजुर्वेदthe collective body of sacred Mantras or texts which constitute the Yajurveda
+466	यजुस्religious reverence; veneration; worship; sacrifice
+467	यज्ञworship; devotion; prayer; praise
+468	यत्to place in order; to marshal; to join; to connect
+469	यवbarley; a barley-corn (either as a measure of length = 1/6 or 1/8 of an Angula as a weight= 6 or 12 mustard seeds= 1/2 Gunjâ); any grain of seed or seed corn
+470	यानleading; conducting (said of a road); gangbar
+471	युज्to yoke or join or fasten or harness (horses or a chariot); to make ready; to prepare; to arrange
+472	योगthe act of yoking; joining; attaching; harnessing
+473	योषिताa woman; wife
+474	रतिrest; repose; pleasure; enjoyment
+475	रसthe sap or juice of plants; Juice of fruit; any liquid or fluid; the best or finest or prime part of anything
+476	रेतस्a flow; stream; current; flow of rain or water
+477	लेलाय्to twinkle; funkeln; to sparkle; to tremble
+478	लोकिन्possessing a world; possessing the best world; living (in a world)
+479	लोमन्the hair on the body of men and animals (esp. short hair); a tail; name of Sâman; the hairy side (of a skin)
+480	वयस्a bird; any winged animal; the winged tribe (esp. applied to smaller birds)
+481	वरेण्यto be wished for; desirable; excellent; best among (gen.)
+482	वर्चस्vital power; vigour; energy; activity
+483	वर्जय्to avoid
+484	वर्णa covering; cloak; mantle; a cover
+485	वह्to carry; to transport; to convey; to support i.e. rule the earth
+486	विकृto scatter; to throw or toss about; to disperse; to dishevel
+487	वितन्to spread out or through or over; to cover; to pervade; to fill
+488	विद्युत्a flashing thunderbolt (as the weapon of the Maruts); the dawn; name of the four daughters of Prajâpati Bahuputra; a species of the Atijagatî metre
+489	विधिa rule; formula; injunction; ordinance
+490	विधूto shake about; to move to and fro; to agitate; to toss about (Â. also "one's self")
+491	विभुbestowing richly; liberal; mighty
+492	विभूto arise; to be developed or manifested; to expand; to appear
+493	विविधof various sorts; manifold; divers; eventful
+494	विस्फुलिङ्गa spark of fire; a sort of poison
+495	विहाto leave behind; to relinquish; to quit; to abandon
+496	वृto choose; to select; to choose for one's self; to choose as (-arthe or acc. of pers.) or for
+497	वेदknowledge; true or sacred knowledge or lore; knowledge of ritual
+498	वेदय्to feel; to make known; to bode; to say with regard to
+499	वैश्वदेवthe first Parvan of the Câturmâsya
+500	व्याकरणseparation; distinction; discrimination; explanation
+501	व्योमन्heaven; sky; atmosphere; air
+502	व्रतwill; command; law; ordinance
+503	शम्to toil at; to fatigue one's self; to arrange; to be quiet
+504	शयlying; sleeping; resting; abiding
+505	शरीरthe body; bodily frame; solid parts of the body; any solid body (opp. to udaka etc.)
+506	शिरोव्रतa particular religious observance
+507	शुक्रbright; clear; pure; white
+508	शुच्to shine; to gleam; to glow; to burn
+509	शुध्to be cleared or cleansed or purified; to become pure (esp. in a ceremonial sense); to become clear or free from doubts; to be cleared or excused from blame
+510	शौनकname of various authors and teachers; the descendants and pupils of Shâkhâs; one of the actors of the Matsyapurâna
+511	श्रद्धयत्having faith
+512	श्रद्धाfaith; confidence; trustfulness; faithfulness
+513	श्रुतanything heard; that which has been heard (esp. from the beginning); knowledge as heard by holy men and transmitted from generation to generation
+514	श्रेयस्more splendid or beautiful; more excellent or distinguished; superior; preferable
+515	श्रेयस्the better state; the better fortune or condition (sometimes used when the subject of a sentence would seem to require the masc. form)
+516	संतन्to stretch along or over; to cover; to unite or join one's self with (instr. or acc.); to join or connect or keep together
+517	संधाto place or hold or put or draw or join or fasten or fix or sew together; to unite; to aim at (?); to involve in
+518	संवत्सरa full year; a year; a year of the the first in a cycle of five or six years
+519	संविभाto form ideas about; to ponder in one's mind
+520	संविश्to approach near to; to associate or attach one's self to (acc. or instr.); to enter together; to enter into
+521	संशयlying down to rest or sleep; uncertainty; irresolution; hesitation
+522	संहन्to strike together; to join; to close; to make solid
+523	सखिfriend; companion
+524	सत्यवाहname of a man
+525	सप्तमthe 7th
+526	समर्पय्to stretch out from; to put into; to shoot (a missile); to deliver
+527	समिन्ध्to set fire to; to set alight; to light up; to kindle
+528	सम्प्राप्to reach or attain fully to; to arrive at; to effect; to acomplisch
+529	सयुज्united; a companion; comrade
+530	सरूपhaving the same shape or form; uniform; similar; like
+531	सर्वगall-pervading
+532	सर्वतस्from all sides; in every direction; everywhere; around (acc.)
+533	सहस्रशस्by thousands
+534	साध्यname of a class of celestial beings (belonging to the ganadevatâ); the god of love; name of a Vedic Rishi; name of the 21st astronomical Yoga
+535	सामन्a metrical hymn or song of praise; a particular kind of sacred text or verse called a Sâman; any song or tune (sacred or profane); melody
+536	सामवेदname of one of the three principal Vedas
+537	साम्यequality; evenness; equilibrium; equipoise
+538	सिच्to discharge; to emit; to shed; to infuse or pour into or on
+539	सिन्धुa river; stream (esp. the Indus); the river Indus
+540	सुपर्णany large bird of prey (as a vulture); any mythical or supernatural bird (often identified with Garuda); a ray; a horse
+541	सूक्ष्मतरscarcely audible; more (or most) subtle or minute
+542	सृज्to let go or fly; to discharge; to throw; to cast
+543	सेतुa bond; fetter; a ridge of earth; mound
+544	स्थाto stand; to station one's self; to get upon; to stay
+545	स्वown; one's own; related; akin
+546	हव्यवाहनname of Agni; fire; name of the 9th Kalpa; name of one of the 7 shis under Manu Rohita or Sâvarna
+547	हाto leave; to abandon; to desert; to quit
+548	हिंस्to injure; to harm; to kill
+549	हिरण्मयgolden; gold-coloured
+550	हीनतरworse
+551	होमthe act of making an oblation to the Devas or gods by casting clarified butter into the fire; oblation with fire; burnt-offering; any oblation or sacrifice
+mundaka-v00.txt	172
+70 2095 4090 5882 7320 9448 11679 13490 14795 16158 18284 19603 21861
+V	mundaka	1.1	The line of tradition of this knowledge from Brahma himself.	Brahma arose as the first of the gods  -  The maker of all, the protector of the world. He told the knowledge of Brahma (brahma-vidyâ), the foundation of all knowledge, To Atharva[n], his eldest son.		ब्रह्मादेवानांप्रथमःसंबभूवविश्वस्यकर्ताभुवनस्यगोप्ता~।सब्रह्मविद्यांसर्वविद्याप्रतिष्ठामथर्वायज्येष्ठपुत्रायप्राह~॥ १ ॥	13
+T	ब्रह्मा	ब्रह्माBrahman	ब्रह्मा189
+T	देवानां	देवानाम्of gods	देवानाम्8241
+T	प्रथमः	प्रथमःfirst	प्रथमः13433
+T	संबभूव	संबभूवcame into being	संबभूव2697
+T	विश्वस्य	विश्वस्यall	विश्वस्य7726
+T	कर्ता	कर्ताdoer	कर्ता13131
+T	भुवनस्य	भुवनस्यof being	भुवनस्य52454
+T	गोप्ता	गोप्ताprotector	गोप्ता13352
+T	स	सhe	स80
+T	ब्रह्मविद्यां	ब्रह्म-विद्याम्Brahman-knowledge	ब्रह्म24विद्याम्3445
+T	सर्वविद्याप्रतिष्ठामथर्वाय	सर्व-विद्या-प्रतिष्ठाम्all-knowledge-be establishedअथर्वायfor Atharvan	सर्व2113विद्या2236प्रतिष्ठाम्34156अथर्वाय35275
+T	ज्येष्ठपुत्राय	ज्येष्ठ-पुत्रायfor eldest-son	ज्येष्ठ40239पुत्राय35422
+T	प्राह	प्राहdeclared	प्राह26160
+V	mundaka	1.2		What Brahma taught to Atharvan, Even that knowledge of Brahma, Atharvan told in ancient time to Angir. He told it to Bhâradvâja Satyavâha; Bhâradvâja, to Angiras - both the higher and the lower [knowledge].		अथर्वणेयांप्रवदेतब्रह्माऽथर्वातांपुरोवाचाङ्गिरेब्रह्मविद्याम्~।सभारद्वाजायसत्यवाहायप्राहभारद्वाजोऽङ्गिरसेपरावराम्~॥ २ ॥	13
+T	अथर्वणे	अथर्वणेfor Atharvan	अथर्वणे35113
+T	यां	याम्whom	याम्621
+T	प्रवदेत	प्रवदेतshould declare	प्रवदेत95439
+T	ब्रह्माऽथर्वा	ब्रह्माBrahmanअथर्वाAtharvan	ब्रह्मा14अथर्वा1113
+T	तां	ताम्her	ताम्620
+T	पुरोवाचाङ्गिरे	पुराof oldउवाचsaidअङ्गिरेfor Angir	पुरा4102उवाच2644अङ्गिरे35271
+T	ब्रह्मविद्याम्	ब्रह्म-विद्याम्Brahman-knowledge	ब्रह्म24विद्याम्3445
+T	स	सhe	स80
+T	भारद्वाजाय	भारद्वाजायfor Bharadvaja	भारद्वाजाय35163
+T	सत्यवाहाय	सत्यवाहायfor Satyavaha	सत्यवाहाय35524
+T	प्राह	प्राहdeclared	प्राह26160
+T	भारद्वाजोऽङ्गिरसे	भारद्वाजःBharadvajaअङ्गिरसेfor Angiras	भारद्वाजः1163अङ्गिरसे3577
+T	परावराम्	परावराम्higher and lower	परावराम्65familial404
+V	mundaka	1.3	Shaunaka's quest for the clue to an understanding of the world.	Shaunaka, verily, indeed, a great householder, approached Angiras according to rule, and asked: 'Through understanding of what, pray, does all this world become understood, Sir?'	The very same knowledge which Yâjnavalkya declared to Maitreyî, Briih. 2.4.5 (end).	शौनकोहवैमहाशालोऽङ्गिरसंविधिवदुपसन्नःपप्रच्छ~।कस्मिन्नुभगवोविज्ञातेसर्वमिदंविज्ञातंभवतीति~॥ ३ ॥	12
+T	शौनको	शौनकःShaunaka	शौनकः1510
+T	ह	हindeed	ह049
+T	वै	वैverily	वै099
+T	महाशालोऽङ्गिरसं	महाशालःgreat householderअङ्गिरसम्Angiras	महाशालः1461अङ्गिरसम्1277
+T	विधिवदुपसन्नः	विधिवत्according to ruleउपसन्नःapproached	विधिवत्4100उपसन्नः27126
+T	पप्रच्छ	पप्रच्छquestioned	पप्रच्छ26428
+T	कस्मिन्नु	कस्मिन्in whatनुnow	कस्मिन्54335नु0245
+T	भगवो	भगवःO possessing fortune	भगवः47450
+T	विज्ञाते	विज्ञातेunderstood	विज्ञाते6893
+T	सर्वमिदं	सर्वम्allइदम्this	सर्वम्912इदम्930
+T	विज्ञातं	विज्ञातम्understood	विज्ञातम्2293
+T	भवतीति	भवतिisइतिthus	भवति635इति019
+V	mundaka	1.4	Two kinds of knowledge: the traditions of religion, and the knowledge of the eternal.	To him then he said: 'There are two knowledges to be known - as indeed the knowers of Brahma are wont to say: a higher (parâ) and also a lower (aparâ).	Cf. Maitri 6.22.	तस्मैसहोवाच~।द्वेविद्येवेदितव्येइतिहस्मयद्ब्रह्मविदोवदन्तिपराचैवापराच~॥ ४ ॥	14
+T	तस्मै	तस्मैfor him	तस्मै930
+T	स	सhe	स80
+T	होवाच	हindeedउवाचsaid	ह049उवाच2644
+T	द्वे	द्वेtwo	द्वे119145
+T	विद्ये	विद्येknowledge	विद्ये11245
+T	वेदितव्ये	वेदितव्येto be known	वेदितव्ये1068
+T	इति	इतिthus	इति019
+T	ह	हindeed	ह049
+T	स्म	स्मindeed	स्म0220
+T	यद्ब्रह्मविदो	यत्whichब्रह्म-विदःknowing Brahman	यत्161ब्रह्म24विदः1436
+T	वदन्ति	वदन्तिspeak	वदन्ति11172
+T	परा	पराsupreme	परा5322
+T	चैवापरा	चandएवindeedअपराlower	च52एव09अपरा53117
+T	च	चand	च52
+V	mundaka	1.5		Of these, the lower is the Rig-Veda, the Yajur-Veda, the Sâma-Veda, the Atharva-Veda, Pronunciation (shikshâ), Ritual (kalpa), Grammar (vyâkarana), Definition (nirukta), Metrics (chandas), and Astrology (jyotisha). Now, the higher is that whereby that Imperishable (akshara) is apprehended.	The six subsidiary Vedângas, 'Limbs-of-the-Vedas,' later elaborated as explanatory of the Vedas.	तत्रापराऋग्वेदोयजुर्वेदःसामवेदोऽथर्ववेदःशिक्षाकल्पोव्याकरणंनिरुक्तंछन्दोज्योतिषमिति~।अथपराययातदक्षरमधिगम्यते~॥ ५ ॥	14
+T	तत्रापरा	तत्रthereअपराlower	तत्र438अपरा53117
+T	ऋग्वेदो	ऋग्वेदःRig Veda	ऋग्वेदः1330
+T	यजुर्वेदः	यजुर्वेदःYajur Veda	यजुर्वेदः1465
+T	सामवेदोऽथर्ववेदः	सामवेदःSama Vedaअथर्ववेदःAtharva Veda	सामवेदः1536अथर्ववेदः1276
+T	शिक्षा	शिक्षाphonetics	शिक्षा19217
+T	कल्पो	कल्पःritual	कल्पः1338
+T	व्याकरणं	व्याकरणम्grammar	व्याकरणम्3500
+T	निरुक्तं	निरुक्तम्etymology	निरुक्तम्3391
+T	छन्दो	छन्दःmetre	छन्दः3357
+T	ज्योतिषमिति	ज्योतिषम्astronomyइतिthus	ज्योतिषम्3363इति019
+T	अथ	अथnow	अथ4208
+T	परा	पराsupreme	परा5322
+T	यया	ययाby whom	यया1351
+T	तदक्षरमधिगम्यते	तत्thatअक्षरम्imperishableअधिगम्यतेis attained	तत्90अक्षरम्351अधिगम्यते46281
+V	mundaka	1.6	The imperishable source of all things.	That which is invisible, ungraspable, without family, without caste (a-varna)  -  Without sight or hearing is It, without hand or foot, Eternal, all-pervading, omnipresent, exceedingly subtile; That is the Imperishable, which the wise perceive as the source of beings.		यत्तदद्रेश्यमग्राह्यमगोत्रमवर्णमचक्षुःश्रोत्रंतदपाणिपादम्~।नित्यंविभुंसर्वगतंसुसूक्ष्मंतदव्ययंयद्भूतयोनिंपरिपश्यन्तिधीराः~॥ ६ ॥	10
+T	यत्तदद्रेश्यमग्राह्यमगोत्रमवर्णमचक्षुःश्रोत्रं	यत्whichतत्thatअद्रेश्यम्invisibleअगोत्रम्not familyअचक्षुः-श्रोत्रम्not eye-organ of hearing	यत्91तत्90अद्रेश्यम्10279अ18not7गोत्रम्3351अ18not7चक्षुः284श्रोत्रम्3184
+T	तदपाणिपादम्	तत्thatअपाणि-पादम्not hand-foot	तत्90अ18not7पाणि2257पादम्3414
+T	नित्यं	नित्यम्eternal	नित्यम्10386
+T	विभुं	विभुम्bestowing richly	विभुम्10491
+T	सर्वगतं	सर्व-गतम्all-gone	सर्व2113गतम्2255
+T	सुसूक्ष्मं	सुwellसूक्ष्मम्subtle	सु428सूक्ष्मम्10193
+T	तदव्ययं	तत्thatअव्ययम्imperishable	तत्90अव्ययम्10122
+T	यद्भूतयोनिं	यत्whichभूत-योनिम्being-source	यत्161भूत2108योनिम्34168
+T	परिपश्यन्ति	परिपश्यन्तिbehold	परिपश्यन्ति11154
+T	धीराः	धीराःwise	धीराः1459
+V	mundaka	1.7		As a spider emits and draws in [its thread], As herbs arise on the earth, As the hairs of the head and body from a living person, So from the Imperishable arises everything here.		यथोर्णनाभिःसृजतेगृह्णतेचयथापृथिव्यामोषधयःसंभवन्ति~।यथासतःपुरुषात्केशलोमानितथाऽक्षरात्संभवतीहविश्वम्~॥ ७ ॥	14
+T	यथोर्णनाभिः	यथाasऊर्णनाभिःspider	यथा029ऊर्णनाभिः1329
+T	सृजते	सृजतेcreates	सृजते6542
+T	गृह्णते	गृह्णतेgrasps	गृह्णते683
+T	च	चand	च52
+T	यथा	यथाas	यथा029
+T	पृथिव्यामोषधयः	पृथिव्याम्in earthओषधयःherbs	पृथिव्याम्32155ओषधयः1580
+T	संभवन्ति	सम्भवन्तिcome into being	सम्भवन्ति1197
+T	यथा	यथाas	यथा029
+T	सतः	सतःbeing	सतः13153
+T	पुरुषात्	पुरुषात्from person	पुरुषात्4116
+T	केशलोमानि	केश-लोमानिhair of the head-hair on the bodies of men	केश2256लोमानि45479
+T	तथाऽक्षरात्	तथाlikewiseअक्षरात्from imperishable	तथा469अक्षरात्3651
+T	संभवतीह	सम्भवतिcomes into beingइहhere	सम्भवति697इह439
+T	विश्वम्	विश्वम्all	विश्वम्1026
+V	mundaka	1.8		By austerity (tapas) Brahma becomes built up. From that, food is produced; From food - life-breath, mind, truth, The worlds, immortality too in works.		तपसाचीयतेब्रह्मततोऽन्नमभिजायते~।अन्नात्प्राणोमनःसत्यंलोकाःकर्मसुचामृतम्~॥ ८ ॥	11
+T	तपसा	तपसाwith austerity	तपसा2021
+T	चीयते	चीयतेis built	चीयते46137
+T	ब्रह्म	ब्रह्मBrahman	ब्रह्म34
+T	ततोऽन्नमभिजायते	ततःthenअन्नम्foodअभिजायतेis born	ततः4142अन्नम्352अभिजायते6297
+T	अन्नात्	अन्नात्from food	अन्नात्3652
+T	प्राणो	प्राणःbreath	प्राणः115
+T	मनः	मनःmind	मनः324
+T	सत्यं	सत्यम्truth	सत्यम्318
+T	लोकाः	लोकाःworlds	लोकाः711
+T	कर्मसु	कर्मसुin actions	कर्मसु11820
+T	चामृतम्	चandअमृतम्immortal	च52अमृतम्378
+V	mundaka	1.9		He who is all-knowing, all-wise, Whose austerity consists of knowledge  -  From Him are produced the Brahma here, [Namely] name and form, and food.	A Sanskrit idiom for the modern term 'individuality.'	यःसर्वज्ञःसर्वविद्यस्यज्ञानमयंतपः~।तस्मादेतद्ब्रह्मनामरूपमन्नंचजायते~॥ ९ ॥	10
+T	यः	यःwho	यः81
+T	सर्वज्ञः	सर्व-ज्ञःall-knowing	सर्व2113ज्ञः1385
+T	सर्वविद्यस्य	सर्व-वित्all-knowingयस्यwhose	सर्व2113वित्1336यस्य281
+T	ज्ञानमयं	ज्ञान-मयम्knowledge-made of	ज्ञान270मयम्1043
+T	तपः	तपःausterity	तपः321
+T	तस्मादेतद्ब्रह्म	तस्मात्from himएतत्thisब्रह्मBrahman	तस्मात्440एतत्93ब्रह्म34
+T	नाम	नामcharacteristic mark	नाम387
+T	रूपमन्नं	रूपम्formअन्नम्food	रूपम्325अन्नम्352
+T	च	चand	च52
+T	जायते	जायतेis born	जायते656
+V	mundaka	2.1		This is the truth:  -  The works which the sages (kavi) saw in the sacred sayings (mantra, i.e. Vedic hymns) Are manifoldly spread forth in the triad [of the Vedas]. Follow them (âcaratha) constantly, ye lovers of truth (satya-kâma)! This is your path to the world of good deeds.		तदेतत्सत्यंमन्त्रेषुकर्माणिकवयोयान्यपश्यंस्तानित्रेतायांबहुधासंततानि~।तान्याचरथनियतंसत्यकामाएषवःपन्थाःसुकृतस्यलोके~॥ १ ॥	17
+T	तदेतत्	तत्thatएतत्this	तत्90एतत्93
+T	सत्यं	सत्यम्truth	सत्यम्318
+T	मन्त्रेषु	मन्त्रेषुin hymns	मन्त्रेषु84459
+T	कर्माणि	कर्माणिactions	कर्माणि11620
+T	कवयो	कवयःseers	कवयः7339
+T	यान्यपश्यंस्तानि	यानिwhichअपश्यन्sawतानिthose	यानि941अपश्यन्9734तानि1400
+T	त्रेतायां	त्रेतायाम्in the three Vedas	त्रेतायाम्32369
+T	बहुधा	बहुधाin many ways	बहुधा448
+T	संततानि	संततानिstretched along	संततानि129516
+T	तान्याचरथ	तानिthoseआचरथyou perform	तानि940आचरथ55315
+T	नियतं	नियतम्constantly	नियतम्4216
+T	सत्यकामा	सत्य-कामाःtruth-desires	सत्य2265कामाः717
+T	एष	एषthis	एष83
+T	वः	वःyour	वः9186
+T	पन्थाः	पन्थाःpath	पन्थाः1153
+T	सुकृतस्य	सुकृतस्यof good deed	सुकृतस्य52192
+T	लोके	लोकेin world	लोके4211
+V	mundaka	2.2		When the flame flickers, After the oblation fire has been kindled, Then, between the two portions of melted butter, his oblations One should throw - an offering made with faith (shraddhâ).		यदालेलायतेह्यर्चिःसमिद्धेहव्यवाहने~।तदाऽऽज्यभागावन्तरेणाऽऽहुतीःप्रतिपादयेत्~॥ २ ॥	7
+T	यदा	यदाwhen	यदा574
+T	लेलायते	लेलायतेflickers	लेलायते6477
+T	ह्यर्चिः	हिforअर्चिःray of light	हि05अर्चिः3119
+T	समिद्धे	समिद्धेkindled	समिद्धे126527
+T	हव्यवाहने	हव्यवाहनेin fire	हव्यवाहने42546
+T	तदाऽऽज्यभागावन्तरेणाऽऽहुतीः	तदाthenआज्यभागौthe butter portionsesअन्तरेणbetweenआहुतीःoblations	तदा4101आज्यभागौ114316अन्तरेण4267आहुतीः6679
+T	प्रतिपादयेत्	प्रतिपादयेत्should offer	प्रतिपादयेत्95432
+V	mundaka	2.3		If one's Agnihotra sacrifice is not followed by the sacrifice of the new moon and of the full moon, by the four-months sacrifice, by the harvest sacrifice, if it is unattended by guests, or not offered at all, or without the ceremony to all the gods, or not according to rule, it destroys his seven worlds.		यस्याग्निहोत्रमदर्शमपौर्णमासमचातुर्मास्यमनाग्रयणमतिथिवर्जितंच~।अहुतमवैश्वदेवमविधिनाहुतमासप्तमांस्तस्यलोकान्हिनस्ति~॥ ३ ॥	6
+T	यस्याग्निहोत्रमदर्शमपौर्णमासमचातुर्मास्यमनाग्रयणमतिथिवर्जितं	यस्यwhoseअग्निहोत्रम्oblation to Agniअदर्शम्not new-moon riteअपौर्णमासम्not full moon sacrificeअचातुर्मास्यम्not four-month riteअनाग्रयणम्not first-fruits riteअतिथि-वर्जितम्guest-avoided	यस्य281अग्निहोत्रम्3270अ18not7दर्शम्3372अ18not7पौर्णमासम्3427अ18not7चातुर्मास्यम्3355अन्18not7आग्रयणम्3314अतिथि2202वर्जितम्22483
+T	च	चand	च52
+T	अहुतमवैश्वदेवमविधिना	अहुतम्not offeredअवैश्वदेवम्not offering to all the godsअविधिनाwith disregard of rule	अ18not7हुतम्2298अ18not7वैश्वदेवम्3499अविधिना83308
+T	हुतमासप्तमांस्तस्य	हुतम्offeredआup toसप्तमान्seventhतस्यhis	हुतम्2298आ130198सप्तमान्100525तस्य280
+T	लोकान्	लोकान्worlds	लोकान्5011
+T	हिनस्ति	हिनस्तिinjures	हिनस्ति6548
+V	mundaka	2.4		The Black (kâlî), and the Terrible, and the Swift-as-Thought, The Very-red, and the Very-smoky-colored, The Scintillating, and the All-formed, divine one, Are the seven so-called flickering tongues [of flame].	A variant reading is vishva-ruci, 'All-gleaming.'Cf. 'the seven-rayed Fire' in RV. 1.146.1. Seven was an early sacrosanct number.	कालीकरालीचमनोजवाचसुलोहितायाचसुधूम्रवर्णा~।स्फुलिङ्गिनीविश्वरुचीचदेवीलेलायमानाइतिसप्तजिह्वाः~॥ ४ ॥	17
+T	काली	कालीKali, the black one	काली19214
+T	कराली	करालीKarali, the terrible	कराली19246
+T	च	चand	च52
+T	मनोजवा	मनोजवाManojava, swift as thought	मनोजवा19240
+T	च	चand	च52
+T	सुलोहिता	सुलोहिताSulohita, the very red	सुलोहिता1971
+T	या	याwho	या531
+T	च	चand	च52
+T	सुधूम्रवर्णा	सुधूम्रवर्णाSudhumravarna, smoke-coloured	सुधूम्रवर्णा19241
+T	स्फुलिङ्गिनी	स्फुलिङ्गिनीSphulingini, the sparkling	स्फुलिङ्गिनी19242
+T	विश्वरुची	विश्वरुचीVishvaruci, all-shining	विश्वरुची1971
+T	च	चand	च52
+T	देवी	देवीfemale deity	देवी19201
+T	लेलायमाना	लेलायमानाflickering	लेलायमाना1971
+T	इति	इतिthus	इति019
+T	सप्त	सप्तseven	सप्त6027
+T	जिह्वाः	जिह्वाःtongues	जिह्वाः15360
+mundaka-v01.txt	171
+64 1869 3907 5961 7771 9772 11701 13929 16439 18408 20569 22094
+V	mundaka	2.5	Rewards of ceremonial observances.	If one performs sacrifices when these are shining, Offering the oblations at the proper time, too, These (flames) as rays of the sun lead him To where is resident the one lord (pati) of the gods.		एतेषुयश्चरतेभ्राजमानेषुयथाकालंचाहुतयोह्याददायन्~।तंनयन्त्येताःसूर्यस्यरश्मयोयत्रदेवानांपतिरेकोऽधिवासः~॥ ५ ॥	13
+T	एतेषु	एतेषुin these	एतेषु713
+T	यश्चरते	यःwhoचरतेmoves	यः81चरते633
+T	भ्राजमानेषु	भ्राजमानेषुshining	भ्राजमानेषु90456
+T	यथाकालं	यथाकालम्according to the time	यथाकालम्4206
+T	चाहुतयो	चandआहुतयःoblations	च52आहुतयः1579
+T	ह्याददायन्	हिforआददायन्taking	हि05आददायन्61318
+T	तं	तम्him	तम्230
+T	नयन्त्येताः	नयन्तिleadएताःthese	नयन्ति11152एताः703
+T	सूर्यस्य	सूर्यस्यof sun	सूर्यस्य5837
+T	रश्मयो	रश्मयःrays	रश्मयः7169
+T	यत्र	यत्रwhere	यत्र523
+T	देवानां	देवानाम्of gods	देवानाम्8241
+T	पतिरेकोऽधिवासः	पतिःlordएकःoneअधिवासःdwelling	पतिः1398एकः122130अधिवासः1282
+V	mundaka	2.6		Saying to him "Come! Come!" the splendid offerings Carry the sacrificer with the rays of the sun, Addressing pleasant speech, praising, and saying: "This is your meritorious (punya) Brahma-world, gained by good works."		एह्येहीतितमाहुतयःसुवर्चसःसूर्यस्यरश्मिभिर्यजमानंवहन्ति~।प्रियांवाचमभिवदन्त्योऽर्चयन्त्यएषवःपुण्यःसुकृतोब्रह्मलोकः~॥ ६ ॥	13
+T	एह्येहीति	एहिcome near!एहिcome near!इतिthus	एहि56129एहि56129इति019
+T	तमाहुतयः	तम्himआहुतयःoblations	तम्230आहुतयः1579
+T	सुवर्चसः	सुwellवर्चसःradiances	सु428वर्चसः15482
+T	सूर्यस्य	सूर्यस्यof sun	सूर्यस्य5837
+T	रश्मिभिर्यजमानं	रश्मिभिःwith raysयजमानम्sacrificing	रश्मिभिः38169यजमानम्89166
+T	वहन्ति	वहन्तिcarry	वहन्ति11485
+T	प्रियां	प्रियाम्dear	प्रियाम्65446
+T	वाचमभिवदन्त्योऽर्चयन्त्य	वाचम्speechअभिवदन्त्यःaddressingअर्चयन्त्यःvenerating	वाचम्3492अभिवदन्त्यः61301अर्चयन्त्यः61118
+T	एष	एषthis	एष83
+T	वः	वःyour	वः9186
+T	पुण्यः	पुण्यःmerit	पुण्यः13421
+T	सुकृतो	सुwellकृतःmaking	सु428कृतः73344
+T	ब्रह्मलोकः	ब्रह्म-लोकःBrahman-world	ब्रह्म289लोकः111
+V	mundaka	2.7	Sacrificial forms ineffective against rebirth.	Unsafe boats, however, are these sacrificial forms, The eighteen, in which is expressed the lower work. The fools who approve that as the better, Go again to old age and death.	That is, the four Vedas, each including Samhitâ, Brâhmana, and Sûtra, and in addition the six Vedângas which are enumerated at Mund. 1.1.5.	प्लवाह्येतेअदृढायज्ञरूपाअष्टादशोक्तमवरंयेषुकर्म~।एतच्छ्रेयोयेऽभिनन्दन्तिमूढाजरामृत्युंतेपुनरेवापियन्ति~॥ ७ ॥	14
+T	प्लवा	प्लवाःboats	प्लवाः7447
+T	ह्येते	हिforएतेthese	हि05एते173
+T	अदृढा	अदृढाःunsafe	अदृढाः14277
+T	यज्ञरूपा	यज्ञ-रूपाःsacrifice-forms	यज्ञ2268रूपाः725
+T	अष्टादशोक्तमवरं	अष्टादशeighteenउक्तम्saidअवरम्below	अष्टादश60310उक्तम्2244अवरम्10307
+T	येषु	येषुin whom	येषु711
+T	कर्म	कर्मaction	कर्म320
+T	एतच्छ्रेयो	एतत्thisश्रेयःthe good	एतत्163श्रेयः25515
+T	येऽभिनन्दन्ति	येwhoअभिनन्दन्तिdelight in	ये171अभिनन्दन्ति11298
+T	मूढा	मूढाःdeluded	मूढाः3191
+T	जरामृत्युं	जरा-मृत्युम्old age-death	जरा2253मृत्युम्12463
+T	ते	तेthey	ते170
+T	पुनरेवापि	पुनःagainएवindeedअपिalso	पुनः4423एव09अपि046
+T	यन्ति	यन्तिgo	यन्ति11124
+V	mundaka	2.8	The consequences of ignorance.	Those abiding in the midst of ignorance, Self-wise, thinking themselves learned, Hard smitten, go around deluded, Like blind men led by one who is himself blind.	With slight variation = Katha 2.5. and Maitri 7.9.	अविद्यायामन्तरेवर्तमानाःस्वयंधीराःपण्डितंमन्यमानाः~।जङ्घन्यमानाःपरियन्तिमूढाअन्धेनैवनीयमानायथान्धाः~॥ ८ ॥	12
+T	अविद्यायामन्तरे	अविद्यायाम्in ignoranceअन्तरेin inner	अविद्यायाम्32121अन्तरे30288
+T	वर्तमानाः	वर्तमानाःliving	वर्तमानाः39180
+T	स्वयं	स्वयम्oneself	स्वयम्4106
+T	धीराः	धीराःwise	धीराः14381
+T	पण्डितं	पण्डितम्learned	पण्डितम्12397
+T	मन्यमानाः	मन्यमानाःbeing thought	मन्यमानाः3990
+T	जङ्घन्यमानाः	जङ्घन्यमानाःbeing staggered about	जङ्घन्यमानाः39359
+T	परियन्ति	परियन्तिgo about	परियन्ति11407
+T	मूढा	मूढाःdeluded	मूढाः3191
+T	अन्धेनैव	अन्धेनblindएवindeed	अन्धेन74116एव09
+T	नीयमाना	नीयमानाःbeing led	नीयमानाः39152
+T	यथान्धाः	यथाasअन्धाःblind	यथा029अन्धाः14116
+V	mundaka	2.9		Manifoldly living in ignorance, They think to themselves, childishly: "We have accomplished our aim!" Since doers of deeds (karmin) do not understand, because of passion (râga), Therefore, when their worlds are exhausted, they sink down wretched.		अविद्यायांबहुधावर्तमानावयंकृतार्थाइत्यभिमन्यन्तिबालाः~।यत्कर्मिणोनप्रवेदयन्तिरागात्तेनातुराःक्षीणलोकाश्च्यवन्ते~॥ ९ ॥	14
+T	अविद्यायां	अविद्यायाम्in ignorance	अविद्यायाम्32121
+T	बहुधा	बहुधाin many ways	बहुधा448
+T	वर्तमाना	वर्तमानाःliving	वर्तमानाः39180
+T	वयं	वयम्we	वयम्141457
+T	कृतार्था	कृतार्थाःone who has attained an	कृतार्थाः14343
+T	इत्यभिमन्यन्ति	इतिthusअभिमन्यन्तिthink	इति019अभिमन्यन्ति11299
+T	बालाः	बालाःchildren	बालाः7448
+T	यत्	यत्strive	यत्5209
+T	कर्मिणो	कर्मिणःmen of ritual	कर्मिणः14336
+T	न	नnot	न010
+T	प्रवेदयन्ति	प्रवेदयन्तिknow	प्रवेदयन्ति11441
+T	रागात्	रागात्from passion	रागात्41170
+T	तेनातुराः	तेनthereforeआतुराःsuffering	तेन4261आतुराः14317
+T	क्षीणलोकाश्च्यवन्ते	क्षीण-लोकाःdestroyed-worldsच्यवन्तेfall	क्षीण2481लोकाः711च्यवन्ते11356
+V	mundaka	2.10		Thinking sacrifice and merit is the chiefest thing, Naught better do they know - deluded! Having had enjoyment on the top of the heaven won by good works, They re-enter this world, or a lower.		इष्टापूर्तंमन्यमानावरिष्ठंनान्यच्छ्रेयोवेदयन्तेप्रमूढाः~।नाकस्यपृष्ठेतेसुकृतेऽनुभूत्वेमंलोकंहीनतरंवाविशन्ति~॥ १० ॥	14
+T	इष्टापूर्तं	इष्टापूर्तम्sacrifice and good works	इष्टापूर्तम्25325
+T	मन्यमाना	मन्यमानाःbeing thought	मन्यमानाः3990
+T	वरिष्ठं	वरिष्ठम्best	वरिष्ठम्2964
+T	नान्यच्छ्रेयो	नाnotअन्यत्otherश्रेयःthe good	ना060अन्यत्1631श्रेयः29514
+T	वेदयन्ते	वेदयन्तेfeel	वेदयन्ते11498
+T	प्रमूढाः	प्रमूढाःbecome bewildered	प्रमूढाः31435
+T	नाकस्य	नाकस्यof heaven	नाकस्य58383
+T	पृष्ठे	पृष्ठेin top	पृष्ठे30426
+T	ते	तेthey	ते170
+T	सुकृतेऽनुभूत्वेमं	सुकृतेin good deedअनुभूत्वाhaving enjoyedइमम्this	सुकृते30192अनुभूत्वा33286इमम्2314
+T	लोकं	लोकम्world	लोकम्1211
+T	हीनतरं	हीनतरम्lower	हीनतरम्37550
+T	वा	वाor	वा568
+T	विशन्ति	विशन्तिenter	विशन्ति11177
+V	mundaka	2.11	But unstriving, retiring knowers, without sacrifice, reach the eternal Person.	They who practise austerity (tapas) and faith (shraddhâ) in the forest, The peaceful (shânta) knowers who live on alms, Depart passionless (vi-râga) through the door of the sun, To where is that immortal Person (Purusha), e'en the imperishable Spirit (Âtman).		तपःश्रद्धेयेह्युपवसन्त्यरण्येशान्ताविद्वांसोभैक्ष्यचर्यांचरन्तः~।सूर्यद्वारेणतेविरजाःप्रयान्तियत्रामृतःसपुरुषोह्यव्ययात्मा~॥ ११ ॥	15
+T	तपःश्रद्धे	तपः-श्रद्धेausterity-faiths	तपः221श्रद्धे110512
+T	ये	येwho	ये171
+T	ह्युपवसन्त्यरण्ये	हिforउपवसन्तिliveअरण्येin foreign	हि05उपवसन्ति11326अरण्ये30305
+T	शान्ता	शान्ताःcalm	शान्ताः31503
+T	विद्वांसो	विद्वांसःknown	विद्वांसः318
+T	भैक्ष्यचर्यां	भैक्ष-चर्याम्alms-life	भैक्ष2210चर्याम्34354
+T	चरन्तः	चरन्तःmoving	चरन्तः3933
+T	सूर्यद्वारेण	सूर्य-द्वारेणwith sun-gate	सूर्य2259द्वारेण20379
+T	ते	तेthey	ते170
+T	विरजाः	विरजाःstainless	विरजाः14175
+T	प्रयान्ति	प्रयान्तिgo	प्रयान्ति11436
+T	यत्रामृतः	यत्रwhereअमृतःimmortal	यत्र523अमृतः1340
+T	स	सhe	स80
+T	पुरुषो	पुरुषःperson	पुरुषः116
+T	ह्यव्ययात्मा	हिforअव्यय-आत्माimperishable-self	हि05अव्यय40244आत्मा16
+V	mundaka	2.12	This knowledge of Brahma to be sought properly from a qualified teacher.	Having scrutinized the worlds that are built up by work, a Brahman Should arrive at indifference. The [world] that was not made is not [won] by what is done. For the sake of this knowledge let him go, fuel in hand, To a spiritual teacher (guru) who is learned in the scriptures and established on Brahma.	Cf. 'the uncreated Brahma-world,' Chând. 8.13.The token of pupilship.	परीक्ष्यलोकान्कर्मचितान्ब्राह्मणोनिर्वेदमायान्नास्त्यकृतःकृतेन~।तद्विज्ञानार्थंसगुरुमेवाभिगच्छेत्समित्पाणिःश्रोत्रियंब्रह्मनिष्ठम्~॥ १२ ॥	12
+T	परीक्ष्य	परीक्ष्यhaving examined	परीक्ष्य33408
+T	लोकान्	लोकान्worlds	लोकान्5011
+T	कर्मचितान्	कर्म-चितान्action-built	कर्म220चितान्124137
+T	ब्राह्मणो	ब्राह्मणःbrahmin	ब्राह्मणः1449
+T	निर्वेदमायान्नास्त्यकृतः	निर्वेदम्disgustआयात्came nearनnotअस्तिisअकृतःnot done	निर्वेदम्12392आयात्26321न010अस्ति653अ18not7कृतः27133
+T	कृतेन	कृतेनdone	कृतेन88133
+T	तद्विज्ञानार्थं	तद्-विज्ञान-अर्थम्that-understanding-object	तत्210विज्ञान272अर्थम्12120
+T	स	सhe	स80
+T	गुरुमेवाभिगच्छेत्	गुरुम्teacherएवindeedअभिगच्छेत्should approach	गुरुम्12350एव09अभिगच्छेत्57295
+T	समित्पाणिः	समिध्-पाणिःfuel-hand	समिध्2224पाणिः1413
+T	श्रोत्रियं	श्रोत्रियम्versed in the Veda	श्रोत्रियम्12185
+T	ब्रह्मनिष्ठम्	ब्रह्म-निष्ठम्Brahman-established in	ब्रह्म24निष्ठम्12151
+V	mundaka	2.13		Such a knowing [teacher], unto one who has approached properly, Whose thought is tranquilized, who has reached peace, Teaches in its very truth that knowledge of Brahma Whereby one knows the Imperishable, the Person, the True.		तस्मैसविद्वानुपसन्नायसम्यक्प्रशान्तचित्तायशमान्विताय~।येनाक्षरंपुरुषंवेदसत्यंप्रोवाचतांतत्त्वतोब्रह्मविद्याम्~॥ १३ ॥	14
+T	तस्मै	तस्मैfor him	तस्मै930
+T	स	सhe	स80
+T	विद्वानुपसन्नाय	विद्वान्knownउपसन्नायapproached	विद्वान्278उपसन्नाय125126
+T	सम्यक्	सम्यक्rightly	सम्यक्4105
+T	प्रशान्तचित्ताय	प्रशान्त-चित्तायfor become calm-mind	प्रशान्त24159चित्ताय35138
+T	शमान्विताय	शम-अन्वितायcalm-endowed with	शम2264अन्विताय101291
+T	येनाक्षरं	येनby whichअक्षरम्imperishable	येन1391अक्षरम्3775
+T	पुरुषं	पुरुषम्person	पुरुषम्1216
+T	वेद	वेदknew	वेद268
+T	सत्यं	सत्यम्truth	सत्यम्37187
+T	प्रोवाच	प्रोवाचdeclared	प्रोवाच26438
+T	तां	ताम्her	ताम्620
+T	तत्त्वतो	तत्त्वतःfrom reality	तत्त्वतः36364
+T	ब्रह्मविद्याम्	ब्रह्म-विद्याम्Brahman-knowledge	ब्रह्म24विद्याम्3445
+V	mundaka	3.1	The Imperishable, the source and the goal of all beings.	This is the truth:  -  As, from a well-blazing fire, sparks By the thousand issue forth of like form, So from the Imperishable, my friend, beings manifold Are produced, and thither also go.		तदेतत्सत्यंयथासुदीप्तात्पावकाद्विस्फुलिङ्गाःसहस्रशःप्रभवन्तेसरूपाः~।तथाऽक्षराद्विविधाःसोम्यभावाःप्रजायन्तेतत्रचैवापियन्ति~॥ १ ॥	15
+T	तदेतत्	तत्thatएतत्this	तत्90एतत्93
+T	सत्यं	सत्यम्truth	सत्यम्318
+T	यथा	यथाas	यथा029
+T	सुदीप्तात्	सुwellदीप्तात्blazed	सु428दीप्तात्123376
+T	पावकाद्विस्फुलिङ्गाः	पावकात्from fireविस्फुलिङ्गाःsparks	पावकात्41418विस्फुलिङ्गाः7spark494
+T	सहस्रशः	सहस्रशःby thousands	सहस्रशः4533
+T	प्रभवन्ते	प्रभवन्तेcome forth	प्रभवन्ते11158
+T	सरूपाः	सरूपाःof like form	सरूपाः14identical530
+T	तथाऽक्षराद्विविधाः	तथाlikewiseअक्षरात्from imperishableविविधाःvarious	तथा469अक्षरात्3651विविधाः14493
+T	सोम्य	सोम्यO dear one	सोम्य4750
+T	भावाः	भावाःbeings	भावाः7451
+T	प्रजायन्ते	प्रजायन्तेare born	प्रजायन्ते11429
+T	तत्र	तत्रthere	तत्र438
+T	चैवापि	चandएवindeedअपिalso	च52एव09अपि046
+T	यन्ति	यन्तिgo	यन्ति11124
+V	mundaka	3.2	The supreme Person.	Heavenly (divya), formless (a-mûrtta) is the Person (Purusha). He is without and within, unborn, Breathless (a-prâna), mindless (a-manas), pure (shubhra), Higher than the high Imperishable.		दिव्योह्यमूर्तःपुरुषःसबाह्याभ्यन्तरोह्यजः~।अप्राणोह्यमनाःशुभ्रोह्यक्षरात्परतःपरः~॥ २ ॥	12
+T	दिव्यो	दिव्यःdivine	दिव्यः1358
+T	ह्यमूर्तः	हिforअमूर्तःformless	हि05अमूर्तः13303
+T	पुरुषः	पुरुषःperson	पुरुषः116
+T	स	सhe	स80
+T	बाह्याभ्यन्तरो	बाह्य-अभ्यन्तरःbeing outside-inner	बाह्य40213अभ्यन्तरः13302
+T	ह्यजः	हिforअजःunborn	हि05अजः13272
+T	अप्राणो	अप्राणःnot breath	अ18not7प्राणः115
+T	ह्यमनाः	हिforअमनाःnot mind	हि05अ18not7मनाः124
+T	शुभ्रो	शुभ्रःradiant	शुभ्रः1366
+T	ह्यक्षरात्	हिforअक्षरात्from imperishable	हि05अक्षरात्3651
+T	परतः	परतःbeyond	परतः4401
+T	परः	परःsupreme	परः822
+V	mundaka	3.3	The source of the human person and of the cosmic elements.	From Him is produced breath (prâna), Mind (manas), and all the senses (indriya), Space (kha), wind, light, water, And earth, the supporter of all.		एतस्माज्जायतेप्राणोमनःसर्वेन्द्रियाणिच~।खंवायुर्ज्योतिरापःपृथिवीविश्वस्यधारिणी~॥ ३ ॥	10
+T	एतस्माज्जायते	एतस्मात्from thisजायतेis born	एतस्मात्443जायते656
+T	प्राणो	प्राणःbreath	प्राणः115
+T	मनः	मनःmind	मनः324
+T	सर्वेन्द्रियाणि	सर्व-इन्द्रियाणिall-senses	सर्व2113इन्द्रियाणि45324
+T	च	चand	च52
+T	खं	खम्space	खम्3348
+T	वायुर्ज्योतिरापः	वायुःwindज्योतिःlightआपःwaters	वायुः1173ज्योतिः357आपः15293
+T	पृथिवी	पृथिवीearth	पृथिवी1973
+T	विश्वस्य	विश्वस्यall	विश्वस्य7726
+T	धारिणी	धारिणीupholder	धारिणी99380
+mundaka-v02.txt	172
+59 2271 4244 6279 8250 10787 12674 14479 16748 19116 21307
+V	mundaka	3.4	The macrocosmic Person.	Fire is His head; His eyes, the moon and sun; The regions of space, His ears; His voice, the revealed Vedas; Wind, His breath (prâna); His heart, the whole world. Out of His feet, The earth. Truly, He is the Inner Soul (Âtman) of all.		अग्नीर्मूर्धाचक्षुषीचन्द्रसूर्यौदिशःश्रोत्रेवाग्विवृताश्चवेदाः~।वायुःप्राणोहृदयंविश्वमस्यपद्भ्यांपृथिवीह्येषसर्वभूतान्तरात्मा~॥ ४ ॥	16
+T	अग्नीर्मूर्धा	अग्निःfireमूर्धाcrown of the head	अग्निः176मूर्धा1462
+T	चक्षुषी	चक्षुषीeyes	चक्षुषी8684
+T	चन्द्रसूर्यौ	चन्द्र-सूर्यौmoon-suns	चन्द्र2110सूर्यौ5137
+T	दिशः	दिशःdirections	दिशः15374
+T	श्रोत्रे	श्रोत्रेorgans of hearing	श्रोत्रे86184
+T	वाग्	वाच्speech	वाच्19107
+T	विवृताश्च	विवृताःuncoveredचand	विवृताः31176च52
+T	वेदाः	वेदाःVedas	वेदाः7497
+T	वायुः	वायुःwind	वायुः1173
+T	प्राणो	प्राणःbreath	प्राणः115
+T	हृदयं	हृदयम्heart	हृदयम्3196
+T	विश्वमस्य	विश्वम्allअस्यof this	विश्वम्1026अस्य2814
+T	पद्भ्यां	पद्भ्याम्with feet	पद्भ्याम्115400
+T	पृथिवी	पृथिवीearth	पृथिवी1973
+T	ह्येष	हिforएषthis	हि05एष83
+T	सर्वभूतान्तरात्मा	सर्व-भूत-अन्तरात्माall-being-soul	सर्व2113भूत2108अन्तरात्मा1114
+V	mundaka	3.5	The source of the world and of the individual.	From Him [proceeds] fire, whose fuel is the sun; From the moon (Soma), rain; herbs, on the earth. The male pours seed in the female. Many creatures are produced from the Person (Purusha).		तस्मादग्निःसमिधोयस्यसूर्यःसोमात्पर्जन्यओषधयःपृथिव्याम्~।पुमान्रेतःसिञ्चतियोषितायांबह्वीःप्रजाःपुरुषात्संप्रसूताः~॥ ५ ॥	16
+T	तस्मादग्निः	तस्मात्from himअग्निःfire	तस्मात्440अग्निः176
+T	समिधो	समिधःfuels	समिधः15189
+T	यस्य	यस्यwhose	यस्य281
+T	सूर्यः	सूर्यःsun	सूर्यः137
+T	सोमात्	सोमात्from Soma	सोमात्41194
+T	पर्जन्य	पर्जन्यःrain-god	पर्जन्यः1409
+T	ओषधयः	ओषधयःherbs	ओषधयः1580
+T	पृथिव्याम्	पृथिव्याम्in earth	पृथिव्याम्32155
+T	पुमान्	पुमान्man	पुमान्1420
+T	रेतः	रेतःseed	रेतः25476
+T	सिञ्चति	सिञ्चतिpours	सिञ्चति6538
+T	योषितायां	योषितायाम्in woman	योषितायाम्32woman473
+T	बह्वीः	बह्वीःmany	बह्वीः98161
+T	प्रजाः	प्रजाःoffsprings	प्रजाः1588
+T	पुरुषात्	पुरुषात्from person	पुरुषात्4116
+T	संप्रसूताः	सम्प्रसूताःcome forth	सम्प्रसूताः67191
+V	mundaka	3.6	The source of all religious rites.	From Him the Rig Verses, the Saman Chant, the sacrificial formulas (yajus), the initiation rite (dîkshâ). And all the sacrifices, ceremonies, and sacrificial gifts (dakshinâ), The year too, and the sacrificer, the worlds Where the moon (Soma) shines brightly, and where the sun.	That is, the world of the fathers, and the world of the gods, respectively; described in Chând. 5.10.	तस्मादृचःसामयजूंषिदीक्षायज्ञाश्चसर्वेक्रतवोदक्षिणाश्च~।संवत्सरश्चयजमानश्चलोकाःसोमोयत्रपवतेयत्रसूर्यः~॥ ६ ॥	16
+T	तस्मादृचः	तस्मात्from himऋचःverses	तस्मात्440ऋचः15128
+T	साम	सामSaman chant	साम3535
+T	यजूंषि	यजूंषिYajus formulas	यजूंषि45466
+T	दीक्षा	दीक्षाःconsecrations	दीक्षाः15375
+T	यज्ञाश्च	यज्ञाःsacrificesचand	यज्ञाः7467च52
+T	सर्वे	सर्वेall	सर्वे1712
+T	क्रतवो	क्रतवःwills	क्रतवः7346
+T	दक्षिणाश्च	दक्षिणाःsacrificial giftsचand	दक्षिणाः15371च52
+T	संवत्सरश्च	संवत्सरःfull yearचand	संवत्सरः1518च52
+T	यजमानश्च	यजमानःsacrificingचand	यजमानः43166च52
+T	लोकाः	लोकाःworlds	लोकाः711
+T	सोमो	सोमःSoma	सोमः1194
+T	यत्र	यत्रwhere	यत्र523
+T	पवते	पवतेpurifies	पवते6425
+T	यत्र	यत्रwhere	यत्र523
+T	सूर्यः	सूर्यःsun	सूर्यः137
+V	mundaka	3.7	The source of all forms of existence.	From Him, too, gods are manifoldly produced, The celestials (Sâdhyas), men, cattle, birds, The in-breath and the out-breath (prânâpânau), rice and barley, austerity (tapas), Faith (shraddhâ), truth, chastity, and the law (vidhi).		तस्माच्चदेवाबहुधासंप्रसूताःसाध्यामनुष्याःपशवोवयांसि~।प्राणापानौव्रीहियवौतपश्चश्रद्धसत्यंब्रह्मचर्यंविधिश्च~॥ ७ ॥	15
+T	तस्माच्च	तस्मात्from himचand	तस्मात्440च52
+T	देवा	देवाःgods	देवाः741
+T	बहुधा	बहुधाin many ways	बहुधा448
+T	संप्रसूताः	सम्प्रसूताःcome forth	सम्प्रसूताः31191
+T	साध्या	साध्याःthe Sadhyass	साध्याः7534
+T	मनुष्याः	मनुष्याःhumans	मनुष्याः7458
+T	पशवो	पशवःanimals	पशवः7411
+T	वयांसि	वयांसिbirds	वयांसि45480
+T	प्राणापानौ	प्राण-अपानौbreath-out-breaths	प्राण2109अपानौ51292
+T	व्रीहियवौ	व्रीहि-यवौrice-barleys	व्रीहि2250यवौ51469
+T	तपश्च	तपःausterityचand	तपः321च52
+T	श्रद्ध	श्रद्धाfaith	श्रद्धा19222
+T	सत्यं	सत्यम्truth	सत्यम्318
+T	ब्रह्मचर्यं	ब्रह्मचर्यम्chaste study	ब्रह्मचर्यम्3162
+T	विधिश्च	विधिःruleचand	विधिः1489च52
+V	mundaka	3.8	The source of the activity of the senses.	From Him come forth the seven life-breaths (prâna), The seven flames, their fuel, the seven oblations, These seven worlds, wherein do move The life-breaths that dwell in the secret place [of the heart], placed seven and seven.	Shankara explains these seven prâna as the seven organs of sense in the head (i. e. two eyes, two ears, two nostrils, and the mouth). They are compared to seven different sacrificial oblations. The enlightenments produced by their activity are the flames of the sacrifice; the objects which supply their action, the fuel. Each sense moves in an appropriate world of its own; but they are all co-ordinated by the mind (manas), which is located in the heart. These same seven flames are probably referred to in Prashna 3.5, end. Compare the seven flames of the regular sacrifices named at Mund. 1.2.4.	सप्तप्राणाःप्रभवन्तितस्मात्सप्तार्चिषःसमिधःसप्तहोमाः~।सप्तइमेलोकायेषुचरन्तिप्राणागुहाशयानिहिताःसप्तसप्त~॥ ८ ॥	18
+T	सप्त	सप्तseven	सप्त6027
+T	प्राणाः	प्राणाःbreaths	प्राणाः715
+T	प्रभवन्ति	प्रभवन्तिcome forth	प्रभवन्ति11158
+T	तस्मात्	तस्मात्from him	तस्मात्440
+T	सप्तार्चिषः	सप्त-अर्चिषःseven-rays of light	सप्त7927अर्चिषः15119
+T	समिधः	समिधःfuels	समिधः15189
+T	सप्त	सप्तseven	सप्त5927
+T	होमाः	होमाःoblations	होमाः7551
+T	सप्त	सप्तseven	सप्त5927
+T	इमे	इमेthese	इमे1714
+T	लोका	लोकाःworlds	लोकाः711
+T	येषु	येषुin whom	येषु711
+T	चरन्ति	चरन्तिmove	चरन्ति1133
+T	प्राणा	प्राणाःbreaths	प्राणाः715
+T	गुहाशया	गुहा-शयाःsecret place-lying	गुहा267शयाः14504
+T	निहिताः	निहिताःput	निहिताः3142
+T	सप्त	सप्तseven	सप्त5927
+T	सप्त	सप्तseven	सप्त5927
+V	mundaka	3.9	The source of the world - the Inner Soul of things.	From Him, the seas and the mountains all. From Him roll rivers of every kind. And from Him all herbs, the essence, too, Whereby that Inner Soul (antarâtman) dwells in beings.		अतःसमुद्रागिरयश्चसर्वेऽस्मात्स्यन्दन्तेसिन्धवःसर्वरूपाः~।अतश्चसर्वाओषधयोरसश्चयेनैषभूतैस्तिष्ठतेह्यन्तरात्मा~॥ ९ ॥	14
+T	अतः	अतःhence	अतः4112
+T	समुद्रा	समुद्राःseas	समुद्राः7190
+T	गिरयश्च	गिरयःmountainsचand	गिरयः7349च52
+T	सर्वेऽस्मात्	सर्वेallअस्मात्from this	सर्वे1712अस्मात्4414
+T	स्यन्दन्ते	स्यन्दन्तेrun	स्यन्दन्ते11195
+T	सिन्धवः	सिन्धवःrivers	सिन्धवः7539
+T	सर्वरूपाः	सर्व-रूपाःall-forms	सर्व2113रूपाः725
+T	अतश्च	अतःhenceचand	अतः4112च52
+T	सर्वा	सर्वाःall	सर्वाः7012
+T	ओषधयो	ओषधयःherbs	ओषधयः1580
+T	रसश्च	रसःtasteचand	रसः1475च52
+T	येनैष	येनby whomएषthis	येन641एष83
+T	भूतैस्तिष्ठते	भूतैःwith beingsतिष्ठतेstands	भूतैः38164तिष्ठते6544
+T	ह्यन्तरात्मा	हिforअन्तरात्माsoul	हि05अन्तरात्मा1114
+V	mundaka	3.10	The pantheistic Person found in the heart.	The Person (Purusha) himself is everything here: Work (karman) and austerity (tapas) and Brahma, beyond death. He who knows That, set in the secret place [of the heart]  -  He here on earth, my friend, rends asunder the knot of ignorance.		पुरुषएवेदंविश्वंकर्मतपोब्रह्मपरामृतम्~।एतद्योवेदनिहितंगुहायांसोऽविद्याग्रन्थिंविकिरतीहसोम्य~॥ १० ॥	14
+T	पुरुष	पुरुषःperson	पुरुषः116
+T	एवेदं	एवाindeedइदम्this	एवा054इदम्930
+T	विश्वं	विश्वम्all	विश्वम्1026
+T	कर्म	कर्मaction	कर्म320
+T	तपो	तपःausterity	तपः321
+T	ब्रह्म	ब्रह्मBrahman	ब्रह्म34
+T	परामृतम्	पर-अमृतम्supreme-immortal	पर21103अमृतम्1040
+T	एतद्यो	एतत्thisयःwho	एतत्163यः81
+T	वेद	वेदknew	वेद268
+T	निहितं	निहितम्put	निहितम्12742
+T	गुहायां	गुहायाम्in secret place	गुहायाम्32136
+T	सोऽविद्याग्रन्थिं	सःheअविद्या-ग्रन्थिम्ignorance-knot	सः80अविद्या2232ग्रन्थिम्1282
+T	विकिरतीह	विकिरतिscattersइहhere	विकिरति6486इह439
+T	सोम्य	सोम्यO dear one	सोम्य4750
+V	mundaka	4.1		Manifest, [yet] hidden; called 'Moving-in-secret'; The great abode! Therein is placed that Which moves and breathes and winks. What that is, know as Being (sad) and Non-being (a-sad), As the object of desire, higher than understanding, As what is the best of creatures!		आविःसंनिहितंगुहाचरंनाममहत्पदमत्रैतत्समर्पितम्~।एजत्प्राणन्निमिषच्चयदेतज्जानथसदसद्वरेण्यंपरंविज्ञानाद्यद्वरिष्ठंप्रजानाम्~॥ १ ॥	12
+T	आविः	आविःmanifest	आविः4323
+T	संनिहितं	संनिहितम्placed	संनिहितम्22186
+T	गुहाचरं	गुहा-चरम्secret place-moving	गुहा267चरम्10353
+T	नाम	नामby name	नाम4215
+T	महत्पदमत्रैतत्	महत्greatपदम्abodeअत्रhereएतत्this	महत्10229पदम्3399अत्र4234एतत्93
+T	समर्पितम्	समर्पितम्fixed	समर्पितम्22526
+T	एजत्प्राणन्निमिषच्च	एजत्stirringप्राणत्breathing inनिमिषत्blinkingचand	एजत्69332प्राणत्69444निमिषत्69389च52
+T	यदेतज्जानथ	यत्whichएतत्thisजानथyou know	यत्91एतत्163जानथ55141
+T	सदसद्वरेण्यं	सत्-असत्been-not beingवरेण्यम्adorable	सत्2453अ18not7सत्13253वरेण्यम्29481
+T	परं	परम्supreme	परम्922
+T	विज्ञानाद्यद्वरिष्ठं	विज्ञानात्from understandingयत्whichवरिष्ठम्best	विज्ञानात्36174यत्91वरिष्ठम्1064
+T	प्रजानाम्	प्रजानाम्of offsprings	प्रजानाम्8088
+V	mundaka	4.2		That which is flaming, which is subtler than the subtle, On which the worlds are set, and their inhabitants  -  That is the imperishable Brahma. It is life (prâna), and It is speech and mind. That is the real. It is immortal. It is [a mark] to be penetrated. Penetrate It, my friend!		यदर्चिमद्यदणुभ्योऽणुचयस्मिंल्लोकानिहितालोकिनश्च~।तदेतदक्षरंब्रह्मसप्राणस्तदुवाङ्मनःतदेतत्सत्यंतदमृतंतद्वेद्धव्यंसोम्यविद्धि~॥ २ ॥	15
+T	यदर्चिमद्यदणुभ्योऽणु	यत्whichअर्चिमत्shiningयत्whichअणुभ्यःminuteअणुminute	यत्91अर्चिमत्10251यत्91अणुभ्यः104111अणु10223
+T	च	चand	च52
+T	यस्मिंल्लोका	यस्मिन्in whichलोकाःworlds	यस्मिन्541लोकाः711
+T	निहिता	निहिताःput	निहिताः3142
+T	लोकिनश्च	लोकिनःinhabitantचand	लोकिनः14478च52
+T	तदेतदक्षरं	तत्thatएतत्thisअक्षरम्imperishable	तत्90एतत्93अक्षरम्1075
+T	ब्रह्म	ब्रह्मBrahman	ब्रह्म34
+T	स	सhe	स80
+T	प्राणस्तदु	प्राणःbreathतत्thatउindeed	प्राणः115तत्90उ0203
+T	वाङ्मनः	वाच्speechमनःmind	वाच्19107मनः324
+T	तदेतत्सत्यं	तत्thatएतत्thisसत्यम्truth	तत्90एतत्93सत्यम्10187
+T	तदमृतं	तत्thatअमृतम्immortal	तत्90अमृतम्378
+T	तद्वेद्धव्यं	तत्thatवेद्धव्यम्to be hited	तत्160वेद्धव्यम्107181
+T	सोम्य	सोम्यO dear one	सोम्य4750
+T	विद्धि	विद्धिknow!	विद्धि568
+V	mundaka	4.3	A target to be penetrated by meditation on 'Om'.	Taking as a bow the great weapon of the Upanishad, One should put upon it an arrow sharpened by meditation. Stretching it with a thought directed to the essence of That, Penetrate that Imperishable as the mark, my friend.	With a double meaning, doubtless, in accordance with the great thought of metaphysical knowledge which is here being expounded. Besides being derivable from √vyadh, 'to penetrate,' viddhi means also 'know.'	धनुर्गृहीत्वौपनिषदंमहास्त्रंशरंह्युपासानिशितंसन्धयीत~।आयम्यतद्भावगतेनचेतसालक्ष्यंतदेवाक्षरंसोम्यविद्धि~॥ ३ ॥	13
+T	धनुर्गृहीत्वौपनिषदं	धनुःbowगृहीत्वाhaving graspedऔपनिषदम्of the Upanishads	धनुः25146गृहीत्वा3383औपनिषदम्29334
+T	महास्त्रं	महा-अस्त्रम्great-missile weapon	महा40460अस्त्रम्25312
+T	शरं	शरम्arrow	शरम्12182
+T	ह्युपासा	हिforउपासाmeditation	हि05उपासा2231
+T	निशितं	निशितम्sharpened	निशितम्87393
+T	सन्धयीत	संधयीतshould fit	संधयीत57517
+T	आयम्य	आयम्यhaving drawn	आयम्य33320
+T	तद्भावगतेन	तत्thatभाव-गतेनbeing-gone	तत्160भाव2211गतेन12855
+T	चेतसा	चेतसाwith mind	चेतसा20139
+T	लक्ष्यं	लक्ष्यम्target	लक्ष्यम्25171
+T	तदेवाक्षरं	तत्thatएवाindeedअक्षरम्imperishable	तत्160एवा054अक्षरम्2975
+T	सोम्य	सोम्यO dear one	सोम्य4750
+T	विद्धि	विद्धिknow!	विद्धि568
+V	mundaka	4.4		The mystic syllable Om (pranava) is the bow. The arrow is the soul (âtman). Brahma is said to be the mark (lakshya). By the undistracted man is It to be penetrated. One should come to be in It, as the arrow [in the mark].		प्रणवोधनुःशरोह्यात्माब्रह्मतल्लक्ष्यमुच्यते~।अप्रमत्तेनवेद्धव्यंशरवत्तन्मयोभवेत्~॥ ४ ॥	11
+T	प्रणवो	प्रणवःOm	प्रणवः1Om430
+T	धनुः	धनुःbow	धनुः3bow146
+T	शरो	शरःarrow	शरः1182
+T	ह्यात्मा	हिforआत्माself	हि05आत्मा16
+T	ब्रह्म	ब्रह्मBrahman	ब्रह्म34
+T	तल्लक्ष्यमुच्यते	तत्thatलक्ष्यम्targetउच्यतेis said	तत्90लक्ष्यम्3171उच्यते4644
+T	अप्रमत्तेन	अप्रमत्तेनvigilant	अप्रमत्तेन74294
+T	वेद्धव्यं	वेद्धव्यम्to be hited	वेद्धव्यम्108181
+T	शरवत्	शर-वत्arrow-like	शर2204वत्4197
+T	तन्मयो	तद्-मयःthat-made of	तत्210मयः1343
+T	भवेत्	भवेत्should be	भवेत्5735
+mundaka-v03.txt	182
+65 2026 4025 7311 8730 10213 12187 14143 15912 17573 19464 21425
+V	mundaka	4.5	The immortal Soul, the one warp of the world and of the individual.	He on whom the sky, the earth, and the atmosphere Are woven, and the mind, together with all the life-breaths (prâna), Him alone know as the one Soul (Âtman). Other Words dismiss. He is the bridge to immortality.		यस्मिन्द्यौःपृथिवीचान्तरिक्षमोतंमनःसहप्राणैश्चसर्वैः~।तमेवैकंजानथआत्मानमन्यावाचोविमुञ्चथामृतस्यैषसेतुः~॥ ५ ॥	14
+T	यस्मिन्	यस्मिन्in whom	यस्मिन्721
+T	द्यौः	द्यौःheaven	द्यौः1373
+T	पृथिवी	पृथिवीearth	पृथिवी1973
+T	चान्तरिक्षमोतं	चandअन्तरिक्षम्mid-airओतम्woven	च52अन्तरिक्षम्3289ओतम्22123
+T	मनः	मनःmind	मनः324
+T	सह	सहwith	सह4263
+T	प्राणैश्च	प्राणैःwith breathsचand	प्राणैः3815च52
+T	सर्वैः	सर्वैःall	सर्वैः6312
+T	तमेवैकं	तम्himएवाindeedएकम्one	तम्230एवा054एकम्120130
+T	जानथ	जानथyou know	जानथ55141
+T	आत्मानमन्या	आत्मानम्selfअन्याःothers	आत्मानम्126अन्याः13431
+T	वाचो	वाचःspeeches	वाचः6692
+T	विमुञ्चथामृतस्यैष	विमुञ्चथyou liberateअमृतस्यof immortalएषthis	विमुञ्चथ5594अमृतस्य5278एष83
+T	सेतुः	सेतुःbridge	सेतुः1543
+V	mundaka	4.6	The great Soul to be found in the heart.	Where the arteries are brought together Like the spokes in the hub of a wheel  -  Therein he moves about, Becoming manifold. Om!  -  Thus meditate upon the Soul (Âtman). Success to you in crossing to the farther shore beyond darkness!		अराइवरथनाभौसंहतायत्रनाड्यः~।सएषोऽन्तश्चरतेबहुधाजायमानः~।ओमित्येवंध्यायथआत्मानंस्वस्तिवःपारायतमसःपरस्तात्~॥ ६ ॥	18
+T	अरा	अराःspokes	अराः7304
+T	इव	इवlike	इव0237
+T	रथनाभौ	रथ-नाभौin chariot-hub	रथ2199नाभौ32385
+T	संहता	संहताःjoineded	संहताः67522
+T	यत्र	यत्रwhere	यत्र523
+T	नाड्यः	नाड्यःchannels	नाड्यः15384
+T	स	सःhe	सः80
+T	एषोऽन्तश्चरते	एषःthisअन्तःwithinचरतेmoves	एषः83अन्तः4115चरते633
+T	बहुधा	बहुधाin many ways	बहुधा448
+T	जायमानः	जायमानःbeing born	जायमानः4356
+T	ओमित्येवं	ॐOmइतिthusएवम्thus	ॐ109205इति019एवम्4262
+T	ध्यायथ	ध्यायथyou think of	ध्यायथ55148
+T	आत्मानं	आत्मानम्self	आत्मानम्126
+T	स्वस्ति	स्वस्तिgood fortune	स्वस्ति3266
+T	वः	वःfor you	वः13386
+T	पाराय	पारायfor further bank	पाराय35417
+T	तमसः	तमसःof darkness	तमसः52366
+T	परस्तात्	परस्तात्further away	परस्तात्4226
+V	mundaka	4.7		He who is all-knowing, all-wise, Whose is this greatness on the earth  -  He is in the divine Brahma city And in the heaven established! The Soul (Âtman)! Consisting of mind, leader of the life-breaths and of the body, He is established on food, controlling the heart. By this knowledge the wise perceive The blissful Immortal that gleams forth.	That is, 'in the body,' as in Chând. 8.1.1.From sam-ni-√dhâ, with the same meaning as in Prashna 3.4.	यःसर्वज्ञःसर्वविद्यस्यैषमहिमाभुवि~।दिव्येब्रह्मपुरेह्येषव्योम्न्यात्माप्रतिष्ठितः~।मनोमयःप्राणशरीरनेताप्रतिष्ठितोऽन्नेहृदयंसन्निधाय~।तद्विज्ञानेनपरिपश्यन्तिधीराआनन्दरूपममृतंयद्विभाति~॥ ७ ॥	23
+T	यः	यःwho	यः81
+T	सर्वज्ञः	सर्व-ज्ञःall-knowing	सर्व2113ज्ञः1385
+T	सर्वविद्	सर्व-वित्all-knowing	सर्व2113वित्1336
+T	यस्यैष	यस्यwhoseएषthis	यस्य281एष83
+T	महिमा	महिमाgreatness	महिमा1165
+T	भुवि	भुविon earth	भुवि32455
+T	दिव्ये	दिव्येdivine	दिव्ये7858
+T	ब्रह्मपुरे	ब्रह्म-पुरेin the city of Brahman	ब्रह्म24पुरे30424
+T	ह्येष	हिforएषthis	हि05एष83
+T	व्योम्न्यात्मा	व्योम्निin heavenआत्माself	व्योम्नि42501आत्मा16
+T	प्रतिष्ठितः	प्रतिष्ठितःestablished	प्रतिष्ठितः27157
+T	मनोमयः	मनः-मयःmind-made of	मनः224मयः1343
+T	प्राणशरीरनेता	प्राण-शरीर-नेताbreath-body-leader	प्राण2109शरीर2254नेता1395
+T	प्रतिष्ठितोऽन्ने	प्रतिष्ठितःestablishedअन्नेin food	प्रतिष्ठितः27157अन्ने3052
+T	हृदयं	हृदयम्heart	हृदयम्25196
+T	सन्निधाय	संनिधायhaving placed	संनिधाय33186
+T	तद्	तत्that	तत्160
+T	विज्ञानेन	विज्ञानेनwith understanding	विज्ञानेन20174
+T	परिपश्यन्ति	परिपश्यन्तिbehold	परिपश्यन्ति11154
+T	धीरा	धीराःwise	धीराः1459
+T	आनन्दरूपममृतं	आनन्द-रूपम्bliss-formअमृतम्immortal	आनन्द2230रूपम्325अमृतम्1040
+T	यद्	यत्which	यत्91
+T	विभाति	विभातिshines	विभाति665
+V	mundaka	4.8	Deliverance gained through vision of Him.	The knot of the heart is loosened, All doubts are cut off, And one's deeds (karman) cease When He is seen - both the higher and the lower.		भिद्यतेहृदयग्रन्थिश्छिद्यन्तेसर्वसंशयाः~।क्षीयन्तेचास्यकर्माणितस्मिन्दृष्टेपरावरे~॥ ८ ॥	9
+T	भिद्यते	भिद्यतेis splited	भिद्यते46453
+T	हृदयग्रन्थिश्छिद्यन्ते	हृदय-ग्रन्थिःheart-knotछिद्यन्तेare cut	हृदय2258ग्रन्थिः182छिद्यन्ते96358
+T	सर्वसंशयाः	सर्व-संशयाःall-doubts	सर्व2113संशयाः7521
+T	क्षीयन्ते	क्षीयन्तेare destroyed	क्षीयन्ते9681
+T	चास्य	चandअस्यof this	च52अस्य2814
+T	कर्माणि	कर्माणिactions	कर्माणि4520
+T	तस्मिन्	तस्मिन्in that	तस्मिन्540
+T	दृष्टे	दृष्टेseen	दृष्टे68377
+T	परावरे	परावरेin higher and lower	परावरे30403
+V	mundaka	4.9	The self-luminous light of the world.	In the highest golden sheath Is Brahma, without stain, without parts. Brilliant is It, the light of lights  -  That which knowers of the Soul (Âtman) do know!		हिरण्मयेपरेकोशेविरजंब्रह्मनिष्कलम्~।तच्छुभ्रंज्योतिषांज्योतिस्तद्यदात्मविदोविदुः~॥ ९ ॥	11
+T	हिरण्मये	हिरण्मयेgolden	हिरण्मये75549
+T	परे	परेsupreme	परे7222
+T	कोशे	कोशेin sheath	कोशे42345
+T	विरजं	विरजम्stainless	विरजम्10175
+T	ब्रह्म	ब्रह्मBrahman	ब्रह्म34
+T	निष्कलम्	निष्कलम्without parts	निष्कलम्10150
+T	तच्छुभ्रं	तत्thatशुभ्रम्radiant	तत्90शुभ्रम्1066
+T	ज्योतिषां	ज्योतिषाम्of lights	ज्योतिषाम्11757
+T	ज्योतिस्तद्	ज्योतिःlightतत्that	ज्योतिः357तत्90
+T	यदात्मविदो	यत्whichआत्म-विदःknowers of the Self	यत्161आत्म26विदः1436
+T	विदुः	विदुःknew	विदुः978
+V	mundaka	4.10		The sun shines not there, nor the moon and stars; These lightnings shine not, much less this [earthly] fire! After Him, as He shines, doth everything shine. This whole world is illumined with His light.	This stanza = Katha 5.15 and Shvet. 6.14.	नतत्रसूर्योभातिनचन्द्रतारकंनेमाविद्युतोभान्तिकुतोऽयमग्निः~।तमेवभान्तमनुभातिसर्वंतस्यभासासर्वमिदंविभाति~॥ १० ॥	17
+T	न	नnot	न010
+T	तत्र	तत्रthere	तत्र438
+T	सूर्यो	सूर्यःsun	सूर्यः137
+T	भाति	भातिshines	भाति662
+T	न	नnot	न010
+T	चन्द्रतारकं	चन्द्र-तारकम्moon-deliverer	चन्द्र2110तारकम्3367
+T	नेमा	नnotइमाःthese	न010इमाः7014
+T	विद्युतो	विद्युतःlightnings	विद्युतः15488
+T	भान्ति	भान्तिshine	भान्ति1162
+T	कुतोऽयमग्निः	कुतःwhenceअयम्thisअग्निःfire	कुतः4341अयम्814अग्निः176
+T	तमेव	तम्himएवindeed	तम्230एव09
+T	भान्तमनुभाति	भान्तम्shiningअनुभातिshines after another	भान्तम्8962अनुभाति6285
+T	सर्वं	सर्वम्all	सर्वम्912
+T	तस्य	तस्यhis	तस्य280
+T	भासा	भासाwith light	भासा49452
+T	सर्वमिदं	सर्वम्allइदम्this	सर्वम्912इदम्930
+T	विभाति	विभातिshines	विभाति665
+V	mundaka	4.11	The omnipresent Brahma.	Brahma, indeed, is this immortal. Brahma before, Brahma behind, to right and to left. Stretched forth below and above, Brahma, indeed, is this whole world, this widest extent.		ब्रह्मैवेदममृतंपुरस्ताद्ब्रह्मपश्चाद्ब्रह्मदक्षिणतश्चोत्तरेण~।अधश्चोर्ध्वंचप्रसृतंब्रह्मैवेदंविश्वमिदंवरिष्ठम्~॥ ११ ॥	12
+T	ब्रह्मैवेदममृतं	ब्रह्मBrahmanएवindeedइदम्thisअमृतम्immortal	ब्रह्म34एव09इदम्930अमृतम्1040
+T	पुरस्ताद्	पुरस्तात्before	पुरस्तात्4212
+T	ब्रह्म	ब्रह्मBrahman	ब्रह्म34
+T	पश्चाद्	पश्चात्behind	पश्चात्4225
+T	ब्रह्म	ब्रह्मBrahman	ब्रह्म34
+T	दक्षिणतश्चोत्तरेण	दक्षिणतःto the southचandउत्तरेणto the north	दक्षिणतः4370च52उत्तरेण4243
+T	अधश्चोर्ध्वं	अधःbelowचandऊर्ध्वम्upward	अधः4280च52ऊर्ध्वम्4227
+T	च	चand	च52
+T	प्रसृतं	प्रसृतम्stretched out	प्रसृतम्22443
+T	ब्रह्मैवेदं	ब्रह्मBrahmanएवindeedइदम्this	ब्रह्म34एव09इदम्930
+T	विश्वमिदं	विश्वम्allइदम्this	विश्वम्1026इदम्930
+T	वरिष्ठम्	वरिष्ठम्best	वरिष्ठम्1064
+V	mundaka	5.1	Recognition of the Great Companion, the supreme salvation.	Two birds, fast bound companions, Clasp close the self-same tree. Of these two, the one eats sweet fruit; The other looks on without eating.	This stanza is quoted from RV. 1.164.20; repeated at Shvet. 4.6. Compare also Katha 3.1.	द्वासुपर्णासयुजासखायासमानंवृक्षंपरिषस्वजाते~।तयोरन्यःपिप्पलंस्वाद्वत्त्यनश्नन्नन्योअभिचाकशीति~॥ १ ॥	11
+T	द्वा	द्वाtwo	द्वा121145
+T	सुपर्णा	सुपर्णाbirds	सुपर्णा51540
+T	सयुजा	सयुजाunited	सयुजा103529
+T	सखाया	सखायाfriends	सखाया51523
+T	समानं	समानम्equal	समानम्37188
+T	वृक्षं	वृक्षम्tree	वृक्षम्12179
+T	परिषस्वजाते	परिषस्वजातेclung to	परिषस्वजाते142406
+T	तयोरन्यः	तयोःtheirअन्यःother	तयोः1360अन्यः831
+T	पिप्पलं	पिप्पलम्fig	पिप्पलम्25berry419
+T	स्वाद्वत्त्यनश्नन्नन्यो	स्वादुsweetअत्तिeatsअनश्नन्not eatingअन्यःother	स्वादु29sweet252अत्ति6eat278अन्18not7अश्नन्43eat309अन्यः8other31
+T	अभिचाकशीति	अभिचाकशीतिwatches	अभिचाकशीति6watch296
+V	mundaka	5.2		On the self-same tree a person, sunken, Grieves for his impotence, deluded; When he sees the other, the Lord (îsha), contented, And his greatness, he becomes freed from sorrow.	Repeated at Shvet. 4.7.	समानेवृक्षेपुरुषोनिमग्नोऽनीशयाशोचतिमुह्यमानः~।जुष्टंयदापश्यत्यन्यमीशमस्यमहिमानमितिवीतशोकः~॥ २ ॥	12
+T	समाने	समानेequal	समाने75188
+T	वृक्षे	वृक्षेin tree	वृक्षे42179
+T	पुरुषो	पुरुषःperson	पुरुषः116
+T	निमग्नोऽ	निमग्नःsunk down	निमग्नः27388
+T	नीशया	अनीशयाwith helplessness	अनीशया49284
+T	शोचति	शोचतिgrieves	शोचति6508
+T	मुह्यमानः	मुह्यमानःbeing deluded	मुह्यमानः4391
+T	जुष्टं	जुष्टम्delighted in	जुष्टम्87361
+T	यदा	यदाwhen	यदा574
+T	पश्यत्यन्यमीशमस्य	पश्यतिseesअन्यम्otherईशम्lordअस्यof this	पश्यति634अन्यम्2331ईशम्12125अस्य2814
+T	महिमानमिति	महिमानम्greatnessइतिthus	महिमानम्12165इति019
+T	वीतशोकः	वीत-शोकःgone away-grief	वीत24178शोकः1183
+V	mundaka	5.3		When a seer sees the brilliant Maker, Lord, Person, the Brahma-source, Then, being a knower, shaking off good and evil, Stainless, he attains supreme identity (sâmya) [with Him].	The first three lines of this stanza are quoted at Maitri 6.18.	यदापश्यःपश्यतेरुक्मवर्णंकर्तारमीशंपुरुषंब्रह्मयोनिम्~।तदाविद्वान्पुण्यपापेविधूयनिरञ्जनःपरमंसाम्यमुपैति~॥ ३ ॥	14
+T	यदा	यदाwhen	यदा574
+T	पश्यः	पश्यःseeing	पश्यः13412
+T	पश्यते	पश्यतेis seen	पश्यते4634
+T	रुक्मवर्णं	रुक्म-वर्णम्golden-colour	रुक्म2228वर्णम्12484
+T	कर्तारमीशं	कर्तारम्doerईशम्lord	कर्तारम्37131ईशम्12125
+T	पुरुषं	पुरुषम्person	पुरुषम्1216
+T	ब्रह्मयोनिम्	ब्रह्म-योनिम्Brahman-source	ब्रह्म24योनिम्12168
+T	तदा	तदाthen	तदा4101
+T	विद्वान्	विद्वान्known	विद्वान्278
+T	पुण्यपापे	पुण्य-पापेmerit-evils	पुण्य2255पापे85415
+T	विधूय	विधूयhaving shaken off	विधूय33490
+T	निरञ्जनः	निरञ्जनःunpainted	निरञ्जनः13390
+T	परमं	परमम्supreme	परमम्2961
+T	साम्यमुपैति	साम्यम्samenessउपैतिcomes to	साम्यम्25537उपैति6127
+V	mundaka	5.4	Delight in the Soul, the life of all things.	Truly, it is Life (Prâna) that shines forth in all things! Understanding this, one becomes a knower. There is no superior speaker. Having delight in the Soul (Âtman), having pleasure in the Soul, doing the rites, Such a one is the best of Brahma-knowers.	As in Chând. 7.25.2.	प्राणोह्येषयःसर्वभूतैर्विभातिविजानन्विद्वान्भवतेनातिवादी~।आत्मक्रीडआत्मरतिःक्रियावानेषब्रह्मविदांवरिष्ठः~॥ ४ ॥	13
+T	प्राणो	प्राणःbreath	प्राणः115
+T	ह्येष	हिforएषthis	हि05एष83
+T	यः	यःwho	यः81
+T	सर्वभूतैर्विभाति	सर्व-भूतैःwith all-beingsविभातिshines	सर्व2113भूतैः38164विभाति665
+T	विजानन्	विजानन्understanding	विजानन्4393
+T	विद्वान्	विद्वान्known	विद्वान्278
+T	भवते	भवbe!तेनby him	भव5635तेन640
+T	नातिवादी	अतिवादीwho speaks beyond	अतिवादी13273
+T	आत्मक्रीड	आत्म-क्रीडःself-play	आत्म26क्रीडः1347
+T	आत्मरतिः	आत्म-रतिःself-rest	आत्म26रतिः1474
+T	क्रियावानेष	क्रियावान्activeएषthis	क्रियावान्13135एष83
+T	ब्रह्मविदां	ब्रह्म-विदाम्knowing Brahman	ब्रह्म24विदाम्10236
+T	वरिष्ठः	वरिष्ठःbest	वरिष्ठः1364
+V	mundaka	5.5	The pure Soul obtainable by true methods.	This Soul (Âtman) is obtainable by truth, by austerity (tapas), By proper knowledge (jnâna), by the student's life of chastity (brahmacarya) constantly [practised]. Within the body, consisting of light, pure is He Whom the ascetics (yati), with imperfections done away, behold.		सत्येनलभ्यस्तपसाह्येषआत्मासम्यग्ज्ञानेनब्रह्मचर्येणनित्यम्~।अन्तःशरीरेज्योतिर्मयोहिशुभ्रोयंपश्यन्तियतयःक्षीणदोषाः~॥ ५ ॥	15
+T	सत्येन	सत्येनwith truth	सत्येन2018
+T	लभ्यस्तपसा	लभ्यःto be obtainedतपसाwith austerity	लभ्यः4863तपसा2021
+T	ह्येष	हिforएषःthis	हि05एषः83
+T	आत्मा	आत्माself	आत्मा16
+T	सम्यग्ज्ञानेन	सम्यक्rightlyज्ञानेनwith knowledge	सम्यक्4105ज्ञानेन20362
+T	ब्रह्मचर्येण	ब्रह्मचर्येणwith chaste study	ब्रह्मचर्येण20162
+T	नित्यम्	नित्यम्always	नित्यम्4207
+T	अन्तःशरीरे	अन्तःwithinशरीरेin body	अन्तः4115शरीरे30505
+T	ज्योतिर्मयो	ज्योतिः-मयःlight-made of	ज्योतिः257मयः1343
+T	हि	हिfor	हि05
+T	शुभ्रो	शुभ्रःradiant	शुभ्रः1366
+T	यं	यम्whom	यम्231
+T	पश्यन्ति	पश्यन्तिsee	पश्यन्ति1134
+T	यतयः	यतयःascetics	यतयः7167
+T	क्षीणदोषाः	क्षीण-दोषाःdestroyed-faults	क्षीण2481दोषाः7378
+mundaka-v04.txt	181
+65 1837 3858 5920 7908 10020 11843 13569 15455 17493 19623 21583
+V	mundaka	5.6		Truth alone conquers, not falsehood. By truth is laid out the path leading to the gods (devayâna) By which the sages whose desire is satisfied ascend To where is the highest repository of truth.		सत्यमेवजयतेनानृतंसत्येनपन्थाविततोदेवयानः~।येनाऽऽक्रमन्त्यृषयोह्याप्तकामायत्रतत्सत्यस्यपरमंनिधानम्~॥ ६ ॥	14
+T	सत्यमेव	सत्यम्truthएवindeed	सत्यम्318एव09
+T	जयते	जयतिconquers	जयति6140
+T	नानृतं	नाnotअनृतम्falsehood	ना060अनृतम्3287
+T	सत्येन	सत्येनwith truth	सत्येन2018
+T	पन्था	पन्थाःpath	पन्थाः1153
+T	विततो	विततःspread out	विततः27487
+T	देवयानः	देव-यानःgod-path	देव2200यानः13470
+T	येनाऽऽक्रमन्त्यृषयो	येनby whomआक्रमन्तिtreadऋषयःsages	येन641आक्रमन्ति11313ऋषयः732
+T	ह्याप्तकामा	हिforआप्त-कामाःobtained-desires	हि05आप्त24319कामाः717
+T	यत्र	यत्रwhere	यत्र523
+T	तत्	तत्that	तत्90
+T	सत्यस्य	सत्यस्यof truth	सत्यस्य5218
+T	परमं	परमम्supreme	परमम्1061
+T	निधानम्	निधानम्treasure	निधानम्3387
+V	mundaka	5.7	The universal inner Soul.	Vast, heavenly, of unthinkable form, And more minute than the minute, It shines forth. It is farther than the far, yet here near at hand, Set down in the secret place [of the heart], even here among those who behold [It].		बृहच्चतद्दिव्यमचिन्त्यरूपंसूक्ष्माच्चतत्सूक्ष्मतरंविभाति~।दूरात्सुदूरेतदिहान्तिकेचपश्यत्स्विहैवनिहितंगुहायाम्~॥ ७ ॥	14
+T	बृहच्च	बृहत्vastचand	बृहत्10238च52
+T	तद्	तत्that	तत्90
+T	दिव्यमचिन्त्यरूपं	दिव्यम्divineअचिन्त्य-रूपम्inconceivable-form	दिव्यम्1058अचिन्त्य40235रूपम्325
+T	सूक्ष्माच्च	सूक्ष्मात्subtleचand	सूक्ष्मात्76193च52
+T	तत्	तत्that	तत्90
+T	सूक्ष्मतरं	सूक्ष्मतरम्subtler	सूक्ष्मतरम्10541
+T	विभाति	विभातिshines	विभाति665
+T	दूरात्	दूरात्from remoteness	दूरात्36144
+T	सुदूरे	सुwellदूरेin remoteness	सु428दूरे30144
+T	तदिहान्तिके	तत्thatइहhereअन्तिकेin vicinity	तत्90इह439अन्तिके30290
+T	च	चand	च52
+T	पश्यत्स्विहैव	पश्यत्सुseeingइहhereएवindeed	पश्यत्सु9034इह439एव09
+T	निहितं	निहितम्put	निहितम्2242
+T	गुहायाम्	गुहायाम्in secret place	गुहायाम्32136
+V	mundaka	5.8	Obtainable by contemplation, purified from sense.	Not by sight is It grasped, not even by speech, Not by any other sense-organs (deva), austerity, or work. By the peace of knowledge (jnâna-prasâda), one's nature purified  -  In that way, however, by meditating, one does behold Him who is without parts.		नचक्षुषागृह्यतेनापिवाचानान्यैर्देवैस्तपसाकर्मणवा~।ज्ञानप्रसादेनविशुद्धसत्त्वस्ततस्तुतंपश्यतेनिष्कलंध्यायमानः~॥ ८ ॥	14
+T	न	नnot	न010
+T	चक्षुषा	चक्षुषाwith eye	चक्षुषा2084
+T	गृह्यते	गृह्यतेis grasped	गृह्यते4683
+T	नापि	नाnotअपिalso	ना060अपि046
+T	वाचा	वाचाwith speech	वाचा4992
+T	नान्यैर्देवैस्तपसा	नाnotअन्यैःothersदेवैःwith godsतपसाwith austerity	ना060अन्यैः6331देवैः3841तपसा2021
+T	कर्मण	कर्मणाwith action	कर्मणा2020
+T	वा	वाor	वा568
+T	ज्ञानप्रसादेन	ज्ञान-प्रसादेनwith knowledge-grace	ज्ञान270प्रसादेन83442
+T	विशुद्धसत्त्वस्ततस्तु	विशुद्ध-सत्त्वःbecome perfectly pure-natureततःthenतुbut	विशुद्ध2495सत्त्वः196ततः4142तु047
+T	तं	तम्him	तम्230
+T	पश्यते	पश्यतेsees	पश्यते634
+T	निष्कलं	निष्कलम्without parts	निष्कलम्37150
+T	ध्यायमानः	ध्यायमानःbeing thought of	ध्यायमानः43148
+V	mundaka	5.9		That subtile Soul (Âtman) is to be known by thought (cetas) Wherein the senses (prâna) fivefoldly have entered. The whole of men's thinking is interwoven with the senses. When that is purified, the Soul (Âtman) shines forth.		एषोऽणुरात्माचेतसावेदितव्योयस्मिन्प्राणःपञ्चधासंविवेश~।प्राणैश्चित्तंसर्वमोतंप्रजानांयस्मिन्विशुद्धेविभवत्येषआत्मा~॥ ९ ॥	14
+T	एषोऽणुरात्मा	एषःthisअणुःminuteआत्माself	एषः83अणुः13111आत्मा16
+T	चेतसा	चेतसाwith mind	चेतसा20139
+T	वेदितव्यो	वेदितव्यःto be known	वेदितव्यः488
+T	यस्मिन्	यस्मिन्in whom	यस्मिन्721
+T	प्राणः	प्राणःbreath	प्राणः115
+T	पञ्चधा	पञ्चधाfivefold	पञ्चधा4233
+T	संविवेश	संविवेशentered	संविवेश26520
+T	प्राणैश्चित्तं	प्राणैःwith breathsचित्तम्mind	प्राणैः3815चित्तम्3138
+T	सर्वमोतं	सर्वम्allओतम्woven	सर्वम्912ओतम्22123
+T	प्रजानां	प्रजानाम्of offsprings	प्रजानाम्8088
+T	यस्मिन्	यस्मिन्in which	यस्मिन्541
+T	विशुद्धे	विशुद्धेbecome perfectly pure	विशुद्धे6895
+T	विभवत्येष	विभवतिarisesएषthis	विभवति6492एष83
+T	आत्मा	आत्माself	आत्मा16
+V	mundaka	5.10	The acquiring power of thought.	Whatever world a man of purified nature makes clear in mind, And whatever desires he desires for himself  -  That world he wins, those desires too. Therefore he who is desirous of welfare should praise the knower of the Soul (Âtman).		यंयंलोकंमनसासंविभातिविशुद्धसत्त्वःकामयतेयांश्चकामान्~।तंतंलोकंजयतेतांश्चकामांस्तस्मादात्मज्ञंह्यर्चयेत्भूतिकामः~॥ १० ॥	17
+T	यं	यम्whom	यम्231
+T	यं	यम्whom	यम्231
+T	लोकं	लोकम्world	लोकम्1211
+T	मनसा	मनसाwith mind	मनसा2024
+T	संविभाति	संविभातिintends	संविभाति6519
+T	विशुद्धसत्त्वः	विशुद्ध-सत्त्वःbecome perfectly pure-nature	विशुद्ध2495सत्त्वः196
+T	कामयते	कामयतेdesires	कामयते6132
+T	यांश्च	यान्whomचand	यान्921च52
+T	कामान्	कामान्desires	कामान्5017
+T	तं	तम्him	तम्230
+T	तं	तम्him	तम्230
+T	लोकं	लोकम्world	लोकम्1211
+T	जयते	जयतेconquers	जयते6140
+T	तांश्च	तान्themचand	तान्920च52
+T	कामांस्तस्मादात्मज्ञं	कामान्desiresतस्मात्thereforeआत्म-ज्ञम्self-knowing	कामान्5017तस्मात्4260आत्म26ज्ञम्3785
+T	ह्यर्चयेत्	हिforअर्चयेत्should venerate	हि05अर्चयेत्57118
+T	भूतिकामः	भूति-कामःprosperity-desire	भूति2221कामः117
+V	mundaka	6.1		He knows that Supreme Brahma-abode, Founded on which the whole world shines radiantly. They who, being without desire, worship the Person (Purusha) And are wise, pass beyond the seed (shukra) [of rebirth] here.		सवेदैतत्परमंब्रह्मधामयत्रविश्वंनिहितंभातिशुभ्रम्~।उपासतेपुरुषंयेह्यकामास्तेशुक्रमेतदतिवर्तन्तिधीराः~॥ १ ॥	16
+T	स	सhe	स80
+T	वेदैतत्	वेदknewएतत्this	वेद268एतत्163
+T	परमं	परमम्supreme	परमम्2961
+T	ब्रह्म	ब्रह्मBrahman	ब्रह्म24
+T	धाम	धामabode	धाम25147
+T	यत्र	यत्रwhere	यत्र523
+T	विश्वं	विश्वम्all	विश्वम्1026
+T	निहितं	निहितम्put	निहितम्2242
+T	भाति	भातिshines	भाति662
+T	शुभ्रम्	शुभ्रम्radiant	शुभ्रम्1066
+T	उपासते	उपासतेworships	उपासते6328
+T	पुरुषं	पुरुषम्person	पुरुषम्1216
+T	ये	येwho	ये171
+T	ह्यकामास्ते	हिforअकामाःdesirelessतेthey	हि05अकामाः14269ते170
+T	शुक्रमेतदतिवर्तन्ति	शुक्रम्brightएतत्thisअतिवर्तन्तिgo beyond	शुक्रम्29507एतत्163अतिवर्तन्ति11274
+T	धीराः	धीराःwise	धीराः1459
+V	mundaka	6.2		He who in fancy forms desires, Because of his desires is born [again] here and there. But of him whose desire is satisfied, who is a perfected soul (kritâtman), All desires even here on earth vanish away.		कामान्यःकामयतेमन्यमानःसकामभिर्जायतेतत्रतत्र~।पर्याप्तकामस्यकृतात्मनस्तुइहैवसर्वेप्रविलीयन्तिकामाः~॥ २ ॥	14
+T	कामान्	कामान्desires	कामान्5017
+T	यः	यःwho	यः81
+T	कामयते	कामयतेdesires	कामयते6132
+T	मन्यमानः	मन्यमानःbeing thought	मन्यमानः4390
+T	स	सhe	स80
+T	कामभिर्जायते	कामभिःwith desiresजायतेis born	कामभिः3817जायते656
+T	तत्र	तत्रthere	तत्र438
+T	तत्र	तत्रthere	तत्र438
+T	पर्याप्तकामस्य	पर्याप्त-कामस्यof fulfilleded-desire	पर्याप्त24410कामस्य5817
+T	कृतात्मनस्तु	कृतात्मनःself-disciplinedतुbut	कृतात्मनः73134तु047
+T	इहैव	इहhereएवindeed	इह439एव09
+T	सर्वे	सर्वेall	सर्वे1712
+T	प्रविलीयन्ति	प्रविलीयन्तिdissolve	प्रविलीयन्ति11440
+T	कामाः	कामाःdesires	कामाः717
+V	mundaka	6.3	The Soul (Âtman) known only by revelation to His own elect.	This Soul (Âtman) is not to be obtained by instruction, Nor by intellect, nor by much learning. He is to be obtained only by the one whom He chooses; To such a one that Soul (Âtman) reveals His own person (tanûm svâm).	This stanza recurs at Katha 2.23.	नायमात्माप्रवचनेनलभ्योनमेधयानबहुनाश्रुतेन~।यमेवैषवृणुतेतेनलभ्यस्तस्यैषआत्माविवृणुतेतनूंस्वाम्~॥ ३ ॥	16
+T	नायमात्मा	नnotअयम्thisआत्माself	न010अयम्814आत्मा16
+T	प्रवचनेन	प्रवचनेनwith teaching	प्रवचनेन20437
+T	लभ्यो	लभ्यःto be obtained	लभ्यः4863
+T	न	नnot	न010
+T	मेधया	मेधयाwith intellect	मेधया49464
+T	न	नnot	न010
+T	बहुना	बहुनाmany	बहुना105161
+T	श्रुतेन	श्रुतेनwith learning	श्रुतेन20513
+T	यमेवैष	यम्whomएवाindeedएषthis	यम्231एवा054एष83
+T	वृणुते	वृणुतेchooses	वृणुते6496
+T	तेन	तेनby him	तेन640
+T	लभ्यस्तस्यैष	लभ्यःto be obtainedतस्यhisएषःthis	लभ्यः4863तस्य280एषः83
+T	आत्मा	आत्माself	आत्मा16
+T	विवृणुते	विवृणुतेuncovers	विवृणुते6176
+T	तनूं	तनूम्body	तनूम्34365
+T	स्वाम्	स्वाम्own	स्वाम्65545
+V	mundaka	6.4	Certain indispensable conditions, pre-eminently knowledge.	This Soul (Âtman) is not to be obtained by one destitute of fortitude, Nor through heedlessness, nor through a false notion of austerity (tapas). But he who strives by these means, provided he knows  -  Into his Brahma-abode this Soul (Âtman) enters.		नायमात्माबलहीनेनलभ्योनचप्रमादात्तपसोवाप्यलिङ्गात्~।एतैरुपायैर्यततेयस्तुविद्वांस्तस्यैषआत्माविशतेब्रह्मधाम~॥ ४ ॥	14
+T	नायमात्मा	नnotअयम्thisआत्माself	न010अयम्814आत्मा16
+T	बलहीनेन	बल-हीनेनstrength-cast off	बल2248हीनेन88547
+T	लभ्यो	लभ्यःto be obtained	लभ्यः4863
+T	न	नnot	न010
+T	च	चand	च52
+T	प्रमादात्	प्रमादात्from carelessness	प्रमादात्41434
+T	तपसो	तपसःfrom austerity	तपसः3621
+T	वाप्यलिङ्गात्	वाorअपिalsoअलिङ्गात्without mark	वा568अपि046अलिङ्गात्76306
+T	एतैरुपायैर्यतते	एतैःby theseउपायैःwith meansesयततेstrives	एतैः633उपायैः38327यतते6468
+T	यस्तु	यःwhoतुbut	यः81तु047
+T	विद्वांस्तस्यैष	विद्वान्knownतस्यhisएषःthis	विद्वान्278तस्य280एषः83
+T	आत्मा	आत्माself	आत्मा16
+T	विशते	विशतेenters	विशते6177
+T	ब्रह्मधाम	ब्रह्मBrahmanधामabode	ब्रह्म254धाम25147
+V	mundaka	6.5	In tranquil union with the Soul of all is liberation from death and from all distinctions of individuality.	Attaining Him, the seers (rishi) who are satisfied with knowledge, Who are perfected souls (kritâtman), from passion free (vîta-râga), tranquil  -  Attaining Him who is the universally omnipresent, those wise, Devout souls (yuktâtman) into the All itself do enter.		संप्राप्यैनमृषयोज्ञानतृप्ताःकृतात्मानोवीतरागाःप्रशान्ताःतेसर्वगंसर्वतःप्राप्यधीरायुक्तात्मानःसर्वमेवाविशन्ति~॥ ५ ॥	12
+T	संप्राप्यैनमृषयो	सम्प्राप्यhaving attainedएनम्himऋषयःsages	सम्प्राप्य33528एनम्23333ऋषयः732
+T	ज्ञानतृप्ताः	ज्ञान-तृप्ताःknowledge-satisfied	ज्ञान270तृप्ताः31368
+T	कृतात्मानो	कृतात्मानःself-disciplined	कृतात्मानः14134
+T	वीतरागाः	वीत-रागाःgone away-passion	वीत24178रागाः7170
+T	प्रशान्ताः	प्रशान्ताःbecome calm	प्रशान्ताः31159
+T	ते	तेthey	ते170
+T	सर्वगं	सर्वगम्all-pervading	सर्वगम्29531
+T	सर्वतः	सर्वतःeverywhere	सर्वतः4532
+T	प्राप्य	प्राप्यhaving attained	प्राप्य33445
+T	धीरा	धीराःwise	धीराः1459
+T	युक्तात्मानः	युक्त-आत्मानःyoked-selves	युक्त24471आत्मानः76
+T	सर्वमेवाविशन्ति	सर्वम्allएवindeedआविशन्तिenter	सर्वम्1612एव09आविशन्ति11322
+V	mundaka	6.6		They who have ascertained the meaning of the Vedânta-knowledge, Ascetics (yati) with natures purified through the application of renunciation (samnyâsa-yoga)  -  They in the Brahma-worlds at the end of time Are all liberated beyond death.		वेदान्तविज्ञानसुनिश्चितार्थाःसंन्यासयोगाद्यतयःशुद्धसत्त्वाः~।तेब्रह्मलोकेषुपरान्तकालेपरामृताःपरिमुच्यन्तिसर्वे~॥ ६ ॥	10
+T	वेदान्तविज्ञानसुनिश्चितार्थाः	वेदान्त-विज्ञान-सुend of the Veda-understanding-wellनिश्चित-अर्थाःascertained-objects	वेदान्त2218विज्ञान272सु428निश्चित24394अर्थाः7120
+T	संन्यासयोगाद्	संन्यास-योगात्from renunciation-yoga	संन्यास2249योगात्41472
+T	यतयः	यतयःascetics	यतयः7167
+T	शुद्धसत्त्वाः	शुद्ध-सत्त्वाःcleared-natures	शुद्ध24509सत्त्वाः796
+T	ते	तेthey	ते170
+T	ब्रह्मलोकेषु	ब्रह्म-लोकेषुin Brahman-worlds	ब्रह्म289लोकेषु8411
+T	परान्तकाले	पर-अन्त-कालेin supreme-end-time	पर21103अन्त2219काले42340
+T	परामृताः	परामृताःbeyond death	परामृताः14402
+T	परिमुच्यन्ति	परिमुच्यन्तिare freed	परिमुच्यन्ति11405
+T	सर्वे	सर्वेall	सर्वे1712
+V	mundaka	6.7		Gone are the fifteen parts according to their station, Even all the sense-organs (deva) in their corresponding divinities! One's deeds (karman) and the self that consists of understanding (vijnâna-maya âtman)  -  All become unified in the supreme Imperishable.	That is, of the microcosm back into the macrocosm. Cf. Prashna 6.5.	गताःकलाःपञ्चदशप्रतिष्ठादेवाश्चसर्वेप्रतिदेवतासु~।कर्माणिविज्ञानमयश्चआत्मापरेऽव्ययेसर्वेएकीभवन्ति~॥ ७ ॥	13
+T	गताः	गताःgone	गताः6755
+T	कलाः	कलाःparts	कलाः15337
+T	पञ्चदश	पञ्चदश15	पञ्चदश60396
+T	प्रतिष्ठा	प्रतिष्ठाःbe establisheds	प्रतिष्ठाः66156
+T	देवाश्च	देवाःgodsचand	देवाः741च52
+T	सर्वे	सर्वेall	सर्वे1712
+T	प्रतिदेवतासु	प्रतिदेवतासुin their deitieses	प्रतिदेवतासु111431
+T	कर्माणि	कर्माणिactions	कर्माणि4520
+T	विज्ञानमयश्च	विज्ञान-मयःunderstanding-made ofचand	विज्ञान272मयः1343च52
+T	आत्मा	आत्माself	आत्मा16
+T	परेऽव्यये	परेsupremeअव्ययेimperishable	परे5422अव्यये78122
+T	सर्वे	सर्वेall	सर्वे1712
+T	एकीभवन्ति	एकीभवन्तिbecome one	एकीभवन्ति11331
+mundaka-v05.txt	60
+18 1937 4322 7460
+V	mundaka	6.8		As the flowing rivers in the ocean Disappear, quitting name and form, So the knower, being liberated from name and form, Goes unto the heavenly Person, higher than the high.	The Sanskrit idiom for 'individuality.'	यथानद्यःस्यन्दमानाःसमुद्रेऽस्तंगच्छन्तिनामरूपेविहाय~।तथाविद्वान्नामरूपाद्विमुक्तःपरात्परंपुरुषमुपैतिदिव्यम्~॥ ८ ॥	13
+T	यथा	यथाas	यथा029
+T	नद्यः	नद्यःrivers	नद्यः15382
+T	स्यन्दमानाः	स्यन्दमानाःruning	स्यन्दमानाः61195
+T	समुद्रेऽस्तं	समुद्रेin seaअस्तम्setting	समुद्रे42190अस्तम्12311
+T	गच्छन्ति	गच्छन्तिgo	गच्छन्ति1155
+T	नामरूपे	नाम-रूपेcharacteristic mark-forms	नाम287रूपे8525
+T	विहाय	विहायhaving left	विहाय33495
+T	तथा	तथाlikewise	तथा469
+T	विद्वान्	विद्वान्known	विद्वान्278
+T	नामरूपाद्विमुक्तः	नाम-रूपात्from characteristic mark-formविमुक्तःliberated	नाम287रूपात्3625विमुक्तः2794
+T	परात्परं	परात्supremeपरम्supreme	परात्13822परम्2322
+T	पुरुषमुपैति	पुरुषम्personउपैतिcomes to	पुरुषम्1216उपैति6127
+T	दिव्यम्	दिव्यम्divine	दिव्यम्3758
+V	mundaka	6.9	The rewards and the requisite conditions of this knowledge of Brahma.	He, verily, who knows that supreme Brahma, becomes very Brahma. In his family no one ignorant of Brahma arises. He crosses over sorrow. He crosses over sin (pâpman). Liberated from the knots of the heart, he becomes immortal.	In the title to his Latin translation, 'Oupnekhat,' Anquetil Duperron set this sentence evidently as the summary of the contents of the Upanishads: 'Quisquis Deum intelligit, Deus fit,' 'whoever knows God, becomes God.'	सयोहवैतत्परमंब्रह्मवेदब्रह्मैवभवतिनास्याब्रह्मवित्कुलेभवति~।तरतिशोकंतरतिपाप्मानंगुहाग्रन्थिभ्योविमुक्तोऽमृतोभवति~॥ ९ ॥	19
+T	स	सhe	स80
+T	यो	यःwho	यः81
+T	ह	हindeed	ह049
+T	वै	वैverily	वै099
+T	तत्	तत्that	तत्160
+T	परमं	परमम्supreme	परमम्2961
+T	ब्रह्म	ब्रह्मBrahman	ब्रह्म254
+T	वेद	वेदknew	वेद268
+T	ब्रह्मैव	ब्रह्मBrahmanएवindeed	ब्रह्म34एव09
+T	भवति	भवतिis	भवति635
+T	नास्याब्रह्मवित्कुले	नnotअस्यof thisअब्रह्म-वित्knowing Brahmanकुलेin family	न010अस्य2814अ18not7ब्रह्म24वित्1336कुले30342
+T	भवति	भवतिis	भवति635
+T	तरति	तरतिpasses across	तरति6143
+T	शोकं	शोकम्grief	शोकम्12183
+T	तरति	तरतिpasses across	तरति6143
+T	पाप्मानं	पाप्मानम्evil	पाप्मानम्12416
+T	गुहाग्रन्थिभ्यो	गुहा-ग्रन्थिभ्यःfrom secret place-knots	गुहा267ग्रन्थिभ्यः11382
+T	विमुक्तोऽमृतो	विमुक्तःliberatedअमृतःimmortal	विमुक्तः2794अमृतः1340
+T	भवति	भवतिis	भवति635
+V	mundaka	6.10		This very [doctrine] has been declared in the verse:  -  They who do the rites, who are learned in the Vedas, who are intent on Brahma, They who, possessing faith (shraddhayan), make oblation of themselves, even of the one seer  -  To them indeed one may declare this knowledge of Brahma, When, however, the Mundaka-vow has been performed by them according to rule.'	Identified with Prâna, 'Life,' in Prashna 2.11. The reference, then, is probably to the mystical Prânâgnihotra sacrifice, in which 'breath' is symbolically sacrificed for an Agnihotra ceremony.Shankara explains this as 'carrying fire on the head - a well-known Vedic vow among followers of the Atharva-Veda.' But it is more likely to be 'shaving the head,' as Buddhist monks did later. This preliminary requisite to the study of the Upanishad doubtless gave it the title 'The Shaveling Upanishad,' or 'The Upanishad of the Tonsured.'	तदेतदृचाऽभ्युक्तम्~।क्रियावन्तःश्रोत्रियाब्रह्मनिष्ठाःस्वयंजुह्वतएकर्षिंश्रद्धयन्तः~।तेषामेवैतांब्रह्मविद्यांवदेतशिरोव्रतंविधिवद्यैस्तुचीर्णम्~॥ १० ॥	15
+T	तदेतदृचाऽभ्युक्तम्	तत्thatएतत्thisऋचाwith verseअभ्युक्तम्said	तत्90एतत्93ऋचा49128अभ्युक्तम्22300
+T	क्रियावन्तः	क्रियावन्तःactive	क्रियावन्तः14135
+T	श्रोत्रिया	श्रोत्रियाःversed in the Vedas	श्रोत्रियाः7185
+T	ब्रह्मनिष्ठाः	ब्रह्म-निष्ठाःBrahman-established ins	ब्रह्म24निष्ठाः7151
+T	स्वयं	स्वयम्oneself	स्वयम्4106
+T	जुह्वत	जुह्वतःoffering	जुह्वतः3998
+T	एकर्षिं	एक-ऋषिम्sole seer	एक79247ऋषिम्1232
+T	श्रद्धयन्तः	श्रद्धयन्तःhaving faith	श्रद्धयन्तः14511
+T	तेषामेवैतां	तेषाम्theirएवindeedएताम्this	तेषाम्1370एव09एताम्623
+T	ब्रह्मविद्यां	ब्रह्म-विद्याम्Brahman-knowledge	ब्रह्म24विद्याम्3445
+T	वदेत	वदेतshould speak	वदेत57172
+T	शिरोव्रतं	शिरोव्रतम्the head-vow	शिरोव्रतम्3506
+T	विधिवद्	विधिवत्according to rule	विधिवत्4100
+T	यैस्तु	यैःby whomतुbut	यैः631तु047
+T	चीर्णम्	चीर्णम्moved	चीर्णम्2233
+V	mundaka	6.11		This is the truth. The seer (rishi) Angiras declared it in ancient time. One who has not performed the vow does not read this. Adoration to the highest seers! Adoration to the highest seers!		तदेतत्सत्यमृषिरङ्गिराःपुरोवाचनैतदचीर्णव्रतोऽधीते~।नमःपरमऋषिभ्योनमःपरमऋषिभ्यः~॥ ११ ॥	8
+T	तदेतत्	तत्thatएतत्this	तत्160एतत्163
+T	सत्यमृषिरङ्गिराः	सत्यम्truthऋषिःsageअङ्गिराःAngiras	सत्यम्2518ऋषिः132अङ्गिराः177
+T	पुरोवाच	पुराof oldउवाचsaid	पुरा4102उवाच2644
+T	नैतदचीर्णव्रतोऽधीते	नnotएतत्thisअचीर्ण-व्रतःnot moved-vowअधीतेknows	न010एतत्163अ18not7चीर्ण2433व्रतः1502अधीते6283
+T	नमः	नमःhomage	नमः3149
+T	परमऋषिभ्यो	परम-ऋषिभ्यःfor supreme-sages	परम40104ऋषिभ्यः8132
+T	नमः	नमःhomage	नमः3149
+T	परमऋषिभ्यः	परम-ऋषिभ्यःfor supreme-sages	परम40104ऋषिभ्यः8132

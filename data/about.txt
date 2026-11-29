@@ -1,0 +1,30 @@
+A	*	The short meaning under each word is a gloss made for this app from the word analysis. Long press a word for its full grammar and dictionary meanings.
+A	*	Devanagari: drawn by the reader with the .ttf picked in Ink App settings (Tiro Devanagari Hindi, SIL Open Font License).
+A	*	Everything is on the reader: no Wi-Fi is used.
+A	bg	Sanskrit text and translation: Annie Besant, The Bhagavad-Gita, 4th edition (1922), public domain, as proofread on Wikisource.
+A	bg	Padachheda, grammar and meanings: the Digital Corpus of Sanskrit (DCS), Oliver Hellwig 2010-2024, CC BY 4.0.
+A	bg	Chapter 13 follows Besant's numbering (35 verses: Arjuna's question is verse 1).
+A	ys	Sanskrit text, translation and commentary: Swami Vivekananda, Raja-Yoga (1896), Patanjali's Yoga Aphorisms, public domain, as proofread on Wikisource (The Complete Works of Swami Vivekananda, volume 1).
+A	ys	Padachheda, grammar and meanings: the Digital Corpus of Sanskrit (DCS), Oliver Hellwig 2010-2024, CC BY 4.0. The corpus leaves some sutras out and analyses others only in part; those were analysed for this app in the same terms.
+A	ys	The numbering is Vivekananda's: 51, 55, 56 and 33 sutras. He counts 3.22, and gives the disputed 4.16 in a note, so his 4.16 to 4.33 are 4.17 to 4.34 in most editions.
+A	av	Translation: John Richards (1994), presented by him to the public domain, as on Wikisource.
+A	av	Sanskrit text, padachheda, grammar and meanings: the Digital Corpus of Sanskrit (DCS), Oliver Hellwig 2010-2024, CC BY 4.0, which has the whole text verse by verse; the Devanagari is written from it. Eight verses where the corpus has a typo or leaves words out were analysed for this app.
+A	av	The book has no chapter titles: a chapter is listed by who speaks and the first words of its translation.
+A	isha	Translation, topic headings and notes: Robert Ernest Hume, The Thirteen Principal Upanishads (1921), public domain, transcribed for this app from the Internet Archive scans. The line above a translation is Hume's heading for the passage, or who speaks.
+A	isha	Sanskrit text: Sanskrit Wikisource, with its typos put right against the Digital Corpus of Sanskrit and the printed editions.
+A	isha	The Digital Corpus of Sanskrit does not have this Upanishad: its padachheda and grammar were made for this app in the corpus's terms, with meanings from the corpus's dictionary (DCS, Oliver Hellwig 2010-2024, CC BY 4.0).
+A	katha	Translation, topic headings and notes: Robert Ernest Hume, The Thirteen Principal Upanishads (1921), public domain, transcribed for this app from the Internet Archive scans. The line above a translation is Hume's heading for the passage, or who speaks.
+A	katha	Sanskrit text: Sanskrit Wikisource, with its typos put right against the Digital Corpus of Sanskrit and the printed editions.
+A	katha	Padachheda, grammar and meanings: the Digital Corpus of Sanskrit (DCS), Oliver Hellwig 2010-2024, CC BY 4.0. Words the corpus leaves out or analyses for another reading were analysed for this app in its terms.
+A	katha	The six vallis are numbered 1 to 6, as Hume numbers them; editions that count two adhyayas of three vallis call vallis 4 to 6 2.1 to 2.3.
+A	mundaka	Translation, topic headings and notes: Robert Ernest Hume, The Thirteen Principal Upanishads (1921), public domain, transcribed for this app from the Internet Archive scans. The line above a translation is Hume's heading for the passage, or who speaks.
+A	mundaka	Sanskrit text: Sanskrit Wikisource, with its typos put right against the Digital Corpus of Sanskrit and the printed editions.
+A	mundaka	Padachheda, grammar and meanings: the Digital Corpus of Sanskrit (DCS), Oliver Hellwig 2010-2024, CC BY 4.0. Words the corpus leaves out or analyses for another reading were analysed for this app in its terms.
+A	mundaka	The six parts are the khandas, numbered by mundaka and khanda (Part 2.1 is the second mundaka, first khanda); a verse is cited as Mundaka 2.1.1. Wikisource prints 2.2.7 as two verses; it is one here, as in Hume and most editions.
+A	mandukya	Translation, topic headings and notes: Robert Ernest Hume, The Thirteen Principal Upanishads (1921), public domain, transcribed for this app from the Internet Archive scans. The line above a translation is Hume's heading for the passage, or who speaks.
+A	mandukya	Sanskrit text: Sanskrit Wikisource, with its typos put right against the Digital Corpus of Sanskrit and the printed editions.
+A	mandukya	The Digital Corpus of Sanskrit does not have this Upanishad: its padachheda and grammar were made for this app in the corpus's terms, with meanings from the corpus's dictionary (DCS, Oliver Hellwig 2010-2024, CC BY 4.0).
+A	shvet	Translation, topic headings and notes: Robert Ernest Hume, The Thirteen Principal Upanishads (1921), public domain, transcribed for this app from the Internet Archive scans. The line above a translation is Hume's heading for the passage, or who speaks.
+A	shvet	Sanskrit text: Sanskrit Wikisource, with its typos put right against the Digital Corpus of Sanskrit and the printed editions.
+A	shvet	Padachheda, grammar and meanings: the Digital Corpus of Sanskrit (DCS), Oliver Hellwig 2010-2024, CC BY 4.0. Words the corpus leaves out or analyses for another reading were analysed for this app in its terms.
+A	shvet	Where the editions differ (2.6, 3.17, 6.16), the Sanskrit is the reading Hume translates.

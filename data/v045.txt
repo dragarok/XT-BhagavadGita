@@ -1,129 +1,0 @@
-V	bg	14.9		Harmony attacheth to bliss, Motion to action O Bharata. Inertia, verily, having shrouded wisdom, attacheth on the contrary to heedlessness.		सत्त्वंसुखेसञ्जयतिरजःकर्मणिभारत~।ज्ञानमावृत्यतुतमःप्रमादेसञ्जयत्युत~॥ ९ ॥	11
-T	सत्त्वं	सत्त्वम्goodness	सत्त्वम्5178
-T	सुखे	सुखेin happiness	सुखे2753
-T	सञ्जयति	सञ्जयतिcauses to be attached	सञ्जयति71568
-T	रजः	रजःpassion	रजः5175
-T	कर्मणि	कर्मणिin action	कर्मणि278
-T	भारत	भारतO Bharata	भारत1699
-T	ज्ञानमावृत्य	ज्ञानम्knowledgeआवृत्यhaving covered	ज्ञानम्1129आवृत्य14241
-T	तु	तुbut	तु123
-T	तमः	तमःdarkness	तमः5138
-T	प्रमादे	प्रमादेin heedlessness	प्रमादे22707
-T	सञ्जयत्युत	सञ्जयतिcauses to be attachedउतalso	सञ्जयति71568उत4789
-V	bg	14.10		Now Harmony prevaileth, having overpowered Motion and Inertia, O Bhârata; now Motion, having overpowered Harmony and Inertia; and now Inertia, having overpowered Harmony and Motion.		रजस्तमश्चाभिभूयसत्त्वंभवतिभारत~।रजःसत्त्वंतमश्चैवतमःसत्त्वंरजस्तथा~॥ १० ॥	10
-T	रजस्तमश्चाभिभूय	रजःpassionतमःdarknessचandअभिभूयhaving overcome	रजः11175तमः11138च41अभिभूय141246
-T	सत्त्वं	सत्त्वम्goodness	सत्त्वम्5178
-T	भवति	भवतिis	भवति720
-T	भारत	भारतO Bharata	भारत1699
-T	रजः	रजःpassion	रजः11175
-T	सत्त्वं	सत्त्वम्goodness	सत्त्वम्11178
-T	तमश्चैव	तमःdarknessचandएवindeed	तमः5138च41एव14
-T	तमः	तमःdarkness	तमः11138
-T	सत्त्वं	सत्त्वम्goodness	सत्त्वम्11178
-T	रजस्तथा	रजःpassionतथाlikewise	रजः5175तथा325
-V	bg	14.11		When the wisdom-light streameth forth from all the gates of the body, then it may be known that Harmony is increasing.		सर्वद्वारेषुदेहेऽस्मिन्प्रकाशउपजायते~।ज्ञानंयदातदाविद्याद्विवृद्धंसत्त्वमित्युत~॥ ११ ॥	8
-T	सर्वद्वारेषु	सर्व-द्वारेषुin all-gates	सर्व1319द्वारेषु67440
-T	देहेऽस्मिन्प्रकाश	देहेin bodyअस्मिन्in thisप्रकाशःlight	देहे2765अस्मिन्13616प्रकाशः2546
-T	उपजायते	उपजायतेarises	उपजायते7517
-T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्529
-T	यदा	यदाwhen	यदा486
-T	तदा	तदाthen	तदा385
-T	विद्याद्विवृद्धं	विद्यात्should knowविवृद्धम्increased	विद्यात्5326विवृद्धम्291009
-T	सत्त्वमित्युत	सत्त्वम्goodnessइतिthusउतalso	सत्त्वम्5178इति117उत4789
-V	bg	14.12		Greed, outgoing energy, undertaking of actions, restlessness, desire - these are born of the increase of Motion, O best of the Bhâratas.		लोभःप्रवृत्तिरारंभःकर्मणामशमःस्पृहा~।रजस्येतानिजायन्तेविवृद्धेभरतर्षभ~॥ १२ ॥	8
-T	लोभः	लोभःgreed	लोभः2558
-T	प्रवृत्तिरारंभः	प्रवृत्तिःactivityआरम्भःundertaking	प्रवृत्तिः12193आरम्भः2878
-T	कर्मणामशमः	कर्मणाम्of actionsअशमःdisquietude	कर्मणाम्628अशमः22342
-T	स्पृहा	स्पृहाlonging	स्पृहा12350
-T	रजस्येतानि	रजसिin passionएतानिthese	रजसि27175एतानि13722
-T	जायन्ते	जायन्तेare born	जायन्ते25143
-T	विवृद्धे	विवृद्धेincreased	विवृद्धे1571009
-T	भरतर्षभ	भरत-ऋषभO best of the Bharatas	भरत0262ऋषभ16302
-V	bg	14.13		Darkness, stagnation and heedlessness and also delusion - these are born of the increase of Inertia, O joy of the Kurus.		अप्रकाशोऽप्रवृत्तिश्चप्रमादोमोहएवच~।तमस्येतानिजायन्तेविवृद्धेकुरुनन्दन~॥ १३ ॥	9
-T	अप्रकाशोऽप्रवृत्तिश्च	अप्रकाशःnot shiningअप्रवृत्तिःnot proceedingचand	अप्रकाशः62273अप्रवृत्तिः122278च41
-T	प्रमादो	प्रमादःheedlessness	प्रमादः2707
-T	मोह	मोहःdelusion	मोहः2156
-T	एव	एवindeed	एव14
-T	च	चand	च41
-T	तमस्येतानि	तमसिin darknessएतानिthese	तमसि27138एतानि13722
-T	जायन्ते	जायन्तेare born	जायन्ते25143
-T	विवृद्धे	विवृद्धेincreased	विवृद्धे1571009
-T	कुरुनन्दन	कुरु-नन्दनO joy of the Kurus	कुरु0621नन्दन16780
-V	bg	14.14		If Harmony verily prevaileth when the embodied goeth to dissolution, then he goeth forth to the spotless worlds of the great Sages.		यदासत्त्वेप्रवृद्धेतुप्रलयंयातिदेहभृत्~।तदोत्तमविदांलोकानमलान्प्रतिपद्यते~॥ १४ ॥	9
-T	यदा	यदाwhen	यदा486
-T	सत्त्वे	सत्त्वेin goodness	सत्त्वे27178
-T	प्रवृद्धे	प्रवृद्धेgrown	प्रवृद्धे157962
-T	तु	तुbut	तु123
-T	प्रलयं	प्रलयम्dissolution	प्रलयम्9548
-T	याति	यातिgoes	याति779
-T	देहभृत्	देहभृत्embodied one	देहभृत्21648
-T	तदोत्तमविदां	तदाthenउत्तम-विदाम्highest-know	तदा385उत्तम82119विदाम्75176
-T	लोकानमलान्प्रतिपद्यते	लोकान्worldsअमलान्spotlessप्रतिपद्यतेsets foot upon	लोकान्4251अमलान्83648प्रतिपद्यते72905
-V	bg	14.15		Having gone to dissolution in Motion, he is born among those attached to action; if dissolved in Inertia, he is born in the wombs of the senseless.		रजसिप्रलयंगत्वाकर्मसङ्गिषुजायते~।तथाप्रलीनस्तमसिमूढयोनिषुजायते~॥ १५ ॥	9
-T	रजसि	रजसिin passion	रजसि27175
-T	प्रलयं	प्रलयम्dissolution	प्रलयम्9548
-T	गत्वा	गत्वाhaving gone	गत्वा1441
-T	कर्मसङ्गिषु	कर्म-सङ्गिषुaction-hanging on	कर्म08सङ्गिषु1651566
-T	जायते	जायतेis born	जायते7143
-T	तथा	तथाlikewise	तथा325
-T	प्रलीनस्तमसि	प्रलीनःdissolvedतमसिin darkness	प्रलीनः15960तमसि27138
-T	मूढयोनिषु	मूढ-योनिषुin deluded-wombs	मूढ1983योनिषु117291
-T	जायते	जायतेis born	जायते7143
-V	bg	14.16		It is said the fruit of a good action is harmonious and spotless; verily the fruit of Motion is pain, and the fruit of Inertia unwisdom		कर्मणःसुकृतस्याहुःसात्त्विकंनिर्मलंफलम्~।रजसस्तुफलंदुःखमज्ञानंतमसःफलम्~॥ १६ ॥	10
-T	कर्मणः	कर्मणःof action	कर्मणः608
-T	सुकृतस्याहुः	सुwellकृतस्यdoneआहुःsaid	सु3130कृतस्य18013आहुः87271
-T	सात्त्विकं	सात्त्विकम्pure	सात्त्विकम्30179
-T	निर्मलं	निर्मलम्spotless	निर्मलम्302792
-T	फलम्	फलम्fruit	फलम्1182
-T	रजसस्तु	रजसःof passionतुbut	रजसः60175तु123
-T	फलं	फलम्fruit	फलम्1182
-T	दुःखमज्ञानं	दुःखम्painअज्ञानम्ignorance	दुःखम्1197अज्ञानम्11167
-T	तमसः	तमसःof darkness	तमसः60138
-T	फलम्	फलम्fruit	फलम्1182
-V	bg	14.17		From Harmony wisdom is born, and also greed from Motion; heedlessness and delusion are of Inertia and also unwisdom.		सत्त्वात्सञ्जायतेज्ञानंरजसोलोभएवच~।प्रमादमोहौतमसोभवतोऽज्ञानमेवच~॥ १७ ॥	10
-T	सत्त्वात्सञ्जायते	सत्त्वात्from goodnessसंजायतेarises	सत्त्वात्43178संजायते71029
-T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्529
-T	रजसो	रजसःfrom passion	रजसः43175
-T	लोभ	लोभःgreed	लोभः2558
-T	एव	एवindeed	एव14
-T	च	चand	च41
-T	प्रमादमोहौ	प्रमाद-मोहौheedlessness-delusions	प्रमाद0616मोहौ94156
-T	तमसो	तमसःfrom darkness	तमसः43138
-T	भवतोऽज्ञानमेव	भवतःareअज्ञानम्ignoranceएवindeed	भवतः22120अज्ञानम्5167एव14
-T	च	चand	च41
-V	bg	14.18		They rise upwards who are settled in Harmony; the Active dwell in the mid-most place: the Inert go downwards, enveloped in the vilest		ऊर्ध्वंगच्छन्तिसत्त्वस्थामध्येतिष्ठन्तिराजसाः~।जघन्यगुणवृत्तिस्थाअधोगच्छन्तितामसाः~॥ १८ ॥	10
-T	ऊर्ध्वं	ऊर्ध्वम्upward	ऊर्ध्वम्3810
-T	गच्छन्ति	गच्छन्तिgo	गच्छन्ति2541
-T	सत्त्वस्था	सत्त्व-स्थाःgoodness-abiding	सत्त्व0216स्थाः28104
-T	मध्ये	मध्येin middle	मध्ये27288
-T	तिष्ठन्ति	तिष्ठन्तिstand	तिष्ठन्ति2539
-T	राजसाः	राजसाःpassionate	राजसाः28157
-T	जघन्यगुणवृत्तिस्था	जघन्य-गुण-वृत्त-स्थाःhindmost-quality-behavior-abiding	जघन्य81844गुण0109वृत्त01726स्थाः28104
-T	अधो	अधःbelow	अधः3642
-T	गच्छन्ति	गच्छन्तिgo	गच्छन्ति2541
-T	तामसाः	तामसाःdull	तामसाः28170
-V	bg	14.19		When the Seer perceiveth no agent other than the qualities, and knoweth That which is higher than the qualities, he entereth into My Nature.	Gunas.Gunas.	नान्यंगुणेभ्यःकर्तारंयदाद्रष्टाऽनुपश्यति~।गुणेभ्यश्चपरंवेत्तिमद्भावंसोऽधिगच्छति~॥ १९ ॥	10
-T	नान्यं	नnotअन्यम्other	न10अन्यम्4650
-T	गुणेभ्यः	गुणेभ्यःfrom qualities	गुणेभ्यः135102
-T	कर्तारं	कर्तारम्doer	कर्तारम्33894
-T	यदा	यदाwhen	यदा486
-T	द्रष्टाऽनुपश्यति	द्रष्टाseeingअनुपश्यतिsees	द्रष्टा61372अनुपश्यति7644
-T	गुणेभ्यश्च	गुणेभ्यःfrom qualitiesचand	गुणेभ्यः135102च41
-T	परं	परम्supreme	परम्4630
-T	वेत्ति	वेत्तिknows	वेत्ति726
-T	मद्भावं	मद्-भावम्my-state	मत्132भावम्954
-T	सोऽधिगच्छति	सःheअधिगच्छतिattains	सः103अधिगच्छति7269
-V	bg	14.20		When the dweller in the body hath crossed over these three qualities, whence all bodies have been produced, liberated from birth, death, old age and sorrow, he drinketh the nectar of immortality.	Gunas.The Amrita.	गुणानेतानतीत्यत्रीन्देहीदेहसमुद्भवान्~।जन्ममृत्युजरादुःखैर्विमुक्तोऽमृतमश्नुते~॥ २० ॥	4
-T	गुणानेतानतीत्य	गुणान्qualitiesएतान्theseअतीत्यhaving transcended	गुणान्42102एतान्6822अतीत्य14422
-T	त्रीन्देही	त्रीन्threeदेहीembodied one	त्रीन्176321देही2222
-T	देहसमुद्भवान्	देह-समुद्भवान्body-arisings	देह0610समुद्भवान्42571
-T	जन्ममृत्युजरादुःखैर्विमुक्तोऽमृतमश्नुते	जन्म-मृत्यु-जरा-दुःखैःwith birth-death-old age-painsविमुक्तःliberatedअमृतम्immortalअश्नुतेattains	जन्म096मृत्यु0602जरा0634दुःखैः7797विमुक्तः15292अमृतम्11365अश्नुते7508
-V	bg	14.21	Arjuna said:	What are the marks of him who hath crossed over the three qualities, O Lord? How acteth he, and how doth he go beyond these three qualities?	Gunas.Gunas.	अर्जुनउवाच~।कैर्लिङ्गैस्त्रीन्गुणानेतानतीतोभवतिप्रभो~।किमाचारःकथंचैतांस्त्रीन्गुणानतिवर्तते~॥ २१ ॥	8
-T	अर्जुन	अर्जुनःArjuna	अर्जुनः287
-T	उवाच	उवाचsaid	उवाच4111
-T	कैर्लिङ्गैस्त्रीन्गुणानेतानतीतो	कैःby whatलिङ्गैःwith marksत्रीन्threeगुणान्qualitiesएतान्theseअतीतःtranscended	कैः18927लिङ्गैः773082त्रीन्176321गुणान्42102एतान्6822अतीतः15422
-T	भवति	भवतिis	भवति720
-T	प्रभो	प्रभोO lord	प्रभो16958
-T	किमाचारः	किमाचारःbeing of what conduct	किमाचारः62538
-T	कथं	कथम्how	कथम्3124
-T	चैतांस्त्रीन्गुणानतिवर्तते	चandएतान्theseत्रीन्threeगुणान्qualitiesअतिवर्ततेpasses beyond	च41एतान्6822त्रीन्176321गुणान्42102अतिवर्तते71216

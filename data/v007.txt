@@ -1,121 +1,0 @@
-V	bg	2.24		Uncleavable he, incombustible he, and indeed neither to be wetted nor dried away; perpetual, all-pervasive, stable, immovable, ancient.		अच्छेद्योऽयमदाह्योऽयमक्लेद्योऽशोष्यएवच~।नित्यःसर्वगतःस्थाणुरचलोऽयंसनातनः~॥ २४ ॥	7
-T	अच्छेद्योऽयमदाह्योऽयमक्लेद्योऽशोष्य	अछेद्यःnot to be cutअयम्thisअदाह्यःnot to be burntअयम्thisअक्लेद्यःnot to be wettedअशोष्यःnot to be dried	अ34not15छेद्यः91276अयम्1016अ34not15दाह्यः912684अयम्1016अ34not15क्लेद्यः912566अ34not15शोष्यः913249
-T	एव	एवindeed	एव1indeed4
-T	च	चand	च4and1
-T	नित्यः	नित्यःeternal	नित्यः6everlasting326
-T	सर्वगतः	सर्व-गतःall-gone	सर्व13all(a)19गतः15go41
-T	स्थाणुरचलोऽयं	स्थाणुःfixedअचलःunmovingअयम्this	स्थाणुः6fixed3407अचलः6immovable421अयम्10this16
-T	सनातनः	सनातनःeternal	सनातनः6everlasting343
-V	bg	2.25		Unmanifest, unthinkable, immutable, he is called; therefore knowing him as such, thou shouldst not grieve.		अव्यक्तोऽयमचिन्त्योऽयमविकार्योऽयमुच्यते~।तस्मादेवंविदित्वैनंनानुशोचितुमर्हसि~॥ २५ ॥	4
-T	अव्यक्तोऽयमचिन्त्योऽयमविकार्योऽयमुच्यते	अव्यक्तःunmanifestअयम्thisअचिन्त्यःnot to be thought ofअयम्thisअविकार्यःnot to be made differentअयम्thisउच्यतेis said	अव्यक्तः6imperceptible507अयम्1016अ34not15चिन्त्यः91318अयम्1016अ34not15विकार्यः911502अयम्10this16उच्यते37call11
-T	तस्मादेवं	तस्मात्thereforeएवम्thus	तस्मात्3therefore77एवम्3so40
-T	विदित्वैनं	विदित्वाhaving knownएनम्him	विदित्वा14know26एनम्46this91
-T	नानुशोचितुमर्हसि	नnotअनुशोचितुम्to grieveअर्हसिyou ought	न1not0अनुशोचितुम्57grieve501अर्हसि51should218
-V	bg	2.26		Or if thou thinkest of him as being constantlyborn and constantly dying, even then, O mighty-armed, thou shouldst not grieve.		अथचैनंनित्यजातंनित्यंवामन्यसेमृतम्~।तथापित्वंमहाबाहोनैनंशोचितुमर्हसि~॥ २६ ॥	12
-T	अथ	अथnow	अथ3now131
-T	चैनं	चandएनम्him	च4and1एनम्46this91
-T	नित्यजातं	नित्य-जातम्eternal-born	नित्य8continuous162जातम्72be born143
-T	नित्यं	नित्यम्eternal	नित्यम्33continuous326
-T	वा	वाor	वा4or14
-T	मन्यसे	मन्यसेyou think	मन्यसे51think of68
-T	मृतम्	मृतम्died	मृतम्72die723
-T	तथापि	तथाlikewiseअपिalso	तथा325अपि16
-T	त्वं	त्वम्you	त्वम्21you9
-T	महाबाहो	महा-बाहोO mighty-armed	महा8large31बाहो16arm145
-T	नैनं	नnotएनम्him	न1not0एनम्46this91
-T	शोचितुमर्हसि	शोचितुम्to grieveअर्हसिyou ought	शोचितुम्57grieve231अर्हसि51should218
-V	bg	2.27		For certain is death for the born, and certain is birth for the dead; therefore over the inevitable thou shouldst not grieve.		जातस्यहिध्रुवोमृत्युर्ध्रुवंजन्ममृतस्यच~।तस्मादपरिहार्येऽर्थेनत्वंशोचितुमर्हसि~॥ २७ ॥	11
-T	जातस्य	जातस्यborn	जातस्य65be born143
-T	हि	हिfor	हि1because21
-T	ध्रुवो	ध्रुवःcertain	ध्रुवः6certain536
-T	मृत्युर्ध्रुवं	मृत्युःdeathध्रुवम्certain	मृत्युः2290ध्रुवम्18536
-T	जन्म	जन्मbirth	जन्म5birth96
-T	मृतस्य	मृतस्यdied	मृतस्य65die723
-T	च	चand	च4and1
-T	तस्मादपरिहार्येऽर्थे	तस्मात्thereforeअपरिहार्येnot to be taken roundअर्थेin purpose	तस्मात्377अ34not15परिहार्ये2372847अर्थे22matter44
-T	न	नnot	न1not0
-T	त्वं	त्वम्you	त्वम्21you9
-T	शोचितुमर्हसि	शोचितुम्to grieveअर्हसिyou ought	शोचितुम्57grieve231अर्हसि51should218
-V	bg	2.28		Beings are unmanifest in their origin, manifest in their midmost state, O Bhârata, unmanifest likewise are they in dissolution. What room then for lamentation?		अव्यक्तादीनिभूतानिव्यक्तमध्यानिभारत~।अव्यक्तनिधनान्येवतत्रकापरिदेवना~॥ २८ ॥	8
-T	अव्यक्तादीनि	अव्यक्त-आदीनिunmanifest-beginnings	अव्यक्त8imperceptible843आदीनि50beginning116
-T	भूतानि	भूतानिbeings	भूतानि50being35
-T	व्यक्तमध्यानि	व्यक्त-मध्यानिperceptible-middles	व्यक्त8perceptible1069मध्यानि50midst288
-T	भारत	भारतO Bharata	भारत16Bhârata99
-T	अव्यक्तनिधनान्येव	अव्यक्त-निधनानिunmanifest-endsएवindeed	अव्यक्त8imperceptible843निधनानि50end1398एव1surely4
-T	तत्र	तत्रthere	तत्र3there80
-T	का	काwho	का63what27
-T	परिदेवना	परिदेवनाlament	परिदेवना12lament1757
-V	bg	2.29		As marvellous one regardeth him; as marvellous another speaketh thereof; as marvellous another heareth thereof; yet having heard none indeed understandeth.		आश्चर्यवत्पश्यतिकश्चिदेनमाश्चर्यवद्वदतितथैवचान्यः~।आश्चर्यवच्चैनमन्यःशृणोतिश्रुत्वाऽप्येनंवेदनचैवकश्चित्~॥ २९ ॥	11
-T	आश्चर्यवत्पश्यति	आश्चर्य-वत्wonder-likeपश्यतिsees	आश्चर्य0miracle633वत्3like72पश्यति7see18
-T	कश्चिदेनमाश्चर्यवद्वदति	कश्चित्someoneएनम्himआश्चर्य-वत्wonder-likeवदतिspeaks	कश्चित्10200एनम्4691आश्चर्य0633वत्372वदति7462
-T	तथैव	तथाlikewiseएवindeed	तथा3so25एव1indeed4
-T	चान्यः	चandअन्यःother	च4and1अन्यः10other50
-T	आश्चर्यवच्चैनमन्यः	आश्चर्य-वत्wonder-likeचandएनम्himअन्यःother	आश्चर्य0miracle633वत्3like72च4and1एनम्46this91अन्यः10other50
-T	शृणोति	शृणोतिhears	शृणोति7hear55
-T	श्रुत्वाऽप्येनं	श्रुत्वाhaving heardअपिalsoएनम्him	श्रुत्वा14hear55अपि1even6एनम्46this91
-T	वेद	वेदknew	वेद41know26
-T	न	नnot	न1not0
-T	चैव	चandएवindeed	च4and1एव1indeed4
-T	कश्चित्	कश्चित्someone	कश्चित्10any(a)200
-V	bg	2.30		This dweller in the body of everyone is ever invulnerable, O Bhârata; therefore thou shouldst not grieve for any creature.		देहीनित्यमवध्योऽयंदेहेसर्वस्यभारत~।तस्मात्सर्वाणिभूतानिनत्वंशोचितुमर्हसि~॥ ३० ॥	10
-T	देही	देहीembodied one	देही2man222
-T	नित्यमवध्योऽयं	नित्यम्alwaysअवध्यःnot to be struckअयम्this	नित्यम्3110अ34not15वध्यः913091अयम्10this16
-T	देहे	देहेin body	देहे22body65
-T	सर्वस्य	सर्वस्यall	सर्वस्य45each(a)24
-T	भारत	भारतO Bharata	भारत16Bhârata99
-T	तस्मात्सर्वाणि	तस्मात्thereforeसर्वाणिall	तस्मात्3therefore77सर्वाणि95all(a)24
-T	भूतानि	भूतानिbeings	भूतानि55being35
-T	न	नnot	न1not0
-T	त्वं	त्वम्you	त्वम्21you9
-T	शोचितुमर्हसि	शोचितुम्to grieveअर्हसिyou ought	शोचितुम्57grieve231अर्हसि51should218
-V	bg	2.31		Further, looking to thine own duty thou shouldst not tremble; for there is nothing more welcome to a Kshattriya than righteous war.	Dharma.A person of the second, the warrior, caste.	स्वधर्ममपिचावेक्ष्यनविकम्पितुमर्हसि~।धर्म्याद्धियुद्धाच्छ्रेयोऽन्यत्क्षत्रियस्यनविद्यते~॥ ३१ ॥	8
-T	स्वधर्ममपि	स्वधर्मम्own dharmaअपिalso	स्वधर्मम्9582अपि16
-T	चावेक्ष्य	चandअवेक्ष्यhaving looked towards	च41अवेक्ष्य141263
-T	न	नnot	न10
-T	विकम्पितुमर्हसि	विकम्पितुम्to tremble greatlyअर्हसिyou ought	विकम्पितुम्573118अर्हसि51218
-T	धर्म्याद्धि	धर्म्यात्righteousहिfor	धर्म्यात्134683हि121
-T	युद्धाच्छ्रेयोऽन्यत्क्षत्रियस्य	युद्धात्from battleश्रेयःbetterअन्यत्otherक्षत्रियस्यof warrior	युद्धात्43382श्रेयः18255अन्यत्1750क्षत्रियस्य321323
-T	न	नnot	न10
-T	विद्यते	विद्यतेis known	विद्यते37158
-V	bg	2.32		Happy the Kshattriyas, O Pârtha, who obtain such a fight, offered unsought as an open door to heaven.		यदृच्छयाचोपपन्नंस्वर्गद्वारमपावृतम्~।सुखिनःक्षत्रियाःपार्थलभन्तेयुद्धमीदृशम्~॥ ३२ ॥	8
-T	यदृच्छया	यदृच्छयाwith self-will	यदृच्छया54724
-T	चोपपन्नं	चandउपपन्नम्fitting	च41उपपन्नम्29518
-T	स्वर्गद्वारमपावृतम्	स्वर्ग-द्वारम्heaven-gateअपावृतम्uncovered	स्वर्ग0612द्वारम्5440अपावृतम्292266
-T	सुखिनः	सुखिनःhappy	सुखिनः28149
-T	क्षत्रियाः	क्षत्रियाःwarriors	क्षत्रियाः201323
-T	पार्थ	पार्थO son of Pritha	पार्थ1652
-T	लभन्ते	लभन्तेobtain	लभन्ते25121
-T	युद्धमीदृशम्	युद्धम्battleईदृशम्endowed with such	युद्धम्11382ईदृशम्301288
-V	bg	2.33		But if thou wilt not carry on this righteous warfare, then casting away thine own duty and thine honour, thou wilt incur sin.	Dharma.	अथचेत्त्वमिमंधर्म्यंसङ्ग्रामंनकरिष्यसि~।ततःस्वधर्मंकीर्तिंचहित्वापापमवाप्स्यसि~॥ ३३ ॥	12
-T	अथ	अथnow	अथ3131
-T	चेत्त्वमिमं	चेत्ifत्वम्youइमम्this	चेत्4371त्वम्219इमम्4616
-T	धर्म्यं	धर्म्यम्righteous	धर्म्यम्33683
-T	सङ्ग्रामं	संग्रामम्assembly of people	संग्रामम्93273
-T	न	नnot	न10
-T	करिष्यसि	करिष्यसिyou will do	करिष्यसि6413
-T	ततः	ततःthen	ततः346
-T	स्वधर्मं	स्वधर्मम्own dharma	स्वधर्मम्9582
-T	कीर्तिं	कीर्तिम्fame	कीर्तिम्361313
-T	च	चand	च41
-T	हित्वा	हित्वाhaving cast off	हित्वा14129
-T	पापमवाप्स्यसि	पापम्sinअवाप्स्यसिyou will attain	पापम्11192अवाप्स्यसि64169
-V	bg	2.34		Men will recount thy perpetual dishonour, and, to one highly esteemed, dishonour exceedeth death.		अकीर्तिंचापिभूतानिकथयिष्यन्तितेऽव्ययाम्~।सम्भावितस्यचाकीर्तिर्मरणादतिरिच्यते~॥ ३४ ॥	7
-T	अकीर्तिं	अकीर्तिम्ill-fame	अकीर्तिम्361212
-T	चापि	चandअपिalso	च41अपि16
-T	भूतानि	भूतानिbeings	भूतानि5035
-T	कथयिष्यन्ति	कथयिष्यन्तिwill tell	कथयिष्यन्ति146429
-T	तेऽव्ययाम्	तेyourअव्ययाम्imperishable	ते239अव्ययाम्7994
-T	सम्भावितस्य	संभावितस्यcaused to be born	संभावितस्य651580
-T	चाकीर्तिर्मरणादतिरिच्यते	चandअकीर्तिःill-fameमरणात्from act of dyingअतिरिच्यतेis left with a surplus	च41अकीर्तिः121212मरणात्43977अतिरिच्यते371215
-V	bg	2.35		The great car-warriors will think thee fled fromthe battle from fear, and thou, that wast highly thought of by them, wilt be lightly held.	The generals.	भयाद्रणादुपरतंमंस्यन्तेत्वांमहारथाः~।येषांचत्वंबहुमतोभूत्वायास्यसिलाघवम्~॥ ३५ ॥	11
-T	भयाद्रणादुपरतं	भयात्from fearरणात्from battleउपरतम्ceased	भयात्43286रणात्35989उपरतम्72656
-T	मंस्यन्ते	मंस्यन्तेwill think	मंस्यन्ते14668
-T	त्वां	त्वाम्you	त्वाम्389
-T	महारथाः	महा-रथाःgreat-chariots	महा831रथाः20555
-T	येषां	येषाम्whose	येषाम्805
-T	च	चand	च41
-T	त्वं	त्वम्you	त्वम्219
-T	बहुमतो	बहु-मतःmany-thought	बहु8401मतः1568
-T	भूत्वा	भूत्वाhaving been	भूत्वा1420
-T	यास्यसि	यास्यसिyou will go	यास्यसि6479
-T	लाघवम्	लाघवम्swiftness	लाघवम्113080

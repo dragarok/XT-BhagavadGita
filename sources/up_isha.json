@@ -1,0 +1,4743 @@
+{
+"chapters": [
+{
+"n": 1,
+"title": "Recognition of the unity underlying the diversity of the world",
+"name": "ईशोपनिषत्",
+"verses": [
+{
+"v": 1,
+"speaker": false,
+"en_speaker": null,
+"lines": [
+[
+{
+"d": "ईशा",
+"w": [
+{
+"iast": "īśā",
+"d": "ईशा",
+"lemma": "īś",
+"ld": "ईश्",
+"gram": "noun, masculine instrumental singular",
+"sense": "",
+"mean": "to own; to possess; to belong to; to dispose of"
+}
+],
+"p": [
+"ईशा"
+]
+},
+{
+"d": "वास्यमिदं",
+"w": [
+{
+"iast": "vāsyam",
+"d": "वास्यम्",
+"lemma": "vas",
+"ld": "वस्",
+"gram": "gerundive (to be ...), neuter nominative singular",
+"sense": "",
+"mean": "to put on; to invest; to wear; to assume (a form etc.)"
+},
+{
+"iast": "idam",
+"d": "इदम्",
+"lemma": "idam",
+"ld": "इदम्",
+"gram": "pronoun, neuter nominative singular",
+"sense": "",
+"mean": "this; (near deictic pronoun in Vedic)"
+}
+],
+"p": [
+"वास्यम्",
+"इदम्"
+]
+},
+{
+"d": "सर्वं",
+"w": [
+{
+"iast": "sarvam",
+"d": "सर्वम्",
+"lemma": "sarva",
+"ld": "सर्व",
+"gram": "pronoun, neuter nominative singular",
+"sense": "",
+"mean": "whole; entire; all; every"
+}
+],
+"p": [
+"सर्वम्"
+]
+},
+{
+"d": "यत्किञ्च",
+"w": [
+{
+"iast": "yat",
+"d": "यत्",
+"lemma": "yad",
+"ld": "यद्",
+"gram": "pronoun, neuter nominative singular",
+"sense": "",
+"mean": "what; which; who"
+},
+{
+"iast": "kiñca",
+"d": "किञ्च",
+"lemma": "kiṃca",
+"ld": "किंच",
+"gram": "adverb",
+"sense": "",
+"mean": "moreover; further"
+}
+],
+"p": [
+"यत्",
+"किञ्च"
+]
+},
+{
+"d": "जगत्यां",
+"w": [
+{
+"iast": "jagatyām",
+"d": "जगत्याम्",
+"lemma": "jagatī",
+"ld": "जगती",
+"gram": "noun, feminine locative singular",
+"sense": "",
+"mean": "a female animal; a cow; the plants (or flour as coming from plants); the earth"
+}
+],
+"p": [
+"जगत्याम्"
+]
+},
+{
+"d": "जगत्",
+"w": [
+{
+"iast": "jagat",
+"d": "जगत्",
+"lemma": "jagant",
+"ld": "जगन्त्",
+"gram": "noun, neuter nominative singular",
+"sense": "",
+"mean": "that which is alive; men and animals; the world; people"
+}
+],
+"p": [
+"जगत्"
+]
+},
+{
+"d": "।"
+}
+],
+[
+{
+"d": "तेन",
+"w": [
+{
+"iast": "tena",
+"d": "तेन",
+"lemma": "tad",
+"ld": "तद्",
+"gram": "pronoun, neuter instrumental singular",
+"sense": "",
+"mean": "this; gleicher"
+}
+],
+"p": [
+"तेन"
+]
+},
+{
+"d": "त्यक्तेन",
+"w": [
+{
+"iast": "tyaktena",
+"d": "त्यक्तेन",
+"lemma": "tyaj",
+"ld": "त्यज्",
+"gram": "past participle, neuter instrumental singular",
+"sense": "",
+"mean": "to leave; to abandon; to quit; to leave a place"
+}
+],
+"p": [
+"त्यक्तेन"
+]
+},
+{
+"d": "भुञ्जीथा",
+"w": [
+{
+"iast": "bhuñjīthāḥ",
+"d": "भुञ्जीथाः",
+"lemma": "bhuj",
+"ld": "भुज्",
+"gram": "verb: present optative 2nd person singular",
+"sense": "",
+"mean": "to enjoy; to use; to eat; to consume"
+}
+],
+"p": [
+"भुञ्जीथाः"
+]
+},
+{
+"d": "मा",
+"w": [
+{
+"iast": "mā",
+"d": "मा",
+"lemma": "mā",
+"ld": "मा",
+"gram": "particle",
+"sense": "",
+"mean": "not"
+}
+],
+"p": [
+"मा"
+]
+},
+{
+"d": "गृधः",
+"w": [
+{
+"iast": "gṛdhaḥ",
+"d": "गृधः",
+"lemma": "gṛdh",
+"ld": "गृध्",
+"gram": "verb: perfect 2nd person singular",
+"sense": "",
+"mean": "to endeavour to gain; to covet; to desire; to strive after greedily"
+}
+],
+"p": [
+"गृधः"
+]
+},
+{
+"d": "कस्य",
+"w": [
+{
+"iast": "kasya",
+"d": "कस्य",
+"lemma": "ka",
+"ld": "क",
+"gram": "pronoun, masculine genitive singular",
+"sense": "",
+"mean": "who?; what?"
+}
+],
+"p": [
+"कस्य"
+]
+},
+{
+"d": "स्विद्धनम्",
+"w": [
+{
+"iast": "svit",
+"d": "स्वित्",
+"lemma": "svid",
+"ld": "स्विद्",
+"gram": "particle",
+"sense": "",
+"mean": "a particle of interrogation or inquiry or doubt"
+},
+{
+"iast": "dhanam",
+"d": "धनम्",
+"lemma": "dhana",
+"ld": "धन",
+"gram": "noun, neuter nominative singular",
+"sense": "",
+"mean": "the prize of a contest or the contest itself (lit. a running match); the thing raced for; booty; prey"
+}
+],
+"p": [
+"स्वित्",
+"धनम्"
+]
+},
+{
+"d": "॥"
+},
+{
+"d": "१"
+},
+{
+"d": "॥"
+}
+]
+],
+"en": "By the Lord (īśā) enveloped must this all be — Whatever moving thing there is in the moving world. With this renounced, thou mayest enjoy. Covet not the wealth of any one at all.",
+"en_range": null,
+"notes": [
+"So called from its first word; or sometimes ‘Īśāvāsyam’ from its first two words; or sometimes the ‘Vājasaneyi-Saṃhitā Upanishad’ from the name of the recension of the White Yajur-Veda of which this Upanishad forms the final, the fortieth, chapter."
+],
+"src": "hand"
+},
+{
+"v": 2,
+"speaker": false,
+"en_speaker": "Non-attachment of deeds on the person of a renouncer.",
+"lines": [
+[
+{
+"d": "कुर्वन्नेवेह",
+"w": [
+{
+"iast": "kurvan",
+"d": "कुर्वन्",
+"lemma": "kṛ",
+"ld": "कृ",
+"gram": "present participle, masculine nominative singular",
+"sense": "",
+"mean": "to make like or similar; to consider equivalent; to reduce anything to; to cause to become"
+},
+{
+"iast": "eva",
+"d": "एव",
+"lemma": "eva",
+"ld": "एव",
+"gram": "particle",
+"sense": "",
+"mean": "so; just so; exactly so (in the sense of the later evam); indeed"
+},
+{
+"iast": "iha",
+"d": "इह",
+"lemma": "iha",
+"ld": "इह",
+"gram": "adverb",
+"sense": "",
+"mean": "in this place; here; to this place; in this world"
+}
+],
+"p": [
+"कुर्वन्",
+"एव",
+"इह"
+]
+},
+{
+"d": "कर्माणि",
+"w": [
+{
+"iast": "karmāṇi",
+"d": "कर्माणि",
+"lemma": "karman",
+"ld": "कर्मन्",
+"gram": "noun, neuter accusative plural",
+"sense": "",
+"mean": "act; action; performance; business"
+}
+],
+"p": [
+"कर्माणि"
+]
+},
+{
+"d": "जिजीविषेच्छतं",
+"w": [
+{
+"iast": "jijīviṣet",
+"d": "जिजीविषेत्",
+"lemma": "jijīviṣ",
+"ld": "जिजीविष्",
+"gram": "verb: present optative 3rd person singular",
+"sense": "",
+"mean": "to wish to live; seinen Lebensunterhalt suchen"
+},
+{
+"iast": "śatam",
+"d": "शतम्",
+"lemma": "śata",
+"ld": "शत",
+"gram": "number, neuter accusative singular",
+"sense": "",
+"mean": "a hundred; any very large number; name of a measure"
+}
+],
+"p": [
+"जिजीविषेत्",
+"शतम्"
+]
+},
+{
+"d": "समाः",
+"w": [
+{
+"iast": "samāḥ",
+"d": "समाः",
+"lemma": "samā",
+"ld": "समा",
+"gram": "noun, feminine accusative plural",
+"sense": "",
+"mean": "a year; a half-year; season; weather"
+}
+],
+"p": [
+"समाः"
+]
+},
+{
+"d": "।"
+}
+],
+[
+{
+"d": "एवं",
+"w": [
+{
+"iast": "evam",
+"d": "एवम्",
+"lemma": "evam",
+"ld": "एवम्",
+"gram": "adverb",
+"sense": "",
+"mean": "thus; in this way; in such a manner; such"
+}
+],
+"p": [
+"एवम्"
+]
+},
+{
+"d": "त्वयि",
+"w": [
+{
+"iast": "tvayi",
+"d": "त्वयि",
+"lemma": "tvad",
+"ld": "त्वद्",
+"gram": "pronoun, locative singular",
+"sense": "",
+"mean": "you"
+}
+],
+"p": [
+"त्वयि"
+]
+},
+{
+"d": "नान्यथेतोऽस्ति",
+"w": [
+{
+"iast": "na",
+"d": "न",
+"lemma": "na",
+"ld": "न",
+"gram": "particle",
+"sense": "",
+"mean": "not; no; nor; neither"
+},
+{
+"iast": "anyathā",
+"d": "अन्यथा",
+"lemma": "anyathā",
+"ld": "अन्यथा",
+"gram": "adverb",
+"sense": "",
+"mean": "otherwise; in a different manner; inaccurately; untruly"
+},
+{
+"iast": "itaḥ",
+"d": "इतः",
+"lemma": "itas",
+"ld": "इतस्",
+"gram": "adverb",
+"sense": "",
+"mean": "from hence; hence; here"
+},
+{
+"iast": "asti",
+"d": "अस्ति",
+"lemma": "as",
+"ld": "अस्",
+"gram": "verb: present 3rd person singular",
+"sense": "",
+"mean": "to be; to live; to exist; to be present"
+}
+],
+"p": [
+"न",
+"अन्यथा",
+"इतः",
+"अस्ति"
+]
+},
+{
+"d": "न",
+"w": [
+{
+"iast": "na",
+"d": "न",
+"lemma": "na",
+"ld": "न",
+"gram": "particle",
+"sense": "",
+"mean": "not; no; nor; neither"
+}
+],
+"p": [
+"न"
+]
+},
+{
+"d": "कर्म",
+"w": [
+{
+"iast": "karma",
+"d": "कर्म",
+"lemma": "karman",
+"ld": "कर्मन्",
+"gram": "noun, neuter nominative singular",
+"sense": "",
+"mean": "act; action; performance; business"
+}
+],
+"p": [
+"कर्म"
+]
+},
+{
+"d": "लिप्यते",
+"w": [
+{
+"iast": "lipyate",
+"d": "लिप्यते",
+"lemma": "lip",
+"ld": "लिप्",
+"gram": "verb: passive present 3rd person singular",
+"sense": "",
+"mean": "to smear; to besmear; to anoint with (instr.); to stain"
+}
+],
+"p": [
+"लिप्यते"
+]
+},
+{
+"d": "नरे",
+"w": [
+{
+"iast": "nare",
+"d": "नरे",
+"lemma": "nara",
+"ld": "नर",
+"gram": "noun, masculine locative singular",
+"sense": "",
+"mean": "a man; a male; a person; husband"
+}
+],
+"p": [
+"नरे"
+]
+},
+{
+"d": "॥"
+},
+{
+"d": "२"
+},
+{
+"d": "॥"
+}
+]
+],
+"en": "Even while doing deeds here, One may desire to live a hundred years. Thus on thee—not otherwise than this is it — The deed (karman) adheres not on the man.",
+"en_range": null,
+"notes": [],
+"src": "hand"
+},
+{
+"v": 3,
+"speaker": false,
+"en_speaker": "The forbidding future for slayers of the Self.",
+"lines": [
+[
+{
+"d": "असुर्या",
+"w": [
+{
+"iast": "asuryāḥ",
+"d": "असुर्याः",
+"lemma": "asurya",
+"ld": "असुर्य",
+"gram": "adjective, masculine nominative plural",
+"sense": "",
+"mean": "relating to the Asuras"
+}
+],
+"p": [
+"असुर्याः"
+]
+},
+{
+"d": "नाम",
+"w": [
+{
+"iast": "nāma",
+"d": "नाम",
+"lemma": "nāma",
+"ld": "नाम",
+"gram": "adverb",
+"sense": "",
+"mean": "by name i.e. named; called; indeed; certainly"
+}
+],
+"p": [
+"नाम"
+]
+},
+{
+"d": "ते",
+"w": [
+{
+"iast": "te",
+"d": "ते",
+"lemma": "tad",
+"ld": "तद्",
+"gram": "pronoun, masculine nominative plural",
+"sense": "",
+"mean": "this; gleicher"
+}
+],
+"p": [
+"ते"
+]
+},
+{
+"d": "लोका",
+"w": [
+{
+"iast": "lokāḥ",
+"d": "लोकाः",
+"lemma": "loka",
+"ld": "लोक",
+"gram": "noun, masculine nominative plural",
+"sense": "",
+"mean": "free or open space; room; place; scope"
+}
+],
+"p": [
+"लोकाः"
+]
+},
+{
+"d": "अन्धेन",
+"w": [
+{
+"iast": "andhena",
+"d": "अन्धेन",
+"lemma": "andha",
+"ld": "अन्ध",
+"gram": "adjective, neuter instrumental singular",
+"sense": "",
+"mean": "blind; dark"
+}
+],
+"p": [
+"अन्धेन"
+]
+},
+{
+"d": "तमसावृताः",
+"w": [
+{
+"iast": "tamasā",
+"d": "तमसा",
+"lemma": "tamas",
+"ld": "तमस्",
+"gram": "noun, neuter instrumental singular",
+"sense": "",
+"mean": "darkness; gloom; the darkness of hell; hell or a particular division of hell"
+},
+{
+"iast": "āvṛtāḥ",
+"d": "आवृताः",
+"lemma": "āvṛ",
+"ld": "आवृ",
+"gram": "past participle, masculine nominative plural",
+"sense": "",
+"mean": "to cover; to hide; to conceal; to surround"
+}
+],
+"p": [
+"तमसा",
+"आवृताः"
+]
+},
+{
+"d": "।"
+}
+],
+[
+{
+"d": "तांस्ते",
+"w": [
+{
+"iast": "tān",
+"d": "तान्",
+"lemma": "tad",
+"ld": "तद्",
+"gram": "pronoun, masculine accusative plural",
+"sense": "",
+"mean": "this; gleicher"
+},
+{
+"iast": "te",
+"d": "ते",
+"lemma": "tad",
+"ld": "तद्",
+"gram": "pronoun, masculine nominative plural",
+"sense": "",
+"mean": "this; gleicher"
+}
+],
+"p": [
+"तान्",
+"ते"
+]
+},
+{
+"d": "प्रेत्याभिगच्छन्ति",
+"w": [
+{
+"iast": "pretya",
+"d": "प्रेत्य",
+"lemma": "pre",
+"ld": "प्रे",
+"gram": "absolutive (having ...)",
+"sense": "",
+"mean": "to come forth; to appear; to begin; to go on"
+},
+{
+"iast": "abhigacchanti",
+"d": "अभिगच्छन्ति",
+"lemma": "abhigam",
+"ld": "अभिगम्",
+"gram": "verb: present 3rd person plural",
+"sense": "",
+"mean": "to go near to; to approach; to follow; to cohabit"
+}
+],
+"p": [
+"प्रेत्य",
+"अभिगच्छन्ति"
+]
+},
+{
+"d": "ये",
+"w": [
+{
+"iast": "ye",
+"d": "ये",
+"lemma": "yad",
+"ld": "यद्",
+"gram": "pronoun, masculine nominative plural",
+"sense": "",
+"mean": "what; which; who"
+}
+],
+"p": [
+"ये"
+]
+},
+{
+"d": "के",
+"w": [
+{
+"iast": "ke",
+"d": "के",
+"lemma": "ka",
+"ld": "क",
+"gram": "pronoun, masculine nominative plural",
+"sense": "",
+"mean": "who?; what?"
+}
+],
+"p": [
+"के"
+]
+},
+{
+"d": "चात्महनो",
+"w": [
+{
+"iast": "ca",
+"d": "च",
+"lemma": "ca",
+"ld": "च",
+"gram": "conjunction",
+"sense": "",
+"mean": "and; both; also; moreover"
+},
+{
+"iast": "ātma",
+"d": "आत्म",
+"lemma": "ātman",
+"ld": "आत्मन्",
+"gram": "first part of a compound",
+"sense": "",
+"mean": "the breath; the soul; principle of life and sensation; the individual soul"
+},
+{
+"iast": "hanaḥ",
+"d": "हनः",
+"lemma": "han",
+"ld": "हन्",
+"gram": "adjective, masculine nominative plural",
+"sense": "",
+"mean": "killing; destroying"
+}
+],
+"p": [
+"च",
+"आत्म-हनः"
+]
+},
+{
+"d": "जनाः",
+"w": [
+{
+"iast": "janāḥ",
+"d": "जनाः",
+"lemma": "jana",
+"ld": "जन",
+"gram": "noun, masculine nominative plural",
+"sense": "",
+"mean": "living being; man; person; name of a man"
+}
+],
+"p": [
+"जनाः"
+]
+},
+{
+"d": "॥"
+},
+{
+"d": "३"
+},
+{
+"d": "॥"
+}
+]
+],
+"en": "Devilish (asurya) are those worlds called, With blind darkness (tamas) covered o’er! Unto them, on deceasing, go Whatever folk are slayers of the Self.",
+"en_range": null,
+"notes": [
+"Compare the persons called ‘devilish,’ āsura, at Chānd. 8.8.5. A variant reading here (accordant with a literalism interpreted in the following line) is a-sūrya, ‘sunless.’",
+"The word nāma here might mean ‘certainly’ instead of ‘called.’",
+"This idea is in sharp contrast with the doctrine of Kaṭha 2.19 d (and BhG. 2.19), where it is stated that ‘he [i.e. the Self] slays not, is not slain.’ The word ātma-han here, of course, is metaphorical, like ‘smother,’ ‘stifle,’ ‘completely suppress.’",
+"The whole stanza is a variation of Bṛih. 4.4.11."
+],
+"src": "hand"
+},
+{
+"v": 4,
+"speaker": false,
+"en_speaker": "The all-surpassing, paradoxical world-being.",
+"lines": [
+[
+{
+"d": "अनेजदेकं",
+"w": [
+{
+"iast": "an",
+"d": "अन्",
+"lemma": "an",
+"ld": "अन्",
+"gram": "negative prefix",
+"sense": "not",
+"mean": "not; un-; in-"
+},
+{
+"iast": "ejat",
+"d": "एजत्",
+"lemma": "ej",
+"ld": "एज्",
+"gram": "present participle, neuter nominative singular",
+"sense": "",
+"mean": "to stir; to move; to tremble; to shake"
+},
+{
+"iast": "ekam",
+"d": "एकम्",
+"lemma": "eka",
+"ld": "एक",
+"gram": "number, neuter nominative singular",
+"sense": "",
+"mean": "one; alone; happening only once; single of its kind"
+}
+],
+"p": [
+"अनेजत्",
+"एकम्"
+]
+},
+{
+"d": "मनसो",
+"w": [
+{
+"iast": "manasaḥ",
+"d": "मनसः",
+"lemma": "manas",
+"ld": "मनस्",
+"gram": "noun, neuter ablative singular",
+"sense": "",
+"mean": "mind (in its widest sense as applied to all the mental powers); intellect; intelligence; understanding"
+}
+],
+"p": [
+"मनसः"
+]
+},
+{
+"d": "जवीयो",
+"w": [
+{
+"iast": "javīyaḥ",
+"d": "जवीयः",
+"lemma": "javīyas",
+"ld": "जवीयस्",
+"gram": "adjective, neuter nominative singular",
+"sense": "",
+"mean": "quicker"
+}
+],
+"p": [
+"जवीयः"
+]
+},
+{
+"d": "नैनद्देवा",
+"w": [
+{
+"iast": "na",
+"d": "न",
+"lemma": "na",
+"ld": "न",
+"gram": "particle",
+"sense": "",
+"mean": "not; no; nor; neither"
+},
+{
+"iast": "enat",
+"d": "एनत्",
+"lemma": "enad",
+"ld": "एनद्",
+"gram": "pronoun, neuter accusative singular",
+"sense": "",
+"mean": "this; (anaphoric pronoun in Vedic)"
+},
+{
+"iast": "devāḥ",
+"d": "देवाः",
+"lemma": "deva",
+"ld": "देव",
+"gram": "noun, masculine nominative plural",
+"sense": "",
+"mean": "a deity; god; (rarely applied to) evil demons; the gods as the heavenly or shining ones"
+}
+],
+"p": [
+"न",
+"एनत्",
+"देवाः"
+]
+},
+{
+"d": "आप्नुवन्पूर्वमर्षत्",
+"w": [
+{
+"iast": "āpnuvan",
+"d": "आप्नुवन्",
+"lemma": "āp",
+"ld": "आप्",
+"gram": "verb: imperfect 3rd person plural",
+"sense": "",
+"mean": "to reach; to overtake; to meet with; to fall upon"
+},
+{
+"iast": "pūrvam",
+"d": "पूर्वम्",
+"lemma": "pūrvam",
+"ld": "पूर्वम्",
+"gram": "adverb",
+"sense": "",
+"mean": "before; formerly; hitherto; previously (sometimes with pres.)"
+},
+{
+"iast": "arṣat",
+"d": "अर्षत्",
+"lemma": "ṛṣ",
+"ld": "ऋष्",
+"gram": "present participle, neuter nominative singular",
+"sense": "",
+"mean": "to flow; to flow quickly; to glide; to move with a quick motion"
+}
+],
+"p": [
+"आप्नुवन्",
+"पूर्वम्",
+"अर्षत्"
+]
+},
+{
+"d": "।"
+}
+],
+[
+{
+"d": "तद्धावतोऽन्यानत्येति",
+"w": [
+{
+"iast": "tat",
+"d": "तत्",
+"lemma": "tad",
+"ld": "तद्",
+"gram": "pronoun, neuter nominative singular",
+"sense": "",
+"mean": "this; gleicher"
+},
+{
+"iast": "dhāvataḥ",
+"d": "धावतः",
+"lemma": "dhāv",
+"ld": "धाव्",
+"gram": "present participle, masculine accusative plural",
+"sense": "",
+"mean": "to run; to flow; to stream; to move"
+},
+{
+"iast": "anyān",
+"d": "अन्यान्",
+"lemma": "anya",
+"ld": "अन्य",
+"gram": "pronoun, masculine accusative plural",
+"sense": "",
+"mean": "other; another"
+},
+{
+"iast": "atyeti",
+"d": "अत्येति",
+"lemma": "atī",
+"ld": "अती",
+"gram": "verb: present 3rd person singular",
+"sense": "",
+"mean": "to pass by; to elapse; to pass over; to overflow"
+}
+],
+"p": [
+"तत्",
+"धावतः",
+"अन्यान्",
+"अत्येति"
+]
+},
+{
+"d": "तिष्ठत्तस्मिन्नपो",
+"w": [
+{
+"iast": "tiṣṭhat",
+"d": "तिष्ठत्",
+"lemma": "sthā",
+"ld": "स्था",
+"gram": "present participle, neuter nominative singular",
+"sense": "",
+"mean": "to stand; to station one's self; to get upon; to stay"
+},
+{
+"iast": "tasmin",
+"d": "तस्मिन्",
+"lemma": "tad",
+"ld": "तद्",
+"gram": "pronoun, neuter locative singular",
+"sense": "",
+"mean": "this; gleicher"
+},
+{
+"iast": "apaḥ",
+"d": "अपः",
+"lemma": "ap",
+"ld": "अप्",
+"gram": "noun, feminine accusative plural",
+"sense": "",
+"mean": "water"
+}
+],
+"p": [
+"तिष्ठत्",
+"तस्मिन्",
+"अपः"
+]
+},
+{
+"d": "मातरिश्वा",
+"w": [
+{
+"iast": "mātariśvā",
+"d": "मातरिश्वा",
+"lemma": "mātariśvan",
+"ld": "मातरिश्वन्",
+"gram": "noun, masculine nominative singular",
+"sense": "",
+"mean": "name of Agni or of a divine being closely connected with him (the messenger of Vivasvat); (doubtful for) air; wind; breeze"
+}
+],
+"p": [
+"मातरिश्वा"
+]
+},
+{
+"d": "दधाति",
+"w": [
+{
+"iast": "dadhāti",
+"d": "दधाति",
+"lemma": "dhā",
+"ld": "धा",
+"gram": "verb: present 3rd person singular",
+"sense": "",
+"mean": "to put; to place; to hold; to put on (clothes)"
+}
+],
+"p": [
+"दधाति"
+]
+},
+{
+"d": "॥"
+},
+{
+"d": "४"
+},
+{
+"d": "॥"
+}
+]
+],
+"en": "Unmoving, the One (ekam) is swifter than the mind. The sense-powers (deva) reached not It, speeding on before. Past others running, This goes standing. In It Mātariśvan places action.",
+"en_range": null,
+"notes": [
+"So Com. But apas may refer, cosmogonically, to ‘the [primeval] waters.’"
+],
+"src": "hand"
+},
+{
+"v": 5,
+"speaker": false,
+"en_speaker": null,
+"lines": [
+[
+{
+"d": "तदेजति",
+"w": [
+{
+"iast": "tat",
+"d": "तत्",
+"lemma": "tad",
+"ld": "तद्",
+"gram": "pronoun, neuter nominative singular",
+"sense": "",
+"mean": "this; gleicher"
+},
+{
+"iast": "ejati",
+"d": "एजति",
+"lemma": "ej",
+"ld": "एज्",
+"gram": "verb: present 3rd person singular",
+"sense": "",
+"mean": "to stir; to move; to tremble; to shake"
+}
+],
+"p": [
+"तत्",
+"एजति"
+]
+},
+{
+"d": "तन्नैजति",
+"w": [
+{
+"iast": "tat",
+"d": "तत्",
+"lemma": "tad",
+"ld": "तद्",
+"gram": "pronoun, neuter nominative singular",
+"sense": "",
+"mean": "this; gleicher"
+},
+{
+"iast": "na",
+"d": "न",
+"lemma": "na",
+"ld": "न",
+"gram": "particle",
+"sense": "",
+"mean": "not; no; nor; neither"
+},
+{
+"iast": "ejati",
+"d": "एजति",
+"lemma": "ej",
+"ld": "एज्",
+"gram": "verb: present 3rd person singular",
+"sense": "",
+"mean": "to stir; to move; to tremble; to shake"
+}
+],
+"p": [
+"तत्",
+"न",
+"एजति"
+]
+},
+{
+"d": "तद्दूरे",
+"w": [
+{
+"iast": "tat",
+"d": "तत्",
+"lemma": "tad",
+"ld": "तद्",
+"gram": "pronoun, neuter nominative singular",
+"sense": "",
+"mean": "this; gleicher"
+},
+{
+"iast": "dūre",
+"d": "दूरे",
+"lemma": "dūra",
+"ld": "दूर",
+"gram": "noun, neuter locative singular",
+"sense": "",
+"mean": "remoteness (in space and time); a long way; distance"
+}
+],
+"p": [
+"तत्",
+"दूरे"
+]
+},
+{
+"d": "तद्वन्तिके",
+"w": [
+{
+"iast": "tat",
+"d": "तत्",
+"lemma": "tad",
+"ld": "तद्",
+"gram": "pronoun, neuter nominative singular",
+"sense": "",
+"mean": "this; gleicher"
+},
+{
+"iast": "u",
+"d": "उ",
+"lemma": "u",
+"ld": "उ",
+"gram": "particle",
+"sense": "",
+"mean": "a particle; also; further; on the other hand"
+},
+{
+"iast": "antike",
+"d": "अन्तिके",
+"lemma": "antika",
+"ld": "अन्तिक",
+"gram": "noun, neuter locative singular",
+"sense": "",
+"mean": "vicinity; proximity"
+}
+],
+"p": [
+"तत्",
+"उ",
+"अन्तिके"
+]
+},
+{
+"d": "।"
+}
+],
+[
+{
+"d": "तदन्तरस्य",
+"w": [
+{
+"iast": "tat",
+"d": "तत्",
+"lemma": "tad",
+"ld": "तद्",
+"gram": "pronoun, neuter nominative singular",
+"sense": "",
+"mean": "this; gleicher"
+},
+{
+"iast": "antaḥ",
+"d": "अन्तः",
+"lemma": "antar",
+"ld": "अन्तर्",
+"gram": "adverb",
+"sense": "",
+"mean": "within; between; amongst; in the middle"
+},
+{
+"iast": "asya",
+"d": "अस्य",
+"lemma": "idam",
+"ld": "इदम्",
+"gram": "pronoun, neuter genitive singular",
+"sense": "",
+"mean": "this; (near deictic pronoun in Vedic)"
+}
+],
+"p": [
+"तत्",
+"अन्तः",
+"अस्य"
+]
+},
+{
+"d": "सर्वस्य",
+"w": [
+{
+"iast": "sarvasya",
+"d": "सर्वस्य",
+"lemma": "sarva",
+"ld": "सर्व",
+"gram": "pronoun, neuter genitive singular",
+"sense": "",
+"mean": "whole; entire; all; every"
+}
+],
+"p": [
+"सर्वस्य"
+]
+},
+{
+"d": "तदु",
+"w": [
+{
+"iast": "tat",
+"d": "तत्",
+"lemma": "tad",
+"ld": "तद्",
+"gram": "pronoun, neuter nominative singular",
+"sense": "",
+"mean": "this; gleicher"
+},
+{
+"iast": "u",
+"d": "उ",
+"lemma": "u",
+"ld": "उ",
+"gram": "particle",
+"sense": "",
+"mean": "a particle; also; further; on the other hand"
+}
+],
+"p": [
+"तत्",
+"उ"
+]
+},
+{
+"d": "सर्वस्यास्य",
+"w": [
+{
+"iast": "sarvasya",
+"d": "सर्वस्य",
+"lemma": "sarva",
+"ld": "सर्व",
+"gram": "pronoun, neuter genitive singular",
+"sense": "",
+"mean": "whole; entire; all; every"
+},
+{
+"iast": "asya",
+"d": "अस्य",
+"lemma": "idam",
+"ld": "इदम्",
+"gram": "pronoun, neuter genitive singular",
+"sense": "",
+"mean": "this; (near deictic pronoun in Vedic)"
+}
+],
+"p": [
+"सर्वस्य",
+"अस्य"
+]
+},
+{
+"d": "बाह्यतः",
+"w": [
+{
+"iast": "bāhyataḥ",
+"d": "बाह्यतः",
+"lemma": "bāhyatas",
+"ld": "बाह्यतस्",
+"gram": "adverb",
+"sense": "",
+"mean": "outside; externally; on the outside of (with gen. or abl.)"
+}
+],
+"p": [
+"बाह्यतः"
+]
+},
+{
+"d": "॥"
+},
+{
+"d": "५"
+},
+{
+"d": "॥"
+}
+]
+],
+"en": "It moves. It moves not. It is far, and It is near. It is within all this, And It is outside of all this.",
+"en_range": null,
+"notes": [
+"The very same ideas as in this stanza, though not all the same words, recur at BhG. 13.15 a, b, d."
+],
+"src": "hand"
+},
+{
+"v": 6,
+"speaker": false,
+"en_speaker": null,
+"lines": [
+[
+{
+"d": "यस्तु",
+"w": [
+{
+"iast": "yaḥ",
+"d": "यः",
+"lemma": "yad",
+"ld": "यद्",
+"gram": "pronoun, masculine nominative singular",
+"sense": "",
+"mean": "what; which; who"
+},
+{
+"iast": "tu",
+"d": "तु",
+"lemma": "tu",
+"ld": "तु",
+"gram": "particle",
+"sense": "",
+"mean": "do; now; then; but"
+}
+],
+"p": [
+"यः",
+"तु"
+]
+},
+{
+"d": "सर्वाणि",
+"w": [
+{
+"iast": "sarvāṇi",
+"d": "सर्वाणि",
+"lemma": "sarva",
+"ld": "सर्व",
+"gram": "pronoun, neuter accusative plural",
+"sense": "",
+"mean": "whole; entire; all; every"
+}
+],
+"p": [
+"सर्वाणि"
+]
+},
+{
+"d": "भूतान्यात्मन्येवानुपश्यति",
+"w": [
+{
+"iast": "bhūtāni",
+"d": "भूतानि",
+"lemma": "bhūta",
+"ld": "भूत",
+"gram": "noun, neuter accusative plural",
+"sense": "",
+"mean": "that which is or exists; any living being; a spirit (good or evil); the ghost of a deceased person"
+},
+{
+"iast": "ātmani",
+"d": "आत्मनि",
+"lemma": "ātman",
+"ld": "आत्मन्",
+"gram": "noun, masculine locative singular",
+"sense": "",
+"mean": "the breath; the soul; principle of life and sensation; the individual soul"
+},
+{
+"iast": "eva",
+"d": "एव",
+"lemma": "eva",
+"ld": "एव",
+"gram": "particle",
+"sense": "",
+"mean": "so; just so; exactly so (in the sense of the later evam); indeed"
+},
+{
+"iast": "anupaśyati",
+"d": "अनुपश्यति",
+"lemma": "anupaś",
+"ld": "अनुपश्",
+"gram": "verb: present 3rd person singular",
+"sense": "",
+"mean": "to look at; to perceive; to notice; to discover"
+}
+],
+"p": [
+"भूतानि",
+"आत्मनि",
+"एव",
+"अनुपश्यति"
+]
+},
+{
+"d": "।"
+}
+],
+[
+{
+"d": "सर्वभूतेषु",
+"w": [
+{
+"iast": "sarva",
+"d": "सर्व",
+"lemma": "sarva",
+"ld": "सर्व",
+"gram": "first part of a compound (pronoun)",
+"sense": "",
+"mean": "whole; entire; all; every"
+},
+{
+"iast": "bhūteṣu",
+"d": "भूतेषु",
+"lemma": "bhūta",
+"ld": "भूत",
+"gram": "noun, neuter locative plural",
+"sense": "",
+"mean": "that which is or exists; any living being; a spirit (good or evil); the ghost of a deceased person"
+}
+],
+"p": [
+"सर्व-भूतेषु"
+]
+},
+{
+"d": "चात्मानं",
+"w": [
+{
+"iast": "ca",
+"d": "च",
+"lemma": "ca",
+"ld": "च",
+"gram": "conjunction",
+"sense": "",
+"mean": "and; both; also; moreover"
+},
+{
+"iast": "ātmānam",
+"d": "आत्मानम्",
+"lemma": "ātman",
+"ld": "आत्मन्",
+"gram": "noun, masculine accusative singular",
+"sense": "",
+"mean": "the breath; the soul; principle of life and sensation; the individual soul"
+}
+],
+"p": [
+"च",
+"आत्मानम्"
+]
+},
+{
+"d": "ततो",
+"w": [
+{
+"iast": "tataḥ",
+"d": "ततः",
+"lemma": "tatas",
+"ld": "ततस्",
+"gram": "adverb",
+"sense": "",
+"mean": "from that; in consequence of that; for that reason; consequently"
+}
+],
+"p": [
+"ततः"
+]
+},
+{
+"d": "न",
+"w": [
+{
+"iast": "na",
+"d": "न",
+"lemma": "na",
+"ld": "न",
+"gram": "particle",
+"sense": "",
+"mean": "not; no; nor; neither"
+}
+],
+"p": [
+"न"
+]
+},
+{
+"d": "विजुगुप्सते",
+"w": [
+{
+"iast": "vijugupsate",
+"d": "विजुगुप्सते",
+"lemma": "vijugups",
+"ld": "विजुगुप्स्",
+"gram": "verb: present 3rd person singular",
+"sense": "",
+"mean": "to detest; to abhor from"
+}
+],
+"p": [
+"विजुगुप्सते"
+]
+},
+{
+"d": "॥"
+},
+{
+"d": "६"
+},
+{
+"d": "॥"
+}
+]
+],
+"en": "Now, he who on all beings Looks as just (eva) in the Self (Ātman), And on the Self as in all beings — He does not shrink away from Him.",
+"en_range": null,
+"notes": [
+"This universal presence is claimed by Krishna for himself at BhG. 6.30 a, b.",
+"The indefinite word tatas may mean ‘from these beings,’ or ‘from this Self,’ or ‘from this time on,’ or pregnantly all these. — The whole line recurs at Bṛih. 4.4.13 d; Kaṭha 4.5 d; 4.12 d."
+],
+"src": "hand"
+},
+{
+"v": 7,
+"speaker": false,
+"en_speaker": null,
+"lines": [
+[
+{
+"d": "यस्मिन्सर्वाणि",
+"w": [
+{
+"iast": "yasmin",
+"d": "यस्मिन्",
+"lemma": "yad",
+"ld": "यद्",
+"gram": "pronoun, masculine locative singular",
+"sense": "",
+"mean": "what; which; who"
+},
+{
+"iast": "sarvāṇi",
+"d": "सर्वाणि",
+"lemma": "sarva",
+"ld": "सर्व",
+"gram": "pronoun, neuter nominative plural",
+"sense": "",
+"mean": "whole; entire; all; every"
+}
+],
+"p": [
+"यस्मिन्",
+"सर्वाणि"
+]
+},
+{
+"d": "भूतान्यात्मैवाभूद्विजानतः",
+"w": [
+{
+"iast": "bhūtāni",
+"d": "भूतानि",
+"lemma": "bhūta",
+"ld": "भूत",
+"gram": "noun, neuter nominative plural",
+"sense": "",
+"mean": "that which is or exists; any living being; a spirit (good or evil); the ghost of a deceased person"
+},
+{
+"iast": "ātmā",
+"d": "आत्मा",
+"lemma": "ātman",
+"ld": "आत्मन्",
+"gram": "noun, masculine nominative singular",
+"sense": "",
+"mean": "the breath; the soul; principle of life and sensation; the individual soul"
+},
+{
+"iast": "eva",
+"d": "एव",
+"lemma": "eva",
+"ld": "एव",
+"gram": "particle",
+"sense": "",
+"mean": "so; just so; exactly so (in the sense of the later evam); indeed"
+},
+{
+"iast": "abhūt",
+"d": "अभूत्",
+"lemma": "bhū",
+"ld": "भू",
+"gram": "verb: perfect 3rd person singular",
+"sense": "",
+"mean": "to be; to become; to come into being; to happen"
+},
+{
+"iast": "vijānataḥ",
+"d": "विजानतः",
+"lemma": "vijñā",
+"ld": "विज्ञा",
+"gram": "present participle, masculine genitive singular",
+"sense": "",
+"mean": "to distinguish; to discern; to observe; to investigate"
+}
+],
+"p": [
+"भूतानि",
+"आत्मा",
+"एव",
+"अभूत्",
+"विजानतः"
+]
+},
+{
+"d": "।"
+}
+],
+[
+{
+"d": "तत्र",
+"w": [
+{
+"iast": "tatra",
+"d": "तत्र",
+"lemma": "tatra",
+"ld": "तत्र",
+"gram": "adverb",
+"sense": "",
+"mean": "in that place; there (in comp.); thither; to that place"
+}
+],
+"p": [
+"तत्र"
+]
+},
+{
+"d": "को",
+"w": [
+{
+"iast": "kaḥ",
+"d": "कः",
+"lemma": "ka",
+"ld": "क",
+"gram": "pronoun, masculine nominative singular",
+"sense": "",
+"mean": "who?; what?"
+}
+],
+"p": [
+"कः"
+]
+},
+{
+"d": "मोहः",
+"w": [
+{
+"iast": "mohaḥ",
+"d": "मोहः",
+"lemma": "moha",
+"ld": "मोह",
+"gram": "noun, masculine nominative singular",
+"sense": "",
+"mean": "loss of consciousness; bewilderment; perplexity; distraction"
+}
+],
+"p": [
+"मोहः"
+]
+},
+{
+"d": "कः",
+"w": [
+{
+"iast": "kaḥ",
+"d": "कः",
+"lemma": "ka",
+"ld": "क",
+"gram": "pronoun, masculine nominative singular",
+"sense": "",
+"mean": "who?; what?"
+}
+],
+"p": [
+"कः"
+]
+},
+{
+"d": "शोक",
+"w": [
+{
+"iast": "śokaḥ",
+"d": "शोकः",
+"lemma": "śoka",
+"ld": "शोक",
+"gram": "noun, masculine nominative singular",
+"sense": "",
+"mean": "flame; glow; heat; sorrow"
+}
+],
+"p": [
+"शोकः"
+]
+},
+{
+"d": "एकत्वमनुपश्यतः",
+"w": [
+{
+"iast": "ekatvam",
+"d": "एकत्वम्",
+"lemma": "ekatva",
+"ld": "एकत्व",
+"gram": "noun, neuter accusative singular",
+"sense": "",
+"mean": "oneness; unity; union; coincidence"
+},
+{
+"iast": "anupaśyataḥ",
+"d": "अनुपश्यतः",
+"lemma": "anupaś",
+"ld": "अनुपश्",
+"gram": "present participle, masculine genitive singular",
+"sense": "",
+"mean": "to look at; to perceive; to notice; to discover"
+}
+],
+"p": [
+"एकत्वम्",
+"अनुपश्यतः"
+]
+},
+{
+"d": "॥"
+},
+{
+"d": "७"
+},
+{
+"d": "॥"
+}
+]
+],
+"en": "In whom all beings Have become just (eva) the Self of the discerner — Then what delusion (moha), what sorrow (śoka) is there, Of him who perceives the unity!",
+"en_range": null,
+"notes": [],
+"src": "hand"
+},
+{
+"v": 8,
+"speaker": false,
+"en_speaker": "Characteristics of the world-ruler.",
+"lines": [
+[
+{
+"d": "स",
+"w": [
+{
+"iast": "saḥ",
+"d": "सः",
+"lemma": "tad",
+"ld": "तद्",
+"gram": "pronoun, masculine nominative singular",
+"sense": "",
+"mean": "this; gleicher"
+}
+],
+"p": [
+"सः"
+]
+},
+{
+"d": "पर्यगाच्छुक्रमकायमव्रणमस्नाविरं",
+"w": [
+{
+"iast": "paryagāt",
+"d": "पर्यगात्",
+"lemma": "parigā",
+"ld": "परिगा",
+"gram": "verb: perfect 3rd person singular",
+"sense": "",
+"mean": "to go round or through; to circumambulate; to permeate; to enter (acc.)"
+},
+{
+"iast": "śukram",
+"d": "शुक्रम्",
+"lemma": "śukra",
+"ld": "शुक्र",
+"gram": "adjective, neuter nominative singular",
+"sense": "",
+"mean": "bright; clear; pure; white"
+},
+{
+"iast": "akāyam",
+"d": "अकायम्",
+"lemma": "akāya",
+"ld": "अकाय",
+"gram": "adjective, neuter nominative singular",
+"sense": "",
+"mean": "bodiless; incorporeal"
+},
+{
+"iast": "avraṇam",
+"d": "अव्रणम्",
+"lemma": "avraṇa",
+"ld": "अव्रण",
+"gram": "adjective, neuter nominative singular",
+"sense": "",
+"mean": "unhurt; unscarred; sound; entire"
+},
+{
+"iast": "asnāviram",
+"d": "अस्नाविरम्",
+"lemma": "asnāvira",
+"ld": "अस्नाविर",
+"gram": "adjective, neuter nominative singular",
+"sense": "",
+"mean": "without sinews"
+}
+],
+"p": [
+"पर्यगात्",
+"शुक्रम्",
+"अकायम्",
+"अव्रणम्",
+"अस्नाविरम्"
+]
+},
+{
+"d": "शुद्धमपापविद्धम्",
+"w": [
+{
+"iast": "śuddham",
+"d": "शुद्धम्",
+"lemma": "śudh",
+"ld": "शुध्",
+"gram": "past participle, neuter nominative singular",
+"sense": "",
+"mean": "to be cleared or cleansed or purified; to become pure (esp. in a ceremonial sense); to become clear or free from doubts; to be cleared or excused from blame"
+},
+{
+"iast": "apāpaviddham",
+"d": "अपापविद्धम्",
+"lemma": "apāpaviddha",
+"ld": "अपापविद्ध",
+"gram": "adjective, neuter nominative singular",
+"sense": "",
+"mean": "not afflicted with evil"
+}
+],
+"p": [
+"शुद्धम्",
+"अपापविद्धम्"
+]
+},
+{
+"d": "।"
+}
+],
+[
+{
+"d": "कविर्मनीषी",
+"w": [
+{
+"iast": "kaviḥ",
+"d": "कविः",
+"lemma": "kavi",
+"ld": "कवि",
+"gram": "noun, masculine nominative singular",
+"sense": "",
+"mean": "a thinker; intelligent man; man of understanding; leader"
+},
+{
+"iast": "manīṣī",
+"d": "मनीषी",
+"lemma": "manīṣin",
+"ld": "मनीषिन्",
+"gram": "adjective, masculine nominative singular",
+"sense": "",
+"mean": "thoughtful; intelligent; wise; sage"
+}
+],
+"p": [
+"कविः",
+"मनीषी"
+]
+},
+{
+"d": "परिभूः",
+"w": [
+{
+"iast": "paribhūḥ",
+"d": "परिभूः",
+"lemma": "paribhū",
+"ld": "परिभू",
+"gram": "adjective, masculine nominative singular",
+"sense": "",
+"mean": "encompassing"
+}
+],
+"p": [
+"परिभूः"
+]
+},
+{
+"d": "स्वयम्भूर्याथातथ्यतोऽर्थान्व्यदधाच्छाश्वतीभ्यः",
+"w": [
+{
+"iast": "svayambhūḥ",
+"d": "स्वयम्भूः",
+"lemma": "svayaṃbhū",
+"ld": "स्वयंभू",
+"gram": "adjective, masculine nominative singular",
+"sense": "",
+"mean": "self-generated"
+},
+{
+"iast": "yāthātathyataḥ",
+"d": "याथातथ्यतः",
+"lemma": "yāthātathya",
+"ld": "याथातथ्य",
+"gram": "noun, neuter ablative singular",
+"sense": "",
+"mean": "a real state or condition; propriety; truth"
+},
+{
+"iast": "arthān",
+"d": "अर्थान्",
+"lemma": "artha",
+"ld": "अर्थ",
+"gram": "noun, masculine accusative plural",
+"sense": "",
+"mean": "aim; purpose; cause; motive"
+},
+{
+"iast": "vyadadhāt",
+"d": "व्यदधात्",
+"lemma": "vidhā",
+"ld": "विधा",
+"gram": "verb: imperfect 3rd person singular",
+"sense": "",
+"mean": "to distribute; to apportion; to grant; to bestow"
+},
+{
+"iast": "śāśvatībhyaḥ",
+"d": "शाश्वतीभ्यः",
+"lemma": "śāśvata",
+"ld": "शाश्वत",
+"gram": "adjective, feminine dative plural",
+"sense": "",
+"mean": "eternal; constant; perpetual; all"
+}
+],
+"p": [
+"स्वयम्भूः",
+"याथातथ्यतः",
+"अर्थान्",
+"व्यदधात्",
+"शाश्वतीभ्यः"
+]
+},
+{
+"d": "समाभ्यः",
+"w": [
+{
+"iast": "samābhyaḥ",
+"d": "समाभ्यः",
+"lemma": "samā",
+"ld": "समा",
+"gram": "noun, feminine dative plural",
+"sense": "",
+"mean": "a year; a half-year; season; weather"
+}
+],
+"p": [
+"समाभ्यः"
+]
+},
+{
+"d": "॥"
+},
+{
+"d": "८"
+},
+{
+"d": "॥"
+}
+]
+],
+"en": "He has environed. The bright, the bodiless, the scatheless, The sinewless, the pure (śuddha), unpierced by evil (a-pāpa-viddha)! Wise (kavi), intelligent (manīṣin), encompassing (paribhū), self-existent (svayambhū), Appropriately he distributed objects (artha) through the eternal years.",
+"en_range": null,
+"notes": [],
+"src": "hand"
+},
+{
+"v": 9,
+"speaker": false,
+"en_speaker": "Transcending, while involving, the antithesis of knowing.",
+"lines": [
+[
+{
+"d": "अन्धं",
+"w": [
+{
+"iast": "andham",
+"d": "अन्धम्",
+"lemma": "andha",
+"ld": "अन्ध",
+"gram": "adjective, neuter accusative singular",
+"sense": "",
+"mean": "blind; dark"
+}
+],
+"p": [
+"अन्धम्"
+]
+},
+{
+"d": "तमः",
+"w": [
+{
+"iast": "tamaḥ",
+"d": "तमः",
+"lemma": "tamas",
+"ld": "तमस्",
+"gram": "noun, neuter accusative singular",
+"sense": "",
+"mean": "darkness; gloom; the darkness of hell; hell or a particular division of hell"
+}
+],
+"p": [
+"तमः"
+]
+},
+{
+"d": "प्रविशन्ति",
+"w": [
+{
+"iast": "praviśanti",
+"d": "प्रविशन्ति",
+"lemma": "praviś",
+"ld": "प्रविश्",
+"gram": "verb: present 3rd person plural",
+"sense": "",
+"mean": "to enter; to go into; to resort to (acc. or loc.); to marry"
+}
+],
+"p": [
+"प्रविशन्ति"
+]
+},
+{
+"d": "येऽविद्यामुपासते",
+"w": [
+{
+"iast": "ye",
+"d": "ये",
+"lemma": "yad",
+"ld": "यद्",
+"gram": "pronoun, masculine nominative plural",
+"sense": "",
+"mean": "what; which; who"
+},
+{
+"iast": "avidyām",
+"d": "अविद्याम्",
+"lemma": "avidyā",
+"ld": "अविद्या",
+"gram": "noun, feminine accusative singular",
+"sense": "",
+"mean": "ignorance; spiritual ignorance; (in Vedānta phil.) illusion (personified as Māyā); ignorance together with non-existence"
+},
+{
+"iast": "upāsate",
+"d": "उपासते",
+"lemma": "upās",
+"ld": "उपास्",
+"gram": "verb: present 3rd person plural",
+"sense": "",
+"mean": "to employ; to use; to make subservient; to sit by the side of"
+}
+],
+"p": [
+"ये",
+"अविद्याम्",
+"उपासते"
+]
+},
+{
+"d": "।"
+}
+],
+[
+{
+"d": "ततो",
+"w": [
+{
+"iast": "tataḥ",
+"d": "ततः",
+"lemma": "tatas",
+"ld": "ततस्",
+"gram": "adverb",
+"sense": "",
+"mean": "from that; in consequence of that; for that reason; consequently"
+}
+],
+"p": [
+"ततः"
+]
+},
+{
+"d": "भूय",
+"w": [
+{
+"iast": "bhūyaḥ",
+"d": "भूयः",
+"lemma": "bhūyas",
+"ld": "भूयस्",
+"gram": "adverb",
+"sense": "",
+"mean": "again; further; furthermore; in addition"
+}
+],
+"p": [
+"भूयः"
+]
+},
+{
+"d": "इव",
+"w": [
+{
+"iast": "iva",
+"d": "इव",
+"lemma": "iva",
+"ld": "इव",
+"gram": "particle",
+"sense": "",
+"mean": "like; in the same manner as (in this sense = yathā); as it were; as if"
+}
+],
+"p": [
+"इव"
+]
+},
+{
+"d": "ते",
+"w": [
+{
+"iast": "te",
+"d": "ते",
+"lemma": "tad",
+"ld": "तद्",
+"gram": "pronoun, masculine nominative plural",
+"sense": "",
+"mean": "this; gleicher"
+}
+],
+"p": [
+"ते"
+]
+},
+{
+"d": "तमो",
+"w": [
+{
+"iast": "tamaḥ",
+"d": "तमः",
+"lemma": "tamas",
+"ld": "तमस्",
+"gram": "noun, neuter accusative singular",
+"sense": "",
+"mean": "darkness; gloom; the darkness of hell; hell or a particular division of hell"
+}
+],
+"p": [
+"तमः"
+]
+},
+{
+"d": "य",
+"w": [
+{
+"iast": "ye",
+"d": "ये",
+"lemma": "yad",
+"ld": "यद्",
+"gram": "pronoun, masculine nominative plural",
+"sense": "",
+"mean": "what; which; who"
+}
+],
+"p": [
+"ये"
+]
+},
+{
+"d": "उ",
+"w": [
+{
+"iast": "u",
+"d": "उ",
+"lemma": "u",
+"ld": "उ",
+"gram": "particle",
+"sense": "",
+"mean": "a particle; also; further; on the other hand"
+}
+],
+"p": [
+"उ"
+]
+},
+{
+"d": "विद्यायां",
+"w": [
+{
+"iast": "vidyāyām",
+"d": "विद्यायाम्",
+"lemma": "vidyā",
+"ld": "विद्या",
+"gram": "noun, feminine locative singular",
+"sense": "",
+"mean": "knowledge; science; learning; scholarship"
+}
+],
+"p": [
+"विद्यायाम्"
+]
+},
+{
+"d": "रताः",
+"w": [
+{
+"iast": "ratāḥ",
+"d": "रताः",
+"lemma": "ram",
+"ld": "रम्",
+"gram": "past participle, masculine nominative plural",
+"sense": "",
+"mean": "to stop; to calm; to set at rest; to delight"
+}
+],
+"p": [
+"रताः"
+]
+},
+{
+"d": "॥"
+},
+{
+"d": "९"
+},
+{
+"d": "॥"
+}
+]
+],
+"en": "Into blind darkness enter they That worship ignorance; Into darkness greater than that, as it were, they That delight in knowledge.",
+"en_range": null,
+"notes": [
+"This stanza is identical with Bṛih. 4.4.10."
+],
+"src": "hand"
+},
+{
+"v": 10,
+"speaker": false,
+"en_speaker": null,
+"lines": [
+[
+{
+"d": "अन्यदेवाहुर्विद्ययान्यदाहुरविद्यया",
+"w": [
+{
+"iast": "anyat",
+"d": "अन्यत्",
+"lemma": "anya",
+"ld": "अन्य",
+"gram": "pronoun, neuter accusative singular",
+"sense": "",
+"mean": "other; another"
+},
+{
+"iast": "eva",
+"d": "एव",
+"lemma": "eva",
+"ld": "एव",
+"gram": "particle",
+"sense": "",
+"mean": "so; just so; exactly so (in the sense of the later evam); indeed"
+},
+{
+"iast": "āhuḥ",
+"d": "आहुः",
+"lemma": "ah",
+"ld": "अह्",
+"gram": "verb: perfect 3rd person plural",
+"sense": "",
+"mean": "to say; to call; to consider; to declare"
+},
+{
+"iast": "vidyayā",
+"d": "विद्यया",
+"lemma": "vidyā",
+"ld": "विद्या",
+"gram": "noun, feminine instrumental singular",
+"sense": "",
+"mean": "knowledge; science; learning; scholarship"
+},
+{
+"iast": "anyat",
+"d": "अन्यत्",
+"lemma": "anya",
+"ld": "अन्य",
+"gram": "pronoun, neuter accusative singular",
+"sense": "",
+"mean": "other; another"
+},
+{
+"iast": "āhuḥ",
+"d": "आहुः",
+"lemma": "ah",
+"ld": "अह्",
+"gram": "verb: perfect 3rd person plural",
+"sense": "",
+"mean": "to say; to call; to consider; to declare"
+},
+{
+"iast": "avidyayā",
+"d": "अविद्यया",
+"lemma": "avidyā",
+"ld": "अविद्या",
+"gram": "noun, feminine instrumental singular",
+"sense": "",
+"mean": "ignorance; spiritual ignorance; (in Vedānta phil.) illusion (personified as Māyā); ignorance together with non-existence"
+}
+],
+"p": [
+"अन्यत्",
+"एव",
+"आहुः",
+"विद्यया",
+"अन्यत्",
+"आहुः",
+"अविद्यया"
+]
+},
+{
+"d": "।"
+}
+],
+[
+{
+"d": "इति",
+"w": [
+{
+"iast": "iti",
+"d": "इति",
+"lemma": "iti",
+"ld": "इति",
+"gram": "particle",
+"sense": "",
+"mean": "in this manner; thus (in its original signification iti refers to something that has been said or thought); so"
+}
+],
+"p": [
+"इति"
+]
+},
+{
+"d": "शुश्रुम",
+"w": [
+{
+"iast": "śuśruma",
+"d": "शुश्रुम",
+"lemma": "śru",
+"ld": "श्रु",
+"gram": "verb: perfect 1st person plural",
+"sense": "",
+"mean": "to hear; to listen to; to study"
+}
+],
+"p": [
+"शुश्रुम"
+]
+},
+{
+"d": "धीराणां",
+"w": [
+{
+"iast": "dhīrāṇām",
+"d": "धीराणाम्",
+"lemma": "dhīra",
+"ld": "धीर",
+"gram": "adjective, masculine genitive plural",
+"sense": "",
+"mean": "intelligent; skillful; versed in; einsichtig"
+}
+],
+"p": [
+"धीराणाम्"
+]
+},
+{
+"d": "ये",
+"w": [
+{
+"iast": "ye",
+"d": "ये",
+"lemma": "yad",
+"ld": "यद्",
+"gram": "pronoun, masculine nominative plural",
+"sense": "",
+"mean": "what; which; who"
+}
+],
+"p": [
+"ये"
+]
+},
+{
+"d": "नस्तद्विचचक्षिरे",
+"w": [
+{
+"iast": "naḥ",
+"d": "नः",
+"lemma": "mad",
+"ld": "मद्",
+"gram": "pronoun, dative plural",
+"sense": "",
+"mean": "I; we"
+},
+{
+"iast": "tat",
+"d": "तत्",
+"lemma": "tad",
+"ld": "तद्",
+"gram": "pronoun, neuter accusative singular",
+"sense": "",
+"mean": "this; gleicher"
+},
+{
+"iast": "vicacakṣire",
+"d": "विचचक्षिरे",
+"lemma": "vicakṣ",
+"ld": "विचक्ष्",
+"gram": "verb: perfect 3rd person plural",
+"sense": "",
+"mean": "to appear; to shine; to see distinctly; to view"
+}
+],
+"p": [
+"नः",
+"तत्",
+"विचचक्षिरे"
+]
+},
+{
+"d": "॥"
+},
+{
+"d": "१०"
+},
+{
+"d": "॥"
+}
+]
+],
+"en": "Other, indeed, they say, than knowledge! Other, they say, than non-knowledge! — Thus we have heard from the wise (dhīra) Who to us have explained It.",
+"en_range": null,
+"notes": [
+"The point here made is that both knowledge and lack of knowledge are inadequate for apprehending the Ultimate.",
+"A somewhat more concrete, and perhaps earlier, form of this stanza occurs as Kena 3 e-h."
+],
+"src": "hand"
+},
+{
+"v": 11,
+"speaker": false,
+"en_speaker": null,
+"lines": [
+[
+{
+"d": "विद्यां",
+"w": [
+{
+"iast": "vidyām",
+"d": "विद्याम्",
+"lemma": "vidyā",
+"ld": "विद्या",
+"gram": "noun, feminine accusative singular",
+"sense": "",
+"mean": "knowledge; science; learning; scholarship"
+}
+],
+"p": [
+"विद्याम्"
+]
+},
+{
+"d": "चाविद्यां",
+"w": [
+{
+"iast": "ca",
+"d": "च",
+"lemma": "ca",
+"ld": "च",
+"gram": "conjunction",
+"sense": "",
+"mean": "and; both; also; moreover"
+},
+{
+"iast": "avidyām",
+"d": "अविद्याम्",
+"lemma": "avidyā",
+"ld": "अविद्या",
+"gram": "noun, feminine accusative singular",
+"sense": "",
+"mean": "ignorance; spiritual ignorance; (in Vedānta phil.) illusion (personified as Māyā); ignorance together with non-existence"
+}
+],
+"p": [
+"च",
+"अविद्याम्"
+]
+},
+{
+"d": "च",
+"w": [
+{
+"iast": "ca",
+"d": "च",
+"lemma": "ca",
+"ld": "च",
+"gram": "conjunction",
+"sense": "",
+"mean": "and; both; also; moreover"
+}
+],
+"p": [
+"च"
+]
+},
+{
+"d": "यस्तद्वेदोभयं",
+"w": [
+{
+"iast": "yaḥ",
+"d": "यः",
+"lemma": "yad",
+"ld": "यद्",
+"gram": "pronoun, masculine nominative singular",
+"sense": "",
+"mean": "what; which; who"
+},
+{
+"iast": "tat",
+"d": "तत्",
+"lemma": "tad",
+"ld": "तद्",
+"gram": "pronoun, neuter accusative singular",
+"sense": "",
+"mean": "this; gleicher"
+},
+{
+"iast": "veda",
+"d": "वेद",
+"lemma": "vid",
+"ld": "विद्",
+"gram": "verb: perfect 3rd person singular",
+"sense": "",
+"mean": "to know; to understand; to learn; to be conscious of"
+},
+{
+"iast": "ubhayam",
+"d": "उभयम्",
+"lemma": "ubhaya",
+"ld": "उभय",
+"gram": "adjective, neuter accusative singular",
+"sense": "",
+"mean": "both; of both kinds; in both ways; in both manners"
+}
+],
+"p": [
+"यः",
+"तत्",
+"वेद",
+"उभयम्"
+]
+},
+{
+"d": "सह",
+"w": [
+{
+"iast": "saha",
+"d": "सह",
+"lemma": "saha",
+"ld": "सह",
+"gram": "adverb",
+"sense": "",
+"mean": "together with; along with; with"
+}
+],
+"p": [
+"सह"
+]
+},
+{
+"d": "।"
+}
+],
+[
+{
+"d": "अविद्यया",
+"w": [
+{
+"iast": "avidyayā",
+"d": "अविद्यया",
+"lemma": "avidyā",
+"ld": "अविद्या",
+"gram": "noun, feminine instrumental singular",
+"sense": "",
+"mean": "ignorance; spiritual ignorance; (in Vedānta phil.) illusion (personified as Māyā); ignorance together with non-existence"
+}
+],
+"p": [
+"अविद्यया"
+]
+},
+{
+"d": "मृत्युं",
+"w": [
+{
+"iast": "mṛtyum",
+"d": "मृत्युम्",
+"lemma": "mṛtyu",
+"ld": "मृत्यु",
+"gram": "noun, masculine accusative singular",
+"sense": "",
+"mean": "death; dying; Death personified; the god of disease (sometimes identified with Yama or with Viṣṇu)"
+}
+],
+"p": [
+"मृत्युम्"
+]
+},
+{
+"d": "तीर्त्वा",
+"w": [
+{
+"iast": "tīrtvā",
+"d": "तीर्त्वा",
+"lemma": "tṛ",
+"ld": "तृ",
+"gram": "absolutive (having ...)",
+"sense": "",
+"mean": "to pass across or over; to cross over (a river); to sail across; to float"
+}
+],
+"p": [
+"तीर्त्वा"
+]
+},
+{
+"d": "विद्ययामृतमश्नुते",
+"w": [
+{
+"iast": "vidyayā",
+"d": "विद्यया",
+"lemma": "vidyā",
+"ld": "विद्या",
+"gram": "noun, feminine instrumental singular",
+"sense": "",
+"mean": "knowledge; science; learning; scholarship"
+},
+{
+"iast": "amṛtam",
+"d": "अमृतम्",
+"lemma": "amṛta",
+"ld": "अमृत",
+"gram": "noun, neuter accusative singular",
+"sense": "",
+"mean": "collective body of immortals; world of immortality; heaven; eternity"
+},
+{
+"iast": "aśnute",
+"d": "अश्नुते",
+"lemma": "aś",
+"ld": "अश्",
+"gram": "verb: present 3rd person singular",
+"sense": "",
+"mean": "to come to; to reach; to arrive at; to get"
+}
+],
+"p": [
+"विद्यया",
+"अमृतम्",
+"अश्नुते"
+]
+},
+{
+"d": "॥"
+},
+{
+"d": "११"
+},
+{
+"d": "॥"
+}
+]
+],
+"en": "Knowledge and non-knowledge — He who this pair conjointly (saha) knows, With non-knowledge passing over death, With knowledge wins the immortal.",
+"en_range": null,
+"notes": [
+"This stanza occurs again in Maitri 7.9."
+],
+"src": "hand"
+},
+{
+"v": 12,
+"speaker": false,
+"en_speaker": "The inadequacy of any antithesis of being.",
+"lines": [
+[
+{
+"d": "अन्धं",
+"w": [
+{
+"iast": "andham",
+"d": "अन्धम्",
+"lemma": "andha",
+"ld": "अन्ध",
+"gram": "adjective, neuter accusative singular",
+"sense": "",
+"mean": "blind; dark"
+}
+],
+"p": [
+"अन्धम्"
+]
+},
+{
+"d": "तमः",
+"w": [
+{
+"iast": "tamaḥ",
+"d": "तमः",
+"lemma": "tamas",
+"ld": "तमस्",
+"gram": "noun, neuter accusative singular",
+"sense": "",
+"mean": "darkness; gloom; the darkness of hell; hell or a particular division of hell"
+}
+],
+"p": [
+"तमः"
+]
+},
+{
+"d": "प्रविशन्ति",
+"w": [
+{
+"iast": "praviśanti",
+"d": "प्रविशन्ति",
+"lemma": "praviś",
+"ld": "प्रविश्",
+"gram": "verb: present 3rd person plural",
+"sense": "",
+"mean": "to enter; to go into; to resort to (acc. or loc.); to marry"
+}
+],
+"p": [
+"प्रविशन्ति"
+]
+},
+{
+"d": "येऽसम्भूतिमुपासते",
+"w": [
+{
+"iast": "ye",
+"d": "ये",
+"lemma": "yad",
+"ld": "यद्",
+"gram": "pronoun, masculine nominative plural",
+"sense": "",
+"mean": "what; which; who"
+},
+{
+"iast": "asambhūtim",
+"d": "असम्भूतिम्",
+"lemma": "asaṃbhūti",
+"ld": "असंभूति",
+"gram": "noun, feminine accusative singular",
+"sense": "",
+"mean": "destruction"
+},
+{
+"iast": "upāsate",
+"d": "उपासते",
+"lemma": "upās",
+"ld": "उपास्",
+"gram": "verb: present 3rd person plural",
+"sense": "",
+"mean": "to employ; to use; to make subservient; to sit by the side of"
+}
+],
+"p": [
+"ये",
+"असम्भूतिम्",
+"उपासते"
+]
+},
+{
+"d": "।"
+}
+],
+[
+{
+"d": "ततो",
+"w": [
+{
+"iast": "tataḥ",
+"d": "ततः",
+"lemma": "tatas",
+"ld": "ततस्",
+"gram": "adverb",
+"sense": "",
+"mean": "from that; in consequence of that; for that reason; consequently"
+}
+],
+"p": [
+"ततः"
+]
+},
+{
+"d": "भूय",
+"w": [
+{
+"iast": "bhūyaḥ",
+"d": "भूयः",
+"lemma": "bhūyas",
+"ld": "भूयस्",
+"gram": "adverb",
+"sense": "",
+"mean": "again; further; furthermore; in addition"
+}
+],
+"p": [
+"भूयः"
+]
+},
+{
+"d": "इव",
+"w": [
+{
+"iast": "iva",
+"d": "इव",
+"lemma": "iva",
+"ld": "इव",
+"gram": "particle",
+"sense": "",
+"mean": "like; in the same manner as (in this sense = yathā); as it were; as if"
+}
+],
+"p": [
+"इव"
+]
+},
+{
+"d": "ते",
+"w": [
+{
+"iast": "te",
+"d": "ते",
+"lemma": "tad",
+"ld": "तद्",
+"gram": "pronoun, masculine nominative plural",
+"sense": "",
+"mean": "this; gleicher"
+}
+],
+"p": [
+"ते"
+]
+},
+{
+"d": "तमो",
+"w": [
+{
+"iast": "tamaḥ",
+"d": "तमः",
+"lemma": "tamas",
+"ld": "तमस्",
+"gram": "noun, neuter accusative singular",
+"sense": "",
+"mean": "darkness; gloom; the darkness of hell; hell or a particular division of hell"
+}
+],
+"p": [
+"तमः"
+]
+},
+{
+"d": "य",
+"w": [
+{
+"iast": "ye",
+"d": "ये",
+"lemma": "yad",
+"ld": "यद्",
+"gram": "pronoun, masculine nominative plural",
+"sense": "",
+"mean": "what; which; who"
+}
+],
+"p": [
+"ये"
+]
+},
+{
+"d": "उ",
+"w": [
+{
+"iast": "u",
+"d": "उ",
+"lemma": "u",
+"ld": "उ",
+"gram": "particle",
+"sense": "",
+"mean": "a particle; also; further; on the other hand"
+}
+],
+"p": [
+"उ"
+]
+},
+{
+"d": "सम्भूत्यां",
+"w": [
+{
+"iast": "sambhūtyām",
+"d": "सम्भूत्याम्",
+"lemma": "sambhūti",
+"ld": "सम्भूति",
+"gram": "noun, feminine locative singular",
+"sense": "",
+"mean": "birth; origin; production; growth"
+}
+],
+"p": [
+"सम्भूत्याम्"
+]
+},
+{
+"d": "रताः",
+"w": [
+{
+"iast": "ratāḥ",
+"d": "रताः",
+"lemma": "ram",
+"ld": "रम्",
+"gram": "past participle, masculine nominative plural",
+"sense": "",
+"mean": "to stop; to calm; to set at rest; to delight"
+}
+],
+"p": [
+"रताः"
+]
+},
+{
+"d": "॥"
+},
+{
+"d": "१२"
+},
+{
+"d": "॥"
+}
+]
+],
+"en": "Into blind darkness enter they Who worship non-becoming (a-sambhūti); Into darkness greater than that, as it were, they Who delight in becoming (sambhūti).",
+"en_range": null,
+"notes": [],
+"src": "hand"
+},
+{
+"v": 13,
+"speaker": false,
+"en_speaker": null,
+"lines": [
+[
+{
+"d": "अन्यदेवाहुः",
+"w": [
+{
+"iast": "anyat",
+"d": "अन्यत्",
+"lemma": "anya",
+"ld": "अन्य",
+"gram": "pronoun, neuter accusative singular",
+"sense": "",
+"mean": "other; another"
+},
+{
+"iast": "eva",
+"d": "एव",
+"lemma": "eva",
+"ld": "एव",
+"gram": "particle",
+"sense": "",
+"mean": "so; just so; exactly so (in the sense of the later evam); indeed"
+},
+{
+"iast": "āhuḥ",
+"d": "आहुः",
+"lemma": "ah",
+"ld": "अह्",
+"gram": "verb: perfect 3rd person plural",
+"sense": "",
+"mean": "to say; to call; to consider; to declare"
+}
+],
+"p": [
+"अन्यत्",
+"एव",
+"आहुः"
+]
+},
+{
+"d": "सम्भवादन्यदाहुरसम्भवात्",
+"w": [
+{
+"iast": "sambhavāt",
+"d": "सम्भवात्",
+"lemma": "sambhava",
+"ld": "सम्भव",
+"gram": "noun, masculine ablative singular",
+"sense": "",
+"mean": "being or coming together; meeting; union; intercourse (esp. sexual intercourse)"
+},
+{
+"iast": "anyat",
+"d": "अन्यत्",
+"lemma": "anya",
+"ld": "अन्य",
+"gram": "pronoun, neuter accusative singular",
+"sense": "",
+"mean": "other; another"
+},
+{
+"iast": "āhuḥ",
+"d": "आहुः",
+"lemma": "ah",
+"ld": "अह्",
+"gram": "verb: perfect 3rd person plural",
+"sense": "",
+"mean": "to say; to call; to consider; to declare"
+},
+{
+"iast": "asambhavāt",
+"d": "असम्भवात्",
+"lemma": "asaṃbhava",
+"ld": "असंभव",
+"gram": "noun, masculine ablative singular",
+"sense": "",
+"mean": "destruction; non-happening; cessation; interruption"
+}
+],
+"p": [
+"सम्भवात्",
+"अन्यत्",
+"आहुः",
+"असम्भवात्"
+]
+},
+{
+"d": "।"
+}
+],
+[
+{
+"d": "इति",
+"w": [
+{
+"iast": "iti",
+"d": "इति",
+"lemma": "iti",
+"ld": "इति",
+"gram": "particle",
+"sense": "",
+"mean": "in this manner; thus (in its original signification iti refers to something that has been said or thought); so"
+}
+],
+"p": [
+"इति"
+]
+},
+{
+"d": "शुश्रुम",
+"w": [
+{
+"iast": "śuśruma",
+"d": "शुश्रुम",
+"lemma": "śru",
+"ld": "श्रु",
+"gram": "verb: perfect 1st person plural",
+"sense": "",
+"mean": "to hear; to listen to; to study"
+}
+],
+"p": [
+"शुश्रुम"
+]
+},
+{
+"d": "धीराणां",
+"w": [
+{
+"iast": "dhīrāṇām",
+"d": "धीराणाम्",
+"lemma": "dhīra",
+"ld": "धीर",
+"gram": "adjective, masculine genitive plural",
+"sense": "",
+"mean": "intelligent; skillful; versed in; einsichtig"
+}
+],
+"p": [
+"धीराणाम्"
+]
+},
+{
+"d": "ये",
+"w": [
+{
+"iast": "ye",
+"d": "ये",
+"lemma": "yad",
+"ld": "यद्",
+"gram": "pronoun, masculine nominative plural",
+"sense": "",
+"mean": "what; which; who"
+}
+],
+"p": [
+"ये"
+]
+},
+{
+"d": "नस्तद्विचचक्षिरे",
+"w": [
+{
+"iast": "naḥ",
+"d": "नः",
+"lemma": "mad",
+"ld": "मद्",
+"gram": "pronoun, dative plural",
+"sense": "",
+"mean": "I; we"
+},
+{
+"iast": "tat",
+"d": "तत्",
+"lemma": "tad",
+"ld": "तद्",
+"gram": "pronoun, neuter accusative singular",
+"sense": "",
+"mean": "this; gleicher"
+},
+{
+"iast": "vicacakṣire",
+"d": "विचचक्षिरे",
+"lemma": "vicakṣ",
+"ld": "विचक्ष्",
+"gram": "verb: perfect 3rd person plural",
+"sense": "",
+"mean": "to appear; to shine; to see distinctly; to view"
+}
+],
+"p": [
+"नः",
+"तत्",
+"विचचक्षिरे"
+]
+},
+{
+"d": "॥"
+},
+{
+"d": "१३"
+},
+{
+"d": "॥"
+}
+]
+],
+"en": "Other, indeed—they say—than origin (sambhava)! Other—they say—than non-origin (a-sambhava)! — Thus have we heard from the wise Who to us have explained It.",
+"en_range": null,
+"notes": [],
+"src": "hand"
+},
+{
+"v": 14,
+"speaker": false,
+"en_speaker": "Becoming and destruction a fundamental duality.",
+"lines": [
+[
+{
+"d": "सम्भूतिं",
+"w": [
+{
+"iast": "sambhūtim",
+"d": "सम्भूतिम्",
+"lemma": "sambhūti",
+"ld": "सम्भूति",
+"gram": "noun, feminine accusative singular",
+"sense": "",
+"mean": "birth; origin; production; growth"
+}
+],
+"p": [
+"सम्भूतिम्"
+]
+},
+{
+"d": "च",
+"w": [
+{
+"iast": "ca",
+"d": "च",
+"lemma": "ca",
+"ld": "च",
+"gram": "conjunction",
+"sense": "",
+"mean": "and; both; also; moreover"
+}
+],
+"p": [
+"च"
+]
+},
+{
+"d": "विनाशं",
+"w": [
+{
+"iast": "vināśam",
+"d": "विनाशम्",
+"lemma": "vināśa",
+"ld": "विनाश",
+"gram": "noun, masculine accusative singular",
+"sense": "",
+"mean": "utter loss; annihilation; perdition; destruction"
+}
+],
+"p": [
+"विनाशम्"
+]
+},
+{
+"d": "च",
+"w": [
+{
+"iast": "ca",
+"d": "च",
+"lemma": "ca",
+"ld": "च",
+"gram": "conjunction",
+"sense": "",
+"mean": "and; both; also; moreover"
+}
+],
+"p": [
+"च"
+]
+},
+{
+"d": "यस्तद्वेदोभयं",
+"w": [
+{
+"iast": "yaḥ",
+"d": "यः",
+"lemma": "yad",
+"ld": "यद्",
+"gram": "pronoun, masculine nominative singular",
+"sense": "",
+"mean": "what; which; who"
+},
+{
+"iast": "tat",
+"d": "तत्",
+"lemma": "tad",
+"ld": "तद्",
+"gram": "pronoun, neuter accusative singular",
+"sense": "",
+"mean": "this; gleicher"
+},
+{
+"iast": "veda",
+"d": "वेद",
+"lemma": "vid",
+"ld": "विद्",
+"gram": "verb: perfect 3rd person singular",
+"sense": "",
+"mean": "to know; to understand; to learn; to be conscious of"
+},
+{
+"iast": "ubhayam",
+"d": "उभयम्",
+"lemma": "ubhaya",
+"ld": "उभय",
+"gram": "adjective, neuter accusative singular",
+"sense": "",
+"mean": "both; of both kinds; in both ways; in both manners"
+}
+],
+"p": [
+"यः",
+"तत्",
+"वेद",
+"उभयम्"
+]
+},
+{
+"d": "सह",
+"w": [
+{
+"iast": "saha",
+"d": "सह",
+"lemma": "saha",
+"ld": "सह",
+"gram": "adverb",
+"sense": "",
+"mean": "together with; along with; with"
+}
+],
+"p": [
+"सह"
+]
+},
+{
+"d": "।"
+}
+],
+[
+{
+"d": "विनाशेन",
+"w": [
+{
+"iast": "vināśena",
+"d": "विनाशेन",
+"lemma": "vināśa",
+"ld": "विनाश",
+"gram": "noun, masculine instrumental singular",
+"sense": "",
+"mean": "utter loss; annihilation; perdition; destruction"
+}
+],
+"p": [
+"विनाशेन"
+]
+},
+{
+"d": "मृत्युं",
+"w": [
+{
+"iast": "mṛtyum",
+"d": "मृत्युम्",
+"lemma": "mṛtyu",
+"ld": "मृत्यु",
+"gram": "noun, masculine accusative singular",
+"sense": "",
+"mean": "death; dying; Death personified; the god of disease (sometimes identified with Yama or with Viṣṇu)"
+}
+],
+"p": [
+"मृत्युम्"
+]
+},
+{
+"d": "तीर्त्वा",
+"w": [
+{
+"iast": "tīrtvā",
+"d": "तीर्त्वा",
+"lemma": "tṛ",
+"ld": "तृ",
+"gram": "absolutive (having ...)",
+"sense": "",
+"mean": "to pass across or over; to cross over (a river); to sail across; to float"
+}
+],
+"p": [
+"तीर्त्वा"
+]
+},
+{
+"d": "सम्भूत्यामृतमश्नुते",
+"w": [
+{
+"iast": "sambhūtyā",
+"d": "सम्भूत्या",
+"lemma": "sambhūti",
+"ld": "सम्भूति",
+"gram": "noun, feminine instrumental singular",
+"sense": "",
+"mean": "birth; origin; production; growth"
+},
+{
+"iast": "amṛtam",
+"d": "अमृतम्",
+"lemma": "amṛta",
+"ld": "अमृत",
+"gram": "noun, neuter accusative singular",
+"sense": "",
+"mean": "collective body of immortals; world of immortality; heaven; eternity"
+},
+{
+"iast": "aśnute",
+"d": "अश्नुते",
+"lemma": "aś",
+"ld": "अश्",
+"gram": "verb: present 3rd person singular",
+"sense": "",
+"mean": "to come to; to reach; to arrive at; to get"
+}
+],
+"p": [
+"सम्भूत्या",
+"अमृतम्",
+"अश्नुते"
+]
+},
+{
+"d": "॥"
+},
+{
+"d": "१४"
+},
+{
+"d": "॥"
+}
+]
+],
+"en": "Becoming (sambhūti) and destruction (vināśa) — He who this pair conjointly (saha) knows, With destruction passing over death, With becoming wins the immortal.",
+"en_range": null,
+"notes": [],
+"src": "hand"
+},
+{
+"v": 15,
+"speaker": false,
+"en_speaker": "A dying person’s prayer.",
+"lines": [
+[
+{
+"d": "हिरण्मयेन",
+"w": [
+{
+"iast": "hiraṇmayena",
+"d": "हिरण्मयेन",
+"lemma": "hiraṇmaya",
+"ld": "हिरण्मय",
+"gram": "adjective, neuter instrumental singular",
+"sense": "",
+"mean": "golden; gold-coloured"
+}
+],
+"p": [
+"हिरण्मयेन"
+]
+},
+{
+"d": "पात्रेण",
+"w": [
+{
+"iast": "pātreṇa",
+"d": "पात्रेण",
+"lemma": "pātra",
+"ld": "पात्र",
+"gram": "noun, neuter instrumental singular",
+"sense": "",
+"mean": "a drinking-vessel; goblet; bowl; cup"
+}
+],
+"p": [
+"पात्रेण"
+]
+},
+{
+"d": "सत्यस्यापिहितं",
+"w": [
+{
+"iast": "satyasya",
+"d": "सत्यस्य",
+"lemma": "satya",
+"ld": "सत्य",
+"gram": "noun, neuter genitive singular",
+"sense": "",
+"mean": "truth; sincerity; vow; dogma"
+},
+{
+"iast": "apihitam",
+"d": "अपिहितम्",
+"lemma": "apidhā",
+"ld": "अपिधा",
+"gram": "past participle, neuter nominative singular",
+"sense": "",
+"mean": "to place upon or into; to put to; to give; to shut"
+}
+],
+"p": [
+"सत्यस्य",
+"अपिहितम्"
+]
+},
+{
+"d": "मुखम्",
+"w": [
+{
+"iast": "mukham",
+"d": "मुखम्",
+"lemma": "mukha",
+"ld": "मुख",
+"gram": "noun, neuter nominative singular",
+"sense": "",
+"mean": "the mouth; face; countenance; the beak of a bird"
+}
+],
+"p": [
+"मुखम्"
+]
+},
+{
+"d": "।"
+}
+],
+[
+{
+"d": "तत्त्वं",
+"w": [
+{
+"iast": "tat",
+"d": "तत्",
+"lemma": "tad",
+"ld": "तद्",
+"gram": "pronoun, neuter accusative singular",
+"sense": "",
+"mean": "this; gleicher"
+},
+{
+"iast": "tvam",
+"d": "त्वम्",
+"lemma": "tvad",
+"ld": "त्वद्",
+"gram": "pronoun, nominative singular",
+"sense": "",
+"mean": "you"
+}
+],
+"p": [
+"तत्",
+"त्वम्"
+]
+},
+{
+"d": "पूषन्नपावृणु",
+"w": [
+{
+"iast": "pūṣan",
+"d": "पूषन्",
+"lemma": "pūṣan",
+"ld": "पूषन्",
+"gram": "noun, masculine vocative singular",
+"sense": "",
+"mean": "name of a Vedic deity; the sun; growth; increase"
+},
+{
+"iast": "apāvṛṇu",
+"d": "अपावृणु",
+"lemma": "apāvṛ",
+"ld": "अपावृ",
+"gram": "verb: present imperative 2nd person singular",
+"sense": "",
+"mean": "to uncover; to reveal; to open (the mouth)"
+}
+],
+"p": [
+"पूषन्",
+"अपावृणु"
+]
+},
+{
+"d": "सत्यधर्माय",
+"w": [
+{
+"iast": "satya",
+"d": "सत्य",
+"lemma": "satya",
+"ld": "सत्य",
+"gram": "first part of a compound",
+"sense": "",
+"mean": "truth; sincerity; vow; dogma"
+},
+{
+"iast": "dharmāya",
+"d": "धर्माय",
+"lemma": "dharma",
+"ld": "धर्म",
+"gram": "noun, masculine dative singular",
+"sense": "",
+"mean": "that which is established or firm; steadfast decree; statute; ordinance"
+}
+],
+"p": [
+"सत्य-धर्माय"
+]
+},
+{
+"d": "दृष्टये",
+"w": [
+{
+"iast": "dṛṣṭaye",
+"d": "दृष्टये",
+"lemma": "dṛṣṭi",
+"ld": "दृष्टि",
+"gram": "noun, feminine dative singular",
+"sense": "",
+"mean": "seeing; viewing; beholding; sight"
+}
+],
+"p": [
+"दृष्टये"
+]
+},
+{
+"d": "॥"
+},
+{
+"d": "१५"
+},
+{
+"d": "॥"
+}
+]
+],
+"en": "With a golden vessel The Real’s face is covered o’er. That do thou, O Pūshan, uncover For one whose law is the Real to see.",
+"en_range": null,
+"notes": [
+"The sun.",
+"For the petitioner (who calls himself ‘satya-dharma’) to see through; or ‘For Him whose law is Truth (or, true) to be seen,’ [as, e. g., for Savitṛi in RV. 10.34.8; 10.139.3; or the Unknown Creator, RV. 10.121.9; VS. 10.103; or Agni, RV. 1.12.7]; or, ‘For that [neuter] which has the Real as its nature [or, essence; or, law] to be seen.’",
+"These lines occur with slight variations at Maitri 6.35 and Bṛih. 5.15.1."
+],
+"src": "hand"
+},
+{
+"v": 16,
+"speaker": false,
+"en_speaker": null,
+"lines": [
+[
+{
+"d": "पूषन्नेकर्षे",
+"w": [
+{
+"iast": "pūṣan",
+"d": "पूषन्",
+"lemma": "pūṣan",
+"ld": "पूषन्",
+"gram": "noun, masculine vocative singular",
+"sense": "",
+"mean": "name of a Vedic deity; the sun; growth; increase"
+},
+{
+"iast": "eka",
+"d": "एक",
+"lemma": "eka",
+"ld": "एक",
+"gram": "first part of a compound (number)",
+"sense": "",
+"mean": "one; alone; happening only once; single of its kind"
+},
+{
+"iast": "ṛṣe",
+"d": "ऋषे",
+"lemma": "ṛṣi",
+"ld": "ऋषि",
+"gram": "noun, masculine vocative singular",
+"sense": "",
+"mean": "a singer of sacred hymns; an inspired poet or sage; any person who alone or with others invokes the deities in rhythmical speech or song of a sacred character; a saint or sanctified sage in general"
+}
+],
+"p": [
+"पूषन्",
+"एक-ऋषे"
+]
+},
+{
+"d": "यम",
+"w": [
+{
+"iast": "yama",
+"d": "यम",
+"lemma": "yama",
+"ld": "यम",
+"gram": "noun, masculine vocative singular",
+"sense": "",
+"mean": "a rein; curb; bridle; a driver"
+}
+],
+"p": [
+"यम"
+]
+},
+{
+"d": "सूर्य",
+"w": [
+{
+"iast": "sūrya",
+"d": "सूर्य",
+"lemma": "sūrya",
+"ld": "सूर्य",
+"gram": "noun, masculine vocative singular",
+"sense": "",
+"mean": "the sun or its deity; a symbolical expression for the number \"twelve\" (in allusion to the sun in the 12 signs of the zodiac); the swallow-wort; = Calotropis gigantea Beng."
+}
+],
+"p": [
+"सूर्य"
+]
+},
+{
+"d": "प्राजापत्य",
+"w": [
+{
+"iast": "prājāpatya",
+"d": "प्राजापत्य",
+"lemma": "prājāpatya",
+"ld": "प्राजापत्य",
+"gram": "adjective, masculine vocative singular",
+"sense": "",
+"mean": "coming from Prajāpati; sacred to Prajāpati"
+}
+],
+"p": [
+"प्राजापत्य"
+]
+},
+{
+"d": "व्यूह",
+"w": [
+{
+"iast": "vyūha",
+"d": "व्यूह",
+"lemma": "vyūh",
+"ld": "व्यूह्",
+"gram": "verb: present imperative 2nd person singular",
+"sense": "",
+"mean": "to push or move apart; to place asunder; to divide; to distribute"
+}
+],
+"p": [
+"व्यूह"
+]
+},
+{
+"d": "रश्मीन्समूह",
+"w": [
+{
+"iast": "raśmīn",
+"d": "रश्मीन्",
+"lemma": "raśmi",
+"ld": "रश्मि",
+"gram": "noun, masculine accusative plural",
+"sense": "",
+"mean": "a string; rope; cord; trace"
+},
+{
+"iast": "samūha",
+"d": "समूह",
+"lemma": "samūh",
+"ld": "समूह्",
+"gram": "verb: present imperative 2nd person singular",
+"sense": "",
+"mean": "vereinigen; vers￶hnen; zusammentreiben; to gather"
+}
+],
+"p": [
+"रश्मीन्",
+"समूह"
+]
+},
+{
+"d": "तेजः",
+"w": [
+{
+"iast": "tejaḥ",
+"d": "तेजः",
+"lemma": "tejas",
+"ld": "तेजस्",
+"gram": "noun, neuter accusative singular",
+"sense": "",
+"mean": "the sharp edge (of a knife etc.); point or top of a flame or ray; glow; glare"
+}
+],
+"p": [
+"तेजः"
+]
+},
+{
+"d": "।"
+}
+],
+[
+{
+"d": "यत्ते",
+"w": [
+{
+"iast": "yat",
+"d": "यत्",
+"lemma": "yad",
+"ld": "यद्",
+"gram": "pronoun, neuter nominative singular",
+"sense": "",
+"mean": "what; which; who"
+},
+{
+"iast": "te",
+"d": "ते",
+"lemma": "tvad",
+"ld": "त्वद्",
+"gram": "pronoun, genitive singular",
+"sense": "",
+"mean": "you"
+}
+],
+"p": [
+"यत्",
+"ते"
+]
+},
+{
+"d": "रूपं",
+"w": [
+{
+"iast": "rūpam",
+"d": "रूपम्",
+"lemma": "rūpa",
+"ld": "रूप",
+"gram": "noun, neuter nominative singular",
+"sense": "",
+"mean": "any outward appearance or phenomenon or colour (often pl.); form; shape; phantom shapes"
+}
+],
+"p": [
+"रूपम्"
+]
+},
+{
+"d": "कल्याणतमं",
+"w": [
+{
+"iast": "kalyāṇatamam",
+"d": "कल्याणतमम्",
+"lemma": "kalyāṇatama",
+"ld": "कल्याणतम",
+"gram": "adjective, neuter nominative singular",
+"sense": "",
+"mean": ""
+}
+],
+"p": [
+"कल्याणतमम्"
+]
+},
+{
+"d": "तत्ते",
+"w": [
+{
+"iast": "tat",
+"d": "तत्",
+"lemma": "tad",
+"ld": "तद्",
+"gram": "pronoun, neuter accusative singular",
+"sense": "",
+"mean": "this; gleicher"
+},
+{
+"iast": "te",
+"d": "ते",
+"lemma": "tvad",
+"ld": "त्वद्",
+"gram": "pronoun, genitive singular",
+"sense": "",
+"mean": "you"
+}
+],
+"p": [
+"तत्",
+"ते"
+]
+},
+{
+"d": "पश्यामि",
+"w": [
+{
+"iast": "paśyāmi",
+"d": "पश्यामि",
+"lemma": "paś",
+"ld": "पश्",
+"gram": "verb: present 1st person singular",
+"sense": "",
+"mean": "to see; to see with the spiritual eye; to compose; to consider"
+}
+],
+"p": [
+"पश्यामि"
+]
+},
+{
+"d": "योऽसावसौ",
+"w": [
+{
+"iast": "yaḥ",
+"d": "यः",
+"lemma": "yad",
+"ld": "यद्",
+"gram": "pronoun, masculine nominative singular",
+"sense": "",
+"mean": "what; which; who"
+},
+{
+"iast": "asau",
+"d": "असौ",
+"lemma": "adas",
+"ld": "अदस्",
+"gram": "pronoun, masculine nominative singular",
+"sense": "",
+"mean": "jener; yonder"
+},
+{
+"iast": "asau",
+"d": "असौ",
+"lemma": "adas",
+"ld": "अदस्",
+"gram": "pronoun, masculine nominative singular",
+"sense": "",
+"mean": "jener; yonder"
+}
+],
+"p": [
+"यः",
+"असौ",
+"असौ"
+]
+},
+{
+"d": "पुरुषः",
+"w": [
+{
+"iast": "puruṣaḥ",
+"d": "पुरुषः",
+"lemma": "puruṣa",
+"ld": "पुरुष",
+"gram": "noun, masculine nominative singular",
+"sense": "",
+"mean": "a man; male; human being (people); a person"
+}
+],
+"p": [
+"पुरुषः"
+]
+},
+{
+"d": "सोऽहमस्मि",
+"w": [
+{
+"iast": "saḥ",
+"d": "सः",
+"lemma": "tad",
+"ld": "तद्",
+"gram": "pronoun, masculine nominative singular",
+"sense": "",
+"mean": "this; gleicher"
+},
+{
+"iast": "aham",
+"d": "अहम्",
+"lemma": "mad",
+"ld": "मद्",
+"gram": "pronoun, nominative singular",
+"sense": "",
+"mean": "I; we"
+},
+{
+"iast": "asmi",
+"d": "अस्मि",
+"lemma": "as",
+"ld": "अस्",
+"gram": "verb: present 1st person singular",
+"sense": "",
+"mean": "to be; to live; to exist; to be present"
+}
+],
+"p": [
+"सः",
+"अहम्",
+"अस्मि"
+]
+},
+{
+"d": "॥"
+},
+{
+"d": "१६"
+},
+{
+"d": "॥"
+}
+]
+],
+"en": "O Nourisher (pūṣan), the sole Seer (ekarṣi), O Controller (yama), O Sun (sūrya), offspring of Prajāpati, spread forth thy rays! Gather thy brilliance (tejas)! What is thy fairest form—that of thee I see. He who is yonder, yonder Person (puruṣa)—I myself am he!",
+"en_range": null,
+"notes": [
+"According to this translation the idea is entirely honorific of the effulgence of the sun. Or, with a different grouping of words, the meaning might possibly be the petition: ‘Spread apart thy rays [that I may enter through the sun (as well as see through—according to the previous petition) into the Real; then] gather [thy rays together again, as normal]. The brilliance which is thy fairest form, ...’ At best the passage is of obscure mystical significance."
+],
+"src": "hand"
+},
+{
+"v": 17,
+"speaker": false,
+"en_speaker": null,
+"lines": [
+[
+{
+"d": "वायुरनिलममृतमथेदं",
+"w": [
+{
+"iast": "vāyuḥ",
+"d": "वायुः",
+"lemma": "vāyu",
+"ld": "वायु",
+"gram": "noun, masculine nominative singular",
+"sense": "",
+"mean": "wind; air (as one of the 5 elements); the god of the wind; breathing"
+},
+{
+"iast": "anilam",
+"d": "अनिलम्",
+"lemma": "anila",
+"ld": "अनिल",
+"gram": "noun, masculine accusative singular",
+"sense": "",
+"mean": "air or wind; the god of wind; one of the fortynine Anilas or winds; one of the eight demi-gods called Vasus"
+},
+{
+"iast": "amṛtam",
+"d": "अमृतम्",
+"lemma": "amṛta",
+"ld": "अमृत",
+"gram": "adjective, masculine accusative singular",
+"sense": "",
+"mean": "not dead; immortal; imperishable; beautiful"
+},
+{
+"iast": "atha",
+"d": "अथ",
+"lemma": "atha",
+"ld": "अथ",
+"gram": "adverb",
+"sense": "",
+"mean": "an auspicious and inceptive particle (not easily expressed in English); now; then; moreover"
+},
+{
+"iast": "idam",
+"d": "इदम्",
+"lemma": "idam",
+"ld": "इदम्",
+"gram": "pronoun, neuter nominative singular",
+"sense": "",
+"mean": "this; (near deictic pronoun in Vedic)"
+}
+],
+"p": [
+"वायुः",
+"अनिलम्",
+"अमृतम्",
+"अथ",
+"इदम्"
+]
+},
+{
+"d": "भस्मांतं",
+"w": [
+{
+"iast": "bhasma",
+"d": "भस्म",
+"lemma": "bhasman",
+"ld": "भस्मन्",
+"gram": "first part of a compound",
+"sense": "",
+"mean": "ashes; sacred ashes (smeared on the body); [alchemy] one of the five effects of fixation of mercury; Faeces"
+},
+{
+"iast": "antam",
+"d": "अन्तम्",
+"lemma": "anta",
+"ld": "अन्त",
+"gram": "noun, neuter nominative singular",
+"sense": "",
+"mean": "end; limit; boundary; term"
+}
+],
+"p": [
+"भस्म-अन्तम्"
+]
+},
+{
+"d": "शरीरम्",
+"w": [
+{
+"iast": "śarīram",
+"d": "शरीरम्",
+"lemma": "śarīra",
+"ld": "शरीर",
+"gram": "noun, neuter nominative singular",
+"sense": "",
+"mean": "the body; bodily frame; solid parts of the body; any solid body (opp. to udaka etc.)"
+}
+],
+"p": [
+"शरीरम्"
+]
+},
+{
+"d": "।"
+}
+],
+[
+{
+"d": "ॐ",
+"w": [
+{
+"iast": "om",
+"d": "ॐ",
+"lemma": "oṃ",
+"ld": "ॐ",
+"gram": "interjection",
+"sense": "",
+"mean": "a word of solemn affirmation and respectful assent"
+}
+],
+"p": [
+"ॐ"
+]
+},
+{
+"d": "क्रतो",
+"w": [
+{
+"iast": "krato",
+"d": "क्रतो",
+"lemma": "kratu",
+"ld": "क्रतु",
+"gram": "noun, masculine vocative singular",
+"sense": "",
+"mean": "plan; design; intention; resolution"
+}
+],
+"p": [
+"क्रतो"
+]
+},
+{
+"d": "स्मर",
+"w": [
+{
+"iast": "smara",
+"d": "स्मर",
+"lemma": "smṛ",
+"ld": "स्मृ",
+"gram": "verb: present imperative 2nd person singular",
+"sense": "",
+"mean": "to remember; to recollect; to bear in mind; to think of"
+}
+],
+"p": [
+"स्मर"
+]
+},
+{
+"d": "कृतं",
+"w": [
+{
+"iast": "kṛtam",
+"d": "कृतम्",
+"lemma": "kṛ",
+"ld": "कृ",
+"gram": "past participle, neuter accusative singular",
+"sense": "",
+"mean": "to make like or similar; to consider equivalent; to reduce anything to; to cause to become"
+}
+],
+"p": [
+"कृतम्"
+]
+},
+{
+"d": "स्मर",
+"w": [
+{
+"iast": "smara",
+"d": "स्मर",
+"lemma": "smṛ",
+"ld": "स्मृ",
+"gram": "verb: present imperative 2nd person singular",
+"sense": "",
+"mean": "to remember; to recollect; to bear in mind; to think of"
+}
+],
+"p": [
+"स्मर"
+]
+},
+{
+"d": "क्रतो",
+"w": [
+{
+"iast": "krato",
+"d": "क्रतो",
+"lemma": "kratu",
+"ld": "क्रतु",
+"gram": "noun, masculine vocative singular",
+"sense": "",
+"mean": "plan; design; intention; resolution"
+}
+],
+"p": [
+"क्रतो"
+]
+},
+{
+"d": "स्मर",
+"w": [
+{
+"iast": "smara",
+"d": "स्मर",
+"lemma": "smṛ",
+"ld": "स्मृ",
+"gram": "verb: present imperative 2nd person singular",
+"sense": "",
+"mean": "to remember; to recollect; to bear in mind; to think of"
+}
+],
+"p": [
+"स्मर"
+]
+},
+{
+"d": "कृतं",
+"w": [
+{
+"iast": "kṛtam",
+"d": "कृतम्",
+"lemma": "kṛ",
+"ld": "कृ",
+"gram": "past participle, neuter accusative singular",
+"sense": "",
+"mean": "to make like or similar; to consider equivalent; to reduce anything to; to cause to become"
+}
+],
+"p": [
+"कृतम्"
+]
+},
+{
+"d": "स्मर",
+"w": [
+{
+"iast": "smara",
+"d": "स्मर",
+"lemma": "smṛ",
+"ld": "स्मृ",
+"gram": "verb: present imperative 2nd person singular",
+"sense": "",
+"mean": "to remember; to recollect; to bear in mind; to think of"
+}
+],
+"p": [
+"स्मर"
+]
+},
+{
+"d": "॥"
+},
+{
+"d": "१७"
+},
+{
+"d": "॥"
+}
+]
+],
+"en": "[My] breath (vāyu) to the immortal wind (anila)! This body then ends in ashes! Om! O Purpose (kratu), remember! The deed (kṛta) remember! O Purpose, remember! The deed remember!",
+"en_range": null,
+"notes": [
+"This formula recurs at Bṛih. 5.15. The idea that at death the several parts of microcosmic man revert to the corresponding elements of the macrocosm is expressed several times in Sanskrit literature. With the specific mention here, compare ‘his spirit (ātman) to the wind (vāta)’ in the Cremation Hymn, RV. 10.16.3 a; ‘with his breath (prāṇa) to wind (vāyu),’ Śat. Br. 10.3.3.8; ‘his breath (prāṇa) to wind (vāta),’ Bṛih. 3.2.13; and even of the sacrificial animal, ‘its breath (prāṇa) to wind (vāta),’ Ait. Br. 2.6.",
+"Compare the statement in Chānd. 3.14.1, ‘Now, verily, a person consists of purpose (kratu-maya).’"
+],
+"src": "hand"
+},
+{
+"v": 18,
+"speaker": false,
+"en_speaker": "General prayer of petition and adoration.",
+"lines": [
+[
+{
+"d": "अग्ने",
+"w": [
+{
+"iast": "agne",
+"d": "अग्ने",
+"lemma": "agni",
+"ld": "अग्नि",
+"gram": "noun, masculine vocative singular",
+"sense": "",
+"mean": "fire; sacrificial fire (of three kinds); the number three; the god of fire"
+}
+],
+"p": [
+"अग्ने"
+]
+},
+{
+"d": "नय",
+"w": [
+{
+"iast": "naya",
+"d": "नय",
+"lemma": "nī",
+"ld": "नी",
+"gram": "verb: present imperative 2nd person singular",
+"sense": "",
+"mean": "to lead; to guide; to conduct; to direct"
+}
+],
+"p": [
+"नय"
+]
+},
+{
+"d": "सुपथा",
+"w": [
+{
+"iast": "supathā",
+"d": "सुपथा",
+"lemma": "supatha",
+"ld": "सुपथ",
+"gram": "noun, masculine instrumental singular",
+"sense": "",
+"mean": "a good road; virtuous course; good conduct"
+}
+],
+"p": [
+"सुपथा"
+]
+},
+{
+"d": "राये",
+"w": [
+{
+"iast": "rāye",
+"d": "राये",
+"lemma": "rai",
+"ld": "रै",
+"gram": "noun, masculine dative singular",
+"sense": "",
+"mean": "property; possession; wealth; riches"
+}
+],
+"p": [
+"राये"
+]
+},
+{
+"d": "अस्मान्विश्वानि",
+"w": [
+{
+"iast": "asmān",
+"d": "अस्मान्",
+"lemma": "mad",
+"ld": "मद्",
+"gram": "pronoun, masculine accusative plural",
+"sense": "",
+"mean": "I; we"
+},
+{
+"iast": "viśvāni",
+"d": "विश्वानि",
+"lemma": "viśva",
+"ld": "विश्व",
+"gram": "adjective, neuter accusative plural",
+"sense": "",
+"mean": "all; every; every one; whole"
+}
+],
+"p": [
+"अस्मान्",
+"विश्वानि"
+]
+},
+{
+"d": "देव",
+"w": [
+{
+"iast": "deva",
+"d": "देव",
+"lemma": "deva",
+"ld": "देव",
+"gram": "noun, masculine vocative singular",
+"sense": "",
+"mean": "a deity; god; (rarely applied to) evil demons; the gods as the heavenly or shining ones"
+}
+],
+"p": [
+"देव"
+]
+},
+{
+"d": "वयुनानि",
+"w": [
+{
+"iast": "vayunāni",
+"d": "वयुनानि",
+"lemma": "vayuna",
+"ld": "वयुन",
+"gram": "noun, neuter accusative plural",
+"sense": "",
+"mean": "a mark; a path; a temple; aim"
+}
+],
+"p": [
+"वयुनानि"
+]
+},
+{
+"d": "विद्वान्",
+"w": [
+{
+"iast": "vidvān",
+"d": "विद्वान्",
+"lemma": "vid",
+"ld": "विद्",
+"gram": "past participle, masculine nominative singular",
+"sense": "",
+"mean": "to know; to understand; to learn; to be conscious of"
+}
+],
+"p": [
+"विद्वान्"
+]
+},
+{
+"d": "।"
+}
+],
+[
+{
+"d": "युयोध्यस्मज्जुहुराणमेनो",
+"w": [
+{
+"iast": "yuyodhi",
+"d": "युयोधि",
+"lemma": "yu",
+"ld": "यु",
+"gram": "verb: present imperative 2nd person singular",
+"sense": "",
+"mean": "to separate; to keep or drive away; to ward off (acc.); to exclude or protect from (abl.)"
+},
+{
+"iast": "asmat",
+"d": "अस्मत्",
+"lemma": "mad",
+"ld": "मद्",
+"gram": "pronoun, ablative plural",
+"sense": "",
+"mean": "I; we"
+},
+{
+"iast": "juhurāṇam",
+"d": "जुहुराणम्",
+"lemma": "hvṛ",
+"ld": "ह्वृ",
+"gram": "present participle, neuter accusative singular",
+"sense": "",
+"mean": "to be crooked"
+},
+{
+"iast": "enaḥ",
+"d": "एनः",
+"lemma": "enas",
+"ld": "एनस्",
+"gram": "noun, neuter accusative singular",
+"sense": "",
+"mean": "mischief; crime; sin; offence"
+}
+],
+"p": [
+"युयोधि",
+"अस्मत्",
+"जुहुराणम्",
+"एनः"
+]
+},
+{
+"d": "भूयिष्ठां",
+"w": [
+{
+"iast": "bhūyiṣṭhām",
+"d": "भूयिष्ठाम्",
+"lemma": "bhūyiṣṭha",
+"ld": "भूयिष्ठ",
+"gram": "adjective, feminine accusative singular",
+"sense": "",
+"mean": "most numerous or abundant or great or important; chief; principal"
+}
+],
+"p": [
+"भूयिष्ठाम्"
+]
+},
+{
+"d": "ते",
+"w": [
+{
+"iast": "te",
+"d": "ते",
+"lemma": "tvad",
+"ld": "त्वद्",
+"gram": "pronoun, dative singular",
+"sense": "",
+"mean": "you"
+}
+],
+"p": [
+"ते"
+]
+},
+{
+"d": "नम",
+"w": [
+{
+"iast": "namaḥ",
+"d": "नमः",
+"lemma": "namas",
+"ld": "नमस्",
+"gram": "first part of a compound",
+"sense": "",
+"mean": "bow; obeisance; reverential salutation; adoration (by gesture or word)"
+}
+],
+"p": [
+"नमः"
+]
+},
+{
+"d": "उक्तिं",
+"w": [
+{
+"iast": "uktim",
+"d": "उक्तिम्",
+"lemma": "ukti",
+"ld": "उक्ति",
+"gram": "noun, feminine accusative singular",
+"sense": "",
+"mean": "sentence; proclamation; speech; expression"
+}
+],
+"p": [
+"उक्तिम्"
+]
+},
+{
+"d": "विधेम",
+"w": [
+{
+"iast": "vidhema",
+"d": "विधेम",
+"lemma": "vidh",
+"ld": "विध्",
+"gram": "verb: present optative 1st person plural",
+"sense": "",
+"mean": "to worship; to honour a god; to present reverentially; to offer"
+}
+],
+"p": [
+"विधेम"
+]
+},
+{
+"d": "॥"
+},
+{
+"d": "१८"
+},
+{
+"d": "॥"
+}
+]
+],
+"en": "O Agni, by a goodly path to prosperity (rai) lead us, Thou god who knowest all the ways! Keep far from us crooked-going sin (enas)! Most ample expression of adoration to thee would we render!",
+"en_range": null,
+"notes": [
+"Other prayers for freedom from sin (enas, compare also āgas) are at RV. 1.24.9 d; 3.7.10 d; 7.86.3 a, 4 d; 7.88.6 c; 7.89.5 c, d; 7.93.7 c, d; 8.67 (56). 17; 10.35.3 a, c; 10.37.12; AV. 6.97.2 d; 6.115.1, 2, 3; 6.116.2, 3; 6.117; 6.118; 6.119; 6.120.",
+"This stanza is identical with RV. 1.189.1, and the second line also with AV. 4.39.10 b."
+],
+"src": "hand"
+}
+]
+}
+],
+"translator_notes": []
+}

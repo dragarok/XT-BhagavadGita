@@ -1,174 +1,0 @@
-V	av	18.8		Knowing himself to be God and being and non-being just imagination, what should the man free from desire learn, say or do?		आत्माब्रह्मेतिनिश्चित्यभावाभावौचकल्पितौ~।निष्कामःकिंविजानातिकिंब्रूतेचकरोतिकिम्~॥ ८ ॥	14
-T	आत्मा	आत्माself	आत्मा27
-T	ब्रह्मेति	ब्रह्मBrahmanइतिthus	ब्रह्म533इति117
-T	निश्चित्य	निश्चित्यhaving ascertained	निश्चित्य14246
-T	भावाभावौ	भाव-अभावौbeing and non-being	भाव0181अभावौ94203
-T	च	चand	च41
-T	कल्पितौ	कल्पितौimagined	कल्पितौ155521
-T	निष्कामः	निष्कामःdesireless	निष्कामः6376
-T	किं	किम्what	किम्2427
-T	विजानाति	विजानातिunderstands	विजानाति7213
-T	किं	किम्what	किम्2427
-T	ब्रूते	ब्रूतेtells	ब्रूते7226
-T	च	चand	च41
-T	करोति	करोतिdoes	करोति713
-T	किम्	किम्what	किम्2427
-V	av	18.9		Considerations like 'I am this' or 'I am not this' are finished for the yogi who has gone silent realising 'Everything is myself'.		अयंसोऽहमयंनाहमितिक्षीणाविकल्पनाः~।सर्वमात्मेतिनिश्चित्यतुष्णीभूतस्ययोगिनः~॥ ९ ॥	9
-T	अयं	अयम्this	अयम्1016
-T	सोऽहमयं	सःheअहम्Iअयम्this	सः103अहम्212अयम्1016
-T	नाहमिति	नnotअहम्Iइतिthus	न10अहम्212इति117
-T	क्षीणा	क्षीणाःdestroyed	क्षीणाः140274
-T	विकल्पनाः	विकल्पनाःimaginings	विकल्पनाः691000
-T	सर्वमात्मेति	सर्वम्allआत्माselfइतिthus	सर्वम्1724आत्मा27इति117
-T	निश्चित्य	निश्चित्यhaving ascertained	निश्चित्य14246
-T	तुष्णीभूतस्य	तुष्णीभूतस्यbecome silent	तुष्णीभूतस्य652667
-T	योगिनः	योगिनःof yogi	योगिनः3248
-V	av	18.10		For the yogi who has found peace, there is no distraction or one-pointedness, no higher knowledge or ignorance, no pleasure and no pain.		नविक्षेपोनचैकाग्र्यंनातिबोधोनमूढता~।नसुखंनचवादुःखमुपशान्तस्ययोगिनः~॥ १० ॥	14
-T	न	नnot	न10
-T	विक्षेपो	विक्षेपःdistraction	विक्षेपः2distraction463
-T	न	नnot	न10
-T	चैकाग्र्यं	चandऐकाग्र्यम्one-pointedness	च41ऐकाग्र्यम्5concentration1302
-T	नातिबोधो	नnotअतिveryबोधःawareness	न10अति100265बोधः2334
-T	न	नnot	न10
-T	मूढता	मूढ-ताdeludedness	मूढ1983ता1275
-T	न	नnot	न10
-T	सुखं	सुखम्happiness	सुखम्553
-T	न	नnot	न10
-T	च	चand	च41
-T	वा	वाor	वा414
-T	दुःखमुपशान्तस्य	दुःखम्painउपशान्तस्यbecome calm	दुःखम्597उपशान्तस्य65657
-T	योगिनः	योगिनःof yogi	योगिनः3248
-V	av	18.11		The dominion of heaven or beggary, gain or loss, life among men or in the forest, these make no difference to a yogi whose nature it is to be free from distinctions.		स्वाराज्येभैक्षवृत्तौचलाभालाभेजनेवने~।निर्विकल्पस्वभावस्यनविशेषोऽस्तियोगिनः~॥ ११ ॥	10
-T	स्वाराज्ये	स्वाराज्येin self-rule	स्वाराज्ये273426
-T	भैक्षवृत्तौ	भैक्ष-वृत्तौin living on alms	भैक्ष01718वृत्तौ66293
-T	च	चand	च41
-T	लाभालाभे	लाभ-अलाभेin gain and loss	लाभ0822अलाभे22863
-T	जने	जनेin person	जने22137
-T	वने	वनेin forest	वने273092
-T	निर्विकल्पस्वभावस्य	निर्विकल्प-स्वभावस्यof whose nature is free of distinctions	निर्विकल्प81925स्वभावस्य32180
-T	न	नnot	न10
-T	विशेषोऽस्ति	विशेषःdifferenceअस्तिis	विशेषः2742अस्ति712
-T	योगिनः	योगिनःof yogi	योगिनः3248
-V	av	18.12		There is no religion, wealth, sensuality or discrimination for a yogi free from the pairs of opposites such as 'I have done this' and 'I have not done that'.		क्वधर्मःक्वचवाकामःक्वचार्थःक्वविवेकिता~।इदंकृतमिदंनेतिद्वन्द्वैर्मुक्तस्ययोगिनः~॥ १२ ॥	15
-T	क्व	क्वwhere	क्व310
-T	धर्मः	धर्मःdharma	धर्मः2107
-T	क्व	क्वwhere	क्व310
-T	च	चand	च41
-T	वा	वाor	वा414
-T	कामः	कामःdesire	कामः292
-T	क्व	क्वwhere	क्व310
-T	चार्थः	चandअर्थःpurpose	च41अर्थः244
-T	क्व	क्वwhere	क्व310
-T	विवेकिता	विवेकि-ताdiscernment	विवेकि8560ता1275
-T	इदं	इदम्this	इदम्1728
-T	कृतमिदं	कृतम्doneइदम्this	कृतम्2913इदम्1728
-T	नेति	नnotइतिthus	न10इति117
-T	द्वन्द्वैर्मुक्तस्य	द्वंद्वैःwith dualitiesमुक्तस्यfreed	द्वंद्वैः77439मुक्तस्य6545
-T	योगिनः	योगिनःof yogi	योगिनः3248
-V	av	18.13		There is nothing needing to be done, or any attachment in his heart for the yogi liberated while still alive. Things are just for a life-time.		कृत्यंकिमपिनैवास्तिनकापिहृदिरञ्जना~।यथाजीवनमेवेहजीवन्मुक्तस्ययोगिनः~॥ १३ ॥	10
-T	कृत्यं	कृत्यम्to be done	कृत्यम्5913
-T	किमपि	किम्whatअपिalso	किम्1727अपि16
-T	नैवास्ति	नnotएवindeedअस्तिis	न10एव14अस्ति712
-T	न	नnot	न10
-T	कापि	काwhoअपिalso	का6327अपि16
-T	हृदि	हृदिin heart	हृदि27301
-T	रञ्जना	रञ्जनाpleasing	रञ्जना121915
-T	यथाजीवनमेवेह	यथाasआजीवनम्livelihoodएवindeedइहhere	यथा149आजीवनम्52386एव14इह369
-T	जीवन्मुक्तस्य	जीवन्मुक्तस्यliberated while living	जीवन्मुक्तस्य491352
-T	योगिनः	योगिनःof yogi	योगिनः3248
-V	av	18.14		There is no delusion, world, meditation on That, or liberation for the pacified great soul. All these things are just the realm of imagination.		क्वमोहःक्वचवाविश्वंक्वतद्ध्यानंक्वमुक्तता~।सर्वसङ्कल्पसीमायांविश्रान्तस्यमहात्मनः~॥ १४ ॥	14
-T	क्व	क्वwhere	क्व310
-T	मोहः	मोहःdelusion	मोहः2156
-T	क्व	क्वwhere	क्व310
-T	च	चand	च41
-T	वा	वाor	वा414
-T	विश्वं	विश्वम्universe	विश्वम्1863
-T	क्व	क्वwhere	क्व310
-T	तद्	तत्that	तत्173
-T	ध्यानं	ध्यानम्meditation	ध्यानम्5324
-T	क्व	क्वwhere	क्व310
-T	मुक्तता	मुक्त-ताliberation	मुक्त1945ता1275
-T	सर्वसङ्कल्पसीमायां	सर्व-संकल्प-सीमायाम्in the end of all intentions	सर्व1319संकल्प0482सीमायाम्663384
-T	विश्रान्तस्य	विश्रान्तस्यrested	विश्रान्तस्य65743
-T	महात्मनः	महात्मनःgreat-souled	महात्मनः49248
-V	av	18.15		He by whom all this is seen may well make out he doesn't exist, but what is the desireless one to do? Even in seeing he does not see.		येनविश्वमिदंदृष्टंसनास्तीतिकरोतुवै~।निर्वासनःकिंकुरुतेपश्यन्नपिनपश्यति~॥ १५ ॥	13
-T	येन	येनby whom	येन785
-T	विश्वमिदं	विश्वम्universeइदम्this	विश्वम्1863इदम्1728
-T	दृष्टं	दृष्टम्seen	दृष्टम्2918
-T	स	सःhe	सः103
-T	नास्तीति	नnotअस्तिisइतिthus	न10अस्ति712इति117
-T	करोतु	करोतुlet it do	करोतु10413
-T	वै	वैindeed	वै1592
-T	निर्वासनः	निर्वासनःfree of desires	निर्वासनः6444
-T	किं	किम्what	किम्2427
-T	कुरुते	कुरुतेdoes	कुरुते713
-T	पश्यन्नपि	पश्यन्seeingअपिalso	पश्यन्4018अपि16
-T	न	नnot	न10
-T	पश्यति	पश्यतिsees	पश्यति718
-V	av	18.16		He by whom the Supreme Brahma is seen may think 'I am Brahma', but what is he to think who is without thought, and who sees no duality.		येनदृष्टंपरंब्रह्मसोऽहंब्रह्मेतिचिन्तयेत्~।किंचिन्तयतिनिश्चिन्तोद्वितीयंयोनपश्यति~॥ १६ ॥	14
-T	येन	येनby whom	येन785
-T	दृष्टं	दृष्टम्seen	दृष्टम्2918
-T	परं	परम्supreme	परम्1730
-T	ब्रह्म	ब्रह्मBrahman	ब्रह्म533
-T	सोऽहं	सःheअहम्I	सः103अहम्212
-T	ब्रह्मेति	ब्रह्मBrahmanइतिthus	ब्रह्म533इति117
-T	चिन्तयेत्	चिन्तयेत्should think of	चिन्तयेत्53318
-T	किं	किम्what	किम्2427
-T	चिन्तयति	चिन्तयतिthinks of	चिन्तयति7318
-T	निश्चिन्तो	निश्चिन्तःcarefree	निश्चिन्तः6944
-T	द्वितीयं	द्वितीयम्second	द्वितीयम्302732
-T	यो	यःwho	यः105
-T	न	नnot	न10
-T	पश्यति	पश्यतिsees	पश्यति718
-V	av	18.17		He by whom inner distraction is seen may put an end to it, but the noble one is not distracted. When there is nothing to achieve, what is he to do?		दृष्टोयेनात्मविक्षेपोनिरोधंकुरुतेत्वसौ~।उदारस्तुनविक्षिप्तःसाध्याभावात्करोतिकिम्~॥ १७ ॥	12
-T	दृष्टो	दृष्टःseen	दृष्टः1518
-T	येनात्मविक्षेपो	येनby whomआत्म-विक्षेपःdistraction of self	येन785आत्म07विक्षेपः2463
-T	निरोधं	निरोधम्restraint	निरोधम्9374
-T	कुरुते	कुरुतेdoes	कुरुते713
-T	त्वसौ	तुbutअसौthat	तु123असौ10185
-T	उदारस्	उदारःnoble	उदारः6886
-T	तु	तुbut	तु123
-T	न	नnot	न10
-T	विक्षिप्तः	विक्षिप्तःdistracted	विक्षिप्तः151001
-T	साध्याभावात्	साध्य-अभावात्from straightened-non-existence	साध्य19760अभावात्35203
-T	करोति	करोतिdoes	करोति713
-T	किम्	किम्what	किम्2427
-V	av	18.18		The wise man, unlike the worldly man, does not see inner stillness, distraction or fault in himself, even when living like a worldly man.		धीरोलोकविपर्यस्तोवर्तमानोऽपिलोकवत्~।नसमाधिंनविक्षेपंनलेपंस्वस्यपश्यति~॥ १८ ॥	12
-T	धीरो	धीरःwise	धीरः666
-T	लोकविपर्यस्तो	लोक-विपर्यस्तःthe world's opposite	लोक0197विपर्यस्तः63159
-T	वर्तमानोऽपि	वर्तमानःabidingअपिalso	वर्तमानः40140अपि16
-T	लोकवत्	लोक-वत्world-like	लोक0197वत्372
-T	न	नnot	न10
-T	समाधिं	समाधिम्samadhi	समाधिम्9148
-T	न	नnot	न10
-T	विक्षेपं	विक्षेपम्distraction	विक्षेपम्9463
-T	न	नnot	न10
-T	लेपं	लेपम्stain	लेपम्91495
-T	स्वस्य	स्वस्यown	स्वस्य49257
-T	पश्यति	पश्यतिsees	पश्यति718
-V	av	18.19		Nothing is done by him who is free from being and non-being, who is contented, desireless and wise, even if in the world's eyes he does act.		भावाभावविहीनोयस्तृप्तोनिर्वासनोबुधः~।नैवकिंचित्कृतंतेनलोकदृष्ट्याविकुर्वता~॥ १९ ॥	11
-T	भावाभावविहीनो	भाव-अभाव-विहीनःbeyond being and non-being	भाव0181अभाव0622विहीनः15253
-T	यस्	यःwho	यः105
-T	तृप्तो	तृप्तःsatisfied	तृप्तः15244
-T	निर्वासनो	निर्वासनःfree of desires	निर्वासनः6444
-T	बुधः	बुधःwise one	बुधः6332
-T	नैव	नnotएवindeed	न10एव14
-T	किंचित्	किंचित्someone	किंचित्1757
-T	कृतं	कृतम्done	कृतम्2913
-T	तेन	तेनby him	तेन783
-T	लोकदृष्ट्या	लोक-दृष्ट्याwith world-view	लोक0197दृष्ट्या54277
-T	विकुर्वता	विकुर्वताmaking different	विकुर्वता1831502
-V	av	18.20		The wise man who just goes on doing what presents itself for him to do, encounters no difficulty in either activity or inactivity.		प्रवृत्तौवानिर्वृत्तौवानैवधीरस्यदुर्ग्रहः~।यदायत्कर्तुमायातितत्कृत्वातिष्ठतःसुखम्~॥ २० ॥	13
-T	प्रवृत्तौ	प्रवृत्तौin activity	प्रवृत्तौ66193
-T	वा	वाor	वा414
-T	निर्वृत्तौ	निर्वृत्तौin cessation	निर्वृत्तौ66942
-T	वा	वाor	वा414
-T	नैव	नnotएवindeed	न10एव14
-T	धीरस्य	धीरस्यwise	धीरस्य4966
-T	दुर्ग्रहः	दुर्ग्रहःobstinacy	दुर्ग्रहः62698
-T	यदा	यदाwhen	यदा486
-T	यत्	यत्which	यत्245
-T	कर्तुमायाति	कर्तुम्to doआयातिcomes	कर्तुम्5713आयाति7308
-T	तत्कृत्वा	तत्thatकृत्वाhaving done	तत्243कृत्वा1413
-T	तिष्ठतः	तिष्ठतःstanding	तिष्ठतः8639
-T	सुखम्	सुखम्happiness	सुखम्553

@@ -1,149 +1,0 @@
-V	av	17.2		The knower of truth is never distressed in this world, for the whole round world is full of himself alone.		नकदाचिज्जगत्यस्मिंस्तत्त्वज्ञोहन्तखिद्यति~।यतएकेनतेनेदंपूर्णंब्रह्माण्डमण्डलम्~॥ २ ॥	11
-T	न	नnot	न10
-T	कदाचिज्	कदाचित्ever	कदाचित्31303
-T	जगत्यस्मिंस्	जगन्तिin worldअस्मिन्in this	जगन्ति27118अस्मिन्13616
-T	तत्त्वज्ञो	तत्त्व-ज्ञःknower of truth	तत्त्व0183ज्ञः6435
-T	हन्त	हन्तwell now	हन्त76787
-T	खिद्यति	खिद्यतिis distressed	खिद्यति7431
-T	यत	यतःwhence	यतः4336
-T	एकेन	एकेनone	एकेन20359
-T	तेनेदं	तेनby himइदम्this	तेन783इदम्1728
-T	पूर्णं	पूर्णम्full	पूर्णम्29448
-T	ब्रह्माण्डमण्डलम्	ब्रह्माण्ड-मण्डलम्sphere of the universe	ब्रह्माण्ड02086मण्डलम्53006
-V	av	17.3		None of these senses please a man who has found satisfaction within, just as Nimba leaves do not please the elephant that has a taste for Sallaki leaves.		नजातुविषयाःकेऽपिस्वारामंहर्षयन्त्यमी~।सल्लकीपल्लवप्रीतमिवेभंनिम्बपल्लवाः~॥ ३ ॥	8
-T	न	नnot	न10
-T	जातु	जातुever	जातु3596
-T	विषयाः	विषयाःsense-objects	विषयाः20146
-T	केऽपि	केwhoअपिalso	के3127अपि16
-T	स्वारामं	स्व-आरामम्self-delighting	स्व843आरामम्9512
-T	हर्षयन्त्यमी	हर्षयन्तिexciteअमीthose	हर्षयन्ति253434अमी31185
-T	सल्लकीपल्लवप्रीतमिवेभं	सल्लकी-पल्लव-प्रीतम्fond of sallaki shootsइवlikeइभम्elephant	सल्लकी02051पल्लव01678प्रीतम्72712इव147इभम्92431
-T	निम्बपल्लवाः	निम्ब-पल्लवाःneem-sprouts	निम्ब02050पल्लवाः202855
-V	av	17.4		Not attached to the things he has enjoyed, and not hankering after the things he has not enjoyed, such a man is hard to find.		यस्तुभोगेषुभुक्तेषुनभवत्यधिवासितः~।अभुक्तेषुनिराकाङ्क्षीतादृशोभवदुर्लभः~॥ ४ ॥	10
-T	यस्	यःwho	यः105
-T	तु	तुbut	तु123
-T	भोगेषु	भोगेषुin enjoyments	भोगेषु58173
-T	भुक्तेषु	भुक्तेषुenjoyed	भुक्तेषु263211
-T	न	नnot	न10
-T	भवत्यधिवासितः	भवतिisअधिवासितःscented	भवति720अधिवासितः152188
-T	अभुक्तेषु	अभुक्तेषुnot enjoyed	अभुक्तेषु1652296
-T	निराकाङ्क्षी	निराकाङ्क्षीdesireless	निराकाङ्क्षी6937
-T	तादृशो	तादृशःsuch	तादृशः6912
-T	भवदुर्लभः	भव-दुर्लभःrare in the world	भव0802दुर्लभः6922
-V	av	17.5		Those who desire pleasure and those who desire liberation are both found in samsara, but the great souled man who desires neither pleasure nor liberation is rare indeed.		बुभुक्षुरिहसंसारेमुमुक्षुरपिदृश्यते~।भोगमोक्षनिराकाङ्क्षीविरलोहिमहाशयः~॥ ५ ॥	8
-T	बुभुक्षुरिह	बुभुक्षुःseeker of enjoymentइहhere	बुभुक्षुः61460इह369
-T	संसारे	संसारेin worldly existence	संसारे22256
-T	मुमुक्षुरपि	मुमुक्षुःseeker of liberationअपिalso	मुमुक्षुः6459अपि16
-T	दृश्यते	दृश्यतेis seen	दृश्यते3718
-T	भोगमोक्षनिराकाङ्क्षी	भोग-मोक्ष-निराकाङ्क्षीwanting neither enjoyment nor liberation	भोग0352मोक्ष0351निराकाङ्क्षी6937
-T	विरलो	विरलःrare	विरलः63171
-T	हि	हिfor	हि121
-T	महाशयः	महा-आशयःgreat-souled	महा831आशयः2219
-V	av	17.6		It is only the noble minded who is free from attraction or repulsion to religion, wealth, sensuality, and life and death too.		धर्मार्थकाममोक्षेषुजीवितेमरणेतथा~।कस्याप्युदारचित्तस्यहेयोपादेयतानहि~॥ ६ ॥	8
-T	धर्मार्थकाममोक्षेषु	धर्म-अर्थ-काम-मोक्षेषुin dharma, wealth, pleasure, liberations	धर्म0164अर्थ0115काम0112मोक्षेषु58128
-T	जीविते	जीवितेin life	जीविते27529
-T	मरणे	मरणेin act of dying	मरणे27977
-T	तथा	तथाlikewise	तथा325
-T	कस्याप्युदारचित्तस्य	कस्यwhoseअपिalsoउदार-चित्तस्यof noble-minded	कस्य4527अपि16उदार81843चित्तस्य3260
-T	हेयोपादेयता	हेय-उपादेय-ताrejecting and accepting	हेय19129उपादेय19519ता1275
-T	न	नnot	न10
-T	हि	हिfor	हि121
-V	av	17.7		He feels no desire for the elimination of all this, nor anger at its continuing, so the lucky man lives happily with whatever means of sustenance presents itself.		वाञ्छानविश्वविलयेनद्वेषस्तस्यचस्थितौ~।यथाजीविकयातस्माद्धन्यआस्तेयथासुखम्~॥ ७ ॥	14
-T	वाञ्छा	वाञ्छाwish	वाञ्छा122133
-T	न	नnot	न10
-T	विश्वविलये	विश्व-विलयेin dissolution of the universe	विश्व8477विलये221525
-T	न	नnot	न10
-T	द्वेषस्	द्वेषःhatred	द्वेषः2323
-T	तस्य	तस्यhis	तस्य453
-T	च	चand	च41
-T	स्थितौ	स्थितौin steadiness	स्थितौ66300
-T	यथा	यथाas	यथा149
-T	जीविकया	जीविकयाwith livelihood	जीविकया542649
-T	तस्माद्	तस्मात्therefore	तस्मात्377
-T	धन्य	धन्यःblessed	धन्यः6441
-T	आस्ते	आस्तेsits	आस्ते7125
-T	यथासुखम्	यथासुखम्as it pleases	यथासुखम्3261
-V	av	17.8		Thus fulfilled through this knowledge, contented and with the thinking mind emptied, he lives happily just seeing, hearing, feeling, smelling and tasting.		कृतार्थोऽनेनज्ञानेनेत्येवंगलितधीःकृती~।पश्यन्शृण्वन्स्पृशन्जिघ्रन्नश्नन्नास्तेयथासुखम्~॥ ८ ॥	9
-T	कृतार्थोऽनेन	कृतार्थःfulfilledअनेनby this	कृतार्थः6525अनेन10216
-T	ज्ञानेनेत्येवं	ज्ञानेनwith knowledgeइतिthusएवम्thus	ज्ञानेन5229इति117एवम्340
-T	गलितधीः	गलित-धीःfallen away-understanding	गलित19317धीः2279
-T	कृती	कृतीaccomplished one	कृती62552
-T	पश्यन्	पश्यन्seeing	पश्यन्4018
-T	शृण्वन्	शृण्वन्hearing	शृण्वन्4055
-T	स्पृशन्	स्पृशन्touching	स्पृशन्40580
-T	जिघ्रन्नश्नन्नास्ते	जिघ्रन्smellingअश्नन्eatingआस्तेsits	जिघ्रन्40527अश्नन्40270आस्ते7125
-T	यथासुखम्	यथासुखम्as it pleases	यथासुखम्3261
-V	av	17.9		In him for whom the ocean of samsara has dried up, there is neither attachment or aversion. His gaze is vacant, his behaviour purposeless, and his senses inactive.		शून्यादृष्टिर्वृथाचेष्टाविकलानीन्द्रियाणिच~।नस्पृहानविरक्तिर्वाक्षीणसंसारसागरे~॥ ९ ॥	10
-T	शून्या	शून्याempty	शून्या56387
-T	दृष्टिर्वृथा	दृष्टिःviewवृथक्wrongly	दृष्टिः12277वृथक्32140
-T	चेष्टा	चेष्टाactivity	चेष्टा12823
-T	विकलानीन्द्रियाणि	विकलानिtroubledइन्द्रियाणिsenses	विकलानि1151501इन्द्रियाणि5064
-T	च	चand	च41
-T	न	नnot	न10
-T	स्पृहा	स्पृहाlonging	स्पृहा12350
-T	न	नnot	न10
-T	विरक्तिर्वा	विरक्तिःdispassionवाor	विरक्तिः123170वा414
-T	क्षीणसंसारसागरे	क्षीण-संसार-सागरेin whose ocean of samsara is dry	क्षीण19274संसार0353सागरे22576
-V	av	17.10		Surely the supreme state is everywhere for the liberated mind. He is neither awake or asleep, and neither opens or closes his eyes.		नजागर्तिननिद्रातिनोन्मीलतिनमीलति~।अहोपरदशाक्वापिवर्ततेमुक्तचेतसः~॥ १० ॥	12
-T	न	नnot	न10
-T	जागर्ति	जागर्तिis awake	जागर्ति7528
-T	न	नnot	न10
-T	निद्राति	निद्रातिsleeps	निद्राति71397
-T	नोन्मीलति	नnotउन्मीलतिopens the eyes	न10उन्मीलति72464
-T	न	नnot	न10
-T	मीलति	मीलतिcloses the eyes	मीलति73032
-T	अहो	अहोoh	अहो76141
-T	परदशा	पर-दशाsupreme state	पर13235दशा121065
-T	क्वापि	क्वापिanywhere	क्वापि3791
-T	वर्तते	वर्ततेabides	वर्तते7140
-T	मुक्तचेतसः	मुक्त-चेतसःof the free in mind	मुक्त1945चेतसः32136
-V	av	17.11		The liberated man is resplendent everywhere, free from all desires. Everywhere he appears self-possessed and pure of heart.		सर्वत्रदृश्यतेस्वस्थःसर्वत्रविमलाशयः~।समस्तवासनामुक्तोमुक्तःसर्वत्रराजते~॥ ११ ॥	9
-T	सर्वत्र	सर्वत्रeverywhere	सर्वत्र3105
-T	दृश्यते	दृश्यतेis seen	दृश्यते3718
-T	स्वस्थः	स्वस्थःself-abiding	स्वस्थः6476
-T	सर्वत्र	सर्वत्रeverywhere	सर्वत्र3105
-T	विमलाशयः	विमल-आशयःpure-minded	विमल81749आशयः2219
-T	समस्तवासनामुक्तो	समस्त-वासना-मुक्तःfree of all desires	समस्त82098वासना0636मुक्तः1545
-T	मुक्तः	मुक्तःfreed	मुक्तः1545
-T	सर्वत्र	सर्वत्रeverywhere	सर्वत्र3105
-T	राजते	राजतेreigns	राजते7726
-V	av	17.12		Seeing, hearing, feeling, smelling, tasting, speaking and walking about, the great souled man who is freed from trying to achieve or avoid anything is free indeed.		पश्यन्शृण्वन्स्पृशन्जिघ्रन्नश्नन्गृह्णन्वदन्व्रजन्~।ईहितानीहितैर्मुक्तोमुक्तएवमहाशयः~॥ १२ ॥	10
-T	पश्यन्	पश्यन्seeing	पश्यन्4018
-T	शृण्वन्	शृण्वन्hearing	शृण्वन्4055
-T	स्पृशन्	स्पृशन्touching	स्पृशन्40580
-T	जिघ्रन्नश्नन्	जिघ्रन्smellingअश्नन्eating	जिघ्रन्40527अश्नन्40270
-T	गृह्णन्	गृह्णन्grasping	गृह्णन्40188
-T	वदन्व्रजन्	वदन्speakingव्रजन्going	वदन्40462व्रजन्40386
-T	ईहितानीहितैर्मुक्तो	ईहित-अनीहितैःdesired and undesiredमुक्तःfreed	ईहित19883अनीहितैः922221मुक्तः1545
-T	मुक्त	मुक्तःfreed	मुक्तः1545
-T	एव	एवindeed	एव14
-T	महाशयः	महा-आशयःgreat-souled	महा831आशयः2219
-V	av	17.13		The liberated man is free from desires everywhere. He does not blame, does not praise, does not rejoice, is not disappointed, and neither gives nor takes.		ननिन्दतिनचस्तौतिनहृष्यतिनकुप्यति~।नददातिनगृह्णातिमुक्तःसर्वत्रनीरसः~॥ १३ ॥	16
-T	न	नnot	न10
-T	निन्दति	निन्दतिblames	निन्दति7537
-T	न	नnot	न10
-T	च	चand	च41
-T	स्तौति	स्तौतिpraises	स्तौति71038
-T	न	नnot	न10
-T	हृष्यति	हृष्यतिrejoices	हृष्यति7346
-T	न	नnot	न10
-T	कुप्यति	कुप्यतिis angry	कुप्यति7524
-T	न	नnot	न10
-T	ददाति	ददातिgives	ददाति7207
-T	न	नnot	न10
-T	गृह्णाति	गृह्णातिgrasps	गृह्णाति7188
-T	मुक्तः	मुक्तःfreed	मुक्तः1545
-T	सर्वत्र	सर्वत्रeverywhere	सर्वत्र3105
-T	नीरसः	नीरसःtasteless	नीरसः61415
-V	av	17.14		When a great souled one is equally unperturbed in mind and self-possessed at the sight of a woman full of desire and at approaching death, he is truly liberated.		सानुरागांस्त्रियंदृष्ट्वामृत्युंवासमुपस्थितम्~।अविह्वलमनाःस्वस्थोमुक्तएवमहाशयः~॥ १४ ॥	11
-T	सानुरागां	सwithअनुरागाम्affection	स3114अनुरागाम्362236
-T	स्त्रियं	स्त्रियम्woman	स्त्रियम्36766
-T	दृष्ट्वा	दृष्ट्वाhaving seen	दृष्ट्वा1418
-T	मृत्युं	मृत्युम्death	मृत्युम्9290
-T	वा	वाor	वा414
-T	समुपस्थितम्	समुपस्थितम्come upon	समुपस्थितम्721577
-T	अविह्वलमनाः	अविह्वल-मनाःnot agitated-mind	अ34not15विह्वल81699मनाः232
-T	स्वस्थो	स्वस्थःself-abiding	स्वस्थः6476
-T	मुक्त	मुक्तःfreed	मुक्तः1545
-T	एव	एवindeed	एव14
-T	महाशयः	महा-आशयःgreat-souled	महा831आशयः2219

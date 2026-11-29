@@ -1,120 +1,0 @@
-V	bg	16.24		Therefore let the Scriptures be thy authority, in determining what ought to be done, or what ought not to be done. Knowing what hath beendeclared by the ordinances of the Scriptures, thou oughtest to work in this world.		तस्माच्छास्त्रंप्रमाणंतेकार्याकार्यव्यवस्थितौ~।ज्ञात्वाशास्त्रविधानोक्तंकर्मकर्तुमिहार्हसि~॥ २४ ॥	8
-T	तस्माच्छास्त्रं	तस्मात्thereforeशास्त्रम्scripture	तस्मात्377शास्त्रम्5467
-T	प्रमाणं	प्रमाणम्measure	प्रमाणम्5706
-T	ते	तेyour	ते239
-T	कार्याकार्यव्यवस्थितौ	कार्य-अकार्य-व्यवस्थितौin duty-wrong action-staying	कार्य0848अकार्य01763व्यवस्थितौ661538
-T	ज्ञात्वा	ज्ञात्वाhaving known	ज्ञात्वा1434
-T	शास्त्रविधानोक्तं	शास्त्र-विधान-उक्तम्scripture-order-said	शास्त्र0593विधान01149उक्तम्8111
-T	कर्म	कर्मaction	कर्म118
-T	कर्तुमिहार्हसि	कर्तुम्to doइहhereअर्हसिyou ought	कर्तुम्5713इह369अर्हसि51218
-V	bg	17.1	Arjuna said:	Those that sacrifice full of faith, but casting aside the ordinances of the Scriptures, what is verily their condition, O Krishna? Is it one of Purity, Passion, or Darkness?	Shraddhâ.The three qualities, Sattva, Rajah, Tamah, are here used in their moral correspondences, and are therefore translated as Purity, Passion, and Darkness	अर्जुनउवाच~।येशास्त्रविधिमुत्सृज्ययजन्तेश्रद्धयाऽन्विताः~।तेषांनिष्ठातुकाकृष्णसत्त्वमाहोरजस्तमः~॥ १ ॥	13
-T	अर्जुन	अर्जुनःArjuna	अर्जुनः2Arjuna87
-T	उवाच	उवाचsaid	उवाच41say11
-T	ये	येwho	ये315
-T	शास्त्रविधिमुत्सृज्य	शास्त्र-विधिम्scripture-ordinanceउत्सृज्यhaving given up	शास्त्र0593विधिम्91003उत्सृज्य14885
-T	यजन्ते	यजन्तेsacrifice	यजन्ते25174
-T	श्रद्धयाऽन्विताः	श्रद्धयाwith faithअन्विताःendowed with	श्रद्धया54295अन्विताः28362
-T	तेषां	तेषाम्their	तेषाम्803
-T	निष्ठा	निष्ठाpath	निष्ठा12835
-T	तु	तुbut	तु123
-T	का	काwho	का6327
-T	कृष्ण	कृष्णO Krishna	कृष्ण16Krishna238
-T	सत्त्वमाहो	सत्त्वम्goodnessआहोuve!	सत्त्वम्5178आहो762120
-T	रजस्तमः	रजःpassionतमःdarkness	रजः5175तमः5138
-V	bg	17.2	The Blessed Lord said:	Threefold is by nature the inborn faith of theembodied - pure, passionate, and dark. Hear thou of these.		श्रीभगवानुवाच~।त्रिविधाभवतिश्रद्धादेहिनांसास्वभावजा~।सात्त्विकीराजसीचैवतामसीचेतितांशृणु~॥ २ ॥	14
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री073भगवान्267उवाच4111
-T	त्रिविधा	त्रिविधाthreefold	त्रिविधा56206
-T	भवति	भवतिis	भवति720
-T	श्रद्धा	श्रद्धाfaith	श्रद्धा12486
-T	देहिनां	देहिनाम्of embodied ones	देहिनाम्47222
-T	सा	साshe	सा633
-T	स्वभावजा	स्वभाव-जाown nature-born	स्वभाव0263जा5695
-T	सात्त्विकी	सात्त्विकीpure	सात्त्विकी56179
-T	राजसी	राजसीpassionate	राजसी56157
-T	चैव	चandएवindeed	च41एव14
-T	तामसी	तामसीdull	तामसी56170
-T	चेति	चandइतिthus	च41इति117
-T	तां	ताम्her	ताम्743
-T	शृणु	शृणुhear!	शृणु2655
-V	bg	17.3		The faith of each is shaped to his own nature, O Bhârata. The man consists of his faith; that which his faith is, he is even that.	That is, the man's faith shows what is the man's character.	सत्त्वानुरूपासर्वस्यश्रद्धाभवतिभारत~।श्रद्धामयोऽयंपुरुषोयोयच्छ्रद्धःसएवसः~॥ ३ ॥	12
-T	सत्त्वानुरूपा	सत्त्व-अनुरूपाgoodness-following the form	सत्त्व0216अनुरूपा562237
-T	सर्वस्य	सर्वस्यall	सर्वस्य4524
-T	श्रद्धा	श्रद्धाfaith	श्रद्धा12486
-T	भवति	भवतिis	भवति720
-T	भारत	भारतO Bharata	भारत1699
-T	श्रद्धामयोऽयं	श्रद्धा-मयःfaith-made ofअयम्this	श्रद्धा0486मयः6289अयम्1016
-T	पुरुषो	पुरुषःperson	पुरुषः281
-T	यो	यःwho	यः105
-T	यच्छ्रद्धः	यद्-श्रद्धःwhich-faith	यत्135श्रद्धः2295
-T	स	सःhe	सः103
-T	एव	एवindeed	एव14
-T	सः	सःhe	सः103
-V	bg	17.4		Pure men worship the Gods; the passionate the gnomes and giants; the others, the dark folk, worship ghosts and troops of nature-spirits.	Yakshas, gnomes, are the servants of the Lord of Wealth, i. e., are connected with metals; Râkshasas, giants, or Titans, are the gigantic inhabitants of Atlantis versed in magic and sorcery.Pretas, ghosts, are departed men; while Bhûtas, nature-spirits, are of a somewhat goblin-like type.	यजन्तेसात्त्विकादेवान्यक्षरक्षांसिराजसाः~।प्रेतान्भूतगणांश्चान्येयजन्तेतामसाजनाः~॥ ४ ॥	8
-T	यजन्ते	यजन्तेsacrifice	यजन्ते25174
-T	सात्त्विका	सात्त्विकाःpure	सात्त्विकाः28179
-T	देवान्यक्षरक्षांसि	देवान्godsयक्ष-रक्षांसिYaksha-demons	देवान्42171यक्ष0826रक्षांसि55988
-T	राजसाः	राजसाःpassionate	राजसाः28157
-T	प्रेतान्भूतगणांश्चान्ये	प्रेतान्spirits of a dead personभूत-गणान्being-hostsचandअन्येothers	प्रेतान्422958भूत076गणान्42673च41अन्ये3150
-T	यजन्ते	यजन्तेsacrifice	यजन्ते25174
-T	तामसा	तामसाःdull	तामसाः28170
-T	जनाः	जनाःpeople	जनाः20137
-V	bg	17.5		The men who perform severe austerities, unenjoined by the Scriptures, wedded to vanity and egoism, impelled by the force of their desires and passions,		अशास्त्रविहितंघोरंतप्यन्तेयेतपोजनाः~।दम्भाहङ्कारसंयुक्ताःकामरागबलान्विताः~॥ ५ ॥	8
-T	अशास्त्रविहितं	अशास्त्र-विहितम्not scripture-ordained	अ34not15शास्त्र0593विहितम्81464
-T	घोरं	घोरम्terrible	घोरम्30904
-T	तप्यन्ते	तप्यन्तेare heated	तप्यन्ते147531
-T	ये	येwho	ये315
-T	तपो	तपःausterity	तपः1171
-T	जनाः	जनाःpeople	जनाः20137
-T	दम्भाहङ्कारसंयुक्ताः	दम्भ-अहंकार-संयुक्ताःhypocrisy-egoism-joined	दम्भ0805अहंकार01085संयुक्ताः483295
-T	कामरागबलान्विताः	काम-राग-बल-अन्विताःdesire-passion-strength-endowed with	काम0112राग0201बल0625अन्विताः28362
-V	bg	17.6		Unintelligent, tormenting the aggregated elements forming the body, and Me also, seated in the inner body, know these demoniacal in their resolves.		कर्शयन्तःशरीरस्थंभूतग्राममचेतसः~।मांचैवान्तःशरीरस्थंतान्विद्ध्यासुरनिश्चयान्~॥ ६ ॥	6
-T	कर्शयन्तः	कर्शयन्तःemaciating	कर्शयन्तः822521
-T	शरीरस्थं	शरीर-स्थम्body-abiding	शरीर0358स्थम्33104
-T	भूतग्राममचेतसः	भूत-ग्रामम्being-multitudeअचेतसःsenseless	भूत076ग्रामम्9433अचेतसः28850
-T	मां	माम्me	माम्382
-T	चैवान्तःशरीरस्थं	चandएवindeedअन्तःwithinशरीर-स्थम्body-abiding	च41एव14अन्तः3152शरीर0358स्थम्33104
-T	तान्विद्ध्यासुरनिश्चयान्	तान्themविद्धिknow!आसुर-निश्चयान्demonic-certainties	तान्683विद्धि2626आसुर82030निश्चयान्42541
-V	bg	17.7		The food also which is dear to each is threefold, as also sacrifice, austerity and almsgiving. Hear thou the distinction of these.		आहारस्त्वपिसर्वस्यत्रिविधोभवतिप्रियः~।यज्ञस्तपस्तथादानंतेषांभेदमिमंशृणु~॥ ७ ॥	10
-T	आहारस्त्वपि	आहारःfoodतुbutअपिalso	आहारः2654तु123अपि16
-T	सर्वस्य	सर्वस्यall	सर्वस्य4524
-T	त्रिविधो	त्रिविधःthreefold	त्रिविधः6206
-T	भवति	भवतिis	भवति720
-T	प्रियः	प्रियःdear	प्रियः6127
-T	यज्ञस्तपस्तथा	यज्ञःsacrificeतपःausterityतथाlikewise	यज्ञः262तपः571तथा325
-T	दानं	दानम्giving	दानम्5190
-T	तेषां	तेषाम्their	तेषाम्803
-T	भेदमिमं	भेदम्distinctionइमम्this	भेदम्9335इमम्4616
-T	शृणु	शृणुhear!	शृणु2655
-V	bg	17.8		The foods that augment vitality, energy, vigour, health, joy and cheerfulness, delicious, bland, substantial and agreeable, are dear to the pure.		आयुःसत्त्वबलारोग्यसुखप्रीतिविवर्धनाः~।रस्याःस्निग्धाःस्थिराहृद्याआहाराःसात्त्विकप्रियाः~॥ ८ ॥	7
-T	आयुःसत्त्वबलारोग्यसुखप्रीतिविवर्धनाः	आयुः-सत्त्व-बल-आरोग्य-सुख-प्रीति-विवर्धनाःlife-goodness-strength-freedom from disease-happiness-love-augmenting	आयुः01278सत्त्व0216बल0625आरोग्य01827सुख0150प्रीति0790विवर्धनाः283178
-T	रस्याः	रस्याःjuicy	रस्याः283064
-T	स्निग्धाः	स्निग्धाःsticky	स्निग्धाः283411
-T	स्थिरा	स्थिराःsteady	स्थिराः28579
-T	हृद्या	हृद्याःbeing in the heart	हृद्याः283440
-T	आहाराः	आहाराःfoods	आहाराः20654
-T	सात्त्विकप्रियाः	सात्त्विक-प्रियाःpure-dear	सात्त्विक82029प्रियाः28127
-V	bg	17.9		The passionate desire foods that are bitter, sour, saline, over-hot, pungent, dry and burning and which produce pain, grief and sickness.		कट्‌वम्ललवणात्युष्णतीक्ष्णरूक्षविदाहिनः~।आहाराराजसस्येष्टादुःखशोकामयप्रदाः~॥ ९ ॥	4
-T	कट्‌वम्ललवणात्युष्णतीक्ष्णरूक्षविदाहिनः	कटु-अम्ल-लवण-अतिpungent-sour-saline-veryउष्ण-तीक्ष्ण-रूक्ष-विदाहिनःheat-sharp-rough-burning	कटु81974अम्ल82025लवण81995अति100265उष्ण81846तीक्ष्ण82011रूक्ष81992विदाहिनः283145
-T	आहारा	आहाराःfoods	आहाराः20654
-T	राजसस्येष्टा	राजसस्यpassionateइष्टाःdesired	राजसस्य49157इष्टाः4888
-T	दुःखशोकामयप्रदाः	दुःख-शोक-आमय-प्रदाःpain-grief-sickness-giving	दुःख0101शोक0809आमय02016प्रदाः28957
-V	bg	17.10		That which is stale and flat, putrid and corrupt, leavings also and unclean, is the food dear to the dark.		यातयामंगतरसंपूतिपर्युषितंचयत्~।उच्छिष्टमपिचामेध्यंभोजनंतामसप्रियम्~॥ १० ॥	10
-T	यातयामं	यातयामम्used	यातयामम्183050
-T	गतरसं	गत-रसम्gone-taste	गत1941रसम्5460
-T	पूति	पूतिputrid	पूति181976
-T	पर्युषितं	पर्युषितम्stale	पर्युषितम्18stale2852
-T	च	चand	च41
-T	यत्	यत्which	यत्175
-T	उच्छिष्टमपि	उच्छिष्टम्left as a remainderअपिalso	उच्छिष्टम्292438अपि16
-T	चामेध्यं	चandअमेध्यम्not able	च41अमेध्यम्182305
-T	भोजनं	भोजनम्act of enjoying	भोजनम्51472
-T	तामसप्रियम्	तामस-प्रियम्dull-dear	तामस81764प्रियम्18127
-V	bg	17.11		The sacrifice which is offered by men without desire for fruit, as enjoined by the ordinances, under the firm belief that sacrifice is a duty, that is pure.		अफलाकाङ्क्षिभिर्यज्ञोविधिदृष्टोयइज्यते~।यष्टव्यमेवेतिमनःसमाधायससात्त्विकः~॥ ११ ॥	8
-T	अफलाकाङ्क्षिभिर्यज्ञो	अफल-आकाङ्क्षिभिःnot fruit-desiringयज्ञःsacrifice	अ34not15फल0132आकाङ्क्षिभिः92871यज्ञः262
-T	विधिदृष्टोय	विधि-दृष्टःordinance-seenयःwho	विधि0779दृष्टः1518यः105
-T	इज्यते	इज्यतेis sacrificed	इज्यते37174
-T	यष्टव्यमेवेति	यष्टव्यम्to be sacrificedएवindeedइतिthus	यष्टव्यम्59174एव14इति117
-T	मनः	मनःmind	मनः1132
-T	समाधाय	समाधायhaving fixed	समाधाय141034
-T	स	सhe	स103
-T	सात्त्विकः	सात्त्विकःpure	सात्त्विकः6179

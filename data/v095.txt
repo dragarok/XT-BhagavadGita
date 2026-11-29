@@ -1,149 +1,0 @@
-V	av	18.86		Let his body rise or fall. The great souled one gives it no thought, having forgotten all about samsara in coming to rest on the ground of his true nature.		पततूदेतुवादेहोनास्यचिन्तामहात्मनः~।स्वभावभूमिविश्रान्तिविस्मृताशेषसंसृतेः~॥ ८६ ॥	7
-T	पततूदेतु	पततुlet it fallउदेतुlet it arise	पततु104692उदेतु104427
-T	वा	वाor	वा414
-T	देहो	देहःbody	देहः265
-T	नास्य	नnotअस्यof this	न10अस्य4516
-T	चिन्ता	चिन्ताworry	चिन्ता12417
-T	महात्मनः	महात्मनःgreat-souled	महात्मनः49248
-T	स्वभावभूमिविश्रान्तिविस्मृताशेषसंसृतेः	स्वभाव-भूमि-विश्रान्ति-विस्मृत-अशेष-संसृतेःof resting in own nature, forgetting all samsara	स्वभाव0263भूमि01788विश्रान्ति01158विस्मृत193196अशेष82136संसृतेः321565
-V	av	18.87		The wise man has the joy of being complete in himself and without possessions, acting as he pleases, free from duality and rid of doubts, and without attachment to any creature.		अकिंचनःकामचारोनिर्द्वन्द्वश्छिन्नसंशयः~।असक्तःसर्वभावेषुकेवलोरमतेबुधः~॥ ८७ ॥	9
-T	अकिंचनः	अकिञ्चनःhaving nothing	अकिञ्चनः62147
-T	कामचारो	कामचारःacting at will	कामचारः22529
-T	निर्द्वन्द्वश्	निर्द्वंद्वःbeyond opposites	निर्द्वंद्वः6539
-T	छिन्नसंशयः	छिन्न-संशयःwith doubts cut away	छिन्न19276संशयः2297
-T	असक्तः	असक्तःnot clung	अ34not15सक्तः15122
-T	सर्वभावेषु	सर्व-भावेषुin all-states	सर्व1319भावेषु5854
-T	केवलो	केवलःalone	केवलः6669
-T	रमते	रमतेdelights	रमते7338
-T	बुधः	बुधःwise one	बुधः6332
-V	av	18.88		The wise man excels in being without the sense of 'me'. Earth, a stone or gold are the same to him. The knots of his heart have been rent asunder, and he is freed from greed and blindness.		निर्ममःशोभतेधीरःसमलोष्टाश्मकाञ्चनः~।सुभिन्नहृदयग्रन्थिर्विनिर्धूतरजस्तमः~॥ ८८ ॥	5
-T	निर्ममः	निर्ममःunpossessive	निर्ममः6327
-T	शोभते	शोभतेshines	शोभते7468
-T	धीरः	धीरःwise	धीरः666
-T	समलोष्टाश्मकाञ्चनः	सम-लोष्ट-अश्म-काञ्चनःto whom clod, stone and gold are alike	सम13123लोष्ट0777अश्म0866काञ्चनः2895
-T	सुभिन्नहृदयग्रन्थिर्विनिर्धूतरजस्तमः	सुwellभिन्न-हृदय-ग्रन्थिःwith the heart's knots brokenविनिर्धूत-रजस्-तमःrid of passion and darkness	सु3130भिन्न19551हृदय0838ग्रन्थिः22601विनिर्धूत193152रजः0175तमः5138
-V	av	18.89		Who can compare with that contented, liberated soul who pays no regard to anything and has no desire left in his heart?		सर्वत्रानवधानस्यनकिंचिद्वासनाहृदि~।मुक्तात्मनोवितृप्तस्यतुलनाकेनजायते~॥ ८९ ॥	10
-T	सर्वत्रानवधानस्य	सर्वत्रeverywhereअनवधानस्यinattention	सर्वत्र3105अनवधानस्य492201
-T	न	नnot	न10
-T	किंचिद्	किंचित्someone	किंचित्1757
-T	वासना	वासनाःlatent desires	वासनाः69733
-T	हृदि	हृदिin heart	हृदि27301
-T	मुक्तात्मनो	मुक्त-आत्मनःof the free soul	मुक्त1945आत्मनः327
-T	वितृप्तस्य	वितृप्तस्यcontent	वितृप्तस्य653140
-T	तुलना	तुलनाcomparison	तुलना121156
-T	केन	केनby what	केन31206
-T	जायते	जायतेis born	जायते7143
-V	av	18.90		Who but the upright man without desire knows without knowing, sees without seeing and speaks without speaking?		जानन्नपिनजानातिपश्यन्नपिनपश्यति~।ब्रुवन्नपिनचब्रूतेकोऽन्योनिर्वासनादृते~॥ ९० ॥	12
-T	जानन्नपि	जानन्knowingअपिalso	जानन्4034अपि16
-T	न	नnot	न10
-T	जानाति	जानातिknows	जानाति734
-T	पश्यन्नपि	पश्यन्seeingअपिalso	पश्यन्4018अपि16
-T	न	नnot	न10
-T	पश्यति	पश्यतिsees	पश्यति718
-T	ब्रुवन्नपि	ब्रुवन्tellingअपिalso	ब्रुवन्40226अपि16
-T	न	नnot	न10
-T	च	चand	च41
-T	ब्रूते	ब्रूतेtells	ब्रूते7226
-T	कोऽन्यो	कःwhoअन्यःother	कः1027अन्यः1050
-T	निर्वासनादृते	निर्वासनात्from free of desiresऋतेwithout	निर्वासनात्432796ऋते3494
-V	av	18.91		Beggar or king, he excels who is without desire, and whose opinion of things is rid of 'good' and 'bad'.		भिक्षुर्वाभूपतिर्वापियोनिष्कामःसशोभते~।भावेषुगलितायस्यशोभनाशोभनामतिः~॥ ९१ ॥	11
-T	भिक्षुर्वा	भिक्षुःmonkवाor	भिक्षुः22981वा414
-T	भूपतिर्वापि	भूपतिःkingवाorअपिalso	भूपतिः21470वा414अपि16
-T	यो	यःwho	यः105
-T	निष्कामः	निष्कामःdesireless	निष्कामः6376
-T	स	सःhe	सः103
-T	शोभते	शोभतेshines	शोभते7468
-T	भावेषु	भावेषुin states	भावेषु5854
-T	गलिता	गलिताfallen away	गलिता85317
-T	यस्य	यस्यwhose	यस्य455
-T	शोभनाशोभना	शोभन-अशोभनाgood and bad	शोभन81735अशोभना562347
-T	मतिः	मतिःmind	मतिः12456
-V	av	18.92		There is neither dissolute behaviour nor virtue, nor even discrimination of the truth for the sage who has reached the goal and is the very embodiment of guileless sincerity.		क्वस्वाच्छन्द्यंक्वसङ्कोचःक्ववातत्त्वविनिश्चयः~।निर्व्याजार्जवभूतस्यचरितार्थस्ययोगिनः~॥ ९२ ॥	10
-T	क्व	क्वwhere	क्व310
-T	स्वाच्छन्द्यं	स्वाच्छन्द्यम्freedom	स्वाच्छन्द्यम्53424
-T	क्व	क्वwhere	क्व310
-T	सङ्कोचः	संकोचःcontraction	संकोचः21028
-T	क्व	क्वwhere	क्व310
-T	वा	वाor	वा414
-T	तत्त्वविनिश्चयः	तत्त्व-विनिश्चयःcertainty of truth	तत्त्व0183विनिश्चयः23155
-T	निर्व्याजार्जवभूतस्य	निर्व्याज-आर्जव-भूतस्यsincere without guile	निर्व्याज81822आर्जव01174भूतस्य6520
-T	चरितार्थस्य	चरित-अर्थस्यof moved-purpose	चरित19204अर्थस्य3244
-T	योगिनः	योगिनःof yogi	योगिनः3248
-V	av	18.93		How can one describe what is experienced within by one desireless and free from pain, and content to rest in himself - and of whom?		आत्मविश्रान्तितृप्तेननिराशेनगतार्तिना~।अन्तर्यदनुभूयेततत्कथंकस्यकथ्यते~॥ ९३ ॥	8
-T	आत्मविश्रान्तितृप्तेन	आत्म-विश्रान्ति-तृप्तेनcontent resting in self	आत्म07विश्रान्ति01158तृप्तेन179244
-T	निराशेन	निराशेणwithout expectation	निराशेण105939
-T	गतार्तिना	गत-आर्तिनाwith free of distress	गत1941आर्तिना441280
-T	अन्तर्यदनुभूयेत	अन्तःwithinयत्whichअनुभूयेतis experienced	अन्तः3152यत्175अनुभूयेत2991232
-T	तत्	तत्that	तत्173
-T	कथं	कथम्how	कथम्3124
-T	कस्य	कस्यwhose	कस्य4527
-T	कथ्यते	कथ्यतेis told	कथ्यते37429
-V	av	18.94		The wise man who is contented in all circumstances is not asleep even in deep sleep, not sleeping in a dream, nor waking when he is awake.		सुप्तोऽपिनसुषुप्तौचस्वप्नेऽपिशयितोनच~।जागरेऽपिनजागर्तिधीरस्तृप्तःपदेपदे~॥ ९४ ॥	15
-T	सुप्तोऽपि	सुप्तःsleptअपिalso	सुप्तः15583अपि16
-T	न	नnot	न10
-T	सुषुप्तौ	सुषुप्तौin deep sleep	सुषुप्तौ661591
-T	च	चand	च41
-T	स्वप्नेऽपि	स्वप्नेin dreamअपिalso	स्वप्ने221042अपि16
-T	शयितो	शयितःlying down	शयितः151548
-T	न	नnot	न10
-T	च	चand	च41
-T	जागरेऽपि	जागरेin wakingअपिalso	जागरे222641अपि16
-T	न	नnot	न10
-T	जागर्ति	जागर्तिis awake	जागर्ति7528
-T	धीरस्	धीरःwise	धीरः666
-T	तृप्तः	तृप्तःsatisfied	तृप्तः15244
-T	पदे	पदेin abode	पदे27210
-T	पदे	पदेin abode	पदे27210
-V	av	18.95		The seer is without thoughts even when thinking, without senses among the senses, without understanding even in understanding and without a sense of responsibility even in the ego.		ज्ञःसचिन्तोऽपिनिश्चिन्तःसेन्द्रियोऽपिनिरिन्द्रियः~।सबुद्धिरपिनिर्बुद्धिःसाहङ्कारोऽनहंकृतिः~॥ ९५ ॥	8
-T	ज्ञः	ज्ञःknower	ज्ञः22652
-T	सचिन्तोऽपि	सwithचिन्तःworryअपिalso	स3114चिन्तः2906अपि16
-T	निश्चिन्तः	निश्चिन्तःcarefree	निश्चिन्तः6944
-T	सेन्द्रियोऽपि	सwithइन्द्रियःsenseअपिalso	स3114इन्द्रियः264अपि16
-T	निरिन्द्रियः	निरिन्द्रियःwithout senses	निरिन्द्रियः62776
-T	सबुद्धिरपि	सwithबुद्धिःintellectअपिalso	स3114बुद्धिः242अपि16
-T	निर्बुद्धिः	निर्बुद्धिःsenseless	निर्बुद्धिः62789
-T	साहङ्कारोऽनहंकृतिः	सwithअहंकारःegoismअनहंकृतिःfree from self-conceit	स3114अहंकारः2240अनहंकृतिः62208
-V	av	18.96		Neither happy nor unhappy, neither detached nor attached, neither seeking liberation nor liberated, he is neither something nor nothing.		नसुखीनचवादुःखीनविरक्तोनसङ्गवान्~।नमुमुक्षुर्नवामुक्तोनकिंचिन्नचकिंचन~॥ ९६ ॥	19
-T	न	नnot	न10
-T	सुखी	सुखीhappy	सुखी6149
-T	न	नnot	न10
-T	च	चand	च41
-T	वा	वाor	वा414
-T	दुःखी	दुःखीpained	दुःखी61366
-T	न	नnot	न10
-T	विरक्तो	विरक्तःdispassionate	विरक्तः15740
-T	न	नnot	न10
-T	सङ्गवान्	सङ्गवान्being attached	सङ्गवान्63321
-T	न	नnot	न10
-T	मुमुक्षुर्न	मुमुक्षुःseeker of liberationनnot	मुमुक्षुः6459न10
-T	वा	वाor	वा414
-T	मुक्तो	मुक्तःfreed	मुक्तः1545
-T	न	नnot	न10
-T	किंचिन्	किंचित्someone	किंचित्1757
-T	न	नnot	न10
-T	च	चand	च41
-T	किंचन	किंचनanyone	किंचन17314
-V	av	18.97		Not distracted in distraction, in mental stillness not poised, in stupidity not stupid, that blessed one is not even wise in his wisdom.		विक्षेपेऽपिनविक्षिप्तःसमाधौनसमाधिमान्~।जाड्येऽपिनजडोधन्यःपाण्डित्येऽपिनपण्डितः~॥ ९७ ॥	13
-T	विक्षेपेऽपि	विक्षेपेin distractionअपिalso	विक्षेपे22463अपि16
-T	न	नnot	न10
-T	विक्षिप्तः	विक्षिप्तःdistracted	विक्षिप्तः151001
-T	समाधौ	समाधौin samadhi	समाधौ22148
-T	न	नnot	न10
-T	समाधिमान्	समाधिमान्immersed in samâdhi	समाधिमान्63334
-T	जाड्येऽपि	जाड्येin dullnessअपिalso	जाड्ये272643अपि16
-T	न	नnot	न10
-T	जडो	जडःinert	जडः61348
-T	धन्यः	धन्यःblessed	धन्यः6441
-T	पाण्डित्येऽपि	पाण्डित्येin scholarshipअपिalso	पाण्डित्ये272860अपि16
-T	न	नnot	न10
-T	पण्डितः	पण्डितःlearned one	पण्डितः2542
-V	av	18.98		The liberated man is self-possessed in all circumstances and free from the idea of 'done' and 'still to do'. He is the same wherever he is and without greed. He does not dwell on what he has done or not done.		मुक्तोयथास्थितिस्वस्थःकृतकर्तव्यनिर्वृतः~।समःसर्वत्रवैतृष्ण्यान्नस्मरत्यकृतंकृतम्~॥ ९८ ॥	9
-T	मुक्तो	मुक्तःfreed	मुक्तः1545
-T	यथास्थितिस्वस्थः	यथाasस्थिति-स्वस्थःat rest in stillness	यथा149स्थिति0834स्वस्थः6476
-T	कृतकर्तव्यनिर्वृतः	कृत-कर्तव्य-निर्वृतःcontent with done and undone	कृत1913कर्तव्य1913निर्वृतः61411
-T	समः	समःsame	समः10113
-T	सर्वत्र	सर्वत्रeverywhere	सर्वत्र3105
-T	वैतृष्ण्यान्	वैतृष्ण्यात्from quenching of thirst	वैतृष्ण्यात्431531
-T	न	नnot	न10
-T	स्मरत्यकृतं	स्मरतिremembersअकृतम्undone	स्मरति7232अकृतम्30496
-T	कृतम्	कृतम्done	कृतम्8113

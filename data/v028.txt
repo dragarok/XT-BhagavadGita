@@ -1,132 +1,0 @@
-V	bg	8.20		Therefore verily there existeth, higher than that unmanifested, another unmanifested, eternal, which in the destroying of all beings, is not destroyed.		परस्तस्मात्तुभावोऽन्योऽव्यक्तोऽव्यक्तात्सनातनः~।यःससर्वेषुभूतेषुनश्यत्सुनविनश्यति~॥ २० ॥	9
-T	परस्तस्मात्तु	परःsupremeतस्मात्from himतुbut	परः1030तस्मात्1193तु123
-T	भावोऽन्योऽव्यक्तोऽव्यक्तात्सनातनः	भावःstateअन्यःotherअव्यक्तःunmanifestअव्यक्तात्unmanifestसनातनःeternal	भावः254अन्यः1050अव्यक्तः6507अव्यक्तात्149507सनातनः6343
-T	यः	यःwho	यः105
-T	स	सhe	स103
-T	सर्वेषु	सर्वेषुall	सर्वेषु11424
-T	भूतेषु	भूतेषुin beings	भूतेषु5835
-T	नश्यत्सु	नश्यत्सुperishing	नश्यत्सु274280
-T	न	नnot	न10
-T	विनश्यति	विनश्यतिis destroyed	विनश्यति7737
-V	bg	8.21		That unmanifested, "the Indestructible," It is called; It is named the highest Path. They who reach It return not. That is My supreme abode.		अव्यक्तोऽक्षरइत्युक्तस्तमाहुःपरमांगतिम्~।यंप्राप्यननिवर्तन्तेतद्धामपरमंमम~॥ २१ ॥	11
-T	अव्यक्तोऽक्षर	अव्यक्तःunmanifestअक्षरःimperishable	अव्यक्तः6507अक्षरः6306
-T	इत्युक्तस्तमाहुः	इतिthusउक्तःsaidतम्himआहुःsaid	इति117उक्तः1511तम्463आहुः87271
-T	परमां	परमाम्supreme	परमाम्7998
-T	गतिम्	गतिम्goal	गतिम्36117
-T	यं	यम्whom	यम्465
-T	प्राप्य	प्राप्यhaving attained	प्राप्य1474
-T	न	नnot	न10
-T	निवर्तन्ते	निवर्तन्तेturn back	निवर्तन्ते25328
-T	तद्धाम	तत्thatधामabode	तत्173धाम5684
-T	परमं	परमम्supreme	परमम्1898
-T	मम	ममmy	मम232
-V	bg	8.22		He, the highest Spirit, O Pârtha, may be reached by unswerving devotion to Him alone, in whom all beings abide, by whom all This is pervaded.	Purusha.This, the universe, in opposition to that, the source of all.	पुरुषःसपरःपार्थभक्त्यालभ्यस्त्वनन्यया~।यस्यान्तःस्थानिभूतानियेनसर्वमिदंततम्~॥ २२ ॥	11
-T	पुरुषः	पुरुषःperson	पुरुषः281
-T	स	सhe	स103
-T	परः	परःsupreme	परः1030
-T	पार्थ	पार्थO son of Pritha	पार्थ16Arjuna52
-T	भक्त्या	भक्त्याwith devotion	भक्त्या54227
-T	लभ्यस्त्वनन्यया	लभ्यःto be obtainedतुbutअनन्ययाnot other	लभ्यः91121तु123अन्34not15अन्यया9750
-T	यस्यान्तःस्थानि	यस्यwhoseअन्तःwithinस्थानिabiding	यस्य455अन्तः3152स्थानि115104
-T	भूतानि	भूतानिbeings	भूतानि5035
-T	येन	येनby whom	येन785
-T	सर्वमिदं	सर्वम्allइदम्this	सर्वम्1724इदम्1728
-T	ततम्	ततम्pervaded	ततम्29530
-V	bg	8.23		That time wherein going forth Yogîs returnnot, and also that wherein going forth they return, that time shall I declare to thee, O prince of the Bhâratas.		यत्रकालेत्वनावृत्तिमावृत्तिंचैवयोगिनः~।प्रयातायान्तितंकालंवक्ष्यामिभरतर्षभ~॥ २३ ॥	11
-T	यत्र	यत्रwhere	यत्र4151
-T	काले	कालेin time	काले22106
-T	त्वनावृत्तिमावृत्तिं	तुbutअनावृत्तिम्non-return to a bodyआवृत्तिम्turning towards	तु123अनावृत्तिम्361229आवृत्तिम्362416
-T	चैव	चandएवindeed	च41एव14
-T	योगिनः	योगिनःyogis	योगिनः2048
-T	प्रयाता	प्रयाताःdeparted	प्रयाताः48708
-T	यान्ति	यान्तिgo	यान्ति2579
-T	तं	तम्him	तम्463
-T	कालं	कालम्time	कालम्9106
-T	वक्ष्यामि	वक्ष्यामिI will say	वक्ष्यामि8811
-T	भरतर्षभ	भरत-ऋषभO best of the Bharatas	भरत0262ऋषभ16302
-V	bg	8.24		Fire, light, day-time, the bright fortnight, the six months of the northern path - then, going forth, the men who know the Eternal go to the Eternal.	Of the sun.	अग्निर्ज्योतिरहःशुक्लःषण्मासाउत्तरायणम्~।तत्रप्रयातागच्छन्तिब्रह्मब्रह्मविदोजनाः~॥ २४ ॥	10
-T	अग्निर्ज्योतिरहः	अग्निःfireज्योतिःlightअहःday	अग्निः2184ज्योतिः5436अहः5509
-T	शुक्लः	शुक्लःbright half of a lunar	शुक्लः23247
-T	षण्मासा	षष्-मासाःsix-months	षष्901165मासाः20981
-T	उत्तरायणम्	उत्तरायणम्progress to the north	उत्तरायणम्52447
-T	तत्र	तत्रthere	तत्र380
-T	प्रयाता	प्रयाताःdeparted	प्रयाताः48708
-T	गच्छन्ति	गच्छन्तिgo	गच्छन्ति2541
-T	ब्रह्म	ब्रह्मBrahman	ब्रह्म1133
-T	ब्रह्मविदो	ब्रह्म-विदःBrahman-know	ब्रह्म033विदः28176
-T	जनाः	जनाःpeople	जनाः20137
-V	bg	8.25		Smoke, night-time, the dark fortnight also, the six months of the southern path - then the Yogî, obtaining the moonlight, returneth.	Of the sun.The Lunar, or astral body. Until this is slain the soul returns to birth.	धूमोरात्रिस्तथाकृष्णःषण्मासादक्षिणायनम्~।तत्रचान्द्रमसंज्योतिर्योगीप्राप्यनिवर्तते~॥ २५ ॥	10
-T	धूमो	धूमःsmoke	धूमः2685
-T	रात्रिस्तथा	रात्रिःnightतथाlikewise	रात्रिः121492तथा325
-T	कृष्णः	कृष्णःKrishna	कृष्णः2Krishna668
-T	षण्मासा	षष्-मासाःsix-months	षष्901165मासाः20981
-T	दक्षिणायनम्	दक्षिणायनम्way to Yama's quarter	दक्षिणायनम्52675
-T	तत्र	तत्रthere	तत्र380
-T	चान्द्रमसं	चान्द्रमसम्lunar	चान्द्रमसम्302619
-T	ज्योतिर्योगी	ज्योतिःlightयोगीyogi	ज्योतिः11436योगी248
-T	प्राप्य	प्राप्यhaving attained	प्राप्य1474
-T	निवर्तते	निवर्ततेturns back	निवर्तते7328
-V	bg	8.26		Light and darkness, these are thought to be the world's everlasting paths; by the one he goeth who returneth not, by the other he who returneth again.		शुक्लकृष्णेगतीह्येतेजगतःशाश्वतेमते~।एकयायात्यनावृत्तिमन्ययाऽऽवर्ततेपुनः~॥ २६ ॥	9
-T	शुक्लकृष्णे	शुक्ल-कृष्णेbright-Krishna	शुक्ल81734कृष्णे1962558
-T	गती	गतीgoals	गती244117
-T	ह्येते	हिforएतेthese	हि121एते28822
-T	जगतः	जगतःof world	जगतः60118
-T	शाश्वते	शाश्वतेeverlasting	शाश्वते196342
-T	मते	मतेthought	मते26168
-T	एकया	एकयाone	एकया25159
-T	यात्यनावृत्तिमन्ययाऽऽवर्तते	यातिgoesअनावृत्तिम्non-return to a bodyअन्ययाotherआवर्ततेturns	याति779अनावृत्तिम्361229अन्यया9750आवर्तते72415
-T	पुनः	पुनःagain	पुनः3120
-V	bg	8.27		Knowing these paths, O Pârtha, the Yogi is nowise perplexed. Therefore in all times be firm in yoga, O Arjuna.		नैतेसृतीपार्थजानन्योगीमुह्यतिकश्चन~।तस्मात्सर्वेषुकालेषुयोगयुक्तोभवार्जुन~॥ २७ ॥	10
-T	नैते	नnotएतेthese	न10एते28422
-T	सृती	सृतीroads	सृती2003395
-T	पार्थ	पार्थO son of Pritha	पार्थ1652
-T	जानन्योगी	जानन्knowingयोगीyogi	जानन्4034योगी248
-T	मुह्यति	मुह्यतिis deluded	मुह्यति783
-T	कश्चन	कश्चनanyone	कश्चन10411
-T	तस्मात्सर्वेषु	तस्मात्thereforeसर्वेषुall	तस्मात्377सर्वेषु11424
-T	कालेषु	कालेषुin times	कालेषु58106
-T	योगयुक्तो	योग-युक्तःyoga-harmonized	योग070युक्तः1537
-T	भवार्जुन	भवbe!अर्जुनO Arjuna	भव2620अर्जुन1693
-V	bg	8.28		The fruit of meritorious deeds, attached in the Vedas to sacrifices, to austerities, and also to almsgiving, the Yogî passeth all these by having known this, and goeth to the supreme and ancient Seat.		वेदेषुयज्ञेषुतपःसुचैवदानेषुयत्पुण्यफलंप्रदिष्टम्~।अत्येतितत्सर्वमिदंविदित्वायोगीपरंस्थानमुपैतिचाद्यम्~॥ २८ ॥	14
-T	वेदेषु	वेदेषुin Vedas	वेदेषु58294
-T	यज्ञेषु	यज्ञेषुin sacrifices	यज्ञेषु5862
-T	तपःसु	तपःसुin austerities	तपःसु6771
-T	चैव	चandएवindeed	च41एव14
-T	दानेषु	दानेषुin givings	दानेषु67190
-T	यत्पुण्यफलं	यत्whichपुण्य-फलम्holy-fruit	यत्175पुण्य8347फलम्582
-T	प्रदिष्टम्	प्रदिष्टम्indicated	प्रदिष्टम्292918
-T	अत्येति	अत्येतिtranscends	अत्येति7422
-T	तत्सर्वमिदं	तत्thatसर्वम्allइदम्this	तत्243सर्वम्2424इदम्2428
-T	विदित्वा	विदित्वाhaving known	विदित्वा1426
-T	योगी	योगीyogi	योगी248
-T	परं	परम्supreme	परम्2430
-T	स्थानमुपैति	स्थानम्placeउपैतिcomes to	स्थानम्11578उपैति7313
-T	चाद्यम्	चandआद्यम्primal	च41आद्यम्30511
-V	bg	9.1	The Blessed Lord said:	To thee, the uncarping, verily shall I declare this profoundest Secret, wisdom with knowledge combined, which, having known, thou shalt be freed from evil.		श्रीभगवानुवाच~।इदंतुतेगुह्यतमंप्रवक्ष्याम्यनसूयवे~।ज्ञानंविज्ञानसहितंयज्ज्ञात्वामोक्ष्यसेऽशुभात्~॥ १ ॥	10
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री073भगवान्267उवाच4111
-T	इदं	इदम्this	इदम्2428
-T	तु	तुbut	तु123
-T	ते	तेfor you	ते739
-T	गुह्यतमं	गुह्यतमम्most secret	गुह्यतमम्30902
-T	प्रवक्ष्याम्यनसूयवे	प्रवक्ष्यामिI will declareअनसूयवेnot spiteful	प्रवक्ष्यामि88126अनसूयवे1332206
-T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्1129
-T	विज्ञानसहितं	विज्ञान-सहितम्realization-accompanied by	विज्ञान0415सहितम्303370
-T	यज्ज्ञात्वा	यत्whichज्ञात्वाhaving known	यत्245ज्ञात्वा1434
-T	मोक्ष्यसेऽशुभात्	मोक्ष्यसेyou will freeअशुभात्evil	मोक्ष्यसे6445अशुभात्134366
-V	bg	9.2		Kingly Science, kingly Secret, supreme Purifier, this; intuitional, according to righteousness, very easy to perform, imperishable.	Dharma.	राजविद्याराजगुह्यंपवित्रमिदमुत्तमम्~।प्रत्यक्षावगमंधर्म्यंसुसुखंकर्तुमव्ययम्~॥ २ ॥	7
-T	राजविद्या	राज-विद्याking-learning	राज0725विद्या12488
-T	राजगुह्यं	राज-गुह्यम्king-secret	राज0725गुह्यम्5674
-T	पवित्रमिदमुत्तमम्	पवित्रम्purifierइदम्thisउत्तमम्highest	पवित्रम्5694इदम्1728उत्तमम्18311
-T	प्रत्यक्षावगमं	प्रत्यक्ष-अवगमम्present before the eyes-understanding	प्रत्यक्ष81971अवगमम्52320
-T	धर्म्यं	धर्म्यम्righteous	धर्म्यम्18683
-T	सुसुखं	सुwellसुखम्happiness	सु3130सुखम्181590
-T	कर्तुमव्ययम्	कर्तुम्to doअव्ययम्imperishable	कर्तुम्5713अव्ययम्1894
-V	bg	9.3		Men without faith in this knowledge, O Parantapa, not reaching Me, return to the paths of this world of death.	Dharma.	अश्रद्दधानाःपुरुषाधर्मस्यास्यपरन्तप~।अप्राप्यमांनिवर्तन्तेमृत्युसंसारवर्त्मनि~॥ ३ ॥	8
-T	अश्रद्दधानाः	अश्रद्दधानाःnot faithing	अ34not15श्रद्दधानाः82564
-T	पुरुषा	पुरुषाःpeople	पुरुषाः2081
-T	धर्मस्यास्य	धर्मस्यof dharmaअस्यof this	धर्मस्य32107अस्य4516
-T	परन्तप	परंतपO scorcher of foes	परंतप84234
-T	अप्राप्य	अप्राप्यnot having attained	अ34not15प्राप्य1474
-T	मां	माम्me	माम्382
-T	निवर्तन्ते	निवर्तन्तेturn back	निवर्तन्ते25328
-T	मृत्युसंसारवर्त्मनि	मृत्यु-संसार-वर्त्मनिin death-worldly existence-path	मृत्यु0602संसार0353वर्त्मनि27996

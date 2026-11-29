@@ -1,0 +1,319 @@
+mandukya-head.txt	3
+C	1	12	The mystic symbolism of the word ‘Om’	माण्डूक्योपनिषत्
+F	0 11
+X	0
+mandukya-g.txt	45
+noun, masculine nominative singular
+particle
+adjective, masculine nominative singular
+first part of a compound
+pronoun, masculine nominative singular
+adjective, masculine accusative singular
+adverb
+pronoun, neuter nominative singular
+verb: present 3rd person singular
+conjunction
+first part of a compound (number)
+noun, masculine accusative singular
+noun, neuter nominative singular
+noun, feminine nominative singular
+verb: perfect 3rd person singular
+adjective, feminine nominative singular
+noun, feminine ablative singular
+first part of a compound (adjective)
+first part of a compound (pronoun)
+noun, feminine nominative plural
+noun, masculine nominative plural
+noun, neuter ablative singular
+noun, neuter accusative singular
+past participle, masculine nominative singular
+past participle, neuter nominative singular
+preposition
+pronoun, masculine accusative singular
+pronoun, neuter accusative singular
+pronoun, neuter genitive singular
+future participle, neuter nominative singular
+gerundive (to be ...), masculine nominative singular
+interjection
+negative prefix
+noun, feminine accusative singular
+noun, masculine ablative singular
+noun, masculine accusative plural
+noun, masculine instrumental singular
+noun, masculine nominative dual
+noun, neuter genitive plural
+noun, neuter locative singular
+past participle, masculine accusative singular
+present participle, neuter nominative singular
+pronoun, masculine accusative plural
+pronoun, masculine genitive singular
+verb: present 3rd person plural
+mandukya-x00.txt	117
+572 597 693 720 777 797 858 899 1033 1062 1107 1206 1236 1305 1359 1391 1460 1503 1568 1600 1715 1749 1803 1951 2009 2071 2078 2093 2149 2201 2241 2285 2327 2338 2368 2406 2467 2530 2610 2672 2705 2801 2839 2910 2949 2996 3063 3096 3143 3245 3319 3373 3424 3490 3529 3601 3701 3749 3777 3832 3871 3923 3971 4103 4134 4152 4208 4281 4318 4328 4383 4421 4533 4595 4657 4726 4796 4827 4905 4950 5085 5168 5220 5284 5327 5405 5468 5527 5586 5656 5751 5816 5928 5969 6029 6088 6134 6176 6249 6332 6408 6521 6580 6649 6721 6785 6834 6912 6962 7035 7125 7257 7304 7356 7393 7431
+0	not; no; nor; neither
+1	आत्मन्the breath; the soul; principle of life and sensation; the individual soul
+2	तद्this; gleicher
+3	भूto be; to become; to come into being; to happen
+4	एतद्this
+5	प्रज्ञwise; prudent; knowing; conversant with
+6	सर्वwhole; entire; all; every
+7	स्थानthe act of standing; standing firmly; being fixed or stationary; position or posture of the body (in shooting etc.)
+8	and; both; also; moreover
+9	thus; in this way; in such a manner; such
+10	पादthe foot (of men and animals); the foot or leg of an inanimate object; column; pillar
+11	यद्what; which; who
+12	so; just so; exactly so (in the sense of the later evam); indeed
+13	इदम्this; (near deictic pronoun in Vedic)
+14	ओंकारthe sound om
+15	विद्to know; to understand; to learn; to be conscious of
+16	a particle of emphasis and affirmation
+17	either - or; on the one side - on the other side; optionally
+18	for; because; on account of
+19	in this manner; thus (in its original signification iti refers to something that has been said or thought); so
+20	indeed; a kind of bîja; thus
+21	measure (of any kind); quantity; duration; number
+22	ब्रह्मन्pious effusion or utterance; outpouring of the heart in worshipping the gods; prayer; the sacred word (as opp. to vâc)
+23	भुज्enjoying; eating; consuming; partaking of
+24	मुखthe mouth; face; countenance; the beak of a bird
+25	19
+26	Tiefschlaf
+27	expansion; development; manifestation; manifoldness
+28	knowledge; wisdom; intelligence; discrimination
+29	more than; (prep.) on; according to
+30	sleep; sleeping; sleepiness; drowsiness
+31	this; (near deictic pronoun in Vedic)
+32	waking
+33	whole; entire; all; every
+34	अकारthe letter or sound a
+35	अक्षरthe syllable om; a vowel; a sound; a word
+36	अङ्गa limb of the body; a limb; a member; the body
+37	अद्वैतdestitute of duality; having no duplicate; peerless; sole
+38	अन्तर्within; between; amongst; in the middle
+39	अपीतिentering into
+40	अव्यवहार्यnot to be practised; not to be discussed in law; unactionable
+41	उकारthe letter or sound u
+42	उपशमthe becoming quiet; assuagement; alleviation; stopping
+43	कश्चनsomething; anything
+44	कामwish; desire; longing; desire for
+45	घनan iron club; mace; weapon shaped like a hammer; slaying
+46	चतुर्थthe fourth
+47	तृतीयthe 3rd; neuter; homosexual
+48	तैजसconsisting of light; bright; consisting of any shining substance (as metal); metallic
+49	द्वितीयforming the 2nd part or half of anything; second
+50	प्रथमfirst; earliest; primary; original
+51	प्राज्ञintellectual; intelligent
+52	बहिस्forth; outwards; outside (a house); apart from
+53	मकारthe letter or sound ma
+54	मात्राmeasure (of any kind); quantity; duration; number
+55	वैश्वानरname of Agni or Fire; a particular Agni; the fire of digestion; the sun
+56	शिवkind; happy; fortunate; auspicious
+57	सप्तन्seven
+58	a word of solemn affirmation and respectful assent
+59	also; moreover; besides; assuredly
+60	belief; trust; faith; assurance or certainty of
+61	happiness; joy; enjoyment; sensual pleasure
+62	knowing; becoming acquainted with; knowledge; (esp.) the higher knowledge (derived from meditation on the one Universal spirit)
+63	large; thick; massive; big
+64	not; un-; in-
+65	one; alone; happening only once; single of its kind
+66	production; source; origin; cause of existence (as father or mother)
+67	separate; solitary; lonely; fine
+68	three
+69	time; the proper time or season for; a spot; tense
+70	where; wherein; wherever; whither
+71	अग्राह्यnot to be conceived or perceived or obtained or admitted or trusted; to be rejected
+72	अचिन्त्यinconceivable; surpassing thought
+73	अतीto pass by; to elapse; to pass over; to overflow
+74	अदृष्टunseen; unforeseen; invisible; not experienced
+75	अन्तर्यामिन्the soul; an inner controller
+76	अन्यother; another
+77	अप्ययjoint; juncture; pouring out (of a river); destruction (?)
+78	अप्रज्ञnot knowing; stupid
+79	अमात्रwithout measure; boundless (as Indra); not metrical or prosodica; having the measure or quantity of the letter a
+80	अलक्षणhaving no signs or marks; without characteristic; indistinct
+81	अव्यपदेश्यnot to be defined
+82	आदिbeginning; commencement; a firstling; first-fruits
+83	आदिमत्त्वbeing first
+84	आनन्दमयthe supreme spirit (as consisting of pure happiness)
+85	आप्to reach; to overtake; to meet with; to fall upon
+86	आप्तिreaching; meeting with; obtaining; gain
+87	ईश्वरa husband; God; the Supreme Being; king
+88	उत्कर्षpulling upwards; drawing; pulling; elevation
+89	उत्कृष्to draw or drag or pull up; to raise; to draw or take out; to extract
+90	उपव्याख्यानexplanation; interpretation
+91	उभयतस्from or on both sides; to both sides (with gen. or acc.); in both cases; before and after
+92	उभयत्वbeing between both
+93	एकीभूto become one; to be blended or combined
+94	कामय्to desire; to wish; to be anxious as to
+95	कुलa herd; troop; flock; assemblage
+96	चतुष्पाद्fourfooted
+97	चेतस्splendour; consciousness; intelligence; thinking soul
+98	ज्ञknowing; familiar with (chiefly in comp.); intelligent; having a soul
+99	पश्to see; to see with the spiritual eye; to compose; to consider
+100	भूतthat which is or exists; any living being; a spirit (good or evil); the ghost of a deceased person
+101	मन्to think; to believe; to imagine; to suppose
+102	मात्रan element; elementary matter; measure; quantity
+103	मिto fix or fasten in the earth; to set up; to found; to build
+104	मितिmeasuring; measure; weight; accurate knowledge
+105	योनिthe womb; uterus; vulva; vagina
+106	विज्ञाto distinguish; to discern; to observe; to investigate
+107	विद्knowing; understanding; a knower
+108	शम्to toil at; to fatigue one's self; to arrange; to be quiet
+109	संततिstretching or extending along; expanse; continuity; uninterruptedness
+110	संविश्to approach near to; to associate or attach one's self to (acc. or instr.); to enter together; to enter into
+111	समानsame; identical; alike; equal
+112	सारcore; firmness; essence; quintessence
+113	सुषुप्तTiefschlaf
+114	स्वप्to sleep; to rest
+115	स्वप्नsleep; sleeping; sleepiness; drowsiness
+mandukya-v00.txt	138
+58 2324 3253 5283 6691 9643 11158 15585 17200 18997 22022
+V	mandukya	1.1	(a) identified with the fourfold, pantheistic time-Brahma.	Om!  -  This syllable is this whole world. Its further explanation is:  -  The past, the present, the future - everything is just the word Om. And whatever else that transcends threefold time - that, too, is just the word Om.	Inasmuch as aksharam means also 'imperishable,' the word may in this connection be used with a double significance, namely, 'This imperishable syllable ...'A similar phrase occurs at Shvet. 6.5 b.	ओमित्येतदक्षरमिदंसर्वंतस्योपव्याख्यानम्~।भूतंभवद्भविष्यदितिसर्वमोङ्कारएव~।यच्चान्यत्त्रिकालातीतंतदप्योङ्कारएव~॥ १ ॥	10
+T	ओमित्येतदक्षरमिदं	ॐOmइतिthusएतत्thisअक्षरम्imperishableइदम्this	ॐ3158इति119एतत्74अक्षरम्1235इदम्731
+T	सर्वं	सर्वम्all	सर्वम्76
+T	तस्योपव्याख्यानम्	तस्यof thatउपव्याख्यानम्explanation	तस्य282उपव्याख्यानम्1290
+T	भूतं	भूतम्been	भूतम्243
+T	भवद्भविष्यदिति	भवत्beingभविष्यत्about to beइतिthus	भवत्413भविष्यत्293इति119
+T	सर्वमोङ्कार	सर्वम्allओङ्कारःthe syllable Om	सर्वम्76ओङ्कारः014
+T	एव	एवindeed	एव112
+T	यच्चान्यत्त्रिकालातीतं	यत्whichचandअन्यत्otherत्रि-काल-अतीतम्three-time-transcended	यत्711च98अन्यत्776त्रि1068काल369अतीतम्2473
+T	तदप्योङ्कार	तत्thatअपिalsoओङ्कारःthe syllable Om	तत्72अपि159ओङ्कारः014
+T	एव	एवindeed	एव112
+V	mandukya	1.2		For truly, everything here is Brahma; this self (âtman) is Brahma. This same self has four fourths.		सर्वंह्येतद्ब्रह्मायमात्माब्रह्मसोऽयमात्माचतुष्पात्~॥ २ ॥	5
+T	सर्वं	सर्वम्all	सर्वम्76
+T	ह्येतद्ब्रह्मायमात्मा	हिforएतत्thisब्रह्मBrahmanअयम्thisआत्माself	हि118एतत्74ब्रह्म1222अयम्413आत्मा01
+T	ब्रह्म	ब्रह्मBrahman	ब्रह्म1222
+T	सोऽयमात्मा	सःheअयम्thisआत्माself	सः42अयम्413आत्मा01
+T	चतुष्पात्	चतुष्पात्four-quartered	चतुष्पात्296
+V	mandukya	1.3	(b) representing in its phonetic elements the four states of the Self.	The waking state (jâgarita-sthâna), outwardly cognitive, having seven limbs, having nineteen mouths, enjoying the gross (sthûla-bhuj), the Common-to-all-men (vaishvânara), is the first fourth.	Shankara refers to the enumeration of the several parts of the universal (vaishvânara) Self at Chând. 5.18.2; there, however, the list is longer than seven. The exact significance of the number here is uncertain.Shankara explains this to mean: the five organs of sense (buddhîndriya), namely those of hearing, touch, sight, taste, and smell, the five organs of action (karmendriya), namely those of speech, handling, locomotion, generation, and excretion, the five vital breaths (prâna), the sensorium (manas), the intellect (buddhi), egoism (ahamkâra), and thinking (citta).	जागरितस्थानोबहिष्प्रज्ञःसप्ताङ्गएकोनविंशतिमुखः~।स्थूलभुग्वैश्वानरःप्रथमःपादः~॥ ३ ॥	7
+T	जागरितस्थानो	जागरित-स्थानःwhose place is waking	जागरित332स्थानः07
+T	बहिष्प्रज्ञः	बहिःoutwardप्रज्ञःconscious	बहिः652प्रज्ञः25
+T	सप्ताङ्ग	सप्त-अङ्गःseven-limbed	सप्त1057अङ्गः036
+T	एकोनविंशतिमुखः	एकोनविंशति-मुखःnineteen-mouthed	एकोनविंशति1025मुखः024
+T	स्थूलभुग्वैश्वानरः	स्थूल-भुक्enjoyer of the grossवैश्वानरःthe universal fire	स्थूल1763भुक्223वैश्वानरः055
+T	प्रथमः	प्रथमःfirst	प्रथमः250
+T	पादः	पादःquarter	पादः010
+V	mandukya	1.4		The dreaming state (svapna-sthâna), inwardly cognitive, having seven limbs, having nineteen mouths, enjoying the exquisite (pravivikta-bhuj), the Brilliant (taijasa), is the second fourth.		स्वप्नस्थानोऽन्तःप्रज्ञःसप्ताङ्गएकोनविंशतिमुखः~।प्रविविक्तभुक्तैजसोद्वितीयःपादः~॥ ४ ॥	6
+T	स्वप्नस्थानोऽन्तःप्रज्ञः	स्वप्न-स्थानःwhose place is dreamअन्तःwithinप्रज्ञःconscious	स्वप्न330स्थानः07अन्तः638प्रज्ञः25
+T	सप्ताङ्ग	सप्त-अङ्गःseven-limbed	सप्त1057अङ्गः036
+T	एकोनविंशतिमुखः	एकोनविंशति-मुखःnineteen-mouthed	एकोनविंशति1025मुखः024
+T	प्रविविक्तभुक्तैजसो	प्रविविक्त-भुक्enjoyer of the exquisiteतैजसःthe brilliant	प्रविविक्त1767भुक्223तैजसः248
+T	द्वितीयः	द्वितीयःsecond	द्वितीयः249
+T	पादः	पादःquarter	पादः010
+V	mandukya	1.5		If one asleep desires no desire whatsoever, sees no dream whatsoever, that is deep sleep (sushupta). The deep-sleep state (sushupta-sthâna), unified (ekî-bhûta), just (eva) a cognition-mass (prajnâna-ghana), consisting of bliss (ânanda-maya), enjoying bliss (ânanda-bhuj), whose mouth is thought (cetas-), the Cognitional (prâjna), is the third fourth.	The part of the sentence up to this point has occurred already in Briih. 4.3.19.A detailed description of the condition of being 'unified' occurs at Briih. 4.4.2.This compound has already occurred in Briih. 4.5.13.A description of the self 'consisting of bliss' occurs in Tait. 2.5. It is declared to be the acme of attainment over every other form of self at Tait. 2.8.1 and 3.10.5.	यत्रसुप्तोनकञ्चनकामंकामयते~।नकञ्चनस्वप्नंपश्यतितत्सुषुप्तम्~।सुषुप्तस्थानएकीभूतःप्रज्ञानघन~।एवानन्दमयोह्यानन्दभुक्चेतोमुखःप्राज्ञस्तृतीयःपादः~॥ ५ ॥	18
+T	यत्र	यत्रwhere	यत्र670
+T	सुप्तो	सुप्तःasleep	सुप्तः23114
+T	न	नnot	न10
+T	कञ्चन	कञ्चनanyone	कञ्चन2643
+T	कामं	कामम्desire	कामम्1144
+T	कामयते	कामयतेdesires	कामयते894
+T	न	नnot	न10
+T	कञ्चन	कञ्चनanyone	कञ्चन2643
+T	स्वप्नं	स्वप्नम्dream	स्वप्नम्11115
+T	पश्यति	पश्यतिsees	पश्यति899
+T	तत्सुषुप्तम्	तत्thatसुषुप्तम्deep sleep	तत्72सुषुप्तम्12113
+T	सुषुप्तस्थान	सुषुप्त-स्थानःwhose place is deep sleep	सुषुप्त326स्थानः07
+T	एकीभूतः	एकीभूतःbecome one	एकीभूतः2393
+T	प्रज्ञानघन	प्रज्ञान-घनःa mass of cognition	प्रज्ञान328घनः045
+T	एवानन्दमयो	एवindeedआनन्दमयःmade of bliss	एव112आनन्दमयः284
+T	ह्यानन्दभुक्चेतोमुखः	हिforआनन्द-भुक्enjoyer of blissचेतस्-मुखःwhose mouth is thought	हि118आनन्द361भुक्223चेतः397मुखः024
+T	प्राज्ञस्तृतीयः	प्राज्ञःthe knowing oneतृतीयःthird	प्राज्ञः251तृतीयः247
+T	पादः	पादःquarter	पादः010
+V	mandukya	1.6		This is the lord of all (sarveshvara). This is the all-knowing (sarva-jna). This is the inner controller (antar-yâmin). This is the source (yoni) of all, for this is the origin and the end (prabhavâpyayau) of beings.	A phrase in Briih. 4.4.22.A phrase in Mund. 1.1.9; 2.2.7.The subject of discourse in Briih. 3.7.Literally, 'womb.'A phrase in Katha 6.11.	एषसर्वेश्वरएषसर्वज्ञएषोऽन्तर्याम्येषयोनिःसर्वस्य~।प्रभवाप्ययौहिभूतानाम्~॥ ६ ॥	10
+T	एष	एषःthis	एषः44
+T	सर्वेश्वर	सर्व-ईश्वरःall-Lord	सर्व1833ईश्वरः087
+T	एष	एषःthis	एषः44
+T	सर्वज्ञ	सर्व-ज्ञःall-knowing	सर्व1833ज्ञः298
+T	एषोऽन्तर्याम्येष	एषःthisअन्तर्यामीinner controllerएषःthis	एषः44अन्तर्यामी075एषः44
+T	योनिः	योनिःsource	योनिः0105
+T	सर्वस्य	सर्वस्यall	सर्वस्य286
+T	प्रभवाप्ययौ	प्रभव-अप्ययौorigin-dissolutions	प्रभव366अप्ययौ3777
+T	हि	हिfor	हि118
+T	भूतानाम्	भूतानाम्of beings	भूतानाम्38100
+V	mandukya	1.7		Not inwardly cognitive (antah-prajna), not outwardly cognitive (bahih-prajna), not both-wise cognitive (ubhayatah-prajna), not a cognition-mass (prajnâna-ghana), not cognitive (prajna), not non-cognitive (a-prajna), unseen (a-drishta), with which there can be no dealing (a-vyavahârya), ungraspable (a-grâhya), having no distinctive mark (a-lakshana), non-thinkable (a-cintya), that cannot be designated (a-vyapadeshya), the essence of the assurance of which is the state of being one with the Self (ekâtmya-pratyaya-sâra), the cessation of development (prapancopashama), tranquil (shânta), benign (shiva), without a second (a-dvaita) - [such] they think is the fourth. He is the Self (Âtman). He should be discerned.	Or, according to the reading ekâtma-, 'the oneness of the Self' or 'one's own self.'The designation here used for the 'fourth,' or super-conscious, state is caturtha, the usual and regular form of the ordinal numeral adjective. In Briih. (at 5.14.3, 4, 6, 7) it is named turîya, and in Maitri (at 6.19; 7.11.7) turya - variant forms of the same ordinal. All later philosophical treatises have the form turîya, which came to be the accepted technical term.	नान्तःप्रज्ञंनबहिष्प्रज्ञंनोभयतःप्रज्ञंनप्रज्ञानघनंनप्रज्ञंनाप्रज्ञम्~।अदृष्टमव्यवहार्यमग्राह्यमलक्षणम्~।अचिन्त्यमव्यपदेश्यमेकात्मप्रत्ययसारंप्रपञ्चोपशमम्~।शान्तंशिवमद्वैतंचतुर्थंमन्यन्ते~।सआत्मासविज्ञेयः~॥ ७ ॥	20
+T	नान्तःप्रज्ञं	नnotअन्तःwithinप्रज्ञम्conscious	न10अन्तः638प्रज्ञम्55
+T	न	नnot	न10
+T	बहिष्प्रज्ञं	बहिःoutwardप्रज्ञम्conscious	बहिः652प्रज्ञम्55
+T	नोभयतःप्रज्ञं	नnotउभयतःboth waysप्रज्ञम्conscious	न10उभयतः691प्रज्ञम्55
+T	न	नnot	न10
+T	प्रज्ञानघनं	प्रज्ञान-घनम्a mass of cognition	प्रज्ञान328घनम्1145
+T	न	नnot	न10
+T	प्रज्ञं	प्रज्ञम्conscious	प्रज्ञम्55
+T	नाप्रज्ञम्	नnotअप्रज्ञम्unconscious	न10अप्रज्ञम्578
+T	अदृष्टमव्यवहार्यमग्राह्यमलक्षणम्	अदृष्टम्unseenअव्यवहार्यम्beyond all dealingअग्राह्यम्ungraspableअलक्षणम्having no signs	अदृष्टम्574अव्यवहार्यम्540अग्राह्यम्571अलक्षणम्580
+T	अचिन्त्यमव्यपदेश्यमेकात्मप्रत्ययसारं	अचिन्त्यम्inconceivableअव्यपदेश्यम्not to be definedएक-आत्म-प्रत्यय-सारम्whose essence is the awareness of the one Self	अचिन्त्यम्572अव्यपदेश्यम्581एक1065आत्म31प्रत्यय360सारम्11112
+T	प्रपञ्चोपशमम्	प्रपञ्च-उपशमम्cessation of the world	प्रपञ्च327उपशमम्1142
+T	शान्तं	शान्तम्calm	शान्तम्40108
+T	शिवमद्वैतं	शिवम्kindlyअद्वैतम्non-dual	शिवम्556अद्वैतम्537
+T	चतुर्थं	चतुर्थम्fourth	चतुर्थम्546
+T	मन्यन्ते	मन्यन्तेthink	मन्यन्ते44101
+T	स	सःhe	सः42
+T	आत्मा	आत्माself	आत्मा01
+T	स	सःhe	सः42
+T	विज्ञेयः	विज्ञेयःto be understood	विज्ञेयः30106
+V	mandukya	1.8		This is the Self with regard to the word Om, with regard to its elements. The elements (mâtrâ) are the fourths; the fourths, the elements: the letter a, the letter u, the letter m.	In Sanskrit the vowel o is constitutionally a diphthong, contracted from a + u. Om therefore may be analyzed into the elements a + u + m.	सोऽयमात्माध्यक्षरमोङ्कारोऽधिमात्रंपादामात्रामात्राश्चपादा~।अकारउकारोमकारइति~॥ ८ ॥	9
+T	सोऽयमात्माध्यक्षरमोङ्कारोऽधिमात्रं	सःheअयम्thisआत्माselfअधिas regardsअक्षरम्imperishableओङ्कारःthe syllable Omअधिas regardsमात्रम्measure	सः42अयम्413आत्मा01अधि2529अक्षरम्2235ओङ्कारः014अधि2529मात्रम्22102
+T	पादा	पादाःquarters	पादाः2010
+T	मात्रा	मात्राःmeasures	मात्राः1954
+T	मात्राश्च	मात्राःmeasuresचand	मात्राः1954च98
+T	पादा	पादाःquarters	पादाः2010
+T	अकार	अकारःthe letter a	अकारः034
+T	उकारो	उकारःthe letter u	उकारः041
+T	मकार	मकारःthe letter m	मकारः053
+T	इति	इतिthus	इति119
+V	mandukya	1.9		The waking state, the Common-to-all-men, is the letter a, the first element, from âpti ('obtaining') or from âdimatvâ ('being first'). He obtains, verily, indeed, all desires, he becomes first - he who knows this.		जागरितस्थानोवैश्वानरोऽकारःप्रथमामात्राप्तेरादिमत्त्वाद्~।वाप्नोतिहवैसर्वान्कामानादिश्चभवतियएवंवेद~॥ ९ ॥	12
+T	जागरितस्थानो	जागरित-स्थानःwhose place is waking	जागरित332स्थानः07
+T	वैश्वानरोऽकारः	वैश्वानरःthe universal fireअकारःthe letter a	वैश्वानरः055अकारः034
+T	प्रथमा	प्रथमाfirst	प्रथमा1550
+T	मात्राप्तेरादिमत्त्वाद्	मात्राmeasureआप्तेःfrom obtainingआदिमत्त्वात्from being first	मात्रा1321आप्तेः1686आदिमत्त्वात्2183
+T	वाप्नोति	वाorआप्नोतिobtains	वा917आप्नोति885
+T	ह	हindeed	ह120
+T	वै	वैverily	वै116
+T	सर्वान्कामानादिश्च	सर्वान्allकामान्desiresआदिःbeginningचand	सर्वान्426कामान्3544आदिः082च98
+T	भवति	भवतिis	भवति83
+T	य	यःwho	यः411
+T	एवं	एवम्thus	एवम्69
+T	वेद	वेदknew	वेद1415
+V	mandukya	1.10		The sleeping state, the Brilliant, is the letter u, the second element, from utkarsha ('exaltation') or from ubhayatvâ ('intermediateness'). He exalts, verily, indeed, the continuity of knowledge; and he becomes equal (samâna); no one ignorant of Brahma is born in the family of him who knows this.	Either (1) in the sense of 'equable,' i. e. unaffected in the midst of the pairs of opposites (dvandva); or (2) in the sense of 'equitable,' i. e. impartial, alike, indifferent to both friend and foe; or (3) in the sense of 'equalized,' i. e. with the universe, which a knower understands exists only as his Self's consciousness; or even (4) in the very common sense of 'same,' i. e. the same as that which he knows. All these four (and more) are possible interpretations. They evidence how vague (or, how pregnant - it is urged) are some of the statements in the Upanishads, and how capable therefore of various interpretations. Of each of sections 8-10 there are, similarly, several interpretations.	स्वप्नस्थानस्तैजसउकारोद्वितीयामात्रोत्कर्षात्~।उभयत्वाद्वोत्कर्षतिहवैज्ञानसन्ततिंसमानश्चभवति~।नास्याब्रह्मवित्कुलेभवतियएवंवेद~॥ १० ॥	15
+T	स्वप्नस्थानस्तैजस	स्वप्न-स्थानःwhose place is dreamतैजसःthe brilliant	स्वप्न330स्थानः07तैजसः248
+T	उकारो	उकारःthe letter u	उकारः041
+T	द्वितीया	द्वितीयाsecond	द्वितीया1549
+T	मात्रोत्कर्षात्	मात्राmeasureउत्कर्षात्from exaltation	मात्रा1321उत्कर्षात्3488
+T	उभयत्वाद्वोत्कर्षति	उभयत्वात्from being between bothवाorउत्कर्षतिexalts	उभयत्वात्2192वा917उत्कर्षति889
+T	ह	हindeed	ह120
+T	वै	वैverily	वै116
+T	ज्ञानसन्ततिं	ज्ञान-सन्ततिम्knowledge-continuity	ज्ञान362सन्ततिम्33109
+T	समानश्च	समानःequalचand	समानः2111च98
+T	भवति	भवतिis	भवति83
+T	नास्याब्रह्मवित्कुले	नnotअस्यof thisअब्रह्म-वित्knowing Brahmanकुलेin family	न10अस्य4313अ32not64ब्रह्म322वित्2107कुले3995
+T	भवति	भवतिis	भवति83
+T	य	यःwho	यः411
+T	एवं	एवम्thus	एवम्69
+T	वेद	वेदknew	वेद1415
+V	mandukya	1.11		The deep-sleep state, the Cognitional, is the letter m, the third element, from miti ('erecting') or from apîti ('immerging'). He, verily, indeed, erects (minoti) this whole world, and he becomes its immerging - he who knows this.	Possibly as a synonym for another meaning of miti (derived from √mi, minati), 'destroying' or 'perishing.'That is, out of his own consciousness - according to the philosophic theory of subjective idealism expounded in the Upanishads.	सुषुप्तस्थानःप्राज्ञोमकारस्तृतीयामात्रामितेरपीतेर्वा~।मिनोतिहवाइदंसर्वमपीतिश्चभवतियएवंवेद~॥ ११ ॥	14
+T	सुषुप्तस्थानः	सुषुप्त-स्थानःwhose place is deep sleep	सुषुप्त326स्थानः07
+T	प्राज्ञो	प्राज्ञःthe knowing one	प्राज्ञः251
+T	मकारस्तृतीया	मकारःthe letter mतृतीयाthird	मकारः053तृतीया1547
+T	मात्रा	मात्राmeasure	मात्रा1321
+T	मितेरपीतेर्वा	मितेःfrom measuringअपीतेःfrom mergingवाor	मितेः16104अपीतेः1639वा917
+T	मिनोति	मिनोतिmeasures	मिनोति8103
+T	ह	हindeed	ह120
+T	वा	वैverily	वै116
+T	इदं	इदम्this	इदम्2731
+T	सर्वमपीतिश्च	सर्वम्allअपीतिःmergingचand	सर्वम्276अपीतिः1339च98
+T	भवति	भवतिis	भवति83
+T	य	यःwho	यः411
+T	एवं	एवम्thus	एवम्69
+T	वेद	वेदknew	वेद1415
+mandukya-v01.txt	11
+2
+V	mandukya	1.12		The fourth is without an element, with which there can be no dealing, the cessation of development, benign, without a second. Thus Om is the Self (Âtman) indeed. He who knows this, with his self enters the Self - yea, he who knows this!	This is a phrase which has previously occurred at VS. 32.11.	अमात्रश्चतुर्थोऽव्यवहार्यःप्रपञ्चोपशमःशिवोऽद्वैत~।एवमोङ्कारआत्मैवसंविशत्यात्मनात्मानंयएवंवेद~॥ १२ ॥	9
+T	अमात्रश्चतुर्थोऽव्यवहार्यः	अमात्रःwithout measureचतुर्थःfourthअव्यवहार्यःbeyond all dealing	अमात्रः279चतुर्थः246अव्यवहार्यः240
+T	प्रपञ्चोपशमः	प्रपञ्च-उपशमःcessation of the world	प्रपञ्च327उपशमः042
+T	शिवोऽद्वैत	शिवःkindlyअद्वैतःnon-dual	शिवः256अद्वैतः237
+T	एवमोङ्कार	एवम्thusओङ्कारःthe syllable Om	एवम्69ओङ्कारः014
+T	आत्मैव	आत्माselfएवindeed	आत्मा01एव112
+T	संविशत्यात्मनात्मानं	संविशतिentersआत्मनाwith selfआत्मानम्self	संविशति8110आत्मना361आत्मानम्111
+T	य	यःwho	यः411
+T	एवं	एवम्thus	एवम्69
+T	वेद	वेदknew	वेद1415

@@ -1,146 +1,0 @@
-V	av	10.3		Wherever a desire occurs, see samsara in it. Establishing yourself in firm dispassion, be free of passion and happy.		यत्रयत्रभवेत्तृष्णासंसारंविद्धितत्रवै~।प्रौढवैराग्यमाश्रित्यवीततृष्णःसुखीभव~॥ ३ ॥	12
-T	यत्र	यत्रwhere	यत्र4151
-T	यत्र	यत्रwhere	यत्र4151
-T	भवेत्	भवेत्should be	भवेत्5320
-T	तृष्णा	तृष्णाdesire	तृष्णा12desire842
-T	संसारं	संसारम्worldly existence	संसारम्9Samsâra256
-T	विद्धि	विद्धिknow!	विद्धि2626
-T	तत्र	तत्रthere	तत्र380
-T	वै	वैindeed	वै1592
-T	प्रौढवैराग्यमाश्रित्य	प्रौढ-वैराग्यम्strong-dispassionआश्रित्यhaving resorted to	प्रौढ8strong1982वैराग्यम्11austerity254आश्रित्य14adhere242
-T	वीततृष्णः	वीत-तृष्णःfree of thirst	वीत19disappear340तृष्णः2desire2668
-T	सुखी	सुखीhappy	सुखी6happy149
-T	भव	भवbe!	भव26become20
-V	av	10.4		The essential nature of bondage is nothing other than desire, and its elimination is known as liberation. It is simply by not being attached to changing things that the everlasting joy of attainment is reached.		तृष्णामात्रात्मकोबन्धस्तन्नाशोमोक्षउच्यते~।भावसंसक्तिमात्रेणप्राप्तितुष्टिर्मुहुर्मुहुः~॥ ४ ॥	7
-T	तृष्णामात्रात्मको	तृष्णा-मात्र-आत्मकःnothing but desire	तृष्णा0842मात्र0260आत्मकः6425
-T	बन्धस्	बन्धःbondage	बन्धः2154
-T	तन्नाशो	तद्-नाशःthat-loss	तत्133नाशः2325
-T	मोक्ष	मोक्षःliberation	मोक्षः2128
-T	उच्यते	उच्यतेis said	उच्यते3711
-T	भावसंसक्तिमात्रेण	भाव-संसक्ति-मात्रेणwith only attachment to things	भाव0181संसक्ति01751मात्रेण52103
-T	प्राप्तितुष्टिर्मुहुर्मुहुः	प्राप्ति-तुष्टिःcontent with what comesमुहुःagain and againमुहुःagain and again	प्राप्ति01697तुष्टिः12679मुहुः3722मुहुः3722
-V	av	10.5		You are one, conscious and pure, while all this is just inert non-being. Ignorance itself is nothing, so what need have you of desire to understand?		त्वमेकश्चेतनःशुद्धोजडंविश्वमसत्तथा~।अविद्यापिनकिंचित्साकाबुभुत्सातथापिते~॥ ५ ॥	14
-T	त्वमेकश्	त्वम्youएकःone	त्वम्219एकः10659
-T	चेतनः	चेतनःconscious	चेतनः62627
-T	शुद्धो	शुद्धःpure	शुद्धः15195
-T	जडं	जडम्inert	जडम्181348
-T	विश्वमसत्	विश्वम्universeअसत्unreal	विश्वम्1863असत्18360
-T	तथा	तथाlikewise	तथा325
-T	अविद्यापि	अविद्याignoranceअपिalso	अविद्या12399अपि16
-T	न	नnot	न10
-T	किंचित्	किंचित्someone	किंचित्1757
-T	सा	साshe	सा633
-T	का	काwho	का6327
-T	बुभुत्सा	बुभुत्साwish to know	बुभुत्सा121090
-T	तथापि	तथाlikewiseअपिalso	तथा325अपि16
-T	ते	तेthey	ते313
-V	av	10.6		Kingdoms, children, wives, bodies, pleasures - these have all been lost to you life after life, attached to them though you were.		राज्यंसुताःकलत्राणिशरीराणिसुखानिच~।संसक्तस्यापिनष्टानितवजन्मनिजन्मनि~॥ ६ ॥	11
-T	राज्यं	राज्यम्kingdom	राज्यम्5383
-T	सुताः	सुताःsons	सुताः203387
-T	कलत्राणि	कलत्राणिwifes	कलत्राणि501307
-T	शरीराणि	शरीराणिbodies	शरीराणि50177
-T	सुखानि	सुखानिhappiness	सुखानि5053
-T	च	चand	च41
-T	संसक्तस्यापि	संसक्तस्यadheredअपिalso	संसक्तस्य651563अपि16
-T	नष्टानि	नष्टानिperished	नष्टानि132280
-T	तव	तेyour	ते239
-T	जन्मनि	जन्मनिin birth	जन्मनि2796
-T	जन्मनि	जन्मनिin birth	जन्मनि2796
-V	av	10.7		Enough of wealth, sensuality and good deeds. In the forest of samsara the mind has never found satisfaction in these.		अलमर्थेनकामेनसुकृतेनापिकर्मणा~।एभ्यःसंसारकान्तारेनविश्रान्तमभून्मनः~॥ ७ ॥	9
-T	अलमर्थेन	अलम्enoughअर्थेनwith purpose	अलम्3607अर्थेन4444
-T	कामेन	कामेनwith desire	कामेन4492
-T	सुकृतेनापि	सुwellकृतेनdoneअपिalso	सु3130कृतेन26913अपि16
-T	कर्मणा	कर्मणाwith action	कर्मणा528
-T	एभ्यः	एभ्यःfrom these	एभ्यः21516
-T	संसारकान्तारे	संसार-कान्तारेin wilderness of samsara	संसार0353कान्तारे222528
-T	न	नnot	न10
-T	विश्रान्तमभून्	विश्रान्तम्restedअभूत्was	विश्रान्तम्143743अभूत्29420
-T	मनः	मनःmind	मनः532
-V	av	10.8		How many births have you not done hard and painful labour with body, mind and speech. Now at last stop!		कृतंनकतिजन्मानिकायेनमनसागिरा~।दुःखमायासदंकर्मतदद्याप्युपरम्यताम्~॥ ८ ॥	10
-T	कृतं	कृतम्done	कृतम्2913
-T	न	नnot	न10
-T	कति	कतिhow many	कति31847
-T	जन्मानि	जन्मानिbirths	जन्मानि5096
-T	कायेन	कायेनwith body	कायेन44663
-T	मनसा	मनसाwith mind	मनसा5232
-T	गिरा	गिराwith speech	गिरा541332
-T	दुःखमायासदं	दुःखम्painआयास-दम्tiring	दुःखम्182691आयास01792दम्181362
-T	कर्म	कर्मaction	कर्म58
-T	तदद्याप्युपरम्यताम्	तत्thatअद्यtodayअपिalsoउपरम्यताम्let it cease	तत्173अद्य3359अपि16उपरम्यताम्298656
-V	av	11.1	Ashtavakra:	Unmoved and undistressed, realising that being, non-being and transformation are of the very nature of things, one easily finds peace.		अष्टावक्रउवाच~।भावाभावविकारश्चस्वभावादितिनिश्चयी~।निर्विकारोगतक्लेशःसुखेनैवोपशाम्यति~॥ १ ॥	9
-T	अष्टावक्र	अष्टावक्रःAshtavakra	अष्टावक्रः2186
-T	उवाच	उवाचsaid	उवाच4111
-T	भावाभावविकारश्	भाव-अभाव-विकारःchange of being and non-being	भाव0181अभाव0622विकारः2736
-T	च	चand	च41
-T	स्वभावादिति	स्वभावात्from own natureइतिthus	स्वभावात्35180इति117
-T	निश्चयी	निश्चयीcertain	निश्चयी6245
-T	निर्विकारो	निर्विकारःchangeless	निर्विकारः6375
-T	गतक्लेशः	गत-क्लेशःfree of affliction	गत1941क्लेशः2670
-T	सुखेनैवोपशाम्यति	सुखेनwith happinessएवindeedउपशाम्यतिbecomes calm	सुखेन5253एव14उपशाम्यति7657
-V	av	11.2		At peace, having shed all desires within, and realising that nothing exists here but the Lord, the Creator of all things, one is no longer attached to anything.		ईश्वरःसर्वनिर्मातानेहान्यइतिनिश्चयी~।अन्तर्गलितसर्वाशःशान्तःक्वापिनसज्जते~॥ २ ॥	10
-T	ईश्वरः	ईश्वरःLord	ईश्वरः2187
-T	सर्वनिर्माता	सर्व-निर्माताcreator of all	सर्व1319निर्माता22793
-T	नेहान्य	नnotइहhereअन्येothers	न10इह369अन्ये3150
-T	इति	इतिthus	इति117
-T	निश्चयी	निश्चयीcertain	निश्चयी6245
-T	अन्तर्गलितसर्वाशः	अन्तःwithinगलित-सर्व-आशःwith all hopes fallen away	अन्तः3152गलित19317सर्व1319आशः2514
-T	शान्तः	शान्तःcalm	शान्तः1589
-T	क्वापि	क्वापिanywhere	क्वापि3791
-T	न	नnot	न10
-T	सज्जते	सज्जतेclings	सज्जते7122
-V	av	11.3		Realising that misfortune and fortune come in their turn from fate, one is contented, one's senses under control, and does not like or dislike.		आपदःसम्पदःकालेदैवादेवेतिनिश्चयी~।तृप्तःस्वस्थेन्द्रियोनित्यंनवाञ्छतिनशोचति~॥ ३ ॥	12
-T	आपदः	आपदःmisfortunes	आपदः692402
-T	सम्पदः	सम्पदःricheses	सम्पदः69298
-T	काले	कालेin time	काले22106
-T	दैवादेवेति	दैवात्from fateएवindeedइतिthus	दैवात्43923एव14इति117
-T	निश्चयी	निश्चयीcertain	निश्चयी6245
-T	तृप्तः	तृप्तःsatisfied	तृप्तः15244
-T	स्वस्थेन्द्रियो	स्वस्थ-इन्द्रियःwith senses at rest	स्वस्थ82003इन्द्रियः264
-T	नित्यं	नित्यम्always	नित्यम्3110
-T	न	नnot	न10
-T	वाञ्छति	वाञ्छतिdesires	वाञ्छति7998
-T	न	नnot	न10
-T	शोचति	शोचतिgrieves	शोचति7231
-V	av	11.4		Realising that pleasure and pain, birth and death are from fate, and that one's desires cannot be achieved, one remains inactive, and even when acting does not get attached.		सुखदुःखेजन्ममृत्यूदैवादेवेतिनिश्चयी~।साध्यादर्शीनिरायासःकुर्वन्नपिनलिप्यते~॥ ४ ॥	9
-T	सुखदुःखे	सुख-दुःखेpleasure and pain	सुख0150दुःखे20197
-T	जन्ममृत्यू	जन्म-मृत्यूbirth and death	जन्म096मृत्यू94290
-T	दैवादेवेति	दैवात्from fateएवindeedइतिthus	दैवात्43923एव14इति117
-T	निश्चयी	निश्चयीcertain	निश्चयी6245
-T	साध्यादर्शी	साध्य-आदर्शीstraightened-seer	साध्य19760आदर्शी62392
-T	निरायासः	निरायासःeffortless	निरायासः61403
-T	कुर्वन्नपि	कुर्वन्doingअपिalso	कुर्वन्4013अपि16
-T	न	नnot	न10
-T	लिप्यते	लिप्यतेis stained	लिप्यते37461
-V	av	11.5		Realising that suffering arises from nothing other than thinking, dropping all desires one rids oneself of it, and is happy and at peace everywhere.		चिन्तयाजायतेदुःखंनान्यथेहेतिनिश्चयी~।तयाहीनःसुखीशान्तःसर्वत्रगलितस्पृहः~॥ ५ ॥	11
-T	चिन्तया	चिन्तयाwith worry	चिन्तया54906
-T	जायते	जायतेis born	जायते7143
-T	दुःखं	दुःखम्pain	दुःखम्597
-T	नान्यथेहेति	नnotअन्यथाotherwiseइहhereइतिthus	न10अन्यथा31150इह369इति117
-T	निश्चयी	निश्चयीcertain	निश्चयी6245
-T	तया	तयाby her	तया973
-T	हीनः	हीनःwithout	हीनः15129
-T	सुखी	सुखीhappy	सुखी6149
-T	शान्तः	शान्तःcalm	शान्तः1589
-T	सर्वत्र	सर्वत्रeverywhere	सर्वत्र3105
-T	गलितस्पृहः	गलित-स्पृहःfallen away-longing	गलित19317स्पृहः21040
-V	av	11.6		Realising, 'I am not the body, nor is the body mine. I am awareness', one attains the supreme state and no longer remembers things done or undone.		नाहंदेहोनमेदेहोबोधोऽहमितिनिश्चयी~।कैवल्यमिवसम्प्राप्तोनस्मरत्यकृतंकृतम्~॥ ६ ॥	12
-T	नाहं	नnotअहम्I	न10अहम्212
-T	देहो	देहःbody	देहः265
-T	न	नnot	न10
-T	मे	ममmy	मम232
-T	देहो	देहःbody	देहः265
-T	बोधोऽहमिति	बोधःawarenessअहम्Iइतिthus	बोधः2334अहम्212इति117
-T	निश्चयी	निश्चयीcertain	निश्चयी6245
-T	कैवल्यमिव	कैवल्यम्alonenessइवlike	कैवल्यम्11368इव147
-T	सम्प्राप्तो	सम्प्राप्तःreached	सम्प्राप्तः151579
-T	न	नnot	न10
-T	स्मरत्यकृतं	स्मरतिremembersअकृतम्undone	स्मरति7232अकृतम्30496
-T	कृतम्	कृतम्done	कृतम्8113
-V	av	11.7		Realising, 'It is just me, from Brahma down to the last clump of grass', one becomes free from uncertainty, pure, at peace and unconcerned about what has been attained or not.		आब्रह्मस्तम्बपर्यन्तमहमेवेतिनिश्चयी~।निर्विकल्पःशुचिःशान्तःप्राप्ताप्राप्तविनिर्वृतः~॥ ७ ॥	7
-T	आ	आup to	आ100586
-T	ब्रह्मस्तम्बपर्यन्तमहमेवेति	ब्रह्म-स्तम्ब-पर्यन्तम्from Brahma to a blade of grassअहम्Iएवindeedइतिthus	ब्रह्म0247स्तम्ब01054पर्यन्तम्9693अहम्212एव14इति117
-T	निश्चयी	निश्चयीcertain	निश्चयी6245
-T	निर्विकल्पः	निर्विकल्पःfree of distinctions	निर्विकल्पः6445
-T	शुचिः	शुचिःpure	शुचिः6751
-T	शान्तः	शान्तःcalm	शान्तः1589
-T	प्राप्ताप्राप्तविनिर्वृतः	प्राप्त-अप्राप्त-विनिर्वृतःcontent with gained and ungained	प्राप्त1974अ34not15प्राप्त1974विनिर्वृतः153153

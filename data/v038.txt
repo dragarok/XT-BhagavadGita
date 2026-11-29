@@ -1,136 +1,0 @@
-V	bg	11.35	Sanjaya said:	Having heard these words of Keshava, he who weareth a diadem, with joined palms, quakingand prostrating himself, spake again to Krishna, stammering with fear, casting down his face.		सञ्जयउवाच~।एतच्छ्रुत्वावचनंकेशवस्यकृताञ्जलिर्वेपमानःकिरीटी~।नमस्कृत्वाभूयएवाहकृष्णम्सगद्गदंभीतभीतःप्रणम्य~॥ ३५ ॥	14
-T	सञ्जय	संजयःSanjaya	संजयः2388
-T	उवाच	उवाचsaid	उवाच4111
-T	एतच्छ्रुत्वा	एतत्thisश्रुत्वाhaving heard	एतत्2422श्रुत्वा1455
-T	वचनं	वचनम्word	वचनम्11993
-T	केशवस्य	केशवस्यof Keshava	केशवस्य32Krishna2559
-T	कृताञ्जलिर्वेपमानः	कृताञ्जलिःone who joins theवेपमानःtrembling	कृताञ्जलिः62550वेपमानः40tremble3161
-T	किरीटी	किरीटीcrowned	किरीटी2Arjuna2539
-T	नमस्कृत्वा	नमस्कृत्वाhaving bowed to	नमस्कृत्वा14932
-T	भूय	भूयःagain	भूयः3212
-T	एवाह	एवindeedआहsaid	एव14आह41271
-T	कृष्णम्	कृष्णम्Krishna	कृष्णम्9Krishna668
-T	सगद्गदं	सwithगद्गदम्stammering	स3114गद्गदम्302584
-T	भीतभीतः	भीत-भीतःfeared-feared	भीत19552भीतः15552
-T	प्रणम्य	प्रणम्यhaving bowed	प्रणम्य14956
-V	bg	11.36	Arjuna said:	Hrishîkesha! in Thy magnificence Rightly the world rejoiceth, hymning Thee; The Râkshasas to every quarter fly In fear; the hosts of Siddhas prostrate fall.		अर्जुनउवाच~।स्थानेहृषीकेशतवप्रकीर्त्याजगत्प्रहृष्यत्यनुरज्यतेच~।रक्षांसिभीतानिदिशोद्रवन्तिसर्वेनमस्यन्तिचसिद्धसङ्घाः~॥ ३६ ॥	16
-T	अर्जुन	अर्जुनःArjuna	अर्जुनः287
-T	उवाच	उवाचsaid	उवाच4111
-T	स्थाने	स्थानेin place	स्थाने27578
-T	हृषीकेश	हृषीकेशO Hrishikesha	हृषीकेश161134
-T	तव	तवyour	तव239
-T	प्रकीर्त्या	प्रकीर्त्याwith celebration	प्रकीर्त्या542893
-T	जगत्प्रहृष्यत्यनुरज्यते	जगत्worldप्रहृष्यतिrejoicesअनुरज्यतेis become red in imitation of	जगत्5118प्रहृष्यति71452अनुरज्यते372235
-T	च	चand	च41
-T	रक्षांसि	रक्षांसिdemons	रक्षांसि50988
-T	भीतानि	भीतानिfeared	भीतानि132552
-T	दिशो	दिशःdirections	दिशः99681
-T	द्रवन्ति	द्रवन्तिrun	द्रवन्ति251373
-T	सर्वे	सर्वेall	सर्वे3124
-T	नमस्यन्ति	नमस्यन्तिworship	नमस्यन्ति251386
-T	च	चand	च41
-T	सिद्धसङ्घाः	सिद्ध-संघाःperfected one-hosts	सिद्ध0595संघाः20470
-V	bg	11.37		How should they otherwise, O loftiest Self! First Cause! Brahmâ Himself less great than Thou. Infinite, God of Gods, home of all worlds, Unperishing, Sat, Asat, That supreme!	Being, Non-Being.	कस्माच्चतेननमेरन्महात्मन्गरीयसेब्रह्मणोऽप्यादिकर्त्रे~।अनन्तदेवेशजगन्निवासत्वमक्षरंसदसत्तत्परंयत्~॥ ३७ ॥	12
-T	कस्माच्च	कस्मात्?चand	कस्मात्32130च41
-T	ते	तेfor you	ते739
-T	न	नnot	न10
-T	नमेरन्महात्मन्	नमेरन्should bowमहात्मन्O great-souledगरीयसेgreater	नमेरन्1632747महात्मन्841128गरीयसे133901
-T	गरीयसे	गरीयसे	
-T	ब्रह्मणोऽप्यादिकर्त्रे	ब्रह्मणःfrom Brahmanअपिalsoआदिकर्त्रेfor creator	ब्रह्मणः35247अपि16आदिकर्त्रे892395
-T	अनन्त	अनन्तO endless	अनन्त16Vishnu1909
-T	देवेश	देवेशO lord of gods	देवेश16824
-T	जगन्निवास	जगन्निवासO abode of the universe	जगन्निवास16774
-T	त्वमक्षरं	त्वम्youअक्षरम्imperishable	त्वम्219अक्षरम्18306
-T	सदसत्तत्परं	सत्beingअसत्unrealतत्परम्following that	सत्15912असत्18360तत्परम्182658
-T	यत्	यत्which	यत्175
-V	bg	11.38		First of the Gods, most ancient Man Thou art. Supreme receptacle of all that lives; Knower and known, the dwelling-place on high; In Thy vast Form the universe is spread.		त्वमादिदेवःपुरुषःपुराणस्त्वमस्यविश्वस्यपरंनिधानम्~।वेत्ताऽसिवेद्यंचपरंचधामत्वयाततंविश्वमनन्तरूप~॥ ३८ ॥	15
-T	त्वमादिदेवः	त्वम्youआदिदेवःBrahman	त्वम्219आदिदेवः21275
-T	पुरुषः	पुरुषःperson	पुरुषः281
-T	पुराणस्त्वमस्य	पुराणःancientत्वम्youअस्यof this	पुराणः6698त्वम्219अस्य10116
-T	विश्वस्य	विश्वस्यall	विश्वस्य12863
-T	परं	परम्supreme	परम्1730
-T	निधानम्	निधानम्treasure-house	निधानम्5934
-T	वेत्ताऽसि	वेत्तासिyou will know	वेत्तासि6426
-T	वेद्यं	वेद्यम्to be known	वेद्यम्15126
-T	च	चand	च41
-T	परं	परम्supreme	परम्2430
-T	च	चand	च41
-T	धाम	धामabode	धाम11684
-T	त्वया	त्वयाby you	त्वया719
-T	ततं	ततम्pervaded	ततम्29530
-T	विश्वमनन्तरूप	विश्वम्allअनन्त-रूपO endless-form	विश्वम्1863अनन्त8161रूप16160
-V	bg	11.39		Thou art Vâyu and Yama, Agni, moon, Varuna, Father, Grandsire of all; Hail, hail to Thee! a thousand times all hail! Hail unto Thee! again, again all hail!		वायुर्यमोऽग्निर्वरुणःशशाङ्कःप्रजापतिस्त्वंप्रपितामहश्च~।नमोनमस्तेऽस्तुसहस्रकृत्वःपुनश्चभूयोऽपिनमोनमस्ते~॥ ३९ ॥	11
-T	वायुर्यमोऽग्निर्वरुणः	वायुःwindयमःreinअग्निःfireवरुणःÂditya	वायुः2384यमः2985अग्निः2184वरुणः21497
-T	शशाङ्कः	शशाङ्कःmoon	शशाङ्कः21544
-T	प्रजापतिस्त्वं	प्रजापतिःSavitriत्वम्you	प्रजापतिः21437त्वम्219
-T	प्रपितामहश्च	प्रपितामहःpaternal great-grandfatherचand	प्रपितामहः22925च41
-T	नमो	नमःsalutation	नमः5208
-T	नमस्तेऽस्तु	नमःsalutationतेfor youअस्तुlet it be	नमः5208ते739अस्तु10412
-T	सहस्रकृत्वः	सहस्र-कृत्वःthousand-at the end of a numeral	सहस्र90781कृत्वः32554
-T	पुनश्च	पुनःagainचand	पुनः3120च41
-T	भूयोऽपि	भूयःagainअपिalso	भूयः3212अपि16
-T	नमो	नमःsalutation	नमः5208
-T	नमस्ते	नमःsalutationतेfor you	नमः5208ते739
-V	bg	11.40		Prostrate in front of Thee, prostrate behind; Prostrate on every side to Thee, O All. In power boundless, measureless in strength, Thou holdest all: then Thou Thyself art All.		नमःपुरस्तादथपृष्ठतस्तेनमोऽस्तुतेसर्वतएवसर्व~।अनन्तवीर्यामितविक्रमस्त्वम्सर्वंसमाप्नोषिततोऽसिसर्वः~॥ ४० ॥	13
-T	नमः	नमःsalutation	नमः5208
-T	पुरस्तादथ	पुरस्तात्beforeअथnow	पुरस्तात्31724अथ3131
-T	पृष्ठतस्ते	पृष्ठतःfromतेfor you	पृष्ठतः32885ते739
-T	नमोऽस्तु	नमःsalutationअस्तुlet it be	नमः5208अस्तु10412
-T	ते	तेfor you	ते739
-T	सर्वत	सर्वतःeverywhere	सर्वतः3299
-T	एव	एवindeed	एव14
-T	सर्व	सर्वO all	सर्व161906
-T	अनन्तवीर्यामितविक्रमस्त्वम्	अनन्त-वीर्य-अमित-विक्रमःendless-manliness-unmeasured-stepत्वम्you	अनन्त8161वीर्य0821अमित82114विक्रमः23124त्वम्219
-T	सर्वं	सर्वम्all	सर्वम्2424
-T	समाप्नोषि	समाप्नोषिyou acquire	समाप्नोषि513335
-T	ततोऽसि	ततःthenअसिyou are	ततः346असि5112
-T	सर्वः	सर्वःall	सर्वः1024
-V	bg	11.41		If, thinking Thee but friend, importunate, O Krishna! or O Yâdava! O friend! I cried, unknowing of Thy majesty, And careless in the fondness of my love;		सखेतिमत्वाप्रसभंयदुक्तम्हेकृष्णहेयादवहेसखेति~।अजानतामहिमानंतवेदम्मयाप्रमादात्प्रणयेनवापि~॥ ४१ ॥	16
-T	सखेति	सखाfriendइतिthus	सखा2473इति117
-T	मत्वा	मत्वाhaving thought	मत्वा1468
-T	प्रसभं	प्रसभम्violently	प्रसभम्31203
-T	यदुक्तम्	यत्whichउक्तम्said	यत्175उक्तम्2911
-T	हे	हेO	हे76613
-T	कृष्ण	कृष्णO Krishna	कृष्ण16Krishna238
-T	हे	हेO	हे76613
-T	यादव	यादवO Krishna	यादव16Krishna1630
-T	हे	हेO	हे76613
-T	सखेति	सखाfriendइतिthus	सखा2friend473इति117
-T	अजानता	अजानताnot knowing	अ34not15जानता18334
-T	महिमानं	महिमानम्greatness	महिमानम्9380
-T	तवेदम्	तवyourइदम्this	तव239इदम्1728
-T	मया	मयाby me	मया712
-T	प्रमादात्प्रणयेन	प्रमादात्from heedlessnessप्रणयेनwith desire	प्रमादात्35707प्रणयेन442899
-T	वापि	वाorअपिalso	वा414अपि16
-V	bg	11.42		If jesting I irreverence showed to Thee, At play, reposing, sitting or at meals, Alone, O sinless One, or with my friends, Forgive my error, O Thou boundless One.		यच्चावहासार्थमसत्कृतोऽसिविहारशय्यासनभोजनेषु~।एकोऽथवाऽप्यच्युततत्समक्षम्तत्क्षामयेत्वामहमप्रमेयम्~॥ ४२ ॥	6
-T	यच्चावहासार्थमसत्कृतोऽसि	यत्striveचandअवहास-अर्थम्jest-purposeअसत्कृतःtreated badlyअसिyou are	यत्4480च41अवहास01872अर्थम्944असत्कृतः151268असि5112
-T	विहारशय्यासनभोजनेषु	विहार-शय्या-आसन-भोजनेषुin distribution-bed-seat-acts of enjoying	विहार01780शय्या01621आसन01164भोजनेषु671472
-T	एकोऽथवाऽप्यच्युत	एकःoneअथnowवाorअपिalsoअच्युतO Achyuta	एकः10659अथ3131वा414अपि16अच्युत16825
-T	तत्समक्षम्	तत्thatसमक्षम्being within sight	तत्243समक्षम्303329
-T	तत्क्षामये	तत्thatक्षामयेI ask forbearance	तत्243क्षामये392573
-T	त्वामहमप्रमेयम्	त्वाम्youअहम्Iअप्रमेयम्not to be measured	त्वाम्389अहम्212अ34not15प्रमेयम्171705
-V	bg	11.43		Father of worlds, of all that moves and stands, Worthier of reverence than the Guru's self, There is none like to Thee. Who passeth Thee? Pre-eminent Thy power in all the worlds.		पिताऽसिलोकस्यचराचरस्यत्वमस्यपूज्यश्चगुरुर्गरीयान्~।नत्वत्समोऽस्त्यभ्यधिकःकुतोऽन्योलोकत्रयेऽप्यप्रतिमप्रभावः~॥ ४३ ॥	10
-T	पिताऽसि	पिताfatherअसिyou are	पिता2282असि5112
-T	लोकस्य	लोकस्यof world	लोकस्य3251
-T	चराचरस्य	चराचरस्यof aggregate of all created	चराचरस्य601341
-T	त्वमस्य	त्वम्youअस्यof this	त्वम्219अस्य10116
-T	पूज्यश्च	पूज्यःto be honouredचand	पूज्यः912880च41
-T	गुरुर्गरीयान्	गुरुःelderगरीयान्greater	गुरुः2432गरीयान्6901
-T	न	नnot	न10
-T	त्वत्समोऽस्त्यभ्यधिकः	त्वद्-समःyour-equalअस्तिisअभ्यधिकःsurpassing	त्वत्139समः10113अस्ति712अभ्यधिकः62297
-T	कुतोऽन्यो	कुतःwhenceअन्यःother	कुतः3315अन्यः1050
-T	लोकत्रयेऽप्यप्रतिमप्रभावः	लोकत्रयेin three worldsअपिalsoअप्रतिम-प्रभावO unequalled-might	लोकत्रये27992अपि16अप्रतिम82111प्रभाव161893
-V	bg	11.44		Therefore I fall before Thee; with my body I worship as it fitting; bless Thou me. As father with the son, as friend with friend, With the beloved as lover, bear with me.		तस्मात्प्रणम्यप्रणिधायकायम्प्रसादयेत्वामहमीशमीड्यम्~।पितेवपुत्रस्यसखेवसख्युःप्रियःप्रियायार्हसिदेवसोढुम्~॥ ४४ ॥	13
-T	तस्मात्प्रणम्य	तस्मात्thereforeप्रणम्यhaving bowed	तस्मात्377प्रणम्य14956
-T	प्रणिधाय	प्रणिधायhaving placed in front	प्रणिधाय142900
-T	कायम्	कायम्body	कायम्9663
-T	प्रसादये	प्रसादयेI make serene	प्रसादये392940
-T	त्वामहमीशमीड्यम्	त्वाम्youअहम्Iईशम्lordईड्यम्to be implored	त्वाम्389अहम्212ईशम्91289ईड्यम्1712434
-T	पितेव	पिताfatherइवlike	पिता2282इव147
-T	पुत्रस्य	पुत्रस्यof son	पुत्रस्य32329
-T	सखेव	सखाfriendइवlike	सखा2473इव147
-T	सख्युः	सख्युःof friend	सख्युः32473
-T	प्रियः	प्रियःdear	प्रियः6127
-T	प्रियायार्हसि	प्रियायdearअर्हसिyou ought	प्रियाय133127अर्हसि51218
-T	देव	देवO god	देव16233
-T	सोढुम्	सोढुम्to be victorious	सोढुम्571585

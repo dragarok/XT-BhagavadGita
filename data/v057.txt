@@ -1,144 +1,0 @@
-V	bg	18.59		Entrenched in egoism, thou thinkest, "I willnot fight;" to no purpose thy determination; nature will constrain thee.		यदहङ्कारमाश्रित्यनयोत्स्यइतिमन्यसे~।मिथ्यैषव्यवसायस्तेप्रकृतिस्त्वांनियोक्ष्यति~॥ ५९ ॥	9
-T	यदहङ्कारमाश्रित्य	यत्striveअहंकारम्egoismआश्रित्यhaving resorted to	यत्4480अहंकारम्9240आश्रित्य14242
-T	न	नnot	न10
-T	योत्स्य	योत्स्येI will fight	योत्स्ये88337
-T	इति	इतिthus	इति117
-T	मन्यसे	मन्यसेyou think	मन्यसे5168
-T	मिथ्यैष	मिथ्याinvertedlyएषthis	मिथ्या31122एष1022
-T	व्यवसायस्ते	व्यवसायःresolveतेyour	व्यवसायः21537ते239
-T	प्रकृतिस्त्वां	प्रकृतिःnatureत्वाम्you	प्रकृतिः1278त्वाम्389
-T	नियोक्ष्यति	नियोक्ष्यतिwill bind on	नियोक्ष्यति1032768
-V	bg	18.60		O son of Kuntî, bound by thine own duty born of thine own nature, that which from delusion thou desirest not to do, even that helplessly thou shalt perform.	Karma.	स्वभावजेनकौन्तेयनिबद्धःस्वेनकर्मणा~।कर्तुंनेच्छसियन्मोहात्करिष्यस्यवशोऽपितत्~॥ ६० ॥	9
-T	स्वभावजेन	स्वभाव-जेनown nature-born	स्वभाव0263जेन9695
-T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेय1690
-T	निबद्धः	निबद्धःbound	निबद्धः15281
-T	स्वेन	स्वेनown	स्वेन96257
-T	कर्मणा	कर्मणाwith action	कर्मणा528
-T	कर्तुं	कर्तुम्to do	कर्तुम्5713
-T	नेच्छसि	नnotइच्छसिyou desire	न10इच्छसि5188
-T	यन्मोहात्करिष्यस्यवशोऽपि	यत्whichमोहात्from delusionकरिष्यसिyou will doअवशःhelplessअपिalso	यत्245मोहात्35156करिष्यसि6413अवशः6505अपि16
-T	तत्	तत्that	तत्243
-V	bg	18.61		The Lord dwelleth in the hearts of all beings, O Arjuna, by His illusive Power causing all beings to revolve, as though mounted on a potter's wheel.	Mâyâ.	ईश्वरःसर्वभूतानांहृद्देशेऽर्जुनतिष्ठति~।भ्रामयन्सर्वभूतानियन्त्रारूढानिमायया~॥ ६१ ॥	7
-T	ईश्वरः	ईश्वरःLord	ईश्वरः2187
-T	सर्वभूतानां	सर्व-भूतानाम्of all-beings	सर्व1319भूतानाम्6235
-T	हृद्देशेऽर्जुन	हृद्-देशेin heart-placeअर्जुनO Arjuna	हृत्0301देशे22437अर्जुन1693
-T	तिष्ठति	तिष्ठतिstands	तिष्ठति739
-T	भ्रामयन्सर्वभूतानि	भ्रामयन्confusingसर्व-भूतानिall-beings	भ्रामयन्403002सर्व1319भूतानि5535
-T	यन्त्रारूढानि	यन्त्र-आरूढानिany instrument for holding-ascended	यन्त्र01706आरूढानि156652
-T	मायया	माययाwith illusion	मायया54720
-V	bg	18.62		Flee unto Him for shelter with all thy being, O Bhârata; by His grace thou shalt obtain supreme peace, the everlasting dwelling-place.		तमेवशरणंगच्छसर्वभावेनभारत~।तत्प्रसादात्परांशान्तिंस्थानंप्राप्स्यसिशाश्वतम्~॥ ६२ ॥	10
-T	तमेव	तम्himएवindeed	तम्463एव14
-T	शरणं	शरणम्refuge	शरणम्11750
-T	गच्छ	गच्छgo!	गच्छ2641
-T	सर्वभावेन	सर्व-भावेनwith all-state	सर्व1319भावेन4454
-T	भारत	भारतO Bharata	भारत1699
-T	तत्प्रसादात्परां	तद्-प्रसादात्from that-serenityपराम्supreme	तत्133प्रसादात्35283पराम्7430
-T	शान्तिं	शान्तिम्peace	शान्तिम्36194
-T	स्थानं	स्थानम्place	स्थानम्11578
-T	प्राप्स्यसि	प्राप्स्यसिyou will attain	प्राप्स्यसि6474
-T	शाश्वतम्	शाश्वतम्everlasting	शाश्वतम्30342
-V	bg	18.63		Thus hath wisdom, more secret than secrecy itself, been declared unto thee by Me; having reflected on it fully, then act thou as thou listest.		इतितेज्ञानमाख्यातंगुह्याद्‌गुह्यतरंमया~।विमृश्यैतदशेषेणयथेच्छसितथाकुरु~॥ ६३ ॥	9
-T	इति	इतिthus	इति117
-T	ते	तेfor you	ते739
-T	ज्ञानमाख्यातं	ज्ञानम्knowledgeआख्यातम्beheld	ज्ञानम्529आख्यातम्291271
-T	गुह्याद्‌गुह्यतरं	गुह्यात्secretगुह्यतरम्more secret	गुह्यात्1341334गुह्यतरम्182594
-T	मया	मयाby me	मया712
-T	विमृश्यैतदशेषेण	विमृश्यhaving touchedएतत्thisअशेषेणcompletely	विमृश्य141006एतत्2422अशेषेण3847
-T	यथेच्छसि	यथाasइच्छसिyou desire	यथा149इच्छसि5188
-T	तथा	तथाlikewise	तथा325
-T	कुरु	कुरुdo!	कुरु2613
-V	bg	18.64		Listen thou again to My supreme word, most secret of all; beloved art thou of Me, and steadfast of heart, therefore will I speak for thy benefit.		सर्वगुह्यतमंभूयःशृणुमेपरमंवचः~।इष्टोऽसिमेदृढमितिततोवक्ष्यामितेहितम्~॥ ६४ ॥	13
-T	सर्वगुह्यतमं	सर्व-गुह्यतमम्all-most secret	सर्व1319गुह्यतमम्30902
-T	भूयः	भूयःagain	भूयः3212
-T	शृणु	शृणुhear!	शृणु2655
-T	मे	मेmy	मे232
-T	परमं	परमम्supreme	परमम्3098
-T	वचः	वचःword	वचः11729
-T	इष्टोऽसि	इष्टःdesiredअसिyou are	इष्टः1588असि5112
-T	मे	मेmy	मे232
-T	दृढमिति	दृढम्intensivelyइतिthus	दृढम्31121इति117
-T	ततो	ततःthen	ततः346
-T	वक्ष्यामि	वक्ष्यामिI will say	वक्ष्यामि8811
-T	ते	तेfor you	ते739
-T	हितम्	हितम्welfare	हितम्301605
-V	bg	18.65		Merge thy mind in Me, be my devotee, sacrifice to Me, prostrate thyself before Me, thou shalt come even to Me. I pledge thee My troth; thou art dear to Me.	Manah.	मन्मनाभवमद्भक्तोमद्याजीमांनमस्कुरु~।मामेवैष्यसिसत्यंतेप्रतिजानेप्रियोऽसिमे~॥ ६५ ॥	12
-T	मन्मना	मद्-मनाःmy-mind	मत्132मनाः232
-T	भव	भवbe!	भव2620
-T	मद्भक्तो	मद्-भक्तःmy-devotee	मत्132भक्तः2155
-T	मद्याजी	मद्-याजीmy-worshipper	मत्132याजी6987
-T	मां	माम्me	माम्382
-T	नमस्कुरु	नमस्कुरुbow to!	नमस्कुरु26932
-T	मामेवैष्यसि	माम्meएवindeedएष्यसिyou will go	माम्382एव14एष्यसि64272
-T	सत्यं	सत्यम्truth	सत्यम्11570
-T	ते	तेfor you	ते739
-T	प्रतिजाने	प्रतिजानेI promise	प्रतिजाने39promise1440
-T	प्रियोऽसि	प्रियःdearअसिyou are	प्रियः6127असि5112
-T	मे	मेmy	मे232
-V	bg	18.66		Abandoning all duties come unto Me alone for shelter; sorrow not, I will liberate thee from all sins.	Dharmas.	सर्वधर्मान्परित्यज्यमामेकंशरणंव्रज~।अहंत्वांसर्वपापेभ्योमोक्षयिष्यामिमाशुचः~॥ ६६ ॥	10
-T	सर्वधर्मान्परित्यज्य	सर्व-धर्मान्all-dharmasपरित्यज्यhaving abandoned	सर्व1319धर्मान्42107परित्यज्य141425
-T	मामेकं	माम्meएकम्one	माम्382एकम्15359
-T	शरणं	शरणम्refuge	शरणम्11750
-T	व्रज	व्रजgo!	व्रज26386
-T	अहं	अहम्I	अहम्212
-T	त्वां	त्वाyou	त्वा389
-T	सर्वपापेभ्यो	सर्व-पापेभ्यःfrom all-sins	सर्व1319पापेभ्यः173192
-T	मोक्षयिष्यामि	मोक्षयिष्यामिI will liberate	मोक्षयिष्यामि883042
-T	मा	माnot	मा1not163
-T	शुचः	शुचःgrieve	शुचः148grieve231
-V	bg	18.67		Never is this to be spoken by thee to anyone who is without asceticism, nor without devotion, nor to one who desireth not to listen, nor yet to him who speaketh evil of Me.		इदंतेनातपस्कायनाभक्तायकदाचन~।नचाशुश्रूषवेवाच्यंनचमांयोऽभ्यसूयति~॥ ६७ ॥	12
-T	इदं	इदम्this	इदम्1728
-T	ते	तेfor you	ते739
-T	नातपस्काय	नnotअतपस्कायone who neglects tapas	न10अतपस्काय1332171
-T	नाभक्ताय	नnotअभक्तायnot received as a share	न10अभक्ताय1332280
-T	कदाचन	कदाचनever	कदाचन3806
-T	न	नnot	न10
-T	चाशुश्रूषवे	चandअशुश्रूषवेdisobedient	च41अशुश्रूषवे133disobedient2345
-T	वाच्यं	वाच्यम्to be said	वाच्यम्5911
-T	न	नnot	न10
-T	च	चand	च41
-T	मां	माम्me	माम्382
-T	योऽभ्यसूयति	यःwhoअभ्यसूयतिshows indignation	यः105अभ्यसूयति71249
-V	bg	18.68		He who shall declare this supreme secret among My devotees, having shown the highest devotion for Me, without doubt he shall come to Me.	Some read "asamsayah," which would mean "being freed from doubts."	यइदंपरमंगुह्यंमद्भक्तेष्वभिधास्यति~।भक्तिंमयिपरांकृत्वामामेवैष्यत्यसंशयम्~॥ ६८ ॥	10
-T	य	यःwho	यः105
-T	इदं	इदम्this	इदम्2428
-T	परमं	परमम्supreme	परमम्3098
-T	गुह्यं	गुह्यम्secret	गुह्यम्11674
-T	मद्भक्तेष्वभिधास्यति	मद्-भक्तेषुin my-devoteesअभिधास्यतिwill call	मत्132भक्तेषु58155अभिधास्यति103504
-T	भक्तिं	भक्तिम्devotion	भक्तिम्36227
-T	मयि	मयिin me	मयि612
-T	परां	पराम्supreme	पराम्7430
-T	कृत्वा	कृत्वाhaving done	कृत्वा1413
-T	मामेवैष्यत्यसंशयम्	माम्meएवindeedएष्यतिwill goअसंशयःcertain	माम्382एव14एष्यति103272असंशयः61266
-V	bg	18.69		Nor is there any among men who performeth dearer service to Me than he, nor any other shall be more beloved by Me on earth than he.		नचतस्मान्मनुष्येषुकश्चिन्मेप्रियकृत्तमः~।भवितानचमेतस्मादन्यःप्रियतरोभुवि~॥ ६९ ॥	12
-T	न	नnot	न10
-T	च	चand	च41
-T	तस्मान्मनुष्येषु	तस्मात्thereforeमनुष्येषुin humans	तस्मात्377मनुष्येषु58457
-T	कश्चिन्मे	कश्चित्someoneमेmy	कश्चित्10200मे232
-T	प्रियकृत्तमः	प्रिय-कृत्तमःdear-doing most of	प्रिय8598कृत्तमः61317
-T	भविता	भविताwill be	भविता10320
-T	न	नnot	न10
-T	च	चand	च41
-T	मे	मेmy	मे232
-T	तस्मादन्यः	तस्मात्thereforeअन्यःother	तस्मात्377अन्यः1050
-T	प्रियतरो	प्रियतरःdearer	प्रियतरः6dearer2957
-T	भुवि	भुविin be	भुवि66Earth2985
-V	bg	18.70		And he who shall study this sacred dialogue of ours, by him I shall be worshipped with the sacrifice of wisdom. Such is My mind.		अध्येष्यतेचयइमंधर्म्यंसंवादमावयोः~।ज्ञानयज्ञेनतेनाहमिष्टःस्यामितिमेमतिः~॥ ७० ॥	11
-T	अध्येष्यते	अध्येष्यतेwill read	अध्येष्यते103read2189
-T	च	चand	च41
-T	य	यःwho	यः105
-T	इमं	इमम्this	इमम्4616
-T	धर्म्यं	धर्म्यम्righteous	धर्म्यम्33683
-T	संवादमावयोः	संवादम्dialogueआवयोःour	संवादम्9dialogue1032आवयोः2892
-T	ज्ञानयज्ञेन	ज्ञान-यज्ञेनwith knowledge-sacrifice	ज्ञान056यज्ञेन4462
-T	तेनाहमिष्टः	तेनby himअहम्Iइष्टःsacrificed	तेन783अहम्212इष्टः15174
-T	स्यामिति	स्याम्I should beइतिthus	स्याम्12712इति117
-T	मे	मेmy	मे232
-T	मतिः	मतिःmind	मतिः12456
-V	bg	18.71		The man also who, full of faith, merely heareth it unreviling, even he, freed from evil, obtaineth the radiant worlds of the righteous.		श्रद्धावाननसूयश्चशृणुयादपियोनरः~।सोऽपिमुक्तःशुभांल्लोकान्प्राप्नुयात्पुण्यकर्मणाम्~॥ ७१ ॥	7
-T	श्रद्धावाननसूयश्च	श्रद्धावान्full of faithअनसूयःnot grumbling atचand	श्रद्धावान्6753अन्34not15असूयः62369च41
-T	शृणुयादपि	शृणुयात्should hearअपिalso	शृणुयात्53listen55अपि16
-T	यो	यःwho	यः105
-T	नरः	नरःman	नरः2224
-T	सोऽपि	सःheअपिalso	सः103अपि16
-T	मुक्तः	मुक्तःfreed	मुक्तः1545
-T	शुभांल्लोकान्प्राप्नुयात्पुण्यकर्मणाम्	शुभान्auspiciousलोकान्worldsप्राप्नुयात्should attainपुण्य-कर्मणाम्of holy-actions	शुभान्831026लोकान्4251प्राप्नुयात्5374पुण्य8347कर्मणाम्478

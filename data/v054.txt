@@ -1,132 +1,0 @@
-V	bg	18.22		While that which clingeth to each one thing as if it were the whole, without reason, without grasping the reality, narrow, that is declared to be dark.		यत्तुकृत्स्नवदेकस्मिन्कार्येसक्तमहैतुकम्~।अतत्त्वार्थवदल्पंचतत्तामसमुदाहृतम्~॥ २२ ॥	7
-T	यत्तु	यत्whichतुbut	यत्175तु123
-T	कृत्स्नवदेकस्मिन्	कृत्स्न-वत्whole-likeएकस्मिन्oneकार्येin duty	कृत्स्न8785वत्372एकस्मिन्25759कार्ये27664
-T	कार्ये	कार्ये	
-T	सक्तमहैतुकम्	सक्तम्clungअहैतुकम्groundless	सक्तम्29122अहैतुकम्182377
-T	अतत्त्वार्थवदल्पं	अतत्त्व-अर्थवत्not truth-wealthyअल्पम्small	अ34not15तत्त्व0183अर्थवत्182127अल्पम्18864
-T	च	चand	च41
-T	तत्तामसमुदाहृतम्	तत्thatतामसम्dullउदाहृतम्declared	तत्173तामसम्18170उदाहृतम्29312
-V	bg	18.23		An action which is ordained, done by one undesirous of fruit, devoid of attachment, without love or hate, that is called pure.		नियतंसङ्गरहितमरागद्वेषतःकृतम्~।अफलप्रेप्सुनाकर्मयत्तत्सात्त्विकमुच्यते~॥ २३ ॥	6
-T	नियतं	नियतम्controlled	नियतम्29209
-T	सङ्गरहितमरागद्वेषतः	सङ्ग-रहितम्attachment-leftअराग-द्वेषतःfrom not passion-hatred	सङ्ग0413रहितम्183067अ34not15राग0201द्वेषतः35323
-T	कृतम्	कृतम्done	कृतम्2913
-T	अफलप्रेप्सुना	अफल-प्रेप्सुनाnot fruit-desirous	अ34not15फल0consequence132प्रेप्सुना105desirous965
-T	कर्म	कर्मaction	कर्म58
-T	यत्तत्सात्त्विकमुच्यते	यत्whichतत्thatसात्त्विकम्pureउच्यतेis said	यत्175तत्173सात्त्विकम्18179उच्यते3711
-V	bg	18.24		But that action that is done by one longing fordesires, or again with egoism, or with much effort, that is declared to be passionate.		यत्तुकामेप्सुनाकर्मसाहङ्कारेणवापुनः~।क्रियतेबहुलायासंतद्राजसमुदाहृतम्~॥ २४ ॥	9
-T	यत्तु	यत्whichतुbut	यत्175तु123
-T	कामेप्सुना	काम-ईप्सुनाdesire-striving to obtain	काम0112ईप्सुना1052435
-T	कर्म	कर्मaction	कर्म58
-T	साहङ्कारेण	सwithअहंकारेणwith egoism	स3114अहंकारेण44240
-T	वा	वाor	वा414
-T	पुनः	पुनःagain	पुनः3120
-T	क्रियते	क्रियतेis done	क्रियते3713
-T	बहुलायासं	बहुल-आयासम्thick-effort	बहुल82091आयासम्51276
-T	तद्राजसमुदाहृतम्	तत्thatराजसम्passionateउदाहृतम्declared	तत्173राजसम्18157उदाहृतम्29312
-V	bg	18.25		The action undertaken from delusion, without regard to capacity and consequences - loss and injury to others - that is declared to be dark.		अनुबन्धंक्षयंहिंसामनपेक्ष्यचपौरुषम्~।मोहादारभ्यतेकर्मयत्तत्तामसमुच्यते~॥ २५ ॥	8
-T	अनुबन्धं	अनुबन्धम्binding	अनुबन्धम्91231
-T	क्षयं	क्षयम्destruction	क्षयम्9316
-T	हिंसामनपेक्ष्य	हिंसाम्injuryअनपेक्ष्यnot having looked away	हिंसाम्363436अन्34not15अपेक्ष्य142270
-T	च	चand	च41
-T	पौरुषम्	पौरुषम्manhood	पौरुषम्111436
-T	मोहादारभ्यते	मोहात्from delusionआरभ्यतेis laid	मोहात्35156आरभ्यते371279
-T	कर्म	कर्मaction	कर्म58
-T	यत्तत्तामसमुच्यते	यत्whichतत्thatतामसम्dullउच्यतेis said	यत्175तत्173तामसम्18170उच्यते3711
-V	bg	18.26		Liberated from attachment, not egoistic, endued with firmness and confidence, unchanged by success or failure, that actor is called pure.		मुक्तसङ्गोऽनहंवादीधृत्युत्साहसमन्वितः~।सिद्ध्यसिद्ध्योर्निर्विकारःकर्त्तासात्त्विकउच्यते~॥ २६ ॥	6
-T	मुक्तसङ्गोऽनहंवादी	मुक्त-सङ्गःfreed-attachmentअनहंवादीnot selfish	मुक्त1945सङ्गः2147अन्34not15अहंवादी6selfish2375
-T	धृत्युत्साहसमन्वितः	धृति-उत्साह-समन्वितःfirmness-power-connected	धृति01111उत्साह01969समन्वितः61571
-T	सिद्ध्यसिद्ध्योर्निर्विकारः	सिद्धि-असिद्ध्योःin success-failuresनिर्विकारःunchanged	सिद्धि01068असिद्ध्योः172870निर्विकारः6375
-T	कर्त्ता	कर्ताdoer	कर्ता2221
-T	सात्त्विक	सात्त्विकःpure	सात्त्विकः6179
-T	उच्यते	उच्यतेis said	उच्यते3711
-V	bg	18.27		Impassioned, desiring to obtain the fruit of actions, greedy, harmful, impure, moved by joy and sorrow, such an actor is pronounced passionate.		रागीकर्मफलप्रेप्सुर्लुब्धोहिंसात्मकोऽशुचिः~।हर्षशोकान्वितःकर्ताराजसःपरिकीर्तितः~॥ २७ ॥	7
-T	रागी	रागीcoloured	रागी6991
-T	कर्मफलप्रेप्सुर्लुब्धो	कर्म-फल-प्रेप्सुःaction-fruit-wishing to attainलुब्धःperplexed	कर्म08फल0132प्रेप्सुः6965लुब्धः153085
-T	हिंसात्मकोऽशुचिः	हिंसा-आत्मकःinjury-of the nature ofअशुचिःimpure	हिंसा0815आत्मकः6425अशुचिः61264
-T	हर्षशोकान्वितः	हर्ष-शोक-अन्वितःjoy-grief-endowed with	हर्ष0599शोक0809अन्वितः6362
-T	कर्ता	कर्ताdoer	कर्ता2221
-T	राजसः	राजसःpassionate	राजसः6râjasa157
-T	परिकीर्तितः	परिकीर्तितःproclaimed on all sides	परिकीर्तितः151422
-V	bg	18.28		Discordant, vulgar, stubborn, cheating, malicious, indolent, despairful, procrastinating, that actor is called dark.		अयुक्तःप्राकृतःस्तब्धःशठोनैष्कृतिकोऽलसः~।विषादीदीर्घसूत्रीचकर्तातामसउच्यते~॥ २८ ॥	11
-T	अयुक्तः	अयुक्तःunharmonized	अयुक्तः6862
-T	प्राकृतः	प्राकृतःhumble	प्राकृतः6humble1453
-T	स्तब्धः	स्तब्धःfixed firmly	स्तब्धः151595
-T	शठो	शठःdeceitful	शठः6deceitful3231
-T	नैष्कृतिकोऽलसः	नैकृतिकःdeceitfulअलसःidle	नैकृतिकः6deceitful2818अलसः6idle1257
-T	विषादी	विषादीunhappy	विषादी6unhappy1014
-T	दीर्घसूत्री	दीर्घसूत्रीdilatory	दीर्घसूत्री6dilatory2690
-T	च	चand	च41
-T	कर्ता	कर्ताdoer	कर्ता2221
-T	तामस	तामसःdull	तामसः6tâmasa170
-T	उच्यते	उच्यतेis said	उच्यते3711
-V	bg	18.29		The division of Reason and of firmness also, threefold according to the qualities, hear thou related, unreservedly and severally, O Dhananjaya.	Buddhi.Gunas.	बुद्धेर्भेदंधृतेश्चैवगुणतस्त्रिविधंशृणु~।प्रोच्यमानमशेषेणपृथक्त्वेनधनञ्जय~॥ २९ ॥	7
-T	बुद्धेर्भेदं	बुद्धेःof intellectभेदम्distinction	बुद्धेः9342भेदम्9335
-T	धृतेश्चैव	धृतेःof firmnessचandएवindeed	धृतेः93223च41एव14
-T	गुणतस्त्रिविधं	गुणतःfrom qualityत्रिविधम्threefold	गुणतः35102त्रिविधम्33206
-T	शृणु	शृणुhear!	शृणु2655
-T	प्रोच्यमानमशेषेण	प्रोच्यमानम्being declaredअशेषेणcompletely	प्रोच्यमानम्123126अशेषेण3wholly847
-T	पृथक्त्वेन	पृथक्त्वेनwith separateness	पृथक्त्वेन521433
-T	धनञ्जय	धनंजयO Dhananjaya	धनंजय16304
-V	bg	18.30		That which knoweth energy and abstinence, what ought to be done and what ought not to be done, fear and fearlessness, bondage and liberation, that Reason is pure, O Pârtha.	Buddhi.	प्रवृत्तिंचनिवृत्तिंचकार्याकार्येभयाभये~।बन्धंमोक्षंचयावेत्तिबुद्धिःसापार्थसात्त्विकी~॥ ३० ॥	15
-T	प्रवृत्तिं	प्रवृत्तिम्activity	प्रवृत्तिम्36193
-T	च	चand	च41
-T	निवृत्तिं	निवृत्तिम्returning	निवृत्तिम्36540
-T	च	चand	च41
-T	कार्याकार्ये	कार्य-अकार्येduty-wrong actions	कार्य0848अकार्ये1521211
-T	भयाभये	भय-अभयेfear-fearlessness	भय0398अभये152860
-T	बन्धं	बन्धम्bondage	बन्धम्9154
-T	मोक्षं	मोक्षम्liberation	मोक्षम्9128
-T	च	चand	च41
-T	या	याwho	या635
-T	वेत्ति	वेत्तिknows	वेत्ति726
-T	बुद्धिः	बुद्धिःintellect	बुद्धिः1242
-T	सा	साshe	सा633
-T	पार्थ	पार्थO son of Pritha	पार्थ1652
-T	सात्त्विकी	सात्त्विकीpure	सात्त्विकी56sâttvika179
-V	bg	18.31		That by which one understandeth away Right and Wrong and also what ought to be done and what ought not to be done, that Reason, O Pârtha, is passionate.	Dharma and Adharma, Right and Wrong in the widest sense, law and lawlessness.Buddhi.	ययाधर्ममधर्मंचकार्यंचाकार्यमेवच~।अयथावत्प्रजानातिबुद्धिःसापार्थराजसी~॥ ३१ ॥	11
-T	यया	ययाby whom	यया975
-T	धर्ममधर्मं	धर्मम्dharmaअधर्मम्adharma	धर्मम्9107अधर्मम्9499
-T	च	चand	च41
-T	कार्यं	कार्यम्duty	कार्यम्11664
-T	चाकार्यमेव	चandअकार्यम्wrong actionएवindeed	च41अकार्यम्111211एव14
-T	च	चand	च41
-T	अयथावत्प्रजानाति	अयथावत्incorrectlyप्रजानातिwisdoms	अयथावत्31859प्रजानाति71438
-T	बुद्धिः	बुद्धिःintellect	बुद्धिः1242
-T	सा	साshe	सा633
-T	पार्थ	पार्थO son of Pritha	पार्थ1652
-T	राजसी	राजसीpassionate	राजसी56157
-V	bg	18.32		That which, enwrapped in darkness, thinketh wrong to be right and seeth all things subverted, that Reason, O Pârtha, is of darkness.	Adharma.Dharma.Buddhi.	अधर्मंधर्ममितियामन्यतेतमसावृता~।सर्वार्थान्विपरीतांश्चबुद्धिःसापार्थतामसी~॥ ३२ ॥	12
-T	अधर्मं	अधर्मम्adharma	अधर्मम्9499
-T	धर्ममिति	धर्मम्dharmaइतिthus	धर्मम्9107इति117
-T	या	याwho	या635
-T	मन्यते	मन्यतेthinks	मन्यते768
-T	तमसा	तमसाwith darknessआवृताcovered	तमसा52138आवृता85241
-T	वृता	वृता	
-T	सर्वार्थान्	सर्वार्थान्	
-T	विपरीतांश्च	सर्व-अर्थान्all-purposesविपरीतान्contraryचand	सर्व1319अर्थान्4244विपरीतान्831004च41
-T	बुद्धिः	बुद्धिःintellect	बुद्धिः1242
-T	सा	साshe	सा633
-T	पार्थ	पार्थO son of Pritha	पार्थ1652
-T	तामसी	तामसीdull	तामसी56170
-V	bg	18.33		The unwavering firmness by which, through Yoga, one restraineth the activity of the mind, of the life breaths and of the sense-organs, that firmness, O Pârtha, is pure.	Manah.	धृत्याययाधारयतेमनःप्राणेन्द्रियक्रियाः~।योगेनाव्यभिचारिण्याधृतिःसापार्थसात्त्विकी~॥ ३३ ॥	9
-T	धृत्या	धृत्याwith firmness	धृत्या54223
-T	यया	ययाby whom	यया975
-T	धारयते	धारयतेholds	धारयते7372
-T	मनःप्राणेन्द्रियक्रियाः	मनः-प्राण-इन्द्रिय-क्रियाःmind-breath-sense-activities	मनः032प्राण0492इन्द्रिय0100क्रियाः99369
-T	योगेनाव्यभिचारिण्या	योगेनwith yogaअव्यभिचारिण्याnot going astray	योगेन4436अ34not15व्यभिचारिण्या1951535
-T	धृतिः	धृतिःfirmness	धृतिः12223
-T	सा	साshe	सा633
-T	पार्थ	पार्थO son of Pritha	पार्थ1652
-T	सात्त्विकी	सात्त्विकीpure	सात्त्विकी56179
-V	bg	18.34		But the firmness, O Arjuna, by which, from attachment desirous of fruit, one holdeth fast duty, desire and wealth, that firmness, O Pârtha, is passionate.	Dharma.	ययातुधर्मकामार्थान्धृत्याधारयतेऽर्जुन~।प्रसङ्गेनफलाकाङ्क्षीधृतिःसापार्थराजसी~॥ ३४ ॥	11
-T	यया	ययाby whom	यया975
-T	तु	तुbut	तु123
-T	धर्मकामार्थान्	धर्म-काम-अर्थान्dharma-desire-purposesधृत्याwith firmness	धर्म0164काम0112अर्थान्4244धृत्या54223
-T	धृत्या	धृत्याwith firmness	धृत्या54223
-T	धारयतेऽर्जुन	धारयतेholdsअर्जुनO Arjuna	धारयते7372अर्जुन1693
-T	प्रसङ्गेन	प्रसङ्गेनwith adherence	प्रसङ्गेन441449
-T	फलाकाङ्क्षी	फल-आकाङ्क्षीfruit-desiring	फल0132आकाङ्क्षी6871
-T	धृतिः	धृतिःfirmness	धृतिः22739
-T	सा	साshe	सा633
-T	पार्थ	पार्थO son of Pritha	पार्थ1652
-T	राजसी	राजसीpassionate	राजसी56157

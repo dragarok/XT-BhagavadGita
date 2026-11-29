@@ -17,7 +17,7 @@
 Files already present are kept. Nothing here comes from heritage.iitk.ac.in: its licence (HCAL)
 forbids copying its modern translations by automated means.
 """
-import json, os, sys, time, unicodedata, urllib.parse, urllib.request
+import json, os, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(os.path.dirname(HERE), 'sources', 'cache')
@@ -48,7 +48,12 @@ def wikisource(path, page, site='en'):
         return
     q = urllib.parse.urlencode({'action': 'parse', 'page': page, 'prop': 'text', 'format': 'json'})
     for attempt in range(5):
-        data = get(f'https://{site}.wikisource.org/w/api.php?' + q)
+        try:
+            data = get(f'https://{site}.wikisource.org/w/api.php?' + q)
+        except urllib.error.HTTPError as e:
+            if e.code != 429:
+                raise
+            data = b''
         if b'"parse"' in data[:200]:
             save(path, data); break
         time.sleep(45)                        # rate limited: wait and ask again
@@ -72,6 +77,25 @@ def ashtavakra():
     wikisource(os.path.join(CACHE, 'av', 'sanskrit.json'), 'अष्टावक्रगीता', site='sa')
 
 
+UP_SA = [('isha', 'ईशोपनिषत्'), ('mandukya', 'माण्डुक्योपनिषत्'), ('mundaka', 'मुण्डकोपनिषद्')]
+UP_SA += [('katha%d' % (3 * a + v + 1), 'कठोपनिषत्/%s/%s' % (adh, val))
+          for a, adh in enumerate(('प्रथमोध्यायः', 'द्वितीयोध्यायः'))
+          for v, val in enumerate(('प्रथमवल्ली', 'द्वितीयवल्ली', 'तृतीयवल्ली'))]
+UP_SA += [('shvet%d' % (n + 1), 'श्वेताश्वतरोपनिषत्/' + a) for n, a in enumerate((
+    'प्रथमः अध्यायः', 'द्वितीयः अध्यायः', 'तृतीयः अध्यायः', 'चतुर्थः अध्यायः', 'पञ्चमः अध्यायः', 'षष्ठः अध्यायः'))]
+# Hume's translation (1921), two scans on the Internet Archive: their OCR texts are compared
+HUME = ['thirteenprincipa00hume', 'thirteenprincip00humegoog']
+
+
+def upanishads():
+    for key, page in UP_SA:
+        wikisource(os.path.join(CACHE, 'up', 'sa_%s.json' % key), page, site='sa')
+    for ident in HUME:
+        path = os.path.join(CACHE, 'hume', ident + '.txt')
+        if not os.path.exists(path):
+            save(path, get(f'https://archive.org/download/{ident}/{ident}_djvu.txt'))
+
+
 def dcs():
     tree = None
     nfc = lambda p: unicodedata.normalize('NFC', p)              # GitHub may give either form
@@ -80,6 +104,12 @@ def dcs():
                for n in range(1, 5)]
     wanted += [(os.path.join(CACHE, 'av', 'av%02d.conllu' % n), '/Aṣṭāvakragīta/Aṣṭāvakragīta-%04d-Aṣṭāvakragīta, %d-'
                 % (n - 1, n)) for n in range(1, 21)]
+    wanted += [(os.path.join(CACHE, 'up', 'katha%d.conllu' % n), '/Kaṭhopaniṣad-%04d-KaṭhUp, %d-' % (n - 1, n))
+               for n in range(1, 7)]
+    wanted += [(os.path.join(CACHE, 'up', 'mundaka%d%d.conllu' % (m, k)), '/Muṇḍakopaniṣad-%04d-MuṇḍU, %d, %d-'
+                % (2 * m + k - 3, m, k)) for m in range(1, 4) for k in (1, 2)]
+    wanted += [(os.path.join(CACHE, 'up', 'shvet%d.conllu' % n), '/Śvetāśvataropaniṣad-%04d-ŚvetU, %d-' % (n - 1, n))
+               for n in range(1, 7)]
     for path, key in wanted:
         if os.path.exists(path):
             continue
@@ -106,6 +136,7 @@ if __name__ == '__main__':
     print('Besant (Wikisource)'); besant()
     print('Vivekananda (Wikisource)'); vivekananda()
     print('Ashtavakra Gita (Wikisource)'); ashtavakra()
+    print('Upanishads (Sanskrit Wikisource, Hume on the Internet Archive)'); upanishads()
     print('Digital Corpus of Sanskrit'); dcs()
     print('Tiro Devanagari'); fonts()
     print('done:', CACHE)

@@ -1,147 +1,0 @@
-V	bg	2.12		Nor at any time verily was I not, nor thou, nor these princes of men, nor verily shall we ever cease to be, hereafter.		नत्वेवाहंजातुनासंनत्वंनेमेजनाधिपाः~।नचैवनभविष्यामःसर्वेवयमतःपरम्~॥ १२ ॥	15
-T	न	नnot	न1not0
-T	त्वेवाहं	तुbutएवindeedअहम्I	तु1now23एव1indeed4अहम्21I2
-T	जातु	जातुever	जातु3ever596
-T	नासं	नnotआसम्I was	न1not0आसम्296exist12
-T	न	नnot	न1not0
-T	त्वं	त्वम्you	त्वम्21you9
-T	नेमे	नnotइमेthese	न1not0इमे31this16
-T	जनाधिपाः	जनाधिपाःkings	जनाधिपाः20king2637
-T	न	नnot	न1not0
-T	चैव	चandएवindeed	च4and1एव1indeed4
-T	न	नnot	न1not0
-T	भविष्यामः	भविष्यामःwe will be	भविष्यामः295exist20
-T	सर्वे	सर्वेall	सर्वे31all(a)24
-T	वयमतः	वयम्weअतःhence	वयम्190I2अतः3now268
-T	परम्	परम्beyond	परम्3subsequently1698
-V	bg	2.13		As the dweller in the body experienceth in the body childhood, youth, old age, so passeth he on to another body; the steadfast one grieveth not thereat.		देहिनोऽस्मिन्यथादेहेकौमारंयौवनंजरा~।तथादेहान्तरप्राप्तिर्धीरस्तत्रनमुह्यति~॥ १३ ॥	9
-T	देहिनोऽस्मिन्यथा	देहिनःof embodied oneअस्मिन्in thisयथाas	देहिनः32man222अस्मिन्136this16यथा1as49
-T	देहे	देहेin body	देहे27body65
-T	कौमारं	कौमारम्childhood	कौमारम्5childhood2562
-T	यौवनं	यौवनम्youth	यौवनम्5youth3060
-T	जरा	जराold age	जरा12old age634
-T	तथा	तथाlikewise	तथा3so25
-T	देहान्तरप्राप्तिर्धीरस्तत्र	देह-अन्तर-प्राप्तिःbody-inner-adventधीरःwiseतत्रthere	देह0610अन्तर8597प्राप्तिः122954धीरः666तत्र380
-T	न	नnot	न1not0
-T	मुह्यति	मुह्यतिis deluded	मुह्यति7err83
-V	bg	2.14		The contacts of matter, O son of Kuntî, giving cold and heat, pleasure and pain, they come and go, impermanent; endure them bravely, O Bhârata.		मात्रास्पर्शास्तुकौन्तेयशीतोष्णसुखदुःखदाः~।आगमापायिनोऽनित्यास्तांस्तितिक्षस्वभारत~॥ १४ ॥	5
-T	मात्रास्पर्शास्तु	मात्रा-स्पर्शाःmeasure-contactsतुbut	मात्रा01888स्पर्शाः20contact767तु1but23
-T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेय16Arjuna90
-T	शीतोष्णसुखदुःखदाः	शीत-उष्ण-सुख-दुःख-दाःcold-heat-happiness-pain-causing	शीत0coldness799उष्ण0hotness814सुख0joy150दुःख0suffering101दाः28causing1362
-T	आगमापायिनोऽनित्यास्तांस्तितिक्षस्व	आगम-अपायिनःcoming-vanishingअनित्याःnot everlastingतान्themतितिक्षस्वbear!	आगम0arrival1716अपायिनः28vanishing2265अनित्याः28854तान्683तितिक्षस्व262664
-T	भारत	भारतO Bharata	भारत16Bhârata99
-V	bg	2.15		The man whom these torment not, O chief of men, balanced in pain and pleasure, steadfast, he is fitted for immortality.		यंहिनव्यथयन्त्येतेपुरुषंपुरुषर्षभ~।समदुःखसुखंधीरंसोऽमृतत्वायकल्पते~॥ १५ ॥	10
-T	यं	यम्whom	यम्46who5
-T	हि	हिfor	हि1because21
-T	न	नnot	न1not0
-T	व्यथयन्त्येते	व्यथयन्तिafflictएतेthese	व्यथयन्ति25afflict3214एते31he,she,it (pers. pron.)22
-T	पुरुषं	पुरुषम्person	पुरुषम्9man81
-T	पुरुषर्षभ	पुरुष-ऋषभO best of men	पुरुष0man259ऋषभ16best302
-T	समदुःखसुखं	सम-दुःख-सुखम्equal-pain-happiness	सम13equal123दुःख0pain101सुखम्9pleasure53
-T	धीरं	धीरम्wise	धीरम्33composed66
-T	सोऽमृतत्वाय	सःheअमृत-त्वायfor immortalness	सः10he,she,it (pers. pron.)3अमृत8immortal1927त्वाय122state38
-T	कल्पते	कल्पतेis fitting	कल्पते7befit430
-V	bg	2.16		The unreal hath no being; the real never ceaseth to be; the truth about both hath been perceived by the seers of the essence of things.	Tattva.	नासतोविद्यतेभावोनाभावोविद्यतेसतः~।उभयोरपिदृष्टोऽन्तस्त्वनयोस्तत्त्वदर्शिभिः~॥ १६ ॥	8
-T	नासतो	नnotअसतःunreal	न1not0असतः128nonexistent2360
-T	विद्यते	विद्यतेis known	विद्यते37detect158
-T	भावो	भावःstate	भावः2being54
-T	नाभावो	नnotअभावःnonexistence	न1not0अभावः2nonexistence203
-T	विद्यते	विद्यतेis known	विद्यते37detect158
-T	सतः	सतःbeing	सतः278exist12
-T	उभयोरपि	उभयोःbothअपिalso	उभयोः229both(a)428अपि1surely6
-T	दृष्टोऽन्तस्त्वनयोस्तत्त्वदर्शिभिः	दृष्टःseenअन्तःendतुbutअनयोःof theseतत्त्व-दर्शिभिःtruth-seer	दृष्टः15see18अन्तः2end133तु1now23अनयोः188this16तत्त्व0truth183दर्शिभिः92conversant(p)534
-V	bg	2.17		Know That to be indestructible by whom all this is pervaded. Nor can any work the destruction of that imperishable One.		अविनाशितुतद्विद्धियेनसर्वमिदंततम्~।विनाशमव्ययस्यास्यनकश्चित्कर्तुमर्हति~॥ १७ ॥	9
-T	अविनाशि	अविनाशिnot perishing	अ34not15विनाशि301509
-T	तु	तुbut	तु1now23
-T	तद्विद्धि	तत्thatविद्धिknow!	तत्24this3विद्धि26know26
-T	येन	येनby which	येन102which5
-T	सर्वमिदं	सर्वम्allइदम्this	सर्वम्17all(a)24इदम्17this28
-T	ततम्	ततम्pervaded	ततम्29expand530
-T	विनाशमव्ययस्यास्य	विनाशम्destructionअव्ययस्यimperishableअस्यof this	विनाशम्9destruction738अव्ययस्य128imperishable94अस्य101this16
-T	न	नnot	न1not0
-T	कश्चित्कर्तुमर्हति	कश्चित्someoneकर्तुम्to doअर्हतिought	कश्चित्10any(a)200कर्तुम्57cause13अर्हति7can218
-V	bg	2.18		These bodies of the embodied One, who is eternal, indestructible and immeasurable, are known as finite. Therefore fight, O Bhârata.		अन्तवन्तइमेदेहानित्यस्योक्ताःशरीरिणः~।अनाशिनोऽप्रमेयस्यतस्माद्युध्यस्वभारत~॥ १८ ॥	8
-T	अन्तवन्त	अन्तवन्तःperishable	अन्तवन्तः28perishable1238
-T	इमे	इमेthese	इमे31this16
-T	देहा	देहाःbodies	देहाः20body65
-T	नित्यस्योक्ताः	नित्यस्यeternalउक्ताःsaid	नित्यस्य49everlasting326उक्ताः48say11
-T	शरीरिणः	शरीरिणःof man	शरीरिणः32man3238
-T	अनाशिनोऽप्रमेयस्य	अनाशिनःnot perishingअप्रमेयस्यnot to be measured	अ34not15नाशिनः492755अ34not15प्रमेयस्य236705
-T	तस्माद्युध्यस्व	तस्मात्thereforeयुध्यस्वfight!	तस्मात्3therefore77युध्यस्व26fight337
-T	भारत	भारतO Bharata	भारत16Bhârata99
-V	bg	2.19		He who regardeth this as a slayer, and he who thinketh he is slain, both of them are ignorant. He slayeth not, nor is he slain.	The dweller in the body.	यएनंवेत्तिहन्तारंयश्चैनंमन्यतेहतम्~।उभौतौनविजानीतोनायंहन्तिनहन्यते~॥ १९ ॥	15
-T	य	यःwho	यः10who5
-T	एनं	एनम्him	एनम्46this91
-T	वेत्ति	वेत्तिknows	वेत्ति7know26
-T	हन्तारं	हन्तारम्killer	हन्तारम्33killer3429
-T	यश्चैनं	यःwhoचandएनम्him	यः10who5च4and1एनम्46this91
-T	मन्यते	मन्यतेthinks	मन्यते7think of68
-T	हतम्	हतम्slain	हतम्72kill84
-T	उभौ	उभौboth	उभौ161both(a)659
-T	तौ	तौthey	तौ161he,she,it (pers. pron.)3
-T	न	नnot	न1not0
-T	विजानीतो	विजानीतःunderstand	विजानीतः221know213
-T	नायं	नnotअयम्this	न1not0अयम्10this16
-T	हन्ति	हन्तिslays	हन्ति7kill84
-T	न	नnot	न1not0
-T	हन्यते	हन्यतेis slain	हन्यते37kill84
-V	bg	2.20		He is not born, nor doth he die; nor having been, ceaseth he any more to be; unborn, perpetual, eternal and ancient, he is not slain when the body is slaughtered.		नजायतेम्रियतेवाकदाचिन्नायंभूत्वाभवितावानभूयः~।अजोनित्यःशाश्वतोऽयंपुराणोनहन्यतेहन्यमानेशरीरे~॥ २० ॥	18
-T	न	नnot	न1not0
-T	जायते	जायतेis born	जायते7be born143
-T	म्रियते	म्रियतेdies	म्रियते37die723
-T	वा	वाor	वा4or14
-T	कदाचिन्नायं	कदाचित्everनnotअयम्this	कदाचित्3ever1303न1not0अयम्10this16
-T	भूत्वा	भूत्वाhaving been	भूत्वा14exist20
-T	भविता	भविताwill be	भविता103exist20
-T	वा	वाor	वा4or14
-T	न	नnot	न1not0
-T	भूयः	भूयःagain	भूयः3again212
-T	अजो	अजःunborn	अजः6unborn498
-T	नित्यः	नित्यःeternal	नित्यः6changeless326
-T	शाश्वतोऽयं	शाश्वतःeverlastingअयम्this	शाश्वतः6everlasting342अयम्10this16
-T	पुराणो	पुराणःancient	पुराणः6old698
-T	न	नnot	न1not0
-T	हन्यते	हन्यतेis slain	हन्यते37kill84
-T	हन्यमाने	हन्यमानेbeing slain	हन्यमाने158destroy84
-T	शरीरे	शरीरेin body	शरीरे27body177
-V	bg	2.21		Who knoweth him indestructible, perpetual, unborn, undiminishing, how can that man slay, O Pârtha, or cause to be slain?		वेदाऽविनाशिनंनित्यंयएनमजमव्ययम्~।कथंसपुरुषःपार्थकंघातयतिहन्तिकम्~॥ २१ ॥	12
-T	वेदाऽविनाशिनं	वेदाऽविनाशिनं	
-T	नित्यं	नित्यम्eternal	नित्यम्33continuous326
-T	य	येwho	ये31who5
-T	एनमजमव्ययम्	एनमजमव्ययम्	
-T	कथं	कथम्how	कथम्3how124
-T	स	सhe	स10this3
-T	पुरुषः	पुरुषःperson	पुरुषः2man81
-T	पार्थ	पार्थO son of Pritha	पार्थ16Arjuna52
-T	कं	कम्whom	कम्46who27
-T	घातयति	घातयतिkills	घातयति7kill2607
-T	हन्ति	हन्तिslays	हन्ति7kill84
-T	कम्	कम्whom	कम्46who27
-V	bg	2.22		As a man, casting off worn-out garments, taketh new ones, so the dweller in the body, casting off worn-out bodies, entereth into others that are new.		वासांसिजीर्णानियथाविहायनवानिगृह्णातिनरोऽपराणि~।तथाशरीराणिविहायजीर्णान्यन्यानिसंयातिनवानिदेही~॥ २२ ॥	14
-T	वासांसि	वासांसिgarments	वासांसि55garment3113
-T	जीर्णानि	जीर्णानिold	जीर्णानि98old1350
-T	यथा	यथाas	यथा1as49
-T	विहाय	विहायhaving abandoned	विहाय14take off253
-T	नवानि	नवानिnew	नवानि98new1387
-T	गृह्णाति	गृह्णातिgrasps	गृह्णाति7take188
-T	नरोऽपराणि	नरःmanअपराणिother	नरः2man224अपराणि95other168
-T	तथा	तथाlikewise	तथा3so25
-T	शरीराणि	शरीराणिbodies	शरीराणि55body177
-T	विहाय	विहायhaving abandoned	विहाय14take off253
-T	जीर्णान्यन्यानि	जीर्णानिoldअन्यानिothers	जीर्णानि98old1350अन्यानि95other50
-T	संयाति	संयातिgoes	संयाति7go1559
-T	नवानि	नवानिnew	नवानि98new1387
-T	देही	देहीembodied one	देही2man222
-V	bg	2.23		Weapons cleave him not, nor fire burneth him, nor waters wet him, nor wind drieth him away.		नैनंछिन्दन्तिशस्त्राणिनैनंदहतिपावकः~।नचैनंक्लेदयन्त्यापोनशोषयतिमारुतः~॥ २३ ॥	12
-T	नैनं	नnotएनम्him	न1not0एनम्46this91
-T	छिन्दन्ति	छिन्दन्तिcut	छिन्दन्ति25cut276
-T	शस्त्राणि	शस्त्राणिweapons	शस्त्राणि50weapon1545
-T	नैनं	नnotएनम्him	न1not0एनम्46this91
-T	दहति	दहतिburns	दहति7burn921
-T	पावकः	पावकःfire	पावकः2fire950
-T	न	नnot	न1not0
-T	चैनं	चandएनम्him	च4and1एनम्46this91
-T	क्लेदयन्त्यापो	क्लेदयन्तिmoistenआपःwaters	क्लेदयन्ति25moisten2568आपः69water647
-T	न	नnot	न1not0
-T	शोषयति	शोषयतिdries	शोषयति7dry3253
-T	मारुतः	मारुतःwind	मारुतः2wind3025

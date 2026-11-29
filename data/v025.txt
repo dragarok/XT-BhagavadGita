@@ -1,131 +1,0 @@
-V	bg	7.14		This divine illusion of Mine, caused by the qualities, is hard to pierce; they who come to Me, they cross over this illusion.	Mâyâ.Gunas.Mâyâ.	दैवीह्येषागुणमयीमममायादुरत्यया~।मामेवयेप्रपद्यन्तेमायामेतांतरन्तिते~॥ १४ ॥	12
-T	दैवी	दैवीdivine	दैवी56divine322
-T	ह्येषा	हिforएषाthis	हि1because21एषा63this22
-T	गुणमयी	गुण-मयीquality-made of	गुण0guna109मयी56consisting of289
-T	मम	ममmy	मम23I2
-T	माया	मायाillusion	माया12Mâyâ479
-T	दुरत्यया	दुरत्ययाimpassable	दुरत्यया56impassable2693
-T	मामेव	माम्meएवindeed	माम्38I2एव1indeed4
-T	ये	येwho	ये31who5
-T	प्रपद्यन्ते	प्रपद्यन्तेtake refuge in	प्रपद्यन्ते25arrive378
-T	मायामेतां	मायाम्illusionएताम्this	मायाम्36Mâyâ720एताम्74this22
-T	तरन्ति	तरन्तिovercome	तरन्ति25overcome1358
-T	ते	तेthey	ते31he,she,it (pers. pron.)3
-V	bg	7.15		The evil-doing, the deluded, the vilest men, they come not to Me, they whose wisdom is destroyed by illusion, who have embraced the nature of demons.	Mâyâ.Asuras, the opponents of the Suras or gods.	नमांदुष्कृतिनोमूढाःप्रपद्यन्तेनराधमाः~।माययाऽपहृतज्ञानाआसुरंभावमाश्रिताः~॥१५॥	10
-T	न	नnot	न1not0
-T	मां	माम्me	माम्38I2
-T	दुष्कृतिनो	दुष्कृतिनःwicked	दुष्कृतिनः28wicked2711
-T	मूढाः	मूढाःdeluded	मूढाः48confuse83
-T	प्रपद्यन्ते	प्रपद्यन्तेtake refuge in	प्रपद्यन्ते25arrive378
-T	नराधमाः	नर-अधमाःman-lowest	नर0man591अधमाः28worst851
-T	माययाऽपहृतज्ञाना	माययाwith illusionअपहृत-ज्ञानाःtaken away-knowledge	मायया54Mâyâ720अपहृत19take away1241ज्ञानाः20knowledge29
-T	आसुरं	आसुरम्demonic	आसुरम्33âsura310
-T	भावमाश्रिताः	भावम्stateआश्रिताःresorted to	भावम्9disposition54आश्रिताः48reach242
-T	१५॥	१५॥	
-V	bg	7.16		Fourfold in division are the righteous ones who worship me, O Arjuna; the suffering, the seeker for knowledge, the self-interested and the wise, O Lord of the Bhâratas.		चतुर्विधाभजन्तेमांजनाःसुकृतिनोऽर्जुन~।आर्तोजिज्ञासुरर्थार्थीज्ञानीचभरतर्षभ~॥ १६ ॥	10
-T	चतुर्विधा	चतुर्विधाःfourfold	चतुर्विधाः28quadruple905
-T	भजन्ते	भजन्तेworship	भजन्ते25worship172
-T	मां	माम्me	माम्38I2
-T	जनाः	जनाःpeople	जनाः20people137
-T	सुकृतिनोऽर्जुन	सुकृतिनःgoodअर्जुनO Arjuna	सुकृतिनः28good3386अर्जुन16Arjuna93
-T	आर्तो	आर्तःafflicted	आर्तः6afflicted2408
-T	जिज्ञासुरर्थार्थी	जिज्ञासुःinquisitiveअर्थ-अर्थीpurpose-desirous	जिज्ञासुः6inquisitive908अर्थ0purpose115अर्थी6desirous1253
-T	ज्ञानी	ज्ञानीwise	ज्ञानी6wise320
-T	च	चand	च4and1
-T	भरतर्षभ	भरत-ऋषभO best of the Bharatas	भरत0Bhârata262ऋषभ16best302
-V	bg	7.17		Of these the wise, constantly harmonised, worshipping the One, is the best; I am supremely dear to the wise, and he is dear to Me.		तेषांज्ञानीनित्ययुक्तएकभक्तिर्विशिष्यते~।प्रियोहिज्ञानिनोऽत्यर्थमहंसचममप्रियः~॥ १७ ॥	11
-T	तेषां	तेषाम्their	तेषाम्80this3
-T	ज्ञानी	ज्ञानीwise	ज्ञानी6wise320
-T	नित्ययुक्त	नित्य-युक्तःeternal-harmonized	नित्य8continuous162युक्तः15to practice Yoga37
-T	एकभक्तिर्विशिष्यते	एक-भक्तिःone-devotionविशिष्यतेis excelled	एक90single(a)199भक्तिः2Bhakti227विशिष्यते37excel465
-T	प्रियो	प्रियःdear	प्रियः6dear127
-T	हि	हिfor	हि1because21
-T	ज्ञानिनोऽत्यर्थमहं	ज्ञानिनःwiseअत्यर्थम्veryअहम्I	ज्ञानिनः49wise320अत्यर्थम्3very1096अहम्21I2
-T	स	सhe	स10he,she,it (pers. pron.)3
-T	च	चand	च4and1
-T	मम	ममmy	मम23I2
-T	प्रियः	प्रियःdear	प्रियः6dear127
-V	bg	7.18		Noble are all these, but I hold the wise as verily Myself; he, Self united, is fixed on Me, the highest Path.		उदाराःसर्वएवैतेज्ञानीत्वात्मैवमेमतम्~।आस्थितःसहियुक्तात्मामामेवानुत्तमांगतिम्~॥ १८ ॥	13
-T	उदाराः	उदाराःeminent	उदाराः28eminent886
-T	सर्व	सर्वेall	सर्वे31all(a)24
-T	एवैते	एवindeedएतेthese	एव1indeed4एते31he,she,it (pers. pron.)22
-T	ज्ञानी	ज्ञानीwise	ज्ञानी6wise320
-T	त्वात्मैव	तुbutआत्माselfएवindeed	तु1but23आत्मा2self7एव1indeed4
-T	मे	मेmy	मे23I2
-T	मतम्	मतम्thought	मतम्29think of68
-T	आस्थितः	आस्थितःresorted to	आस्थितः15reach135
-T	स	सhe	स10he,she,it (pers. pron.)3
-T	हि	हिfor	हि1because21
-T	युक्तात्मा	युक्त-आत्माharmonized-self	युक्त19to practice Yoga37आत्मा2self7
-T	मामेवानुत्तमां	माम्meएवindeedअनुत्तमाम्best	माम्38I2एव1indeed4अनुत्तमाम्79best855
-T	गतिम्	गतिम्goal	गतिम्36way117
-V	bg	7.19		At the close of many births the man full of wisdom cometh unto Me; "Vâsudeva is all." saith he, the Mahâtmâ, very difficult to find.	A name of Shrî Krishna, as the son of Vasudeva.	बहूनांजन्मनामन्तेज्ञानवान्मांप्रपद्यते~।वासुदेवःसर्वमितिसमहात्मासुदुर्लभः~॥ १९ ॥	9
-T	बहूनां	बहूनाम्many	बहूनाम्197many225
-T	जन्मनामन्ते	जन्मनाम्of birthsअन्तेin end	जन्मनाम्62reincarnation96अन्ते22end133
-T	ज्ञानवान्मां	ज्ञानवान्wiseमाम्me	ज्ञानवान्6wise677माम्38I2
-T	प्रपद्यते	प्रपद्यतेtakes refuge in	प्रपद्यते7arrive378
-T	वासुदेवः	वासुदेवःVasudeva	वासुदेवः2Krishna734
-T	सर्वमिति	सर्वम्allइतिthus	सर्वम्17all(a)24इति1so17
-T	स	सhe	स10this3
-T	महात्मा	महात्माgreat-souled	महात्मा6noble248
-T	सुदुर्लभः	सुwellदुर्लभःhard to find	सु3very130दुर्लभः6scarce922
-V	bg	7.20		They whose wisdom hath been rent away by desires go forth to other Shining Ones, resorting to various external observances, according to their own natures.		कामैस्तैस्तैर्हृतज्ञानाःप्रपद्यन्तेऽन्यदेवताः~।तंतंनियममास्थायप्रकृत्यानियताःस्वया~॥ २० ॥	8
-T	कामैस्तैस्तैर्हृतज्ञानाः	कामैःwith desiresतैःby themतैःby themहृत-ज्ञानाःcarried away-knowledge	कामैः70desire92तैः108this3तैः108this3हृत19remove771ज्ञानाः20knowledge29
-T	प्रपद्यन्तेऽन्यदेवताः	प्रपद्यन्तेtake refuge inअन्य-देवताःother-deities	प्रपद्यन्ते25approach378अन्य13other217देवताः99deity535
-T	तं	तम्him	तम्46this3
-T	तं	तम्him	तम्46this3
-T	नियममास्थाय	नियमम्niyamaआस्थायhaving resorted to	नियमम्9niyama686आस्थाय14practice135
-T	प्रकृत्या	प्रकृत्याwith nature	प्रकृत्या54disposition78
-T	नियताः	नियताःcontrolled	नियताः48control209
-T	स्वया	स्वयाown	स्वया195own(a)257
-V	bg	7.21		Any devotee who seeketh to worship with faith any such aspect, I verily bestow the unswerving faith of that man.		योयोयांयांतनुंभक्तःश्रद्धयाऽर्चितुमिच्छति~।तस्यतस्याचलांश्रद्धांतामेवविदधाम्यहम्~॥ २१ ॥	12
-T	यो	यःwho	यः10who5
-T	यो	यःwho	यः10who5
-T	यां	याम्whom	याम्74which5
-T	यां	याम्whom	याम्74which5
-T	तनुं	तनुम्body	तनुम्36body1355
-T	भक्तः	भक्तःdevotee	भक्तः2Bhakta155
-T	श्रद्धयाऽर्चितुमिच्छति	श्रद्धयाwith faithअर्चितुम्to worshipइच्छतिdesires	श्रद्धया54faith295अर्चितुम्57worship2311इच्छति7desire88
-T	तस्य	तस्यhis	तस्य45this3
-T	तस्याचलां	तस्यhisअचलाम्unmoving	तस्य45this3अचलाम्79immovable421
-T	श्रद्धां	श्रद्धाम्faith	श्रद्धाम्36faith295
-T	तामेव	ताम्herएवindeed	ताम्74this3एव1indeed4
-T	विदधाम्यहम्	विदधामिI ordainअहम्I	विदधामि39cause464अहम्212
-V	bg	7.22		He endowed with that faith, seeketh the worship of such a one, and from him he obtaineth his desires, I verily decreeing the benefits;		सतयाश्रद्धयायुक्तस्तस्याराधनमीहते~।लभतेचततःकामान्मयैवविहितान्हितान्~॥ २२ ॥	10
-T	स	सhe	स10he,she,it (pers. pron.)3
-T	तया	तयाby her	तया97this3
-T	श्रद्धया	श्रद्धयाwith faith	श्रद्धया54faith295
-T	युक्तस्तस्याराधनमीहते	युक्तःharmonizedतस्याःherराधनम्placationईहतेaims	युक्तः15endow37तस्याः285this3राधनम्11placation3071ईहते7aim883
-T	लभते	लभतेobtains	लभते7get121
-T	च	चand	च4and1
-T	ततः	ततःthen	ततः3then46
-T	कामान्मयैव	कामान्desiresमयाby meएवindeed	कामान्42desire92मया71I2एव1indeed4
-T	विहितान्हि	विहितान्ordainedहिfor	विहितान्107grant464हि1because21
-T	तान्	तान्them	तान्68this3
-V	bg	7.23		Finite indeed the fruit that belongeth to those who are of small intelligence. To the Shining Ones go the worshippers of the Shining Ones, but my devotees come unto Me.		अन्तवत्तुफलंतेषांतद्भवत्यल्पमेधसाम्~।देवान्देवयजोयान्तिमद्भक्तायान्तिमामपि~॥ २३ ॥	9
-T	अन्तवत्तु	अन्तवत्perishableतुbut	अन्तवत्18limited1836तु1but23
-T	फलं	फलम्fruit	फलम्5fruit82
-T	तेषां	तेषाम्their	तेषाम्80this3
-T	तद्भवत्यल्पमेधसाम्	तत्thatभवतिisअल्प-मेधसाम्of small-intelligences	तत्17this3भवति7be20अल्प8low2022मेधसाम्47intelligence3038
-T	देवान्देवयजो	देवान्godsदेव-यजःgod-sacrifice	देवान्42Deva171देव0Deva233यजः28sacrificing3047
-T	यान्ति	यान्तिgo	यान्ति25go79
-T	मद्भक्ता	मद्-भक्ताःmy-devotees	मत्13I2भक्ताः20Bhakta155
-T	यान्ति	यान्तिgo	यान्ति25go79
-T	मामपि	माम्meअपिalso	माम्38I2अपि1surely6
-V	bg	7.24		Those devoid of Reason think of Me, the unmanifest, as having manifestation, knowing not My supreme nature, imperishable, most excellent.	Buddhi.	अव्यक्तंव्यक्तिमापन्नंमन्यन्तेमामबुद्धयः~।परंभावमजानन्तोममाव्ययमनुत्तमम्~॥ २४ ॥	7
-T	अव्यक्तं	अव्यक्तम्unmanifest	अव्यक्तम्11Prakriti506
-T	व्यक्तिमापन्नं	व्यक्तिम्manifestationआपन्नम्entered	व्यक्तिम्36manifestation1020आपन्नम्81enter (a state)877
-T	मन्यन्ते	मन्यन्तेthink	मन्यन्ते25think of68
-T	मामबुद्धयः	माम्meअबुद्धयःignorant	माम्38I2अबुद्धयः28ignorant2279
-T	परं	परम्supreme	परम्46highest30
-T	भावमजानन्तो	भावम्stateअजानन्तःnot knowing	भावम्954अ34not15जानन्तः8234
-T	ममाव्ययमनुत्तमम्	ममmyअव्ययम्imperishableअनुत्तमम्unexcelled	मम23I2अव्ययम्33imperishable94अनुत्तमम्33unexcelled855
-V	bg	7.25		Nor am I of all discovered, enveloped in My creation-illusion. This deluded world knoweth Me not, the unborn, the imperishable.	Yoga-Maya, the creative power of Yoga, all things being the thought-forms of the One.	नाहंप्रकाशःसर्वस्ययोगमायासमावृतः~।मूढोऽयंनाभिजानातिलोकोमामजमव्ययम्~॥ २५ ॥	8
-T	नाहं	नnotअहम्I	न1not0अहम्21I2
-T	प्रकाशः	प्रकाशःlight	प्रकाशः6visible2890
-T	सर्वस्य	सर्वस्यall	सर्वस्य101all(a)24
-T	योगमायासमावृतः	योग-माया-समावृतःyoga-illusion-covered	योग0yoga70माया0Mâyâ479समावृतः15cover1575
-T	मूढोऽयं	मूढःdeludedअयम्this	मूढः15confuse83अयम्10this16
-T	नाभिजानाति	नnotअभिजानातिknows	न1not0अभिजानाति7know503
-T	लोको	लोकःworld	लोकः2world51
-T	मामजमव्ययम्	माम्meअजम्unbornअव्ययम्imperishable	माम्38I2अजम्33unborn498अव्ययम्33imperishable94

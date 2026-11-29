@@ -1,121 +1,0 @@
-V	bg	6.10		Let the Yogî constantly engage himself in yoga, remaining in a secret place by himself, with thought and self subdued, free from hope and greed.		योगीयुञ्जीतसततमात्मानंरहसिस्थितः~।एकाकीयतचित्तात्मानिराशीरपरिग्रहः~॥ १० ॥	8
-T	योगी	योगीyogi	योगी248
-T	युञ्जीत	युञ्जीतshould harmonize	युञ्जीत5337
-T	सततमात्मानं	सततम्alwaysआत्मानम्self	सततम्3110आत्मानम्97
-T	रहसि	रहसिin lonely	रहसि273065
-T	स्थितः	स्थितःstood	स्थितः1539
-T	एकाकी	एकाकीalone	एकाकी61299
-T	यतचित्तात्मा	यत-चित्त-आत्माcontrolled-mind-self	यत19251चित्त0111आत्मा27
-T	निराशीरपरिग्रहः	निराशीःdesirelessअपरिग्रहःnot including	निराशीः6940अपरिग्रहः21240
-V	bg	6.11		In a pure place, established on a fixed seat of his own, neither very much raised nor very low, made of a cloth, a black antelope skin, and kusha grass, one over the other;		शुचौदेशेप्रतिष्ठाप्यस्थिरमासनमात्मनः~।नात्युच्छ्रितंनातिनीचंचेलाजिनकुशोत्तरम्~॥ ११ ॥	7
-T	शुचौ	शुचौpure	शुचौ109751
-T	देशे	देशेin place	देशे22437
-T	प्रतिष्ठाप्य	प्रतिष्ठाप्यhaving set up	प्रतिष्ठाप्य142911
-T	स्थिरमासनमात्मनः	स्थिरम्steadyआसनम्seatआत्मनःof self	स्थिरम्30579आसनम्11881आत्मनः327
-T	नात्युच्छ्रितं	नnotअतिveryउच्छ्रितम्raised	न10अति100265उच्छ्रितम्812441
-T	नातिनीचं	नnotअतिveryनीचम्low	न10अति100265नीचम्302816
-T	चेलाजिनकुशोत्तरम्	चैल-अजिन-कुश-उत्तरम्= cela-hairy skin of an antelope-grass-upper surface	चैल01614अजिन02065कुश01833उत्तरम्52445
-V	bg	6.12		There, having made the mind one-pointed, with thought and the functions of the senses subdued, steady on his seat, he should practise yoga for the purification of the self.	Manah.	तत्रैकाग्रंमनःकृत्वायतचित्तेन्द्रियक्रियः~।उपविश्यासनेयुञ्ज्याद्योगमात्मविशुद्धये~॥ १२ ॥	6
-T	तत्रैकाग्रं	तत्रthereएकाग्रम्one-pointed	तत्र380एकाग्रम्301300
-T	मनः	मनःmind	मनः1132
-T	कृत्वा	कृत्वाhaving done	कृत्वा1413
-T	यतचित्तेन्द्रियक्रियः	यत-चित्त-इन्द्रिय-क्रियःcontrolled-mind-sense-activity	यत19251चित्त0111इन्द्रिय0100क्रियः2369
-T	उपविश्यासने	उपविश्यhaving goneआसनेin seat	उपविश्य141296आसने27881
-T	युञ्ज्याद्योगमात्मविशुद्धये	युञ्ज्यात्should harmonizeयोगम्yogaआत्म-विशुद्धयेfor self-complete purification	युञ्ज्यात्5337योगम्936आत्म07विशुद्धये1303182
-V	bg	6.13		Holding the body, head and neck erect, immovably steady, looking fixedly at the point of the nose, with unseeing gaze,		समंकायशिरोग्रीवंधारयन्नचलंस्थिरः~।संप्रेक्ष्यनासिकाग्रंस्वंदिशश्चानवलोकयन्~॥ १३ ॥	8
-T	समं	समम्equal	समम्46113
-T	कायशिरोग्रीवं	काय-शिरः-ग्रीवम्body-head-neck	काय0237शिरः01024ग्रीवम्92604
-T	धारयन्नचलं	धारयन्holdingअचलम्unmoving	धारयन्40372अचलम्33421
-T	स्थिरः	स्थिरःsteady	स्थिरः6579
-T	संप्रेक्ष्य	सम्प्रेक्ष्यhaving looked well at	सम्प्रेक्ष्य143358
-T	नासिकाग्रं	नासिका-अग्रम्nose-tip	नासिका01657अग्रम्11639
-T	स्वं	स्वम्own	स्वम्30257
-T	दिशश्चानवलोकयन्	दिशःdirectionsचandअनवलोकयन्not looking at	दिशः99681च41अनवलोकयन्62202
-V	bg	6.14		The self serene, fearless, firm in the vow of the Brahmachâri, the mind controlled, thinking on Me, harmonised, let him sit aspiring after Me.	A Brahmachârî is a man who is keeping the vow of continence, a celibate.Manah.	प्रशान्तात्माविगतभीर्ब्रह्मचारिव्रतेस्थितः~।मनःसंयम्यमच्चित्तोयुक्तआसीतमत्परः~॥ १४ ॥	9
-T	प्रशान्तात्मा	प्रशान्त-आत्माbecome calm-self	प्रशान्त19711आत्मा27
-T	विगतभीर्ब्रह्मचारिव्रते	विगत-भीःgone away-fearब्रह्मचारि-व्रतेin young Brâhman before-vow	विगत19339भीः121469ब्रह्मचारि02971व्रते27341
-T	स्थितः	स्थितःstood	स्थितः1539
-T	मनः	मनःmind	मनः1132
-T	संयम्य	संयम्यhaving restrained	संयम्य14471
-T	मच्चित्तो	मद्-चित्तःmy-mind	मत्132चित्तः260
-T	युक्त	युक्तःharmonized	युक्तः1537
-T	आसीत	आसीतshould sit	आसीत53125
-T	मत्परः	मद्-परःmy-supreme	मत्132परः1030
-V	bg	6.15		The Yogî ever united thus with the Self, with the mind controlled, goeth to Peace, to the supreme Bliss that abideth in Me.	Manah.Nirvana.	युञ्जन्नेवंसदाऽऽत्मानंयोगीनियतमानसः~।शान्तिंनिर्वाणपरमांमत्संस्थामधिगच्छति~॥ १५ ॥	7
-T	युञ्जन्नेवं	युञ्जन्harmonizingएवम्thus	युञ्जन्4037एवम्340
-T	सदाऽऽत्मानं	सदाalwaysआत्मानम्self	सदा3196आत्मानम्97
-T	योगी	योगीyogi	योगी248
-T	नियतमानसः	नियत-मानसःcontrolled-mind	नियत19209मानसः2249
-T	शान्तिं	शान्तिम्peace	शान्तिम्36194
-T	निर्वाणपरमां	निर्वाण-परमाम्nirvana-supreme	निर्वाण01732परमाम्7998
-T	मत्संस्थामधिगच्छति	मद्-संस्थाम्my-stayingअधिगच्छतिattains	मत्132संस्थाम्363312अधिगच्छति7269
-V	bg	6.16		Verily yoga is not for him who eateth too much, nor who abstaineth to excess, nor who is too much addicted to sleep, nor even to wakefulness, O Arjuna.		नात्यश्नतस्तुयोगोऽस्तिनचैकान्तमनश्नतः~।नचातिस्वप्नशीलस्यजाग्रतोनैवचार्जुन~॥ १६ ॥	9
-T	नात्यश्नतस्तु	नnotअत्यश्नतःpreceding in eatingतुbut	न10अत्यश्नतः862178तु123
-T	योगोऽस्ति	योगःyogaअस्तिis	योगः236अस्ति712
-T	न	नnot	न10
-T	चैकान्तमनश्नतः	चandएकान्तम्?अनश्नतःnot attaining	च41एकान्तम्31047अन्34not15अश्नतः86270
-T	न	नnot	न10
-T	चातिस्वप्नशीलस्य	चandअतिveryस्वप्न-शीलस्यof dream-habit	च41अति100265स्वप्न0410शीलस्य321549
-T	जाग्रतो	जाग्रतःbeing awake	जाग्रतः86528
-T	नैव	नnotएवindeed	न10एव14
-T	चार्जुन	चandअर्जुनO Arjuna	च41अर्जुन1693
-V	bg	6.17		Yoga killeth out all pain for him who is regulated in eating and amusement, regulated in performing actions, regulated in sleeping and waking.		युक्ताहारविहारस्ययुक्तचेष्टस्यकर्मसु~।युक्तस्वप्नावबोधस्ययोगोभवतिदुःखहा~॥ १७ ॥	7
-T	युक्ताहारविहारस्य	युक्त-आहार-विहारस्यof harmonized-food-distribution	युक्त1937आहार02045विहारस्य323198
-T	युक्तचेष्टस्य	युक्त-चेष्टस्यof harmonized-moving any limb	युक्त82141चेष्टस्य321346
-T	कर्मसु	कर्मसुin actions	कर्मसु678
-T	युक्तस्वप्नावबोधस्य	युक्त-स्वप्न-अवबोधस्यof harmonized-dream-waking	युक्त1937स्वप्न0410अवबोधस्य322324
-T	योगो	योगःyoga	योगः236
-T	भवति	भवतिis	भवति720
-T	दुःखहा	दुःख-हाpain-slay	दुःख0101हा63428
-V	bg	6.18		When his subdued thought is fixed on the Self, free from longing after all desirable things, then it is said, "he is harmonised."		यदाविनियतंचित्तमात्मन्येवावतिष्ठते~।निःस्पृहःसर्वकामेभ्योयुक्तइत्युच्यतेतदा~॥ १८ ॥	8
-T	यदा	यदाwhen	यदा486
-T	विनियतं	विनियतम्restrained	विनियतम्291511
-T	चित्तमात्मन्येवावतिष्ठते	चित्तम्mindआत्मनिin selfएवindeedअवतिष्ठतेis situated	चित्तम्560आत्मनि227एव14अवतिष्ठते7153
-T	निःस्पृहः	निःस्पृहःfree from desire	निःस्पृहः6933
-T	सर्वकामेभ्यो	सर्व-कामेभ्यःfrom all-desires	सर्व1319कामेभ्यः13592
-T	युक्त	युक्तःharmonized	युक्तः1537
-T	इत्युच्यते	इतिthusउच्यतेis said	इति117उच्यते3711
-T	तदा	तदाthen	तदा385
-V	bg	6.19		As a lamp in a windless place flickereth not, to such is likened the Yogî of subdued thought, absorbed in the yoga of the Self.		यथादीपोनिवातस्थोनेङ्गतेसोपमास्मृता~।योगिनोयतचित्तस्ययुञ्जतोयोगमात्मनः~॥ १९ ॥	10
-T	यथा	यथाas	यथा149
-T	दीपो	दीपःlight	दीपः21365
-T	निवातस्थो	निवात-स्थःsheltered from the wind-abiding	निवात82013स्थः6104
-T	नेङ्गते	नnotइङ्गतेgoes	न10इङ्गते71284
-T	सोपमा	साsheउपमाcomparison	सा633उपमा121756
-T	स्मृता	स्मृताremembered	स्मृता85232
-T	योगिनो	योगिनःof yogi	योगिनः3248
-T	यतचित्तस्य	यत-चित्तस्यof controlled-mind	यत19251चित्तस्य3260
-T	युञ्जतो	युञ्जतःharmonizing	युञ्जतः8637
-T	योगमात्मनः	योगम्yogaआत्मनःof self	योगम्936आत्मनः327
-V	bg	6.20		That in which the mind finds rest, quieted by the practice of yoga: that in which he, seeing the Self by the Self, in the Self is satisfied;		यत्रोपरमतेचित्तंनिरुद्धंयोगसेवया~।यत्रचैवात्मनाऽऽत्मानंपश्यन्नात्मनितुष्यति~॥ २० ॥	8
-T	यत्रोपरमते	यत्रwhereउपरमतेceases	यत्र4151उपरमते7656
-T	चित्तं	चित्तम्mind	चित्तम्560
-T	निरुद्धं	निरुद्धम्held back	निरुद्धम्291406
-T	योगसेवया	योग-सेवयाwith yoga-going	योग070सेवया541592
-T	यत्र	यत्रwhere	यत्र4151
-T	चैवात्मनाऽऽत्मानं	चandएवindeedआत्मनाwith selfआत्मानम्self	च41एव14आत्मना447आत्मानम्97
-T	पश्यन्नात्मनि	पश्यन्seeingआत्मनिin self	पश्यन्4018आत्मनि227
-T	तुष्यति	तुष्यतिis pleased	तुष्यति7678
-V	bg	6.21		That in which he findeth the supreme delight which the Reason can grasp beyond the senses, wherein established he moveth not from the Reality;	Buddhi.	सुखमात्यन्तिकंयत्तद्बुद्धिग्राह्यमतीन्द्रियम्~।वेत्तियत्रनचैवाऽयंस्थितश्चलतितत्त्वतः~॥ २१ ॥	9
-T	सुखमात्यन्तिकं	सुखम्happinessआत्यन्तिकम्continual	सुखम्553आत्यन्तिकम्182390
-T	यत्तद्	यत्तद्	
-T	बुद्धिग्राह्यमतीन्द्रियम्	यत्whichतत्thatबुद्धि-ग्राह्यम्intellect-to be graspedअतीन्द्रियम्beyond the senses	यत्175तत्173बुद्धि0165ग्राह्यम्59188अतीन्द्रियम्182176
-T	वेत्ति	वेत्तिknows	वेत्ति726
-T	यत्र	यत्रwhere	यत्र4151
-T	न	नnot	न10
-T	चैवाऽयं	चandएवindeedअयम्this	च41एव14अयम्1016
-T	स्थितश्चलति	स्थितःstoodचलतिis moved	स्थितः1539चलति71343
-T	तत्त्वतः	तत्त्वतःfrom truth	तत्त्वतः43144
-V	bg	6.22		Which, having obtained, he thinketh there is no greater gain beyond it; wherein, established, he is not shaken even by heavy sorrow;		यंलब्ध्वाचापरंलाभंमन्यतेनाधिकंततः~।यस्मिन्स्थितोनदुःखेनगुरुणाऽपिविचाल्यते~॥ २२ ॥	12
-T	यं	यम्whom	यम्465
-T	लब्ध्वा	लब्ध्वाhaving obtained	लब्ध्वा14121
-T	चापरं	चandअपरम्other	च41अपरम्46168
-T	लाभं	लाभम्gain	लाभम्9727
-T	मन्यते	मन्यतेthinks	मन्यते768
-T	नाधिकं	नnotअधिकम्greater	न10अधिकम्33643
-T	ततः	ततःthen	ततः346
-T	यस्मिन्स्थितो	यस्मिन्in whomस्थितःstood	यस्मिन्1265स्थितः1539
-T	न	नnot	न10
-T	दुःखेन	दुःखेनwith pain	दुःखेन5297
-T	गुरुणाऽपि	गुरुणाelderअपिalso	गुरुणा962593अपि16
-T	विचाल्यते	विचाल्यतेis unsettled	विचाल्यते371002

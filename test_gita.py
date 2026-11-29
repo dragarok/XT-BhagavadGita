@@ -5,8 +5,11 @@ data section xtpack builds.
 
 The host is stood in for by stubs that behave like the device's:
 - ctx.package:open_text over the very files xtpack packs (with its banks.tsv), with seek;
-  SEEK_BROKEN makes seek fail, to check the read-from-the-top fallback, and every byte read is
-  counted (0.2 read up to 900 KB for one verse when seek failed: 15 s on the device);
+  SEEK_BROKEN makes seek fail, and every byte read is counted (the reader decrypts a package file
+  from the top: 0.2 read up to 900 KB for one verse, 15 s on the device);
+- ctx.storage (the app's folder on the SD card): whole files, plain names, at most 512 of them,
+  each byte read counted; STORAGE_FULL makes writes fail; ctx:set_tick and on_tick, which unpack
+  a book's bundle into storage the first time it is opened;
 - ctx.budget:extend is counted (the slow steps ask for more time);
 - every ctx call must be a method call, every frame starts with gg:clear, text goes at whole
   pixels; the draw commands of a screen are counted (the host draws about 1024).
@@ -61,6 +64,32 @@ function ctx.package.open_text(self, name, opts)
   function r.close(me) assert(me == r) end
   return r
 end
+-- storage: the harness keeps the files in store; whole files, plain names (no / or spaces), 512
+-- files at most, and a write checked up to 40 KB on the reader
+STORAGE_FULL, sbytes, sreads, swrites, tick_ms = false, 0, 0, 0, nil
+local function nfiles() local n = 0; for _ in pairs(store) do n = n + 1 end; return n end
+ctx.storage = {}
+function ctx.storage.read(self, name)
+  assert(self == ctx.storage, 'storage:read must be a method call')
+  local s = store[name]
+  if s == nil then return nil, 'not_found' end
+  sbytes, sreads = sbytes + #s, sreads + 1
+  return s
+end
+function ctx.storage.write(self, name, data)
+  assert(self == ctx.storage, 'storage:write must be a method call')
+  assert(type(name) == 'string' and not name:find('[/ ]') and #name > 0, 'storage names are plain: ' .. tostring(name))
+  assert(type(data) == 'string' and #data <= 40000, 'a storage file of ' .. #tostring(data) .. ' bytes')
+  if STORAGE_FULL then return nil, 'quota' end
+  if store[name] == nil and nfiles() >= 512 then return nil, 'quota' end
+  store[name] = data
+  swrites = swrites + 1
+  return true
+end
+function ctx.storage.list(self) local t = {}; for k in pairs(store) do t[#t + 1] = k end; table.sort(t); return t end
+function ctx.storage.remove(self, name) assert(self == ctx.storage); store[name] = nil; return true end
+function ctx.storage.exists(self, name) assert(self == ctx.storage); return store[name] ~= nil end
+function ctx.set_tick(self, ms) assert(self == ctx, 'set_tick must be a method call'); tick_ms = ms end
 ctx.budget = { extend = function(self) assert(self == ctx.budget, 'budget:extend must be a method call'); extends = extends + 1 end }
 ctx.fonts.size = function(self, n) assert(self == ctx.fonts); return ctx.fonts.medium end
 '''
@@ -102,6 +131,35 @@ def hold(g, x, y):
 
 def swipe(g, gesture):
     g.L.eval('function(gs) on_input(ctx, {type="pointer", phase="up", gesture=gs, x=240, y=400}) end')(gesture)
+
+
+def install(g):
+    """pump on_tick until the book being prepared is in storage: (ticks, most package bytes in a tick)"""
+    assert screen(g) == 'install', screen(g)
+    assert g.g.tick_ms and int(g.g.tick_ms) <= 100, g.g.tick_ms
+    ticks, worst = 0, 0
+    while g.api.inst() is not None:
+        g.L.execute('bytes_read = 0')
+        g.L.eval('function() on_tick(ctx) end')()
+        worst = max(worst, int(g.g.bytes_read))
+        ticks += 1
+        assert ticks < 400, 'the install never ends'
+        if ticks == 2:
+            t = draw(g)
+            assert any(x.startswith('Preparing the book: ') for x in t) and 'Cancel' in t, t
+    assert int(g.g.tick_ms) >= 10000, 'ticks slow down when the book is in'
+    return ticks, worst
+
+
+def ready(g, b):
+    """book b in storage (prepared through the library when it is not yet)"""
+    if g.api.D.books[b].ready:
+        return
+    back = screen(g)
+    g.api.with_book(b, g.L.eval('function() end'))
+    if g.api.inst() is not None:
+        install(g)
+    g.api.S.screen = back
 
 
 def page_items(g, kind=None):
@@ -202,17 +260,44 @@ def check_av_glosses():
         gloss.use_glossary(None)
 
 
+def bundle_files(blob):
+    """a bundle's files: name -> text"""
+    out, name, left, buf = {}, None, 0, []
+    for line in blob.split('\n')[:-1]:
+        if left == 0:
+            assert line.startswith('\x01'), line[:40]
+            name, n = line[1:].split('\t')
+            left, buf = int(n), []
+        else:
+            buf.append(line); left -= 1
+        if left == 0:
+            out[name] = '\n'.join(buf) + '\n'
+    assert left == 0
+    return out
+
+
 def check_data():
-    sizes = {n: len(b.encode('latin-1')) for n, b in BLOBS.items()}
-    verse_files = [n for n in sizes if n.startswith('v')]
-    lex_files = [n for n in sizes if n.startswith('x')]
-    assert len(sizes) <= 128 and len(verse_files) >= 90 and lex_files and 'gram.txt' in sizes, len(sizes)
-    assert max(sizes[n] for n in verse_files) <= 22_000, max(sizes[n] for n in verse_files)
-    assert max(sizes[n] for n in lex_files) <= 16_000, max(sizes[n] for n in lex_files)
-    return len(verse_files), max(sizes[n] for n in verse_files)
+    """the package: books.txt, about.txt and a bundle per book; a book's files are small"""
+    names = sorted(BLOBS)
+    packs = [n for n in names if n.startswith('pack-')]
+    assert set(names) == {'banks.tsv', 'books.txt', 'about.txt'} | set(packs), names
+    books = [l.split('\t') for l in BLOBS['books.txt'].split('\n') if l.startswith('B\t')]
+    assert [f[14] for f in books] == ['pack-%s.txt' % f[1] for f in books] and sorted(f[14] for f in books) == packs
+    vmax, nfiles = 0, 0
+    for f in books:
+        files = bundle_files(BLOBS[f[14]])
+        assert int(f[16]) == len(BLOBS[f[14]]), f[1]
+        assert all(len(t) <= 40_000 for t in files.values()), f[1]
+        verse = [len(t) for n, t in files.items() if '-v' in n]
+        vmax, nfiles = max(vmax, max(verse)), nfiles + len(files)
+        assert f[1] + '-head.txt' in files and f[1] + '-g.txt' in files, f[1]
+    assert nfiles < 480, nfiles                   # storage holds 512 files, config.txt among them
+    return nfiles, vmax
 
 
 LIB_Y, LIB_H = 62, 150          # the library's rows (main.lua: LIB_Y = TOP + 8)
+COUNTS = [701, 195, 298, 18, 119, 64, 12, 113]   # the verses of the books, in library order
+NBOOKS = len(COUNTS)
 
 
 def every_verse(g, b):
@@ -229,17 +314,29 @@ def main():
     g = new_game()
     api = g.api
 
-    # the library: the three books, nothing read yet
+    # the library: four books a page, nothing read yet
     t = draw(g)
     assert screen(g) == 'library', screen(g)
+    assert '1/2' in t and 'ईशोपनिषत्' in t and 'The Isha Upanishad' in t and '18 verses' in t, t
     assert 'श्रीमद्भगवद्गीता' in t and 'पातञ्जलयोगसूत्राणि' in t and 'अष्टावक्रगीता' in t, t
     assert 'The Bhagavad Gita' in t and 'The Yoga Sutras of Patanjali' in t and 'The Ashtavakra Gita' in t, t
     assert '18 chapters, 701 verses' in t and '4 padas, 195 sutras' in t and '20 chapters, 298 verses' in t, t
     assert 'Start Gita 1.1' in t, t
     assert g.commands() < 1024
 
-    # the Gita's home: 18 chapters
+    # the Gita, opened the first time, goes into storage: a part at each tick, with a progress screen
     g.tap(100, LIB_Y + 20)
+    t = draw(g)
+    assert screen(g) == 'install' and 'श्रीमद्भगवद्गीता' in t and 'Cancel' in t, t
+    g.tap_label('Cancel')                        # Cancel leaves it unfinished, and it starts again
+    assert screen(g) == 'library' and api.inst() is None and not api.D.books[1].ready
+    assert 'bg-ok.txt' not in list(g.store.keys())
+    g.tap(100, LIB_Y + 20)
+    ticks, tick_bytes = install(g)
+    assert ticks > 5 and tick_bytes <= 48_000 + 33_000, (ticks, tick_bytes)
+    assert str(g.store['bg-ok.txt']) == [l.split('\t')[15] for l in BLOBS['books.txt'].split('\n') if l.startswith('B\tbg\t')][0]
+    files = bundle_files(BLOBS['pack-bg.txt'])
+    assert all(str(g.store[n]) == t for n, t in files.items()), 'the storage files are the bundle files'
     t = draw(g)
     assert screen(g) == 'home', screen(g)
     assert 'श्रीमद्भगवद्गीता' in t and 'Bhagavad Gita - Besant translation, padachheda' in t, t
@@ -343,6 +440,7 @@ def main():
     t = draw(g)
     assert 'Continue Gita 3.1' in t and 'read up to 3.1' in ' '.join(t), t
     g.tap(100, LIB_Y + LIB_H + 20)
+    install(g)
     t = draw(g)
     assert screen(g) == 'home' and int(api.S.b) == 2, (screen(g), api.S.b)
     assert 'पातञ्जलयोगसूत्राणि' in t and 'Yoga Sutra - Vivekananda translation, padachheda' in t, t
@@ -427,6 +525,7 @@ def main():
         g.key('back')
     assert screen(g) == 'library'
     g.tap(100, LIB_Y + 2 * LIB_H + 20)
+    install(g)
     t = draw(g)
     assert screen(g) == 'home' and int(api.S.b) == 3, (screen(g), api.S.b)
     assert 'Ashtavakra Gita - Richards translation, padachheda' in t, t
@@ -466,20 +565,93 @@ def main():
     g.tap_label([x for x in t if x.endswith('Ashtavakra 18.100')][0])
     assert (screen(g), int(api.S.b), int(api.S.c), int(api.S.v)) == ('verse', 3, 18, 100)
 
+    # the Upanishads, on the library's second page: the Mundaka in six parts cited by mundaka, khanda
+    # and verse; the Isha and the Mandukya one chapter each, cited by verse alone; Hume's translation,
+    # headings and notes
+    for _ in range(6):
+        if screen(g) != 'library':
+            g.key('back')
+    assert screen(g) == 'library'
+    g.key('right')
+    t = draw(g)
+    assert int(api.S.lpage) == 2 and '2/2' in t, t
+    for name in ('Katha', 'Mundaka', 'Mandukya', 'Shvetashvatara'):
+        assert 'The %s Upanishad' % name in t, t
+    assert '6 vallis, 119 verses' in t and '6 parts, 64 verses' in t and '12 sections' in t, t
+    assert '6 chapters, 113 verses' in t and 'मुण्डकोपनिषत्' in t and 'श्वेताश्वतरोपनिषत्' in t, t
+    g.tap(100, LIB_Y + LIB_H + 20)
+    install(g)
+    t = draw(g)
+    assert screen(g) == 'home' and int(api.S.b) == 6, (screen(g), api.S.b)
+    assert 'Mundaka Upanishad - Hume translation, padachheda' in t, t
+    assert 'द्वितीयमुण्डके द्वितीयः खण्डः' in t and 'The pantheistic Brahma' in t, t
+    api.open_verse(6, 4, 7, 1)
+    t = draw(g)
+    assert 'Mundaka Upanishad 2.2.7' in t and any('7 of 11' in x for x in t) and '॥ ७ ॥' in t, t
+    api.S.page = 2
+    assert any(x.startswith('He who is all-knowing') for x in draw(g)), draw(g)
+    api.open_verse(6, 5, 1, 1)
+    t = draw(g)
+    assert 'Mundaka Upanishad 3.1.1' in t and 'सुपर्णा' in t and 'birds' in t and 'fig' in t, t
+    g.key('back')
+    t = draw(g)
+    assert screen(g) == 'chapter' and 'Part 3.1' in t, t
+    ready(g, 4)
+    api.open_verse(4, 1, 17, 1)
+    t = draw(g)
+    assert 'Isha Upanishad 17' in t and any('17 of 18' in x for x in t) and 'ॐ' in t and '॥ १७ ॥' in t, t
+    api.open_verse(4, 1, 1, 1)
+    t = draw(g)
+    assert 'ईशा' in t and 'by the Lord' in t and 'covet' in t, t
+    assert any(x.startswith('By the Lord') for x in t), t
+    api.open_word(1)
+    t = draw(g)
+    assert screen(g) == 'word' and 'noun, masculine instrumental singular' in t, t
+    g.key('back')
+    ready(g, 7)
+    api.open_verse(7, 1, 7, 1)
+    t = draw(g)
+    assert 'Mandukya Upanishad 7' in t and any('7 of 12' in x for x in t) and 'a mass of' in t and 'cognition' in t, t
+    ready(g, 5)
+    api.open_verse(5, 4, 1, 1)
+    g.key('back')
+    t = draw(g)
+    assert screen(g) == 'chapter' and 'Valli 4' in t and 'द्वितीयेऽध्याये प्रथमा वल्ली' in t, t
+    api.cfg.notes = True
+    api.open_verse(5, 1, 7, 1)
+    seen = []
+    for p in range(1, len(list(api.verse_pages().values())) + 1):
+        api.S.page = p
+        seen += draw(g)
+    assert 'Katha Upanishad 1.7' in seen and any('A Vedic epithet of Yama' in x for x in seen), seen
+    assert any('Warning on the neglect of a Brahman guest' in x for x in seen), seen
+    api.cfg.notes = False
+    api.open_verse(4, 1, 17, 1)
+    for _ in range(4):
+        if screen(g) != 'library':
+            g.key('back')
+    g.key('left')
+    t = draw(g)
+    assert screen(g) == 'library' and ('Continue Isha 17' in t or 'Isha 17' in t), t
+    assert 'read up to 17' in ' '.join(t), t
+
     # every verse of every book opens and draws, with its first and last word, within the host's
     # limits; with notes on and the largest sizes, so the long verses take two pages
     api.cfg.notes = True
     api.cfg.size = 'large'
     api.cfg.dsize = 'large'
-    worst_cmds, multi, worst_read, counts = 0, 0, 0, []
-    for b in (1, 2, 3):
+    worst_cmds, multi, worst_read, counts, reads = 0, 0, 0, [], 0
+    for b in range(1, NBOOKS + 1):
+        ready(g, b)
         chapters = every_verse(g, b)
         counts.append(sum(n for _c, n in chapters))
         for c, n in chapters:
             for v in range(1, n + 1):
-                g.L.execute('bytes_read = 0')
+                g.L.execute('bytes_read, sbytes, sreads = 0, 0, 0')
                 assert api.open_verse(b, c, v, 1), (b, c, v, api.S.err)
-                worst_read = max(worst_read, int(g.g.bytes_read))
+                assert int(g.g.bytes_read) == 0, 'a verse is read from storage, never from the package'
+                worst_read = max(worst_read, int(g.g.sbytes))
+                reads += int(g.g.sreads)
                 npages = len(list(api.verse_pages().values()))
                 multi += npages > 1
                 for p in range(1, npages + 1):
@@ -493,7 +665,9 @@ def main():
                     assert screen(g) == 'word', (b, c, v, k, api.S.err)
                     draw(g)
                     worst_cmds = max(worst_cmds, g.commands())
-    assert counts == [701, 195, 298], counts
+    assert counts == COUNTS, counts
+    assert worst_read <= 25_000, worst_read                  # one verse file, read whole
+    assert reads < sum(COUNTS) // 8, reads                    # the next verse is mostly in the file read last
     assert worst_cmds < 1024, worst_cmds
     assert multi > 0, 'some verses in the largest sizes take two pages'
 
@@ -501,7 +675,7 @@ def main():
     # and meaning (the corpus lacks some verses: hand analyses), and reads little: a seek per entry
     # of the lexicon (the first page also reads gram.txt)
     empty, worst_word = [], 0
-    for b in (2, 3):
+    for b in range(2, NBOOKS + 1):
         for c, n in every_verse(g, b):
             for v in range(1, n + 1):
                 api.open_verse(b, c, v, 1)
@@ -509,17 +683,18 @@ def main():
                     tok = api.D.verse.toks[k]
                     if not list(tok.words.values()) or any(str(p.g) in ('', '?') or '?' in str(p.g) for p in tok.padas.values()):
                         empty.append((b, c, v, str(tok.printed)))
-                    g.L.execute('bytes_read = 0')
+                    g.L.execute('sbytes = 0')
                     api.open_word(k)
-                    worst_word = max(worst_word, int(g.g.bytes_read))
+                    worst_word = max(worst_word, int(g.g.sbytes))
                     if any(str(wd.gram) == '' or (str(wd.mean) == '' and str(wd.sense) == '') for wd in tok.words.values()):
                         empty.append((b, c, v, k, 'grammar or meaning'))
                     g.key('back')
     assert not empty, empty
-    assert worst_word <= 16_000, worst_word
+    assert worst_word <= 70_000, worst_word                  # the lexicon files of its words (and the grammar labels)
 
     # the translation is never cut between two pages (unless it is longer than a page)
-    for b, c, v in ((1, 11, 32), (1, 2, 2), (1, 18, 78), (2, 1, 2), (2, 2, 18), (2, 3, 56), (3, 1, 1), (3, 18, 100)):
+    for b, c, v in ((1, 11, 32), (1, 2, 2), (1, 18, 78), (2, 1, 2), (2, 2, 18), (2, 3, 56), (3, 1, 1), (3, 18, 100),
+                    (4, 1, 8), (5, 1, 1), (6, 4, 7), (7, 1, 7), (8, 6, 23)):
         api.open_verse(b, c, v, 1)
         pages = [list(pg.values()) for pg in api.verse_pages().values()]
         where = {i for i, pg in enumerate(pages) for it in pg if it.kind == 'text' and it.block == 'en'}
@@ -535,39 +710,58 @@ def main():
     g.key('left')
     assert int(api.S.page) == 1
 
-    # a host without seek: the files are read from the top, and that stays small
+    # a new version of a book (another stamp) goes into storage again, and the files the old one
+    # had and the new one has not are removed; a host without seek unpacks it all the same
+    g.store['av-ok.txt'] = 'old'
+    g.store['av-v99.txt'] = 'V\tav\t99.1\n'
     g.L.execute('SEEK_BROKEN = true')
-    worst_noseek, worst_word_noseek = 0, 0
-    for b in (1, 2, 3):
-        for c, n in every_verse(g, b):
-            for v in range(1, n + 1):
-                g.L.execute('bytes_read = 0')
-                assert api.open_verse(b, c, v, 1), (b, c, v)
-                worst_noseek = max(worst_noseek, int(g.g.bytes_read))
-                if b == 3:
-                    for k in range(1, int(api.D.verse.ntok) + 1):
-                        g.L.execute('bytes_read = 0')
-                        api.open_word(k)
-                        assert screen(g) == 'word'
-                        assert all(str(wd.gram) != '' for wd in api.D.verse.toks[k].words.values()), (c, v, k)
-                        worst_word_noseek = max(worst_word_noseek, int(g.g.bytes_read))
-                        g.key('back')
-    api.open_word(int(api.D.verse.ntok))
-    draw(g)
-    assert screen(g) == 'word'
-    assert worst_noseek <= 22_000 + 14_000, worst_noseek        # a verse file + the index file
-    assert worst_word_noseek <= 80_000, worst_word_noseek       # one pass over each lexicon file it needs
+    g.restart()
+    api = g.api
+    g.tap(100, LIB_Y + 2 * LIB_H + 20)
+    install(g)
+    assert screen(g) == 'home' and 'av-v99.txt' not in list(g.store.keys())
+    assert all(k in list(g.store.keys()) for k in bundle_files(BLOBS['pack-av.txt']))
     g.L.execute('SEEK_BROKEN = false')
+    # a full card: the book is not prepared, the screen says why, and Back leaves it
+    for k in [k for k in list(g.store.keys()) if str(k).startswith('ys-')]:
+        del g.store[k]
+    g.restart()
+    api = g.api
+    g.L.execute('STORAGE_FULL = true')
+    g.tap(100, LIB_Y + LIB_H + 20)
+    assert screen(g) == 'install'
+    for _ in range(3):
+        g.L.eval('function() on_tick(ctx) end')()
+    t = draw(g)
+    assert any('could not be put into storage' in x for x in t) and 'Back' in t, t
+    g.key('back')
+    assert screen(g) == 'library' and api.inst() is None
+    g.L.execute('STORAGE_FULL = false')
+    g.tap(100, LIB_Y + LIB_H + 20)
+    install(g)
+    assert screen(g) == 'home' and int(api.S.b) == 2
+    g.tap(10, 30)                                # (the title: back to the library)
+    t = draw(g)
+    assert screen(g) == 'library'
+    g.tap_label('Settings'); g.tap_label('About and sources')
+    seen = []
+    for _ in range(len(list(api.V.apages.values()))):
+        seen += draw(g); g.key('right')
+    assert any('Put into storage on this reader' in x for x in seen), seen[-6:]
+    g.key('back'); g.key('back')
 
     # no undefined globals were read
     g.L.execute('''
-      local allowed = { kit = true, on_draw = true, on_input = true, on_load = true, on_leave = true, __TEST = true }
+      local allowed = { kit = true, on_draw = true, on_input = true, on_load = true, on_leave = true, on_tick = true,
+                        __TEST = true }
       undef = {}
       setmetatable(_G, { __index = function(_, k) if not allowed[k] then undef[#undef + 1] = tostring(k) end end })
     ''')
     g.restart()
     draw(g)
-    for b, c, v in ((1, 2, 2), (1, 13, 1), (2, 1, 2), (2, 4, 33), (3, 1, 1), (3, 18, 100)):
+    for b, c, v in ((1, 2, 2), (1, 13, 1), (2, 1, 2), (2, 4, 33), (3, 1, 1), (3, 18, 100), (4, 1, 17), (6, 4, 7),
+                    (7, 1, 7), (8, 6, 23)):
+        ready(g, b)
         g.api.open_verse(b, c, v, 1); draw(g); g.api.open_word(1); draw(g)
     g.key('back'); g.key('back'); g.key('back'); g.key('back')
     draw(g)
@@ -575,10 +769,9 @@ def main():
     undef = list(g.g.undef.values())
     assert not undef, undef
 
-    print(f'books: {counts[0]} Gita verses, {counts[1]} sutras and {counts[2]} Ashtavakra verses open; worst screen '
-          f'{worst_cmds} draw commands; {multi} verses take more than a page in the largest sizes; {nfiles} verse files '
-          f'of at most {biggest} B; a verse reads at most {worst_read} B ({worst_noseek} B without seek), a word page '
-          f'{worst_word} B ({worst_word_noseek} B without seek)')
+    print(f'books: {counts} verses open; worst screen {worst_cmds} draw commands; {multi} verses take more than a '
+          f'page in the largest sizes; {nfiles} files in storage, verse files of at most {biggest} B; a verse reads at '
+          f'most {worst_read} B from storage ({reads} reads for {sum(counts)} verses), a word page {worst_word} B')
     print('tests passed')
 
 

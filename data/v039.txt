@@ -1,151 +1,0 @@
-V	bg	11.45		I have seen that which none hath seen before, My heart is glad, yet faileth me for fear; Show me, O God, Thine other Form again -  Mercy, O God of Gods, home of all worlds - 		अदृष्टपूर्वंहृषितोऽस्मिदृष्ट्वाभयेनचप्रव्यथितंमनोमे~।तदेवमेदर्शयदेवरूपम्प्रसीददेवेशजगन्निवास~॥ ४५ ॥	16
-T	अदृष्टपूर्वं	अदृष्ट-पूर्वम्unseen-before	अदृष्ट8844पूर्वम्3795
-T	हृषितोऽस्मि	हृषितःrejoicedअस्मिI am	हृषितः15346अस्मि3912
-T	दृष्ट्वा	दृष्ट्वाhaving seen	दृष्ट्वा1418
-T	भयेन	भयेनwith fear	भयेन52286
-T	च	चand	च41
-T	प्रव्यथितं	प्रव्यथितम्shaken	प्रव्यथितम्29710
-T	मनो	मनःmind	मनः532
-T	मे	मेmy	मे232
-T	तदेव	तत्thatएवindeed	तत्243एव14
-T	मे	मेfor me	मे732
-T	दर्शय	दर्शयshow!	दर्शय26533
-T	देव	देवO god	देव16233
-T	रूपम्	रूपम्form	रूपम्1158
-T	प्रसीद	प्रसीदbe gracious!	प्रसीद26452
-T	देवेश	देवेशO lord of gods	देवेश16824
-T	जगन्निवास	जगन्निवासO abode of the universe	जगन्निवास16774
-V	bg	11.46		Diademed, mace and discus in Thy hand. Again I fain would see Thee as before; Put on again Thy four-armed shape, O Lord, O thousand-armed, of forms innumerate.		किरीटिनंगदिनंचक्रहस्तमिच्छामित्वांद्रष्टुमहंतथैव~।तेनैवरूपेणचतुर्भुजेनसहस्रबाहोभवविश्वमूर्ते~॥ ४६ ॥	12
-T	किरीटिनं	किरीटिनम्crowned	किरीटिनम्331312
-T	गदिनं	गदिनम्sick	गदिनम्332583
-T	चक्रहस्तमिच्छामि	चक्र-हस्तम्wheel-handइच्छामिI desire	चक्र01687हस्तम्91602इच्छामि3988
-T	त्वां	त्वाम्you	त्वाम्389
-T	द्रष्टुमहं	द्रष्टुम्to seeअहम्I	द्रष्टुम्5718अहम्212
-T	तथैव	तथाlikewiseएवindeed	तथा325एव14
-T	तेनैव	तेनby thatएवindeed	तेन1023एव14
-T	रूपेण	रूपेणwith form	रूपेण5258
-T	चतुर्भुजेन	चतुर्-भुजेनwith four-arm	चतुः901340भुजेन522982
-T	सहस्रबाहो	सहस्रबाहोO Shiva	सहस्रबाहो163368
-T	भव	भवbe!	भव2620
-T	विश्वमूर्ते	विश्वमूर्तेO kind of mixture	विश्वमूर्ते163185
-V	bg	11.47	The Blessed Lord said:	Arjuna, by My favour thou hast seen, This loftiest Form by yoga's self revealed! Radiant, all-penetrating, endless, first, That none except thyself hath ever seen.		श्रीभगवानुवाच~।मयाप्रसन्नेनतवार्जुनेदम्रूपंपरंदर्शितमात्मयोगात्~।तेजोमयंविश्वमनन्तमाद्यम्यन्मेत्वदन्येननदृष्टपूर्वम्~॥ ४७ ॥	13
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री073भगवान्267उवाच4111
-T	मया	मयाby me	मया712
-T	प्रसन्नेन	प्रसन्नेनgracious	प्रसन्नेन179452
-T	तवार्जुनेदम्	तवyourअर्जुनO Arjunaइदम्this	तव239अर्जुन1693इदम्1728
-T	रूपं	रूपम्form	रूपम्558
-T	परं	परम्supreme	परम्1730
-T	दर्शितमात्मयोगात्	दर्शितम्showedआत्म-योगात्from self-yoga	दर्शितम्29533आत्म07योगात्3536
-T	तेजोमयं	तेजः-मयम्splendour-made of	तेजः0189मयम्18289
-T	विश्वमनन्तमाद्यम्	विश्वम्allअनन्तम्endlessआद्यम्primal	विश्वम्1863अनन्तम्18500आद्यम्18511
-T	यन्मे	यत्whichमेmy	यत्175मे232
-T	त्वदन्येन	त्वद्-अन्येनyour-other	त्वत्139अन्येन7850
-T	न	नnot	न10
-T	दृष्टपूर्वम्	दृष्ट-पूर्वम्seen-former	दृष्ट1918पूर्वम्17330
-V	bg	11.48		Nor sacrifice, nor Vedas, alms, nor works, Nor sharp austerity, nor study deep, Can win the vision of this Form for man, Foremost of Kurus, thou alone hast seen.		नवेदयज्ञाध्ययनैर्नदानैर्नचक्रियाभिर्नतपोभिरुग्रैः~।एवंरूपःशक्यअहंनृलोकेद्रष्टुंत्वदन्येनकुरुप्रवीर~॥ ४८ ॥	13
-T	न	नnot	न10
-T	वेदयज्ञाध्ययनैर्न	वेद-यज्ञ-अध्ययनैःwith Veda-sacrifice-readingsनnot	वेद0489यज्ञ0202अध्ययनैः772191न10
-T	दानैर्न	दानैःwith givingsनnot	दानैः77190न10
-T	च	चand	च41
-T	क्रियाभिर्न	क्रियाभिःwith activitiesनnot	क्रियाभिः138369न10
-T	तपोभिरुग्रैः	तपोभिःwith austeritiesउग्रैःfierce	तपोभिः7771उग्रैः150884
-T	एवंरूपः	एवंरूपःof such a form	एवंरूपः62502
-T	शक्य	शक्यpossible	शक्य61067
-T	अहं	अहम्I	अहम्212
-T	नृलोके	नृ-लोकेin man-world	नृ01887लोके2251
-T	द्रष्टुं	द्रष्टुम्to see	द्रष्टुम्5718
-T	त्वदन्येन	त्वद्-अन्येनyour-other	त्वत्139अन्येन7850
-T	कुरुप्रवीर	कुरु-प्रवीरO hero of the Kurus	कुरु0621प्रवीर161639
-V	bg	11.49		Be not bewildered, be thou not afraid, Because thou hast beheld this awful Form; Cast fear away, and let thy heart rejoice; Behold again Mine own familiar shape.		मातेव्यथामाचविमूढभावोदृष्ट्वारूपंघोरमीदृङ्ममेदम्~।व्यपेतभीःप्रीतमनाःपुनस्त्वम्तदेवमेरूपमिदंप्रपश्य~॥ ४९ ॥	16
-T	मा	माnot	मा1163
-T	ते	तेyour	ते239
-T	व्यथा	व्यथाagitation	व्यथा121700
-T	मा	माnot	मा1163
-T	च	चand	च41
-T	विमूढभावो	विमूढ-भावःbewildered-state	विमूढ19230भावः254
-T	दृष्ट्वा	दृष्ट्वाhaving seen	दृष्ट्वा1418
-T	रूपं	रूपम्form	रूपम्1158
-T	घोरमीदृङ्ममेदम्	घोरम्terribleईदृश्endowed with suchममmyइदम्this	घोरम्30904ईदृश्301800मम232इदम्2428
-T	व्यपेतभीः	व्यपेत-भीःgone apart-fear	व्यपेत193219भीः21469
-T	प्रीतमनाः	प्रीत-मनाःliked-mind	प्रीत19712मनाः232
-T	पुनस्त्वम्	पुनःagainत्वम्you	पुनः3120त्वम्219
-T	तदेव	तत्thatएवindeed	तत्243एव14
-T	मे	मेmy	मे232
-T	रूपमिदं	रूपम्formइदम्this	रूपम्1158इदम्2428
-T	प्रपश्य	प्रपश्यbehold!	प्रपश्य26703
-V	bg	11.50	Sanjaya said:	Vâsudeva, having thus spoken to Arjuna, again manifested His own Form, and consoled the terrified one, the Mahâtman again assuming a gentle form.		सञ्जयउवाच~।इत्यर्जुनंवासुदेवस्तथोक्त्वास्वकंरूपंदर्शयामासभूयः~।आश्वासयामासचभीतमेनम्भूत्वापुनःसौम्यवपुर्महात्मा~॥ ५० ॥	14
-T	सञ्जय	संजयःSanjaya	संजयः2388
-T	उवाच	उवाचsaid	उवाच4111
-T	इत्यर्जुनं	इतिthusअर्जुनम्Arjuna	इति117अर्जुनम्987
-T	वासुदेवस्तथोक्त्वा	वासुदेवःVasudevaतथाlikewiseउक्त्वाhaving said	वासुदेवः2734तथा325उक्त्वा1411
-T	स्वकं	स्वकम्one's own	स्वकम्303419
-T	रूपं	रूपम्form	रूपम्1158
-T	दर्शयामास	दर्शयामासshowed	दर्शयामास41533
-T	भूयः	भूयःagain	भूयः3212
-T	आश्वासयामास	आश्वासयामासencouraged	आश्वासयामास412420
-T	च	चand	च41
-T	भीतमेनम्	भीतम्fearedएनम्him	भीतम्72552एनम्4691
-T	भूत्वा	भूत्वाhaving been	भूत्वा1420
-T	पुनः	पुनःagain	पुनः3120
-T	सौम्यवपुर्महात्मा	सौम्य-वपुःgentle-formमहात्माgreat-souled	सौम्य81157वपुः23094महात्मा6248
-V	bg	11.51	Arjuna said:	Beholding again Thy gentle human Form, O Janârdana, I am now collected, and am restored to my own nature.		अर्जुनउवाच~।दृष्ट्वेदंमानुषंरूपंतवसौम्यंजनार्दन~।इदानीमस्मिसंवृत्तःसचेताःप्रकृतिंगतः~॥ ५१ ॥	13
-T	अर्जुन	अर्जुनःArjuna	अर्जुनः2Arjuna87
-T	उवाच	उवाचsaid	उवाच41say11
-T	दृष्ट्वेदं	दृष्ट्वाhaving seenइदम्this	दृष्ट्वा14see18इदम्24this28
-T	मानुषं	मानुषम्human	मानुषम्30human979
-T	रूपं	रूपम्form	रूपम्11appearance58
-T	तव	तवyour	तव23you9
-T	सौम्यं	सौम्यम्gentle	सौम्यम्30mild3403
-T	जनार्दन	जनार्दनO Janardana	जनार्दन16Krishna390
-T	इदानीमस्मि	इदानीम्nowअस्मिI am	इदानीम्3now1145अस्मि39be12
-T	संवृत्तः	संवृत्तःbecome	संवृत्तः15become1560
-T	सचेताः	सwithचेताःmind	स3114चेताः2136
-T	प्रकृतिं	प्रकृतिम्nature	प्रकृतिम्3678
-T	गतः	गतःgone	गतः1541
-V	bg	11.52	The Blessed Lord said:	This Form of Mine beholden by thee is very hard to see. Verily the Shining Ones ever long to behold this form.		श्रीभगवानुवाच~।सुदुर्दर्शमिदंरूपंदृष्टवानसियन्मम~।देवाअप्यस्यरूपस्यनित्यंदर्शनकाङ्क्षिणः~॥ ५२ ॥	10
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री0mister73भगवान्2Krishna67उवाच41say11
-T	सुदुर्दर्शमिदं	सुwellदुर्दर्शम्unobservableइदम्this	सु3very130दुर्दर्शम्30unobservable2699इदम्24this28
-T	रूपं	रूपम्form	रूपम्11appearance58
-T	दृष्टवानसि	दृष्टवान्seenअसिyou are	दृष्टवान्1518असि5112
-T	यन्मम	यत्whichममmy	यत्245मम232
-T	देवा	देवाःgods	देवाः20171
-T	अप्यस्य	अपिalsoअस्यof this	अपि16अस्य10116
-T	रूपस्य	रूपस्यof form	रूपस्य6058
-T	नित्यं	नित्यम्always	नित्यम्3110
-T	दर्शनकाङ्क्षिणः	दर्शन-काङ्क्षिणःvision-desiring	दर्शन0629काङ्क्षिणः281309
-V	bg	11.53		Nor can I be seen as thou hast seen Me by the Vedas, nor by austerities, nor by alms, or by offerings;		नाहंवेदैर्नतपसानदानेननचेज्यया~।शक्यएवंविधोद्रष्टुंदृष्टवानसिमांयथा~॥ ५३ ॥	13
-T	नाहं	नnotअहम्I	न10अहम्212
-T	वेदैर्न	वेदैःwith Vedasनnot	वेदैः70294न10
-T	तपसा	तपसाwith austerity	तपसा5271
-T	न	नnot	न10
-T	दानेन	दानेनwith giving	दानेन52190
-T	न	नnot	न10
-T	चेज्यया	चandइज्ययाwith sacrifice	च41इज्यया541285
-T	शक्य	शक्यःpossible	शक्यः6748
-T	एवंविधो	एवंविधःof such a kind	एवंविधः61301
-T	द्रष्टुं	द्रष्टुम्to see	द्रष्टुम्5718
-T	दृष्टवानसि	दृष्टवान्seenअसिyou are	दृष्टवान्1518असि5112
-T	मां	माम्me	माम्382
-T	यथा	यथाas	यथा149
-V	bg	11.54		But by devotion to Me alone I may thus be perceived, Arjuna, and known and seen in essence, and entered, O Parantapa.		भक्त्यात्वनन्ययाशक्यअहमेवंविधोऽर्जुन~।ज्ञातुंद्रष्टुंचतत्त्वेनप्रवेष्टुंचपरन्तप~॥ ५४ ॥	11
-T	भक्त्या	भक्त्याwith devotion	भक्त्या54227
-T	त्वनन्यया	तुbutअनन्ययाnot other	तु123अन्34not15अन्यया9750
-T	शक्य	शक्यpossible	शक्य61067
-T	अहमेवंविधोऽर्जुन	अहम्Iएवंविधःof such a kindअर्जुनO Arjuna	अहम्212एवंविधः61301अर्जुन1693
-T	ज्ञातुं	ज्ञातुम्to know	ज्ञातुम्5734
-T	द्रष्टुं	द्रष्टुम्to see	द्रष्टुम्5718
-T	च	चand	च41
-T	तत्त्वेन	तत्त्वेनwith truth	तत्त्वेन52144
-T	प्रवेष्टुं	प्रवेष्टुम्to enter	प्रवेष्टुम्57709
-T	च	चand	च41
-T	परन्तप	परंतपO scorcher of foes	परंतप84234
-V	bg	11.55		He who doeth actions for Me, whose supreme good I am, My devotee, freed from attachment without hatred of any being, he cometh unto Me, O Pândava.		मत्कर्मकृन्मत्परमोमद्भक्तःसङ्गवर्जितः~।निर्वैरःसर्वभूतेषुयःसमामेतिपाण्डव~॥ ५५ ॥	9
-T	मत्कर्मकृन्मत्परमो	मद्-कर्म-कृत्my-action-makingमद्-परमःmy-supreme	मत्132कर्म08कृत्6354मत्132परमः698
-T	मद्भक्तः	मद्-भक्तःmy-devotee	मत्132भक्तः2155
-T	सङ्गवर्जितः	सङ्ग-वर्जितःattachment-avoided	सङ्ग0413वर्जितः15994
-T	निर्वैरः	निर्वैरःfree from enmity	निर्वैरः62803
-T	सर्वभूतेषु	सर्व-भूतेषुin all-beings	सर्व1319भूतेषु6735
-T	यः	यःwho	यः105
-T	स	सhe	स103
-T	मामेति	माम्meएतिgoes	माम्382एति7272
-T	पाण्डव	पाण्डवO son of Pandu	पाण्डव16393

@@ -1,136 +1,0 @@
-V	av	18.34		The stupid does not attain cessation whether he acts or abandons action, while the wise man find peace within simply by knowing the truth.		अप्रयत्नात्प्रयत्नाद्वामूढोनाप्नोतिनिर्वृतिम्~।तत्त्वनिश्चयमात्रेणप्राज्ञोभवतिनिर्वृतः~॥ ३४ ॥	10
-T	अप्रयत्नात्	अप्रयत्नात्from absence of effort	अप्रयत्नात्352276
-T	प्रयत्नाद्	प्रयत्नात्from persevering effort	प्रयत्नात्351443
-T	वा	वाor	वा414
-T	मूढो	मूढःthe fool	मूढः1583
-T	नाप्नोति	नnotआप्नोतिobtains	न10आप्नोति7134
-T	निर्वृतिम्	निर्वृतिम्bliss	निर्वृतिम्36941
-T	तत्त्वनिश्चयमात्रेण	तत्त्व-निश्चय-मात्रेणwith mere certainty of truth	तत्त्व0183निश्चय01119मात्रेण52103
-T	प्राज्ञो	प्राज्ञःwise	प्राज्ञः62948
-T	भवति	भवतिis	भवति720
-T	निर्वृतः	निर्वृतःcontent	निर्वृतः61411
-V	av	18.35		People cannot come to know themselves by practices - pure awareness, clear, complete, beyond multiplicity and faultless though they are.		शुद्धंबुद्धंप्रियंपूर्णंनिष्प्रपञ्चंनिरामयम्~।आत्मानंतंनजानन्तितत्राभ्यासपराजनाः~॥ ३५ ॥	12
-T	शुद्धं	शुद्धम्pure	शुद्धम्72195
-T	बुद्धं	बुद्धम्understood	बुद्धम्72333
-T	प्रियं	प्रियम्dear	प्रियम्33127
-T	पूर्णं	पूर्णम्full	पूर्णम्72448
-T	निष्प्रपञ्चं	निष्प्रपञ्चम्beyond the world	निष्प्रपञ्चम्332811
-T	निरामयम्	निरामयम्untroubled	निरामयम्331402
-T	आत्मानं	आत्मानम्self	आत्मानम्97
-T	तं	तम्him	तम्463
-T	न	नnot	न10
-T	जानन्ति	जानन्तिknow	जानन्ति2534
-T	तत्राभ्यासपरा	तत्रthereअभ्यास-परेdevoted to practice	तत्र380अभ्यास0357परे3130
-T	जनाः	जनाःpeople	जनाः20137
-V	av	18.36		The stupid does not achieve liberation even through regular practice, but the fortunate remains free and actionless simply by discrimination.		नाप्नोतिकर्मणामोक्षंविमूढोऽभ्यासरूपिणा~।धन्योविज्ञानमात्रेणमुक्तस्तिष्ठत्यविक्रियः~॥ ३६ ॥	8
-T	नाप्नोति	नnotआप्नोतिobtains	न10आप्नोति7134
-T	कर्मणा	कर्मणाwith action	कर्मणा528
-T	मोक्षं	मोक्षम्liberation	मोक्षम्9128
-T	विमूढोऽभ्यासरूपिणा	विमूढःbewilderedअभ्यास-रूपिणाpractice-having form	विमूढः15230अभ्यास0357रूपिणा96557
-T	धन्यो	धन्यःblessed	धन्यः6441
-T	विज्ञानमात्रेण	विज्ञान-मात्रेणwith mere understanding	विज्ञान0415मात्रेण52103
-T	मुक्तस्	मुक्तःfreed	मुक्तः1545
-T	तिष्ठत्यविक्रियः	तिष्ठतिstandsअविक्रियःnot change	तिष्ठति739अ34not15विक्रियः23126
-V	av	18.37		The stupid does not attain Godhead because he wants to become it, while the wise man enjoys the Supreme Godhead without even wanting it.		मूढोनाप्नोतितद्ब्रह्मयतोभवितुमिच्छति~।अनिच्छन्नपिधीरोहिपरब्रह्मस्वरूपभाक्~॥ ३७ ॥	10
-T	मूढो	मूढःthe fool	मूढः1583
-T	नाप्नोति	नnotआप्नोतिobtains	न10आप्नोति7134
-T	तद्	तत्that	तत्243
-T	ब्रह्म	ब्रह्मBrahman	ब्रह्म1133
-T	यतो	यतःwhence	यतः4336
-T	भवितुमिच्छति	भवितुम्to beइच्छतिdesires	भवितुम्5720इच्छति788
-T	अनिच्छन्नपि	अनिच्छन्not desiringअपिalso	अन्34not15इच्छन्4088अपि16
-T	धीरो	धीरःwise	धीरः666
-T	हि	हिfor	हि121
-T	परब्रह्मस्वरूपभाक्	पर-ब्रह्म-स्व-रूप-भाज्sharing supreme Brahman's nature	पर13235ब्रह्म033स्व843रूप0160भाज्6832
-V	av	18.38		Even when living without any support and eager for achievement, the stupid are still nourishing samsara, while the wise have cut at the very root of its unhappiness.		निराधाराग्रहव्यग्रामूढाःसंसारपोषकाः~।एतस्यानर्थमूलस्यमूलच्छेदःकृतोबुधैः~॥ ३८ ॥	8
-T	निराधारा	निराधाराःunsupported	निराधाराः282774
-T	ग्रहव्यग्रा	ग्रह-व्यग्राःintent on grasping	ग्रह01052व्यग्राः281532
-T	मूढाः	मूढाःfools	मूढाः4883
-T	संसारपोषकाः	संसार-पोषकाःfeeding samsara	संसार0353पोषकाः282887
-T	एतस्यानर्थमूलस्य	एतस्यof thisअनर्थ-मूलस्यof root of evil	एतस्य10122अनर्थ01139मूलस्य60381
-T	मूलच्छेदः	मूल-छेदःcutting at the root	मूल01670छेदः22633
-T	कृतो	कृतःdone	कृतः1513
-T	बुधैः	बुधैःwise one	बुधैः92332
-V	av	18.39		The stupid does not find peace because he is wanting it, while the wise discriminating the truth is always peaceful minded.		नशान्तिंलभतेमूढोयतःशमितुमिच्छति~।धीरस्तत्त्वंविनिश्चित्यसर्वदाशान्तमानसः~॥ ३९ ॥	11
-T	न	नnot	न10
-T	शान्तिं	शान्तिम्peace	शान्तिम्36194
-T	लभते	लभतेobtains	लभते7121
-T	मूढो	मूढःthe fool	मूढः1583
-T	यतः	यतःwhence	यतः4336
-T	शमितुमिच्छति	शमितुम्to be calmइच्छतिdesires	शमितुम्5789इच्छति788
-T	धीरस्	धीरःwise	धीरः666
-T	तत्त्वं	तत्त्वम्truth	तत्त्वम्11144
-T	विनिश्चित्य	विनिश्चित्यhaving debated about	विनिश्चित्य141515
-T	सर्वदा	सर्वदाalways	सर्वदा3159
-T	शान्तमानसः	शान्त-मानसःcalm-minded	शान्त1989मानसः2249
-V	av	18.40		How can there be self knowledge for him whose knowledge depends on what he sees. The wise do not see this and that, but see themselves as unending.		क्वात्मनोदर्शनंतस्ययद्दृष्टमवलम्बते~।धीरास्तंतंनपश्यन्तिपश्यन्त्यात्मानमव्ययम्~॥ ४० ॥	11
-T	क्वात्मनो	क्वwhereआत्मनःof self	क्व310आत्मनः327
-T	दर्शनं	दर्शनम्vision	दर्शनम्5532
-T	तस्य	तस्यhis	तस्य453
-T	यद्	यत्which	यत्245
-T	दृष्टमवलम्बते	दृष्टम्seenअवलम्बतेrelies on	दृष्टम्8118अवलम्बते72326
-T	धीरास्	धीराःwise	धीराः2866
-T	तं	तम्him	तम्463
-T	तं	तम्him	तम्463
-T	न	नnot	न10
-T	पश्यन्ति	पश्यन्तिsee	पश्यन्ति2518
-T	पश्यन्त्यात्मानमव्ययम्	पश्यन्तिseeआत्मानम्selfअव्ययम्imperishable	पश्यन्ति2518आत्मानम्97अव्ययम्3394
-V	av	18.41		How can there be cessation of thought for the misguided who is striving for it. Yet it is there always naturally for the wise man delighted in himself.		क्वनिरोधोविमूढस्ययोनिर्बन्धंकरोतिवै~।स्वारामस्यैवधीरस्यसर्वदासावकृत्रिमः~॥ ४१ ॥	10
-T	क्व	क्वwhere	क्व310
-T	निरोधो	निरोधःrestraint	निरोधः2374
-T	विमूढस्य	विमूढस्यbewildered	विमूढस्य65230
-T	यो	यःwho	यः105
-T	निर्बन्धं	निर्बन्धम्insistence	निर्बन्धम्92788
-T	करोति	करोतिdoes	करोति713
-T	वै	वैindeed	वै1592
-T	स्वारामस्यैव	स्व-आरामस्यof self-delightingएवindeed	स्व843आरामस्य32512एव14
-T	धीरस्य	धीरस्यwise	धीरस्य4966
-T	सर्वदासावकृत्रिमः	सर्वदाalwaysअसौthatअकृत्रिमःnot artificial	सर्वदा3159असौ10185अ34not15कृत्रिमः6898
-V	av	18.42		Some think that something exists, and others that nothing does. Rare is the man who does not think either, and is thereby free from distraction.		भावस्यभावकःकश्चिन्नकिंचिद्भावकोऽपरः~।उभयाभावकःकश्चिदेवमेवनिराकुलः~॥ ४२ ॥	9
-T	भावस्य	भावस्यof state	भावस्य3254
-T	भावकः	भावकःimagining	भावकः61465
-T	कश्चिन्	कश्चित्someone	कश्चित्10200
-T	न	नnot	न10
-T	किंचिद्	किंचित्someone	किंचित्2457
-T	भावकोऽपरः	भावकःimaginingअपरःother	भावकः61465अपरः10168
-T	उभयाभावकः	उभय-अभावकःimagining neither	उभय8798अभावकः62282
-T	कश्चिदेवमेव	कश्चित्someoneएवम्thusएवindeed	कश्चित्10200एवम्340एव14
-T	निराकुलः	निराकुलःuntroubled	निराकुलः6938
-V	av	18.43		Those of weak intelligence think of themselves as pure nonduality, but because of their delusion do not know this, and remain unfulfilled all their lives.		शुद्धमद्वयमात्मानंभावयन्तिकुबुद्धयः~।नतुजानन्तिसंमोहाद्यावज्जीवमनिर्वृताः~॥ ४३ ॥	8
-T	शुद्धमद्वयमात्मानं	शुद्धम्pureअद्वयम्non-dualआत्मानम्self	शुद्धम्72195अद्वयम्33641आत्मानम्97
-T	भावयन्ति	भावयन्तिimagine	भावयन्ति25455
-T	कुबुद्धयः	कुbadबुद्धयःintellects	कु31606बुद्धयः2042
-T	न	नnot	न10
-T	तु	तुbut	तु123
-T	जानन्ति	जानन्तिknow	जानन्ति2534
-T	संमोहाद्	सम्मोहात्from bewilderment	सम्मोहात्35573
-T	यावज्जीवमनिर्वृताः	यावज्जीवम्whole lifeअनिर्वृताःdiscontent	यावज्जीवम्32087अनिर्वृताः282217
-V	av	18.44		The mind of the man seeking liberation can find no resting place within, but the mind of the liberated man is always free from desire by the very fact of being without a resting place.		मुमुक्षोर्बुद्धिरालम्बमन्तरेणनविद्यते~।निरालम्बैवनिष्कामाबुद्धिर्मुक्तस्यसर्वदा~॥ ४४ ॥	7
-T	मुमुक्षोर्बुद्धिरालम्बमन्तरेण	मुमुक्षोःseeker of liberationबुद्धिःintellectआलम्बम्supportअन्तरेणwithout	मुमुक्षोः49459बुद्धिः1242आलम्बम्92409अन्तरेण31208
-T	न	नnot	न10
-T	विद्यते	विद्यतेexists	विद्यते3726
-T	निरालम्बैव	निरालम्बाunsupportedएवindeed	निरालम्बा561404एव14
-T	निष्कामा	निष्कामाdesireless	निष्कामा56376
-T	बुद्धिर्मुक्तस्य	बुद्धिःintellectमुक्तस्यfreed	बुद्धिः1242मुक्तस्य6545
-T	सर्वदा	सर्वदाalways	सर्वदा3159
-V	av	18.45		Seeing the tigers of the senses, the frightened refuge-seekers at once enter the cave in search of cessation of thought and one-pointedness.		विषयद्वीपिनोवीक्ष्यचकिताःशरणार्थिनः~।विशन्तिझटितिक्रोडंनिरोधैकाग्र्यसिद्धये~॥ ४५ ॥	8
-T	विषयद्वीपिनो	विषय-द्वीपिनःtigers, the senses' objectses	विषय0142द्वीपिनः422734
-T	वीक्ष्य	वीक्ष्यhaving looked at	वीक्ष्य141017
-T	चकिताः	चकिताःtrembled	चकिताः482610
-T	शरणार्थिनः	शरण-अर्थिनःseeking refuge	शरण02012अर्थिनः281253
-T	विशन्ति	विशन्तिenter	विशन्ति25252
-T	झटिति	झटितिinstantly	झटिति31864
-T	क्रोडं	क्रोडम्lap	क्रोडम्92565
-T	निरोधैकाग्र्यसिद्धये	निरोध-ऐकाग्र्य-सिद्धयेfor success in restraint and one-pointedness	निरोध0483ऐकाग्र्य01866सिद्धये130108
-V	av	18.46		Seeing the desireless lion the elephants of the senses silently run away, or, if they cannot, serve him like courtiers.		निर्वासनंहरिंदृष्ट्वातूष्णींविषयदन्तिनः~।पलायन्तेनशक्तास्तेसेवन्तेकृतचाटवः~॥ ४६ ॥	11
-T	निर्वासनं	निर्वासनम्free of desires	निर्वासनम्33444
-T	हरिं	हरिम्Vishnu	हरिम्9770
-T	दृष्ट्वा	दृष्ट्वाhaving seen	दृष्ट्वा1418
-T	तूष्णीं	तूष्णीम्silently	तूष्णीम्31163
-T	विषयदन्तिनः	विषय-दन्तिनःelephants, the senses' objectses	विषय0142दन्तिनः202677
-T	पलायन्ते	पलायन्तेflee	पलायन्ते252854
-T	न	नnot	न10
-T	शक्तास्	शक्ताःable	शक्ताः48561
-T	ते	तेthey	ते313
-T	सेवन्ते	सेवन्तेserve	सेवन्ते251037
-T	कृतचाटवः	कृत-चाटवःfawnings	कृत1913चाटवः202617

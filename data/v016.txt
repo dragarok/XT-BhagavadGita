@@ -1,101 +1,0 @@
-V	bg	4.21		Hoping for naught, his mind and self controlled, having abandoned all greed, performing action by the body alone, he doth not commit sin.		निराशीर्यतचित्तात्मात्यक्तसर्वपरिग्रहः~।शारीरंकेवलंकर्मकुर्वन्नाप्नोतिकिल्बिषम्~॥ २१ ॥	7
-T	निराशीर्यतचित्तात्मा	निराशीःdesirelessयत-चित्त-आत्माcontrolled-mind-self	निराशीः6940यत19251चित्त0111आत्मा27
-T	त्यक्तसर्वपरिग्रहः	त्यक्त-सर्व-परिग्रहःabandoned-all-laying hold of on all	त्यक्त1961सर्व1319परिग्रहः2947
-T	शारीरं	शारीरम्bodily	शारीरम्301547
-T	केवलं	केवलम्alone	केवलम्30669
-T	कर्म	कर्मaction	कर्म118
-T	कुर्वन्नाप्नोति	कुर्वन्doingआप्नोतिobtains	कुर्वन्4013आप्नोति7134
-T	किल्बिषम्	किल्बिषम्guilt	किल्बिषम्11665
-V	bg	4.22		Content with whatsoever he obtaineth without effort, free from the pairs of opposites, without envy, balanced in success and failure, though acting he is not bound.		यदृच्छालाभसन्तुष्टोद्वन्द्वातीतोविमत्सरः~।समःसिद्धावसिद्धौचकृत्वाऽपिननिबध्यते~॥ २२ ॥	9
-T	यदृच्छालाभसन्तुष्टो	यदृच्छा-लाभ-संतुष्टःself-will-gain-content	यदृच्छा02005लाभ0822संतुष्टः15389
-T	द्वन्द्वातीतो	द्वंद्व-अतीतःduality-transcended	द्वंद्व0623अतीतः15422
-T	विमत्सरः	विमत्सरःfree from envy	विमत्सरः63167
-T	समः	समःequal	समः10113
-T	सिद्धावसिद्धौ	सिद्धौin successअसिद्धौin failure	सिद्धौ66108असिद्धौ66870
-T	च	चand	च41
-T	कृत्वाऽपि	कृत्वाhaving doneअपिalso	कृत्वा1413अपि16
-T	न	नnot	न10
-T	निबध्यते	निबध्यतेis bound	निबध्यते37281
-V	bg	4.23		Of one with attachment dead, harmonious, with his thoughts established in wisdom, his works sacrifices, all action melts away.		गतसङ्गस्यमुक्तस्यज्ञानावस्थितचेतसः~।यज्ञायाचरतःकर्मसमग्रंप्रविलीयते~॥ २३ ॥	7
-T	गतसङ्गस्य	गत-सङ्गस्यof gone-attachment	गत1941सङ्गस्य32147
-T	मुक्तस्य	मुक्तस्यfreed	मुक्तस्य6545
-T	ज्ञानावस्थितचेतसः	ज्ञान-अवस्थित-चेतसःof knowledge-situated-mind	ज्ञान056अवस्थित19153चेतसः32136
-T	यज्ञायाचरतः	यज्ञायfor sacrificeआचरतःperforming	यज्ञाय8962आचरतः86650
-T	कर्म	कर्मaction	कर्म58
-T	समग्रं	समग्रम्entire	समग्रम्18758
-T	प्रविलीयते	प्रविलीयतेbecomes dissolved	प्रविलीयते72936
-V	bg	4.24		The Eternal the oblation, the Eternal the clarified butter, are offered in the Eternal thefire by the Eternal; unto the Eternal verily shall he go who in his action meditateth wholly upon the Eternal.	He who sees the Eternal beneath the transitory alone goes to the Eternal; all others remain bound in the world of forms.	ब्रह्मार्पणंब्रह्महविर्ब्रह्माग्नौब्रह्मणाहुतम्~।ब्रह्मैवतेनगन्तव्यंब्रह्मकर्मसमाधिना~॥ २४ ॥	9
-T	ब्रह्मार्पणं	ब्रह्म-अर्पणम्Brahman-inserting	ब्रह्म033अर्पणम्51254
-T	ब्रह्म	ब्रह्मBrahman	ब्रह्म5brahman33
-T	हविर्ब्रह्माग्नौ	ब्रह्म-हविःBrahman-oblationब्रह्म-अग्नौin Brahman-fire	ब्रह्म033हविः53435ब्रह्म033अग्नौ22184
-T	ब्रह्मणा	ब्रह्मणाwith Brahman	ब्रह्मणा44247
-T	हुतम्	हुतम्offered	हुतम्29345
-T	ब्रह्मैव	ब्रह्मBrahmanएवindeed	ब्रह्म1133एव14
-T	तेन	तेनby him	तेन783
-T	गन्तव्यं	गन्तव्यम्to be gone	गन्तव्यम्5941
-T	ब्रह्मकर्मसमाधिना	ब्रह्म-कर्म-समाधिनाwith Brahman-action-samadhi	ब्रह्म033कर्म08समाधिना44148
-V	bg	4.25		Some Yogis offer up sacrifice to the Shining Ones; others sacrifice only by pouring sacrifice into the fire of the Eternal;	Literally, divine sacrifice.	दैवमेवापरेयज्ञंयोगिनःपर्युपासते~।ब्रह्माग्नावपरेयज्ञंयज्ञेनैवोपजुह्वति~॥ २५ ॥	7
-T	दैवमेवापरे	दैवम्divineएवindeedअपरेother	दैवम्33322एव14अपरे126168
-T	यज्ञं	यज्ञम्sacrifice	यज्ञम्962
-T	योगिनः	योगिनःyogis	योगिनः2048
-T	पर्युपासते	पर्युपासतेworship	पर्युपासते25543
-T	ब्रह्माग्नावपरे	ब्रह्म-अग्नौin Brahman-fireअपरेother	ब्रह्म033अग्नौ22184अपरे31168
-T	यज्ञं	यज्ञम्sacrifice	यज्ञम्962
-T	यज्ञेनैवोपजुह्वति	यज्ञेनwith sacrificeएवindeedउपजुह्वतिsacrifice	यज्ञेन4462एव14उपजुह्वति252482
-V	bg	4.26		Some pour as sacrifice hearing and the other senses into the fires of restraint; some pour sound and the other objects of sense into the fires of the senses as sacrifice;		श्रोत्रादीनीन्द्रियाण्यन्येसंयमाग्निषुजुह्वति~।शब्दादीन्विषयानन्यइन्द्रियाग्निषुजुह्वति~॥ २६ ॥	6
-T	श्रोत्रादीनीन्द्रियाण्यन्ये	श्रोत्र-आदीनिorgan of hearing-beginningsइन्द्रियाणिsensesअन्येothers	श्रोत्र01193आदीनि55116इन्द्रियाणि5564अन्ये3150
-T	संयमाग्निषु	संयम-अग्निषुin holding together-fires	संयम01110अग्निषु58184
-T	जुह्वति	जुह्वतिoffer	जुह्वति25345
-T	शब्दादीन्विषयानन्य	शब्द-आदीन्sound-beginningsविषयान्sense-objectsअन्येothers	शब्द0sound355आदीन्42etc.116विषयान्42object of sense146अन्ये31other50
-T	इन्द्रियाग्निषु	इन्द्रिय-अग्निषुin sense-fires	इन्द्रिय0sense organ100अग्निषु58fire184
-T	जुह्वति	जुह्वतिoffer	जुह्वति25sacrifice345
-V	bg	4.27		Others again into the wisdom-kindled fire of union attained by self-control, pour as sacrifice all the functions of the senses and the functions of life;		सर्वाणीन्द्रियकर्माणिप्राणकर्माणिचापरे~।आत्मसंयमयोगाग्नौजुह्वतिज्ञानदीपिते~॥ २७ ॥	6
-T	सर्वाणीन्द्रियकर्माणि	सर्वाणिallइन्द्रिय-कर्माणिsense-actions	सर्वाणि9524इन्द्रिय0100कर्माणि558
-T	प्राणकर्माणि	प्राण-कर्माणिbreath-actions	प्राण0492कर्माणि558
-T	चापरे	चandअपरेother	च41अपरे31168
-T	आत्मसंयमयोगाग्नौ	आत्म-संयम-योग-अग्नौin self-holding together-yoga-fire	आत्म07संयम01110योग070अग्नौ22184
-T	जुह्वति	जुह्वतिoffer	जुह्वति25345
-T	ज्ञानदीपिते	ज्ञान-दीपितेknowledge-ignited	ज्ञान056दीपिते118ignite2687
-V	bg	4.28		Yet others the sacrifice of wealth, the sacrifice of austerity, the sacrifice of yoga, the sacrifice of silent reading and wisdom, men concentrated and of effectual vows;		द्रव्ययज्ञास्तपोयज्ञायोगयज्ञास्तथाऽपरे~।स्वाध्यायज्ञानयज्ञाश्चयतयःसंशितव्रताः~॥ २८ ॥	5
-T	द्रव्ययज्ञास्तपोयज्ञा	द्रव्य-यज्ञाःsubstance-sacrificesतपः-यज्ञाःausterity-sacrifices	द्रव्य01064यज्ञाः2062तपः071यज्ञाः2062
-T	योगयज्ञास्तथाऽपरे	योग-यज्ञाःyoga-sacrificesतथाlikewiseअपरेother	योग070यज्ञाः2062तथा325अपरे31168
-T	स्वाध्यायज्ञानयज्ञाश्च	स्वाध्याय-ज्ञान-यज्ञाःscripture study-knowledge-sacrificesचand	स्वाध्याय0627ज्ञान056यज्ञाः2062च41
-T	यतयः	यतयःascetics	यतयः20984
-T	संशितव्रताः	संशित-व्रताःwhetted-vows	संशित82131व्रताः20341
-V	bg	4.29		Yet others pour as sacrifice the outgoing breath in the incoming, and the incoming in the outgoing, restraining the flow of the outgoing andincoming breaths, solely absorbed in the control of breathing.	Prânâyâma, restraint of breath, a technical name for this practice.	अपानेजुह्वतिप्राणंप्राणेऽपानंतथाऽपरे~।प्राणापानगतीरुध्वाप्राणायामपरायणाः~॥ २९ ॥	8
-T	अपाने	अपानेin out-breath	अपाने22859
-T	जुह्वति	जुह्वतिoffer	जुह्वति25345
-T	प्राणं	प्राणम्breath	प्राणम्9284
-T	प्राणेऽपानं	प्राणेin breathअपानम्out-breath	प्राणे22284अपानम्9859
-T	तथाऽपरे	तथाlikewiseअपरेother	तथा325अपरे31168
-T	प्राणापानगती	प्राण-अपान-गतीbreath-out-breath-goals	प्राण0492अपान01178गती200117
-T	रुध्वा	रुद्ध्वाhaving obstructed	रुद्ध्वा143075
-T	प्राणायामपरायणाः	प्राणायाम-परायणाःthree "breath-exercises"-devoted tos	प्राणायाम01135परायणाः20447
-V	bg	4.30		Others regular in food, pour as sacrifice their life-breaths in life-breaths. All these are knowers of sacrifice, and by sacrifice have destroyed their sins.		अपरेनियताहाराःप्राणान्प्राणेषुजुह्वति~।सर्वेऽप्येतेयज्ञविदोयज्ञक्षपितकल्मषाः~॥ ३० ॥	7
-T	अपरे	अपरेother	अपरे31168
-T	नियताहाराः	नियत-आहाराःcontrolled-foods	नियत19209आहाराः20654
-T	प्राणान्प्राणेषु	प्राणान्breathsप्राणेषुin breaths	प्राणान्42284प्राणेषु58284
-T	जुह्वति	जुह्वतिoffer	जुह्वति25345
-T	सर्वेऽप्येते	सर्वेallअपिalsoएतेthese	सर्वे3124अपि16एते3122
-T	यज्ञविदो	यज्ञ-विदःsacrifice-know	यज्ञ0202विदः28176
-T	यज्ञक्षपितकल्मषाः	यज्ञ-क्षपित-कल्मषाःsacrifice-destroyed-impurities	यज्ञ0202क्षपित192570कल्मषाः20662
-V	bg	4.31		The eaters of the life-giving remains of sacrifice go to the changeless Eternal. This world is not for the non-sacrificer, much less the other, O best of the Kurus.	Amrita: it is the elixir of immortality, and the amrita-remains, therefore, are foods that give immortality.	यज्ञशिष्टामृतभुजोयान्तिब्रह्मसनातनम्~।नायंलोकोऽस्त्ययज्ञस्यकुतोऽन्यःकुरुसत्तम~॥ ३१ ॥	8
-T	यज्ञशिष्टामृतभुजो	यज्ञ-शिष्ट-अमृत-भुजःsacrifice-anything that remains-immortal-enjoy	यज्ञ0202शिष्ट01074अमृत0601भुजः282983
-T	यान्ति	यान्तिgo	यान्ति2579
-T	ब्रह्म	ब्रह्मBrahman	ब्रह्म1133
-T	सनातनम्	सनातनम्eternal	सनातनम्30343
-T	नायं	नnotअयम्this	न10अयम्1016
-T	लोकोऽस्त्ययज्ञस्य	लोकःworldअस्तिisअयज्ञस्यnot offering a sacrifice	लोकः251अस्ति712अयज्ञस्य492306
-T	कुतोऽन्यः	कुतःwhenceअन्यःother	कुतः3315अन्यः1050
-T	कुरुसत्तम	कुरुसत्तमO Arjuna	कुरुसत्तम161133
-V	bg	4.32		Many and various sacrifices are thus spread out before the Eternal. Know thou that all these are born of action, and thus knowing thou shalt be free.	"In the Vedas" is another interpretation.	एवंबहुविधायज्ञावितताब्रह्मणोमुखे~।कर्मजान्विद्धितान्सर्वानेवंज्ञात्वाविमोक्ष्यसे~॥ ३२ ॥	10
-T	एवं	एवम्thus	एवम्340
-T	बहुविधा	बहुविधाःof many sorts	बहुविधाः282963
-T	यज्ञा	यज्ञाःsacrifices	यज्ञाः2062
-T	वितता	वितताःperformed	वितताः48perform3138
-T	ब्रह्मणो	ब्रह्मणःof Brahman	ब्रह्मणः32247
-T	मुखे	मुखेin face	मुखे27721
-T	कर्मजान्विद्धि	कर्म-जान्action-bornविद्धिknow!	कर्म08जान्8395विद्धि2626
-T	तान्सर्वानेवं	तान्themसर्वान्allएवम्thus	तान्683सर्वान्6824एवम्340
-T	ज्ञात्वा	ज्ञात्वाhaving known	ज्ञात्वा1434
-T	विमोक्ष्यसे	विमोक्ष्यसेyou will liberate	विमोक्ष्यसे64292

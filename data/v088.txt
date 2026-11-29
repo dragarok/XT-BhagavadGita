@@ -1,129 +1,0 @@
-V	av	17.15		There is no distinction between pleasure and pain, man and woman, success and failure for the wise man who looks on everything as equal.		सुखेदुःखेनरेनार्यांसम्पत्सुचविपत्सुच~।विशेषोनैवधीरस्यसर्वत्रसमदर्शिनः~॥ १५ ॥	13
-T	सुखे	सुखेin happiness	सुखे2753
-T	दुःखे	दुःखेin pain	दुःखे2797
-T	नरे	नरेin man	नरे22224
-T	नार्यां	नार्याम्in woman	नार्याम्661390
-T	सम्पत्सु	संपत्richesसुwell	संपत्12298सु3130
-T	च	चand	च41
-T	विपत्सु	विपत्सुin misfortunes	विपत्सु2453156
-T	च	चand	च41
-T	विशेषो	विशेषःdifference	विशेषः2742
-T	नैव	नnotएवindeed	न10एव14
-T	धीरस्य	धीरस्यwise	धीरस्य4966
-T	सर्वत्र	सर्वत्रeverywhere	सर्वत्र3105
-T	समदर्शिनः	सम-दर्शिणःseeing all alike	सम13123दर्शिणः49534
-V	av	17.16		There is no aggression or compassion, no pride or humility, no wonder or confusion for the man whose days of running about are over.		नहिंसानैवकारुण्यंनौद्धत्यंनचदीनता~।नाश्चर्यंनैवचक्षोभःक्षीणसंसरणेनरे~॥ १६ ॥	14
-T	न	नnot	न10
-T	हिंसा	हिंसाviolence	हिंसा12815
-T	नैव	नnotएवindeed	न10एव14
-T	कारुण्यं	कारुण्यम्compassion	कारुण्यम्52536
-T	नौद्धत्यं	नnotऔद्धत्यम्arrogance	न10औद्धत्यम्52509
-T	न	नnot	न10
-T	च	चand	च41
-T	दीनता	दीन-ताwretchedness	दीन82000ता1275
-T	नाश्चर्यं	नnotआश्चर्यम्wonder	न10आश्चर्यम्5309
-T	नैव	नnotएवindeed	न10एव14
-T	च	चand	च41
-T	क्षोभः	क्षोभःagitation	क्षोभः22578
-T	क्षीणसंसरणे	क्षीण-संसरणेin whose worldly wandering is spent	क्षीण19274संसरणे223303
-T	नरे	नरेin man	नरे22224
-V	av	17.17		The liberated man is not averse to the senses and nor is he attached to them. He enjoys himself continually with an unattached mind in both achievement and non-achievement.		नमुक्तोविषयद्वेष्टानवाविषयलोलुपः~।असंसक्तमनानित्यंप्राप्ताप्राप्तमुपाश्नुते~॥ १७ ॥	9
-T	न	नnot	न10
-T	मुक्तो	मुक्तःfreed	मुक्तः1545
-T	विषयद्वेष्टा	विषय-द्वेष्टाsense-object-one who hates	विषय0142द्वेष्टा6925
-T	न	नnot	न10
-T	वा	वाor	वा414
-T	विषयलोलुपः	विषय-लोलुपःsense-object-greedy	विषय0142लोलुपः61496
-T	असंसक्तमना	असंसक्त-मनाःunattached in mind	असंसक्त82108मनाः232
-T	नित्यं	नित्यम्always	नित्यम्3110
-T	प्राप्ताप्राप्तमुपाश्नुते	प्राप्त-अप्राप्तम्gained and ungainedउपाश्नुतेworships	प्राप्त1974अ34not15प्राप्तम्8174उपाश्नुते72484
-V	av	17.18		One established in the Absolute state with an empty mind does not know the alternatives of inner stillness and lack of stillness, and of good and evil.		समाधानासमाधानहिताहितविकल्पनाः~।शून्यचित्तोनजानातिकैवल्यमिवसंस्थितः~॥ १८ ॥	6
-T	समाधानासमाधानहिताहितविकल्पनाः	समाधान-असमाधान-हित-अहित-विकल्पनाःnotionses of composure, distraction, good, bad	समाधान01980असमाधान01779हित81975अहित82112विकल्पनाः991000
-T	शून्यचित्तो	शून्य-चित्तःempty-minded	शून्य8605चित्तः260
-T	न	नnot	न10
-T	जानाति	जानातिknows	जानाति734
-T	कैवल्यमिव	कैवल्यम्alonenessइवlike	कैवल्यम्11368इव147
-T	संस्थितः	संस्थितःstood together	संस्थितः153313
-V	av	17.19		Free of 'me' and 'mine' and of a sense of responsibility, aware that 'Nothing exists', with all desires extinguished within, a man does not act even in acting.		निर्ममोनिरहंकारोनकिंचिदितिनिश्चितः~।अन्तर्गलितसर्वाशःकुर्वन्नपिकरोतिन~॥ १९ ॥	9
-T	निर्ममो	निर्ममःunpossessive	निर्ममः6327
-T	निरहंकारो	निरहंकारःfree of ego	निरहंकारः6538
-T	न	नnot	न10
-T	किंचिदिति	किंचित्someoneइतिthus	किंचित्1757इति117
-T	निश्चितः	निश्चितःascertained	निश्चितः15246
-T	अन्तर्गलितसर्वाशः	अन्तःwithinगलित-सर्व-आशःwith all hopes fallen away	अन्तः3152गलित19317सर्व1319आशः2514
-T	कुर्वन्नपि	कुर्वन्doingअपिalso	कुर्वन्40act13अपि16
-T	करोति	करोतिdoes	करोति7act13
-T	न	नnot	न10
-V	av	17.20		He whose thinking mind is dissolved achieves the indescribable state and is free from the mental display of delusion, dream and ignorance.		मनःप्रकाशसम्मोहस्वप्नजाड्यविवर्जितः~।दशांकामपिसम्प्राप्तोभवेद्गलितमानसः~॥ २० ॥	6
-T	मनःप्रकाशसम्मोहस्वप्नजाड्यविवर्जितः	मनस्-प्रकाश-सम्मोह-स्वप्न-जाड्य-विवर्जितःfree of mind's light, delusion, dream, dullness	मनः032प्रकाश0481सम्मोह02042स्वप्न0410जाड्य01753विवर्जितः15741
-T	दशां	दशाम्state	दशाम्36920
-T	कामपि	काम्whomअपिalso	काम्7427अपि16
-T	सम्प्राप्तो	सम्प्राप्तःreached	सम्प्राप्तः151579
-T	भवेद्	भवेत्should be	भवेत्5320
-T	गलितमानसः	गलित-मानसःwhose mind has fallen away	गलित19317मानसः2249
-V	av	18.1	Ashtavakra:	Praise be to that by the awareness of which delusion itself becomes dream-like, to that which is pure happiness, peace and light.		अष्टावक्रउवाच~।यस्यबोधोदयेतावत्स्वप्नवद्भवतिभ्रमः~।तस्मैसुखैकरूपायनमःशान्तायतेजसे~॥ १ ॥	13
-T	अष्टावक्र	अष्टावक्रःAshtavakra	अष्टावक्रः2186
-T	उवाच	उवाचsaid	उवाच4111
-T	यस्य	यस्यwhose	यस्य455
-T	बोधोदये	बोध-उदयेin dawn of awareness	बोध0846उदये221292
-T	तावत्	तावत्so long	तावत्31167
-T	स्वप्नवद्	स्वप्न-वत्dream-like	स्वप्न0410वत्372
-T	भवति	भवतिis	भवति720
-T	भ्रमः	भ्रमःillusion	भ्रमः2972
-T	तस्मै	तस्मैfor him	तस्मै2923
-T	सुखैकरूपाय	सुख-एक-रूपायfor happiness itself	सुख0150एक90199रूपाय8958
-T	नमः	नमःsalutation	नमः5208
-T	शान्ताय	शान्तायcalm	शान्ताय26289
-T	तेजसे	तेजसेfor splendour	तेजसे122189
-V	av	18.2		One may get all sorts of pleasure by the acquisition of various objects of enjoyment, but one cannot be happy except by the renunciation of everything.		अर्जयित्वाखिलानर्थान्भोगानाप्नोतिपुष्कलान्~।नहिसर्वपरित्यागमन्तरेणसुखीभवेत्~॥ २ ॥	8
-T	अर्जयित्वाखिलानर्थान्	अर्जयित्वाhaving got somethingअखिलान्entireअर्थान्purposes	अर्जयित्वा142313अखिलान्83638अर्थान्4244
-T	भोगानाप्नोति	भोगान्enjoymentsआप्नोतिobtains	भोगान्42173आप्नोति7134
-T	पुष्कलान्	पुष्कलान्much	पुष्कलान्831431
-T	न	नnot	न10
-T	हि	हिfor	हि121
-T	सर्वपरित्यागमन्तरेण	सर्व-परित्यागम्renouncing everythingअन्तरेणwithout	सर्व1319परित्यागम्91426अन्तरेण31208
-T	सुखी	सुखीhappy	सुखी6149
-T	भवेत्	भवेत्should be	भवेत्5320
-V	av	18.3		How can there be happiness, for one who is burnt inside by the blistering sun of the pain of things that need doing, without the rain of the nectar of peace?		कर्तव्यदुःखमार्तण्डज्वालादग्धान्तरात्मनः~।कुतःप्रशमपीयूषधारासारमृतेसुखम्~॥ ३ ॥	4
-T	कर्तव्यदुःखमार्तण्डज्वालादग्धान्तरात्मनः	कर्तव्य-दुःख-मार्तण्ड-ज्वाला-दग्ध-अन्तरात्मनःof one burnt within by the sun of duty's pain	कर्तव्य1913दुःख0101मार्तण्ड02080ज्वाला01815दग्ध19921अन्तरात्मनः32857
-T	कुतः	कुतःwhence	कुतः3315
-T	प्रशमपीयूषधारासारमृते	प्रशम-पीयूष-धारा-आसारम्downpour of the nectar of calmऋतेwithout	प्रशम01738पीयूष01072धारा02038आसारम्92424ऋते3494
-T	सुखम्	सुखम्happiness	सुखम्553
-V	av	18.4		This existence is just imagination. It is nothing in reality, but there is no non-being for natures that know how to distinguish being from non being.		भवोऽयंभावनामात्रोनकिंचित्परमार्थतः~।नास्त्यभावःस्वभावानांभावाभावविभाविनाम्~॥ ४ ॥	8
-T	भवोऽयं	भवःexistenceअयम्this	भवः2968अयम्1016
-T	भावनामात्रो	भावना-मात्रःmere imagining	भावना01184मात्रः2103
-T	न	नnot	न10
-T	किंचित्	किंचित्someone	किंचित्1757
-T	परमार्थतः	परम-अर्थात्from ultimate truth	परम8409अर्थात्3544
-T	नास्त्यभावः	नnotअस्तिisअभावःnon-existence	न10अस्ति712अभावः2203
-T	स्वभावानां	स्वभावानाम्of own natures	स्वभावानाम्47180
-T	भावाभावविभाविनाम्	भाव-अभाव-विभाविनाम्seeing being and non-being	भाव0181अभाव0622विभाविनाम्753164
-V	av	18.5		The realm of one's own self is not far away, and nor can it be achieved by the addition of limitations to its nature. It is unimaginable, effortless, unchanging and spotless.		नदूरंनचसङ्कोचाल्लब्धमेवात्मनःपदम्~।निर्विकल्पंनिरायासंनिर्विकारंनिरञ्जनम्~॥ ५ ॥	11
-T	न	नnot	न10
-T	दूरं	दूरम्far away	दूरम्31809
-T	न	नnot	न10
-T	च	चand	च41
-T	सङ्कोचाल्	संकोचात्from contraction	संकोचात्351028
-T	लब्धमेवात्मनः	लब्धम्obtainedएवindeedआत्मनःof self	लब्धम्29121एव14आत्मनः327
-T	पदम्	पदम्abode	पदम्5210
-T	निर्विकल्पं	निर्विकल्पम्free of distinctions	निर्विकल्पम्18445
-T	निरायासं	निरायासम्effortless	निरायासम्181403
-T	निर्विकारं	निर्विकारम्changeless	निर्विकारम्18375
-T	निरञ्जनम्	निरञ्जनम्spotless	निरञ्जनम्18443
-V	av	18.6		By the simple elimination of delusion and the recognition of one's true nature, those whose vision is unclouded live free from sorrow.		व्यामोहमात्रविरतौस्वरूपादानमात्रतः~।वीतशोकाविराजन्तेनिरावरणदृष्टयः~॥ ६ ॥	5
-T	व्यामोहमात्रविरतौ	व्यामोह-मात्र-विरतौin the end of delusion alone	व्यामोह01884मात्र0260विरतौ661522
-T	स्वरूपादानमात्रतः	स्व-रूप-आदान-मात्रात्from just grasping own nature	स्व843रूप0160आदान02046मात्रात्43103
-T	वीतशोका	वीत-शोकाःfrees of grief	वीत19340शोकाः20752
-T	विराजन्ते	विराजन्तेshine	विराजन्ते253173
-T	निरावरणदृष्टयः	निरावरण-दृष्टयःwith unveiled sights	निरावरण82118दृष्टयः20277
-V	av	18.7		Knowing everything as just imagination, and himself as eternally free, how should the wise man behave like a fool?		समस्तंकल्पनामात्रमात्मामुक्तःसनातनः~।इतिविज्ञायधीरोहिकिमभ्यस्यतिबालवत्~॥ ७ ॥	10
-T	समस्तं	समस्तम्whole	समस्तम्181574
-T	कल्पनामात्रमात्मा	कल्पना-मात्रम्imagining-onlyआत्माself	कल्पना0400मात्रम्5103आत्मा27
-T	मुक्तः	मुक्तःfreed	मुक्तः1545
-T	सनातनः	सनातनःeternal	सनातनः6343
-T	इति	इतिthus	इति117
-T	विज्ञाय	विज्ञायhaving understood	विज्ञाय14213
-T	धीरो	धीरःwise	धीरः666
-T	हि	हिfor	हि121
-T	किमभ्यस्यति	किम्whatअभ्यस्यतिpractises	किम्2427अभ्यस्यति71250
-T	बालवत्	बाल-वत्child-like	बाल0588वत्372

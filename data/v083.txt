@@ -1,118 +1,0 @@
-V	av	11.8		Realising that all this varied and wonderful world is nothing, one becomes pure receptivity, free from inclinations, and as if nothing existed, one finds peace.		नानाश्चर्यमिदंविश्वंनकिंचिदितिनिश्चयी~।निर्वासनःस्फूर्तिमात्रोनकिंचिदिवशाम्यति~॥ ८ ॥	10
-T	नानाश्चर्यमिदं	नानाvariousआश्चर्यम्wonderइदम्this	नाना3349आश्चर्यम्5309इदम्1728
-T	विश्वं	विश्वम्universe	विश्वम्1863
-T	न	नnot	न10
-T	किंचिदिति	किंचित्someoneइतिthus	किंचित्1757इति117
-T	निश्चयी	निश्चयीcertain	निश्चयी6245
-T	निर्वासनः	निर्वासनःfree of desires	निर्वासनः6444
-T	स्फूर्तिमात्रो	स्फूर्ति-मात्रःflashing-only	स्फूर्ति01155मात्रः2103
-T	न	नnot	न10
-T	किंचिदिव	किंचित्someoneइवlike	किंचित्2457इव147
-T	शाम्यति	शाम्यतिis calm	शाम्यति789
-V	av	12.1	Janaka:	First of all I was averse to physical activity, then to lengthy speech, and finally to thinking itself, which is why I am now established.		जनकउवाच~।कायकृत्यासहःपूर्वंततोवाग्विस्तरासहः~।अथचिन्तासहस्तस्मादेवमेवाहमास्थितः~॥ १ ॥	9
-T	जनक	जनकःJanaka	जनकः2319
-T	उवाच	उवाचsaid	उवाच4111
-T	कायकृत्यासहः	काय-कृत्य-असहःaverse to bodily action	काय0237कृत्य01943असहः6869
-T	पूर्वं	पूर्वम्before	पूर्वम्3795
-T	ततो	ततःthen	ततः346
-T	वाग्विस्तरासहः	वाच्-विस्तर-असहःaverse to long talk	वाच्0412विस्तर02032असहः6869
-T	अथ	अथnow	अथ3131
-T	चिन्तासहस्	चिन्ता-असहःaverse to thinking	चिन्ता0417असहः6869
-T	तस्मादेवमेवाहमास्थितः	तस्मात्thereforeएवम्thusएवindeedअहम्Iआस्थितःresorted to	तस्मात्377एवम्340एव14अहम्212आस्थितः15135
-V	av	12.2		In the absence of delight in sound and the other senses, and by the fact that I am myself not an object of the senses, my mind is focused and free from distraction - which is why I am now established.		प्रीत्यभावेनशब्दादेरदृश्यत्वेनचात्मनः~।विक्षेपैकाग्रहृदयएवमेवाहंआस्थितः~॥ २ ॥	6
-T	प्रीत्यभावेन	प्रीति-अभावेनwith lack of liking	प्रीति0790अभावेन44203
-T	शब्दादेरदृश्यत्वेन	शब्द-आदेःof sound and the restअदृश्य-त्वेनwith invisibleness	शब्द0355आदेः32116अदृश्य81869त्वेन5238
-T	चात्मनः	चandआत्मनःof self	च41आत्मनः327
-T	विक्षेपैकाग्रहृदय	विक्षेप-एकाग्र-हृदयःdistracted or one-pointed mind	विक्षेप01185एकाग्र8828हृदयः21046
-T	एवमेवाहं	एवम्thusएवindeedअहम्I	एवम्340एव14अहम्212
-T	आस्थितः	आस्थितःresorted to	आस्थितः15135
-V	av	12.3		Owing to the distraction of such things as wrong identification, one is driven to strive for mental stillness. Recognising this pattern I am now established.		समाध्यासादिविक्षिप्तौव्यवहारःसमाधये~।एवंविलोक्यनियममेवमेवाहमास्थितः~॥ ३ ॥	6
-T	समाध्यासादिविक्षिप्तौ	सम-अध्यास-आदि-विक्षिप्तौsame-superimposition-and the rest-distracted	सम81835अध्यास01850आदि0303विक्षिप्तौ1551001
-T	व्यवहारः	व्यवहारःworldly activity	व्यवहारः21021
-T	समाधये	समाधयेfor samadhi	समाधये89148
-T	एवं	एवम्thus	एवम्340
-T	विलोक्य	विलोक्यhaving looked at	विलोक्य141526
-T	नियममेवमेवाहमास्थितः	नियमम्restrainingएवम्thusएवindeedअहम्Iआस्थितःresorted to	नियमम्9686एवम्340एव14अहम्212आस्थितः15135
-V	av	12.4		By relinquishing the sense of rejection and acceptance, and with pleasure and disappointment ceasing today, Brahmin, I am now established.		हेयोपादेयविरहादेवंहर्षविषादयोः~।अभावादद्यहेब्रह्मन्नेवमेवाहमास्थितः~॥ ४ ॥	5
-T	हेयोपादेयविरहादेवं	हेय-उपादेय-विरहात्from free of rejecting and acceptingएवम्thus	हेय19129उपादेय19519विरहात्351523एवम्340
-T	हर्षविषादयोः	हर्ष-विषादयोःof joy and dejection	हर्ष0599विषादयोः1131013
-T	अभावादद्य	अभावात्from non-existenceअद्यtoday	अभावात्35203अद्य3359
-T	हे	हेO	हे76613
-T	ब्रह्मन्नेवमेवाहमास्थितः	ब्रह्मन्O Brahmanएवम्thusएवindeedअहम्Iआस्थितःresorted to	ब्रह्मन्161947एवम्340एव14अहम्212आस्थितः15135
-V	av	12.5		Life in a community, then going beyond such a state, meditation and the elimination of mind-made objects - by means of these I have seen my error, and I am now established.		आश्रमानाश्रमंध्यानंचित्तस्वीकृतवर्जनम्~।विकल्पंममवीक्ष्यैतैरेवमेवाहमास्थितः~॥ ५ ॥	6
-T	आश्रमानाश्रमं	आश्रम-अनाश्रमम्stage of life or none	आश्रम01638अनाश्रमम्92214
-T	ध्यानं	ध्यानम्meditation	ध्यानम्11324
-T	चित्तस्वीकृतवर्जनम्	चित्त-स्वीकृत-वर्जनम्the mind's taking and leaving	चित्त0111स्वीकृत193427वर्जनम्113096
-T	विकल्पं	विकल्पम्distinction	विकल्पम्9735
-T	मम	ममmy	मम232
-T	वीक्ष्यैतैरेवमेवाहमास्थितः	वीक्ष्यhaving looked atएतैःby theseएवम्thusएवindeedअहम्Iआस्थितःresorted to	वीक्ष्य141017एतैः10822एवम्340एव14अहम्212आस्थितः15135
-V	av	12.6		Just as the performance of actions is due to ignorance, so their abandonment is too. By fully recognising this truth, I am now established.		कर्मानुष्ठानमज्ञानाद्यथैवोपरमस्तथा~।बुद्ध्वासम्यगिदंतत्त्वमेवमेवाहमास्थितः~॥ ६ ॥	6
-T	कर्मानुष्ठानमज्ञानाद्	कर्म-अनुष्ठानम्performing actionsअज्ञानात्from ignorance	कर्म08अनुष्ठानम्51235अज्ञानात्43167
-T	यथैवोपरमस्	यथाasएवindeedउपरमःcessation	यथा149एव14उपरमः22475
-T	तथा	तथाlikewise	तथा325
-T	बुद्ध्वा	बुद्ध्वाhaving understood	बुद्ध्वा14333
-T	सम्यगिदं	सम्यक्rightlyइदम्this	सम्यक्3628इदम्2428
-T	तत्त्वमेवमेवाहमास्थितः	तत्त्वम्truthएवम्thusएवindeedअहम्Iआस्थितःresorted to	तत्त्वम्11144एवम्340एव14अहम्212आस्थितः15135
-V	av	12.7		Trying to think the unthinkable, is doing something unnatural to thought. Abandoning such a practice therefore, I am now established.		अचिन्त्यंचिन्त्यमानोऽपिचिन्तारूपंभजत्यसौ~।त्यक्त्वातद्भावनंतस्मादेवमेवाहमास्थितः~॥ ७ ॥	7
-T	अचिन्त्यं	अचिन्त्यम्unthinkable	अचिन्त्यम्302163
-T	चिन्त्यमानोऽपि	चिन्त्यमानःbeing thought ofअपिalso	चिन्त्यमानः40318अपि16
-T	चिन्तारूपं	चिन्ता-रूपम्worry-form	चिन्ता0417रूपम्1158
-T	भजत्यसौ	भजतिworshipsअसौthat	भजति7172असौ10185
-T	त्यक्त्वा	त्यक्त्वाhaving abandoned	त्यक्त्वा1461
-T	तद्भावनं	तद्-भावनम्that-meditation	तत्133भावनम्11550
-T	तस्मादेवमेवाहमास्थितः	तस्मात्thereforeएवम्thusएवindeedअहम्Iआस्थितःresorted to	तस्मात्377एवम्340एव14अहम्212आस्थितः15135
-V	av	12.8		He who has achieved this has achieved the goal of life. He who is of such a nature has done what has to be done.		एवमेवकृतंयेनसकृतार्थोभवेदसौ~।एवमेवस्वभावोयःसकृतार्थोभवेदसौ~॥ ८ ॥	12
-T	एवमेव	एवम्thusएवindeed	एवम्340एव14
-T	कृतं	कृतम्done	कृतम्2913
-T	येन	येनby whom	येन785
-T	स	सःhe	सः103
-T	कृतार्थो	कृतार्थःfulfilled	कृतार्थः6525
-T	भवेदसौ	भवेत्should beअसौthat	भवेत्5320असौ10185
-T	एवमेव	एवम्thusएवindeed	एवम्340एव14
-T	स्वभावो	स्वभावःown nature	स्वभावः2180
-T	यः	यःwho	यः105
-T	स	सःhe	सः103
-T	कृतार्थो	कृतार्थःfulfilled	कृतार्थः6525
-T	भवेदसौ	भवेत्should beअसौthat	भवेत्5320असौ10185
-V	av	13.1	Janaka:	The inner freedom of having nothing is hard to achieve, even with just a loin-cloth, but I live as I please abandoning both renunciation and acquisition.		जनकउवाच~।अकिंचनभवंस्वास्थ्यंकौपीनत्वेऽपिदुर्लभम्~।त्यागादानेविहायास्मादहमासेयथासुखम्~॥ १ ॥	9
-T	जनक	जनकःJanaka	जनकः2319
-T	उवाच	उवाचsaid	उवाच4111
-T	अकिंचनभवं	अकिञ्चन-भवम्having nothing	अकिञ्चन82135भवम्5968
-T	स्वास्थ्यं	स्वास्थ्यम्self-abiding	स्वास्थ्यम्51043
-T	कौपीनत्वेऽपि	कौपीन-त्वेin wearing a loin-clothअपिalso	कौपीन02074त्वे2738अपि16
-T	दुर्लभम्	दुर्लभम्hard to find	दुर्लभम्18922
-T	त्यागादाने	त्याग-आदानेgiving up and taking	त्याग0818आदाने1522393
-T	विहायास्मादहमासे	विहायhaving abandonedअस्मात्from thisअहम्IआसेI sit	विहाय14253अस्मात्16216अहम्212आसे39125
-T	यथासुखम्	यथासुखम्as it pleases	यथासुखम्3261
-V	av	13.2		Sometimes one experiences distress because of one's body, sometimes because of one's tongue, and sometimes because of one's mind. Abandoning all of these, I live as I please in the goal of human existence.		कुत्रापिखेदःकायस्यजिह्वाकुत्रापिखिद्यते~।मनःकुत्रापितत्त्यक्त्वापुरुषार्थेस्थितःसुखम्~॥ २ ॥	13
-T	कुत्रापि	कुत्रwhereअपिalso	कुत्र3419अपि16
-T	खेदः	खेदःweariness	खेदः22581
-T	कायस्य	कायस्यof body	कायस्य32663
-T	जिह्वा	जिह्वाtongue	जिह्वा122085
-T	कुत्रापि	कुत्रwhereअपिalso	कुत्र3419अपि16
-T	खिद्यते	खिद्यतेis distressed	खिद्यते37431
-T	मनः	मनःmind	मनः532
-T	कुत्रापि	कुत्रwhereअपिalso	कुत्र3419अपि16
-T	तत्	तत्that	तत्243
-T	त्यक्त्वा	त्यक्त्वाhaving abandoned	त्यक्त्वा1461
-T	पुरुषार्थे	पुरुष-अर्थेin goal of life	पुरुष0259अर्थे2244
-T	स्थितः	स्थितःstood	स्थितः1539
-T	सुखम्	सुखम्happily	सुखम्3182
-V	av	13.3		Recognising that in reality no action is ever committed, I live as I please, just doing what presents itself to be done.		कृतंकिमपिनैवस्यादितिसंचिन्त्यतत्त्वतः~।यदायत्कर्तुमायातितत्कृत्वासेयथासुखम्~॥ ३ ॥	12
-T	कृतं	कृतम्done	कृतम्2913
-T	किमपि	किम्whatअपिalso	किम्1727अपि16
-T	नैव	नnotएवindeed	न10एव14
-T	स्यादिति	स्यात्should beइतिthus	स्यात्5312इति117
-T	संचिन्त्य	संचिन्त्यhaving thought about	संचिन्त्य143276
-T	तत्त्वतः	तत्त्वात्from truth	तत्त्वात्43144
-T	यदा	यदाwhen	यदा486
-T	यत्	यत्which	यत्245
-T	कर्तुमायाति	कर्तुम्to doआयातिcomes	कर्तुम्5713आयाति7308
-T	तत्	तत्that	तत्243
-T	कृत्वासे	कृत्वाhaving doneआसेI sit	कृत्वा1413आसे39125
-T	यथासुखम्	यथासुखम्as it pleases	यथासुखम्3261
-V	av	13.4		Yogis who identify themselves with their bodies are insistent on fulfilling and avoiding certain actions, but I live as I please abandoning attachment and rejection.		कर्मनैष्कर्म्यनिर्बन्धभावादेहस्थयोगिनः~।संयोगायोगविरहादहमासेयथासुखम्~॥ ४ ॥	4
-T	कर्मनैष्कर्म्यनिर्बन्धभावा	कर्म-नैष्कर्म्य-निर्बन्ध-भावाःinsistence on action or inactions	कर्म08नैष्कर्म्य01118निर्बन्ध01939भावाः2054
-T	देहस्थयोगिनः	देह-स्थ-योगिनःbody-abiding-yogis	देह0610स्थ81172योगिनः2048
-T	संयोगायोगविरहादहमासे	संयोग-अयोग-विरहात्from free of union and separationअहम्IआसेI sit	संयोग0803अयोग01774विरहात्351523अहम्212आसे39125
-T	यथासुखम्	यथासुखम्as it pleases	यथासुखम्3261

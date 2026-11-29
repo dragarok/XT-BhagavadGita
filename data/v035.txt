@@ -1,116 +1,0 @@
-V	bg	11.5	The Blessed Lord said:	Behold, O Pârtha, a Form of Me, a hundredfold, a thousandfold, various in kind, divine, various in colours and shapes.		श्रीभगवानुवाच~।पश्यमेपार्थरूपाणिशतशोऽथसहस्रशः~।नानाविधानिदिव्यानिनानावर्णाकृतीनिच~॥ ५ ॥	11
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री073भगवान्267उवाच4111
-T	पश्य	पश्यsee!	पश्य26139
-T	मे	मेmy	मे232
-T	पार्थ	पार्थO son of Pritha	पार्थ1652
-T	रूपाणि	रूपाणिforms	रूपाणि5558
-T	शतशोऽथ	शतशःbyअथnow	शतशः33233अथ3131
-T	सहस्रशः	सहस्रशःby thousands	सहस्रशः33369
-T	नानाविधानि	नानाविधानिof various sorts	नानाविधानि982753
-T	दिव्यानि	दिव्यानिdivine	दिव्यानि98191
-T	नानावर्णाकृतीनि	नानाvariousवर्ण-आकृतीनिcaste-constituent parts	नाना3349वर्ण0775आकृतीनि552382
-T	च	चand	च41
-V	bg	11.6		Behold the Âdityas, the Vasus, the Rudras, the two Ashvins and also the Maruts; behold many marvels never seen ere this, O Bhârata.	Various classes of Celestial Beings.	पश्यादित्यान्वसून्रुद्रानश्विनौमरुतस्तथा~।बहून्यदृष्टपूर्वाणिपश्याश्चर्याणिभारत~॥ ६ ॥	5
-T	पश्यादित्यान्वसून्रुद्रानश्विनौ	पश्यsee!आदित्यान्Adityasवसून्Vasusरुद्रान्Rudrasअश्विनौcavaliers	पश्य26139आदित्यान्42875वसून्42997रुद्रान्421493अश्विनौ1211265
-T	मरुतस्तथा	मरुतःMarutsतथाlikewise	मरुतः42978तथा325
-T	बहून्यदृष्टपूर्वाणि	बहूनिmanyअदृष्ट-पूर्वाणिunseen-former	बहूनि98225अदृष्ट8844पूर्वाणि95330
-T	पश्याश्चर्याणि	पश्यsee!आश्चर्याणिwonders	पश्य26139आश्चर्याणि55309
-T	भारत	भारतO Bharata	भारत1699
-V	bg	11.7		Here, to-day, behold the whole universe, movable and immovable, standing in one in My body, O Gudâkesha, with aught else thou desirest to see.		इहैकस्थंजगत्कृत्स्नंपश्याद्यसचराचरम्~।ममदेहेगुडाकेशयच्चान्यद्द्रष्टुमिच्छसि~॥ ७ ॥	8
-T	इहैकस्थं	इहhereएकस्थम्gathered in one	इह369एकस्थम्30891
-T	जगत्कृत्स्नं	जगत्worldकृत्स्नम्whole	जगत्11118कृत्स्नम्30273
-T	पश्याद्य	पश्यsee!अद्यtoday	पश्य26139अद्य3359
-T	सचराचरम्	सचराचरम्universe	सचराचरम्111567
-T	मम	ममmy	मम232
-T	देहे	देहेin body	देहे2265
-T	गुडाकेश	गुडाकेशO Gudakesha	गुडाकेश161189
-T	यच्चान्यद्द्रष्टुमिच्छसि	यत्whichचandअन्यत्otherद्रष्टुम्to seeइच्छसिyou desire	यत्245च41अन्यत्2450द्रष्टुम्5718इच्छसि5188
-V	bg	11.8		But verily thou art not able to behold Me with these thine eyes; the divine eye I give unto thee. Behold My sovereign Yoga.		नतुमांशक्यसेद्रष्टुमनेनैवस्वचक्षुषा~।दिव्यंददामितेचक्षुःपश्यमेयोगमैश्वरम्~॥ ८ ॥	13
-T	न	नnot	न10
-T	तु	तुbut	तु123
-T	मां	माम्me	माम्382
-T	शक्यसे	शक्यसेyou are able	शक्यसे218561
-T	द्रष्टुमनेनैव	द्रष्टुम्to seeअनेनby thisएवindeed	द्रष्टुम्5718अनेन10216एव14
-T	स्वचक्षुषा	स्व-चक्षुषाwith own-eye	स्व843चक्षुषा52370
-T	दिव्यं	दिव्यम्divine	दिव्यम्30191
-T	ददामि	ददामिI give	ददामि39207
-T	ते	तेfor you	ते739
-T	चक्षुः	चक्षुःeye	चक्षुः11370
-T	पश्य	पश्यsee!	पश्य26139
-T	मे	मेmy	मे232
-T	योगमैश्वरम्	योगम्yogaऐश्वरम्sovereign	योगम्936ऐश्वरम्33660
-V	bg	11.9	Sanjaya said:	Having thus spoken, O King, the great Lord of Yoga, Hari, showed to Pârtha His supreme Form as Lord.	Ishvara.	सञ्जयउवाच~।एवमुक्त्वाततोराजन्महायोगेश्वरोहरिः~।दर्शयामासपार्थायपरमंरूपमैश्वरम्~॥ ९ ॥	11
-T	सञ्जय	संजयःSanjaya	संजयः2388
-T	उवाच	उवाचsaid	उवाच4111
-T	एवमुक्त्वा	एवम्thusउक्त्वाhaving said	एवम्340उक्त्वा1411
-T	ततो	ततःthen	ततः346
-T	राजन्	महान्greatराजन्O king	महान्631राजन्16590
-T	महायोगेश्वरो	राजन्O kingमहा-योग-ईश्वरःgreat-yoga-Lord	राजन्16590महा831योग070ईश्वरः2187
-T	हरिः	हरिःyellow	हरिः2770
-T	दर्शयामास	दर्शयामासshowed	दर्शयामास41533
-T	पार्थाय	पार्थायfor son of Pritha	पार्थाय89695
-T	परमं	परमम्supreme	परमम्3098
-T	रूपमैश्वरम्	रूपम्formऐश्वरम्sovereign	रूपम्1158ऐश्वरम्30660
-V	bg	11.10		With many mouths and eyes, with many visions of marvel, with many divine ornaments, with many upraised divine weapons;		अनेकवक्त्रनयनमनेकाद्भुतदर्शनम्~।अनेकदिव्याभरणंदिव्यानेकोद्यतायुधम्~॥ १० ॥	3
-T	अनेकवक्त्रनयनमनेकाद्भुतदर्शनम्	अनेक-वक्त्र-नयनम्many-mouth-leadingअनेक-अद्भुत-दर्शनम्many-wondrous-vision	अनेक13305वक्त्र0840नयनम्112748अनेक13305अद्भुत81808दर्शनम्11532
-T	अनेकदिव्याभरणं	अनेक-दिव्य-आभरणम्many-divine-decorating	अनेक13305दिव्य8603आभरणम्112406
-T	दिव्यानेकोद्यतायुधम्	दिव्य-अनेक-उद्यत-आयुधम्divine-many-raised-weapon	दिव्य8603अनेक13305उद्यत19888आयुधम्111277
-V	bg	11.11		Wearing divine necklaces and vestures, anointed with divine unguents, the God all-marvellous, boundless, with face turned everywhere.		दिव्यमाल्याम्बरधरंदिव्यगन्धानुलेपनम्~।सर्वाश्चर्यमयंदेवमनन्तंविश्वतोमुखम्~॥ ११ ॥	5
-T	दिव्यमाल्याम्बरधरं	दिव्य-माल्य-अम्बर-धरम्divine-wreath-circumference-bearing	दिव्य8603माल्य01689अम्बर01746धरम्301378
-T	दिव्यगन्धानुलेपनम्	दिव्य-गन्ध-अनुलेपनम्divine-fragrance-anointing the body	दिव्य8603गन्ध02023अनुलेपनम्112239
-T	सर्वाश्चर्यमयं	सर्व-आश्चर्य-मयम्all-wonder-made of	सर्व1319आश्चर्य0633मयम्33289
-T	देवमनन्तं	देवम्godअनन्तम्endless	देवम्9171अनन्तम्33500
-T	विश्वतोमुखम्	विश्वतोमुखम्facing everywhere	विश्वतोमुखम्331011
-V	bg	11.12		If the splendour of a thousand suns were toblaze out together in the sky, that might resemble the glory of that Mahâtman.		दिविसूर्यसहस्रस्यभवेद्युगपदुत्थिता~।यदिभाःसदृशीसास्याद्भासस्तस्यमहात्मनः~॥ १२ ॥	9
-T	दिवि	दिविin heaven	दिवि22680
-T	सूर्यसहस्रस्य	सूर्य-सहस्रस्यsun-thousand	सूर्य0841सहस्रस्य2551584
-T	भवेद्युगपदुत्थिता	भवेत्should beयुगपत्togetherउत्थिताstood up	भवेत्5320युगपत्33053उत्थिता85426
-T	यदि	यदिif	यदि4236
-T	भाः	भाःlight	भाः12969
-T	सदृशी	सदृशीlike	सदृशी56757
-T	सा	साshe	सा633
-T	स्याद्भासस्तस्य	स्यात्should beभासःof lightतस्यhis	स्यात्5312भासः93969तस्य453
-T	महात्मनः	महात्मनःgreat-souled	महात्मनः49248
-V	bg	11.13		There Pândava beheld the whole universe, divided into manifold parts, standing in one in the body of the Deity of Deities.		तत्रैकस्थंजगत्कृत्स्नंप्रविभक्तमनेकधा~।अपश्यद्देवदेवस्यशरीरेपाण्डवस्तदा~॥ १३ ॥	6
-T	तत्रैकस्थं	तत्रthereएकस्थम्gathered in one	तत्र380एकस्थम्30891
-T	जगत्कृत्स्नं	जगत्worldकृत्स्नम्whole	जगत्11118कृत्स्नम्30273
-T	प्रविभक्तमनेकधा	प्रविभक्तम्separatedअनेकधाin various ways	प्रविभक्तम्811446अनेकधा31855
-T	अपश्यद्देवदेवस्य	अपश्यत्sawदेवदेवस्यof Brahmâ	अपश्यत्110139देवदेवस्य322721
-T	शरीरे	शरीरेin body	शरीरे27177
-T	पाण्डवस्तदा	पाण्डवःson of Panduतदाthen	पाण्डवः2544तदा385
-V	bg	11.14		Then he, Dhananjaya, overwhelmed with astonishment, his hair upstanding, bowed down his head to the Shining One, and with joined palms spake.		ततःसविस्मयाविष्टोहृष्टरोमाधनञ्जयः~।प्रणम्यशिरसादेवंकृताञ्जलिरभाषत~॥ १४ ॥	9
-T	ततः	ततःthen	ततः346
-T	स	सhe	स103
-T	विस्मयाविष्टो	विस्मय-आविष्टःwonder-entered	विस्मय02139आविष्टः15513
-T	हृष्टरोमा	हृष्ट-रोमाrejoiced-hair on the body of men	हृष्ट19346रोमा21494
-T	धनञ्जयः	धनंजयःDhananjaya	धनंजयः2928
-T	प्रणम्य	प्रणम्यhaving bowed	प्रणम्य14956
-T	शिरसा	शिरसाwith head	शिरसा521024
-T	देवं	देवम्god	देवम्9171
-T	कृताञ्जलिरभाषत	कृत-अञ्जलिःdone-open hands placed side byअभाषतsaid	कृत1913अञ्जलिः22166अभाषत110say1467
-V	bg	11.15	Arjuna said:	Within Thy Form, O God, the Gods I see, All grades of beings with distinctive marks; Brahma, the Lord, upon His lotus-throne, The Rishis all, and Serpents, the Divine.		अर्जुनउवाच~।पश्यामिदेवांस्तवदेवदेहेसर्वांस्तथाभूतविशेषसङ्घान्~।ब्रह्माणमीशंकमलासनस्थमृषींश्चसर्वानुरगांश्चदिव्यान्~॥ १५ ॥	12
-T	अर्जुन	अर्जुनःArjuna	अर्जुनः287
-T	उवाच	उवाचsaid	उवाच4111
-T	पश्यामि	पश्यामिI see	पश्यामि3918
-T	देवांस्तव	देवान्godsतवyour	देवान्42171तव239
-T	देव	देवO god	देव16233
-T	देहे	देहेin body	देहे2765
-T	सर्वांस्तथा	सर्वान्allतथाlikewise	सर्वान्6824तथा325
-T	भूतविशेषसङ्घान्	भूत-विशेष-संघान्being-difference between-hosts	भूत076विशेष0484संघान्42470
-T	ब्रह्माणमीशं	ब्रह्माणम्Brahmanईशम्lord	ब्रह्माणम्9247ईशम्91289
-T	कमलासनस्थमृषींश्च	कमलासनस्थम्Brahmaऋषीन्sagesचand	कमलासनस्थम्9Brahma2517ऋषीन्42220च41
-T	सर्वानुरगांश्च	सर्वान्allउरगान्Nâgasचand	सर्वान्6824उरगान्42Nâga2488च41
-T	दिव्यान्	दिव्यान्divine	दिव्यान्83191
-V	bg	11.16		With mouths, eyes, arms, breasts multitudinous, I see Thee everywhere, unbounded Form. Beginning, middle, end, nor source of Thee, Infinite Lord, infinite Form, I find;		अनेकबाहूदरवक्त्रनेत्रम्पश्यामित्वांसर्वतोऽनन्तरूपम्~।नान्तंनमध्यंनपुनस्तवादिम्पश्यामिविश्वेश्वरविश्वरूप~॥ १६ ॥	12
-T	अनेकबाहूदरवक्त्रनेत्रम्	अनेक-बाहु-उदर-वक्त्र-नेत्रम्many-arm-belly-mouth-eye	अनेक13305बाहु01186उदर02060वक्त्र0840नेत्रम्9689
-T	पश्यामि	पश्यामिI see	पश्यामि3918
-T	त्वां	त्वाyou	त्वा389
-T	सर्वतोऽनन्तरूपम्	सर्वतःeverywhereअनन्त-रूपम्endless-form	सर्वतः3299अनन्त8161रूपम्958
-T	नान्तं	नnotअन्तम्end	न10अन्तम्9133
-T	न	नnot	न10
-T	मध्यं	मध्यम्middle	मध्यम्11288
-T	न	नnot	न10
-T	पुनस्तवादिम्	पुनःagainतवyourआदिम्beginning	पुनः3120तव239आदिम्9116
-T	पश्यामि	पश्यामिI see	पश्यामि3918
-T	विश्वेश्वर	विश्वेश्वरO form of Shiva	विश्वेश्वर161911
-T	विश्वरूप	विश्वरूपO Shiva	विश्वरूप161907

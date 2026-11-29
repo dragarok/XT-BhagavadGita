@@ -1,135 +1,0 @@
-V	bg	17.25		With the pronunciation of "Tat" and without aiming at fruit are performed the various acts of sacrifice, austerity and gift, by those desiring liberation.		तदित्यनभिसन्धायफलंयज्ञतपःक्रियाः~।दानक्रियाश्चविविधाःक्रियन्तेमोक्षकाङ्क्षिभिः~॥ २५ ॥	7
-T	तदित्यनभिसन्धाय	तत्thatइतिthusअनभिसंधायnot having snaped at for devouring	तत्173इति117अन्34not15अभिसंधाय141248
-T	फलं	फलम्fruit	फलम्1182
-T	यज्ञतपःक्रियाः	यज्ञ-तपः-क्रियाःsacrifice-austerity-activities	यज्ञ0202तपः071क्रियाः69369
-T	दानक्रियाश्च	दान-क्रियाःgiving-activitiesचand	दान0635क्रियाः69369च41
-T	विविधाः	विविधाःvarious	विविधाः1111008
-T	क्रियन्ते	क्रियन्तेare done	क्रियन्ते14713
-T	मोक्षकाङ्क्षिभिः	मोक्ष-काङ्क्षिभिःliberation-desiring	मोक्ष0351काङ्क्षिभिः921309
-V	bg	17.26		"Sat" is used in the sense of reality andgoodness; likewise, O Pârtha, the word "Sat" is used in the sense of a good work.		सद्भावेसाधुभावेचसदित्येतत्प्रयुज्यते~।प्रशस्तेकर्मणितथासच्छब्दःपार्थयुज्यते~॥ २६ ॥	10
-T	सद्भावे	सद्भावेin real being	सद्भावे223325
-T	साधुभावे	साधु-भावेin righteous-state	साधु82037भावे2254
-T	च	चand	च41
-T	सदित्येतत्प्रयुज्यते	सत्realइतिthusएतत्thisप्रयुज्यतेis yoked	सत्18611इति117एतत्1722प्रयुज्यते371445
-T	प्रशस्ते	प्रशस्तेproclaimed	प्रशस्ते1572937
-T	कर्मणि	कर्मणिin action	कर्मणि278
-T	तथा	तथाlikewise	तथा325
-T	सच्छब्दः	सत्-शब्दःreal-sound	सत्8611शब्दः21022
-T	पार्थ	पार्थO son of Pritha	पार्थ1652
-T	युज्यते	युज्यतेis harmonized	युज्यते3737
-V	bg	17.27		Steadfastness in sacrifice, austerity and gift is also called "Sat", and action for the sake of the Supreme is also named "Sat."	Tat.	यज्ञेतपसिदानेचस्थितिःसदितिचोच्यते~।कर्मचैवतदर्थीयंसदित्येवाभिधीयते~॥ २७ ॥	11
-T	यज्ञे	यज्ञेin sacrifice	यज्ञे2262
-T	तपसि	तपसिin austerity	तपसि2771
-T	दाने	दानेin giving	दाने27190
-T	च	चand	च41
-T	स्थितिः	स्थितिःsteadiness	स्थितिः12300
-T	सदिति	सत्realइतिthus	सत्18611इति117
-T	चोच्यते	चandउच्यतेis said	च41उच्यते3711
-T	कर्म	कर्मaction	कर्म58
-T	चैव	चandएवindeed	च41एव14
-T	तदर्थीयं	तद्-अर्थीयम्that-related	तत्133अर्थीयम्18related2315
-T	सदित्येवाभिधीयते	सत्realइतिthusएवindeedअभिधीयतेis called	सत्18611इति117एव14अभिधीयते37504
-V	bg	17.28		Whatsoever is wrought without faith, oblation, gift, austerity, or other deed, "Asat" it is called, O Pârtha; it is nought, here or hereafter.		अश्रद्धयाहुतंदत्तंतपस्तप्तंकृतंचयत्~।असदित्युच्यतेपार्थनचतत्प्रेत्यनोइह~॥ २८ ॥	14
-T	अश्रद्धया	अश्रद्धयाwith want of trust	अश्रद्धया542348
-T	हुतं	हुतम्offered	हुतम्29345
-T	दत्तं	दत्तम्given	दत्तम्29207
-T	तपस्तप्तं	तपःausterityतप्तम्heated	तपः571तप्तम्29531
-T	कृतं	कृतम्done	कृतम्2913
-T	च	चand	च41
-T	यत्	यत्which	यत्175
-T	असदित्युच्यते	असत्unrealइतिthusउच्यतेis said	असत्18360इति117उच्यते3711
-T	पार्थ	पार्थO son of Pritha	पार्थ1652
-T	न	नnot	न10
-T	च	चand	च41
-T	तत्प्रेत्य	तत्thatप्रेत्यhaving come forth	तत्173प्रेत्य141457
-T	नो	नो= na + u	नो1773
-T	इह	इहhere	इह369
-V	bg	18.1	Arjuna said:	I desire, O mighty-armed, to know severally the essence of renunciation, O Hrishîkesha, and of relinquishment, O Keshinishûdana.	Sannyâsa.Tyâga.Slayer of Keshi, a demon.	अर्जुनउवाच~।संन्यासस्यमहाबाहोतत्त्वमिच्छामिवेदितुम्~।त्यागस्यचहृषीकेशपृथक्केशिनिषूदन~॥ १ ॥	10
-T	अर्जुन	अर्जुनःArjuna	अर्जुनः287
-T	उवाच	उवाचsaid	उवाच4111
-T	संन्यासस्य	संन्यासस्यof renunciation	संन्यासस्य32samnyâsa296
-T	महाबाहो	महा-बाहोO mighty-armed	महा831बाहो16145
-T	तत्त्वमिच्छामि	तत्त्वम्truthइच्छामिI desire	तत्त्वम्11truth144इच्छामि39desire88
-T	वेदितुम्	वेदितुम्to know	वेदितुम्57know26
-T	त्यागस्य	त्यागस्यof relinquishment	त्यागस्य32abandonment119
-T	च	चand	च4and1
-T	हृषीकेश	हृषीकेशO Hrishikesha	हृषीकेश16Vishnu1134
-T	पृथक्केशिनिषूदन	पृथक्separatelyकेशिनिषूदनO Vishnu	पृथक्3each266केशिनिषूदन16Vishnu1618
-V	bg	18.2	The Blessed Lord said:	Sages have known as renunciation the renouncing of works with desire; the relinquishing of the fruit of all actions is called relinquishment by the wise.		श्रीभगवानुवाच~।काम्यानांकर्मणांन्यासंसंन्यासंकवयोविदुः~।सर्वकर्मफलत्यागंप्राहुस्त्यागंविचक्षणाः~॥ २ ॥	10
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री0mister73भगवान्2Krishna67उवाच41say11
-T	काम्यानां	काम्यानाम्desirable	काम्यानाम्197desirable2531
-T	कर्मणां	कर्मणाम्of actions	कर्मणाम्62action8
-T	न्यासं	न्यासम्abandonment	न्यासम्9abandonment1417
-T	संन्यासं	संन्यासम्renunciation	संन्यासम्9samnyâsa296
-T	कवयो	कवयःseers	कवयः20wise man522
-T	विदुः	विदुःknew	विदुः87know26
-T	सर्वकर्मफलत्यागं	सर्व-कर्म-फल-त्यागम्all-action-fruit-relinquishment	सर्व13all(a)19कर्म0action8फल0result132त्यागम्9abandonment119
-T	प्राहुस्त्यागं	प्राहुःcalledत्यागम्relinquishment	प्राहुः87call453त्यागम्9abandonment119
-T	विचक्षणाः	विचक्षणाःwise	विचक्षणाः28wise3128
-V	bg	18.3		"Action should be relinquished as an evil," declare some thoughtful men; "acts of sacrifice, gift and austerity should not be relinquished," say others.	Some read: "Because it is evil."	त्याज्यंदोषवदित्येकेकर्मप्राहुर्मनीषिणः~।यज्ञदानतपःकर्मनत्याज्यमितिचापरे~॥ ३ ॥	9
-T	त्याज्यं	त्याज्यम्to be abandoned	त्याज्यम्59abandon61
-T	दोषवदित्येके	दोषवत्evilइतिthusएकेsome	दोषवत्18evil1839इति1thus17एके177some(a)59
-T	कर्म	कर्मaction	कर्म11action8
-T	प्राहुर्मनीषिणः	प्राहुःcalledमनीषिणःwise	प्राहुः87call453मनीषिणः28sage974
-T	यज्ञदानतपः	यज्ञ-दान-तपः-कर्मsacrifice-giving-austerity-action	यज्ञ0yajna202दान0giving635तपः0penance71कर्म5action8
-T	कर्म	कर्मaction	कर्म58
-T	न	नnot	न1not0
-T	त्याज्यमिति	त्याज्यम्to be abandonedइतिthus	त्याज्यम्59avoid61इति1so17
-T	चापरे	चandअपरेother	च4and1अपरे31other168
-V	bg	18.4		Hear my conclusions as to that relinquishment, O best of the Bhâratas; since relinquishment, O tiger of men, has been explained as threefold.		निश्चयंशृणुमेतत्रत्यागेभरतसत्तम~।त्यागोहिपुरुषव्याघ्रत्रिविधःसम्प्रकीर्तितः~॥ ४ ॥	11
-T	निश्चयं	निश्चयम्certainty	निश्चयम्9decision541
-T	शृणु	शृणुhear!	शृणु26listen55
-T	मे	मेmy	मे23I2
-T	तत्र	तत्रthere	तत्र380
-T	त्यागे	त्यागेin relinquishment	त्यागे22abandonment119
-T	भरतसत्तम	भरत-सत्तमO best of the Bharatas	भरत0Bharata262सत्तम84best2122
-T	त्यागो	त्यागःrelinquishment	त्यागः2abandonment119
-T	हि	हिfor	हि121
-T	पुरुषव्याघ्र	पुरुष-व्याघ्रO tiger among men	पुरुष0259व्याघ्र161682
-T	त्रिविधः	त्रिविधःthreefold	त्रिविधः6206
-T	सम्प्रकीर्तितः	संप्रकीर्तितःcalled	संप्रकीर्तितः153293
-V	bg	18.5		Acts of sacrifice, gift and austerity should not be relinquished, but should be performed; sacrifice, gift and also austerity are the purifiers of the intelligent.		यज्ञदानतपःकर्मनत्याज्यंकार्यमेवतत्~।यज्ञोदानंतपश्चैवपावनानिमनीषिणाम्~॥ ५ ॥	11
-T	यज्ञदानतपः	यज्ञ-दान-तपः-कर्मsacrifice-giving-austerity-action	यज्ञ0202दान0635तपः071कर्म58
-T	कर्म	कर्मaction	कर्म58
-T	न	नnot	न10
-T	त्याज्यं	त्याज्यम्to be abandoned	त्याज्यम्5961
-T	कार्यमेव	कार्यम्to be doneएवindeed	कार्यम्5913एव14
-T	तत्	तत्that	तत्173
-T	यज्ञो	यज्ञःsacrifice	यज्ञः262
-T	दानं	दानम्giving	दानम्5190
-T	तपश्चैव	तपःausterityचandएवindeed	तपः571च41एव14
-T	पावनानि	पावनानिpurifying	पावनानि1152866
-T	मनीषिणाम्	मनीषिणाम्wise	मनीषिणाम्75974
-V	bg	18.6		But even these actions should be done leaving aside attachment and fruit, O Pârtha; that is my certain and best belief.		एतान्यपितुकर्माणिसङ्गंत्यक्त्वाफलानिच~।कर्तव्यानीतिमेपार्थनिश्चितंमतमुत्तमम्~॥ ६ ॥	12
-T	एतान्यपि	एतानिtheseअपिalso	एतानि13722अपि16
-T	तु	तुbut	तु123
-T	कर्माणि	कर्माणिactions	कर्माणि508
-T	सङ्गं	सङ्गम्attachment	सङ्गम्9attachment147
-T	त्यक्त्वा	त्यक्त्वाhaving abandoned	त्यक्त्वा1461
-T	फलानि	फलानिfruits	फलानि5582
-T	च	चand	च41
-T	कर्तव्यानीति	कर्तव्यानिto be doneइतिthus	कर्तव्यानि24013इति117
-T	मे	मेmy	मे232
-T	पार्थ	पार्थO son of Pritha	पार्थ1652
-T	निश्चितं	निश्चितम्ascertained	निश्चितम्29246
-T	मतमुत्तमम्	मतम्opinionउत्तमम्highest	मतम्5718उत्तमम्18311
-V	bg	18.7		Verily renunciation of actions that are prescribed is not proper; the relinquishment thereof from delusion is said to be of darkness.		नियतस्यतुसंन्यासःकर्मणोनोपपद्यते~।मोहात्तस्यपरित्यागस्तामसःपरिकीर्तितः~॥ ७ ॥	8
-T	नियतस्य	नियतस्यcontrolled	नियतस्य65209
-T	तु	तुbut	तु123
-T	संन्यासः	संन्यासःrenunciation	संन्यासः2296
-T	कर्मणो	कर्मणःof action	कर्मणः608
-T	नोपपद्यते	नnotउपपद्यतेis fitting	न10उपपद्यते7518
-T	मोहात्तस्य	मोहात्from delusionतस्यhis	मोहात्35156तस्य453
-T	परित्यागस्तामसः	परित्यागःact of leavingतामसःdull	परित्यागः21426तामसः6170
-T	परिकीर्तितः	परिकीर्तितःproclaimed on all sides	परिकीर्तितः151422
-V	bg	18.8		He who relinquisheth an action from fear of physical suffering, saying "Painful," thus performing a passionate relinquishment, obtaineth not the fruit of relinquishment.		दुःखमित्येवयत्कर्मकायक्लेशभयात्त्यजेत्~।सकृत्वाराजसंत्यागंनैवत्यागफलंलभेत्~॥ ८ ॥	10
-T	दुःखमित्येव	दुःखम्painइतिthusएवindeed	दुःखम्597इति117एव14
-T	यत्कर्म	यत्whichकर्मaction	यत्245कर्म118
-T	कायक्लेशभयात्त्यजेत्	काय-क्लेश-भयात्from body-pain-fearत्यजेत्should abandon	काय0237क्लेश0405भयात्43286त्यजेत्5361
-T	स	सhe	स103
-T	कृत्वा	कृत्वाhaving done	कृत्वा1413
-T	राजसं	राजसम्passionate	राजसम्33157
-T	त्यागं	त्यागम्relinquishment	त्यागम्9119
-T	नैव	नnotएवindeed	न10एव14
-T	त्यागफलं	त्याग-फलम्relinquishment-fruit	त्याग0818फलम्1182
-T	लभेत्	लभेत्should obtain	लभेत्53121

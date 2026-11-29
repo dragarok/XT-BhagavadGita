@@ -1,114 +1,0 @@
-V	bg	2.2	The Blessed Lord said:	Whence hath this dejection befallen thee in this perilous strait, ignoble, heaven-closing, infamous, O Arjuna?	Literally, un-âryan.Literally, non-svargan: cowardice in the warrior closed on him the door of svarga, heaven.	श्रीभगवानुवाच~।कुतस्त्वाकश्मलमिदंविषमेसमुपस्थितम्~।अनार्यजुष्टमस्वर्ग्यमकीर्तिकरमर्जुन~॥ २ ॥	6
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री0mister73भगवान्2Krishna67उवाच41say11
-T	कुतस्त्वा	कुतःwhenceत्वाyou	कुतः3why315त्वा38you9
-T	कश्मलमिदं	कश्मलम्dejectionइदम्this	कश्मलम्5faintheartedness2526इदम्17this28
-T	विषमे	विषमेin crisis	विषमे27trouble3186
-T	समुपस्थितम्	समुपस्थितम्come upon	समुपस्थितम्143happen1577
-T	अनार्यजुष्टमस्वर्ग्यमकीर्तिकरमर्जुन	अनार्य-जुष्टम्not noble-practisedअस्वर्ग्यम्not leading to heavenअकीर्ति-करम्not fame-makingअर्जुनO Arjuna	अन्34not15आर्य0Ârya1669जुष्टम्143befit2650अ34not15स्वर्ग्यम्18leading to heaven3422अ34not15कीर्ति0fame1892करम्18causing661अर्जुन16Arjuna93
-V	bg	2.3		Yield not to impotence, O Partha! it doth not befit thee. Shake off this paltry faint-heartedness! Stand up, Parantapa!	Conqueror of foes.	क्लैव्यंमास्मगमःपार्थनैतत्त्वय्युपपद्यते~।क्षुद्रंहृदयदौर्बल्यंत्यक्त्वोत्तिष्टपरन्तप~॥ ३ ॥	10
-T	क्लैव्यं	क्लैब्यम्cowardice	क्लैब्यम्11cowardice2569
-T	मा	माnot	मा1not163
-T	स्म	स्मindeed	स्म11804
-T	गमः	गमःgo	गमः148enter (a state)41
-T	पार्थ	पार्थO son of Pritha	पार्थ16Arjuna52
-T	नैतत्त्वय्युपपद्यते	नnotएतत्thisत्वयिin youउपपद्यतेis fitting	न1not0एतत्17this22त्वयि61you9उपपद्यते7suit518
-T	क्षुद्रं	क्षुद्रम्despicable	क्षुद्रम्30despicable2574
-T	हृदयदौर्बल्यं	हृदय-दौर्बल्यम्heart-weakness	हृदय0heart838दौर्बल्यम्11weakness2724
-T	त्यक्त्वोत्तिष्ट	त्यक्त्वाhaving abandonedउत्तिष्ठstand up!	त्यक्त्वा14abandon61उत्तिष्ठ26be active426
-T	परन्तप	परंतपO scorcher of foes	परंतप84234
-V	bg	2.4	Arjuna said:	How, O Madhusûdana, shall I attack Bhîshma and Drona with arrows in battle, they who are worthy of reverence, O slayer of foes?		अर्जुनउवाच~।कथंभीष्ममहंसङ्ख्येद्रोणंचमधुसूदन~।इषुभिःप्रतियोत्स्यामिपूजार्हावरिसूदन~॥ ४ ॥	11
-T	अर्जुन	अर्जुनःArjuna	अर्जुनः2Arjuna87
-T	उवाच	उवाचsaid	उवाच41say11
-T	कथं	कथम्how	कथम्3how124
-T	भीष्ममहं	भीष्मम्Bhishmaअहम्I	भीष्मम्9Bhîshma553अहम्21I2
-T	सङ्ख्ये	संख्येin battle	संख्ये27battle1556
-T	द्रोणं	द्रोणम्Drona	द्रोणम्9Drona924
-T	च	चand	च4and1
-T	मधुसूदन	मधुसूदनO Madhusudana	मधुसूदन16Krishna587
-T	इषुभिः	इषुभिःwith arrows	इषुभिः70arrow2432
-T	प्रतियोत्स्यामि	प्रतियोत्स्यामिI will fight	प्रतियोत्स्यामि88fight2909
-T	पूजार्हावरिसूदन	पूजा-अर्हौrespect-deservingअरि-सूदनO slayer of foes	पूजा0respect1112अर्हौ164deserving(p)1256अरि0enemy786सूदन84killing1978
-V	bg	2.5		Better in this world to eat even the beggar's crust than to slay these most noble Gurus. Slaying these Gurus, our well-wishers, I should taste of blood-besprinkled feasts.	More often translated, "desirous of wealth," but the word is used elsewhere for well-wisher, "desirous of good," and the term is more in accordance with the tone of Arjuna's remarks.	गुरूनहत्वाहिमहानुभावान्श्रेयोभोक्तुंभैक्ष्यमपीहलोके~।हत्वाऽर्थकामांस्तुगुरूनिहैवभुञ्जीयभोगान्रुधिरप्रदिग्धान्~॥ ५ ॥	11
-T	गुरूनहत्वा	गुरून्eldersअहत्वाnot having slain	गुरून्42guru432अ34not15हत्वा14kill84
-T	हि	हिfor	हि1because21
-T	महानुभावान्	महा-अनुभावान्great-authoritiesश्रेयःbetter	महा8great31अनुभावान्42authority2232श्रेयः18better255
-T	श्रेयो	श्रेयःbetter	श्रेयः18better255
-T	भोक्तुं	भोक्तुम्to enjoy	भोक्तुम्57eat211
-T	भैक्ष्यमपीह	भैक्षम्almsअपिalsoइहhere	भैक्षम्11alms2995अपि1surely6इह3in this world69
-T	लोके	लोकेin world	लोके22Earth51
-T	हत्वाऽर्थकामांस्तु	हत्वाhaving slainअर्थ-कामान्purpose-desiresतुbut	हत्वा14kill84अर्थ0wealth115कामान्42wish92तु1but23
-T	गुरूनिहैव	गुरून्eldersइहhereएवindeed	गुरून्42guru432इह3here69एव1indeed4
-T	भुञ्जीय	भुञ्जीयI should enjoy	भुञ्जीय127enjoy211
-T	भोगान्रुधिरप्रदिग्धान्	भोगान्enjoymentsरुधिर-प्रदिग्धान्blood-smeared	भोगान्42enjoyment173रुधिर0blood1731प्रदिग्धान्107smear2919
-V	bg	2.6		Nor know I which for us be the better, that we conquer them or they conquer us - these, whom having slain we should not care to live, even these arrayed against us, the sons of Dhritarâshtra.		नचैतद्विद्मःकतरन्नोगरीयोयद्वाजयेमयदिवानोजयेयुः~।यानेवहत्वानजिजीविषाम:तेऽवस्थिताःप्रमुखेधार्तराष्ट्राः~॥ ६ ॥	17
-T	न	नnot	न1not0
-T	चैतद्विद्मः	चandएतत्thisविद्मःwe know	च4and1एतत्24this22विद्मः220know26
-T	कतरन्नो	कतरत्?नःour	कतरत्5which of both?1945नः125I2
-T	गरीयो	गरीयःgreater	गरीयः18heavier901
-T	यद्वा	यत्striveवाor	यत्4that480वा4or14
-T	जयेम	जयेमwe should conquer	जयेम223win205
-T	यदि	यदिif	यदि4if236
-T	वा	वाor	वा4or14
-T	नो	नोnot	नो1not773
-T	जयेयुः	जयेयुःshould conquer	जयेयुः163win205
-T	यानेव	यान्whomएवindeed	यान्68who5एव1indeed4
-T	हत्वा	हत्वाhaving slain	हत्वा14kill84
-T	न	नnot	न1not0
-T	जिजीविषाम:	जिजीविषामःwe wish to liveतेthey	जिजीविषामः220wish to live2645ते31he,she,it (pers. pron.)3
-T	तेऽवस्थिताः	अवस्थिताःsituated	अवस्थिताः48stand153
-T	प्रमुखे	प्रमुखेfacing	प्रमुखे112facing2929
-T	धार्तराष्ट्राः	धार्तराष्ट्राःsons of Dhritarashtra	धार्तराष्ट्राः20Dhârtarâshtra373
-V	bg	2.7		My heart is weighed down with the vice of faintness; my mind is confused as to duty. I ask thee which may be the better - that tell me decisively. I am thy disciple, suppliant to Thee; teach me.	Dharma.	कार्पण्यदोषोपहतस्वभावःपृच्छामित्वांधर्मसम्मूढचेताः~।यच्छ्रेयःस्यान्निश्चितंब्रूहितन्मेशिष्यस्तेऽहंशाधिमांत्वांप्रपन्नम्~॥ ७ ॥	13
-T	कार्पण्यदोषोपहतस्वभावः	कार्पण्य-दोष-उपहत-स्वभावःmisery-fault-ruined-own nature	कार्पण्य0misery1885दोष0calamity807उपहत19afflict890स्वभावः2nature180
-T	पृच्छामि	पृच्छामिI ask	पृच्छामि39ask2895
-T	त्वां	त्वाम्you	त्वाम्38you9
-T	धर्मसम्मूढचेताः	धर्म-संमूढ-चेताःdharma-confused-mind	धर्म0Dharma164संमूढ19confuse1581चेताः2mind136
-T	यच्छ्रेयः	यत्whichश्रेयःbetter	यत्17which5श्रेयः18better255
-T	स्यान्निश्चितं	स्यात्should beनिश्चितम्surely	स्यात्53be12निश्चितम्3surely600
-T	ब्रूहि	ब्रूहिtell!	ब्रूहि26tell226
-T	तन्मे	तत्thatमेmy	तत्24this3मे23I2
-T	शिष्यस्तेऽहं	शिष्यःShishyaतेyourअहम्I	शिष्यः2Shishya1025ते23you9अहम्21I2
-T	शाधि	शाधिteach!	शाधि26teach3241
-T	मां	माम्me	माम्38I2
-T	त्वां	त्वाम्you	त्वाम्38you9
-T	प्रपन्नम्	प्रपन्नम्taken refuge in	प्रपन्नम्72approach378
-V	bg	2.8		For I see not that it would drive away this anguish that withers up my senses, if I should attain unrivalled monarchy on earth, or even the sovereignty of the Shining Ones.		नहिप्रपश्यामिममापनुद्याद्यच्छोकमुच्छोषणमिन्द्रियाणाम्~।अवाप्यभूमावसपत्नमृद्धंराज्यंसुराणामपिचाधिपत्यम्~॥ ८ ॥	9
-T	न	नnot	न1not0
-T	हि	हिfor	हि1because21
-T	प्रपश्यामि	प्रपश्यामिI behold	प्रपश्यामि39see703
-T	ममापनुद्याद्यच्छोकमुच्छोषणमिन्द्रियाणाम्	ममmyअपनुद्यात्should removeयत्whichशोकम्griefउच्छोषणम्dryingइन्द्रियाणाम्of senses	मम23I2अपनुद्यात्53remove2256यत्17which5शोकम्9grief752उच्छोषणम्33drying2440इन्द्रियाणाम्62sense64
-T	अवाप्य	अवाप्यhaving attained	अवाप्य14get169
-T	भूमावसपत्नमृद्धं	भूमौin Earthअसपत्नम्unrivaledऋद्धम्boomed	भूमौ66Earth554असपत्नम्30unrivaled2362ऋद्धम्81boom2498
-T	राज्यं	राज्यम्kingdom	राज्यम्11kingdom383
-T	सुराणामपि	सुराणाम्of godsअपिalso	सुराणाम्47Deva3389अपि1even6
-T	चाधिपत्यम्	चandआधिपत्यम्reign	च4and1आधिपत्यम्11reign2396
-V	bg	2.9	Sanjaya said:	Gudâkesha, conqueror of his foes, having thus addressed Hrishîkesha and said to Govinda, "I will not fight!", became silent.		सञ्जयउवाच~।एवमुक्त्वाहृषीकेशंगुडाकेशःपरन्तपः~।नयोत्स्यइतिगोविन्दमुक्त्वातूष्णींबभूवह~॥ ९ ॥	13
-T	सञ्जय	संजयःSanjaya	संजयः2Samjaya388
-T	उवाच	उवाचsaid	उवाच41say11
-T	एवमुक्त्वा	एवम्thusउक्त्वाhaving said	एवम्3so40उक्त्वा14say11
-T	हृषीकेशं	हृषीकेशम्Hrishikesha	हृषीकेशम्9Krishna585
-T	गुडाकेशः	गुडाकेशःGudakesha	गुडाकेशः2Arjuna1333
-T	परन्तपः	परंतपO scorcher of foes	परंतप84234
-T	न	नnot	न1not0
-T	योत्स्य	योत्स्येI will fight	योत्स्ये88fight337
-T	इति	इतिthus	इति1so17
-T	गोविन्दमुक्त्वा	गोविन्दम्Govindaउक्त्वाhaving said	गोविन्दम्9Krishna2600उक्त्वा14say11
-T	तूष्णीं	तूष्णीम्mutely	तूष्णीम्3mutely1163
-T	बभूव	बभूवwas	बभूव41become20
-T	ह	हindeed	ह11860
-V	bg	2.10		Then Hrishîkesha, smiling, as it were, O Bhârata, spake these words to him, despondent, in the midst of the two armies:		तमुवाचहृषीकेशःप्रहसन्निवभारत~।सेनयोरुभयोर्मध्येविषीदन्तमिदंवचः~॥ १० ॥	7
-T	तमुवाच	तम्himउवाचsaid	तम्46he,she,it (pers. pron.)3उवाच41say11
-T	हृषीकेशः	हृषीकेशःHrishikesha	हृषीकेशः2Krishna585
-T	प्रहसन्निव	प्रहसन्laughingइवlike	प्रहसन्40laugh2945इव1as it were47
-T	भारत	भारतO Bharata	भारत16Bhârata99
-T	सेनयोरुभयोर्मध्ये	सेनयोःof armiesउभयोःbothमध्येin middle	सेनयोः120army765उभयोः167both(a)428मध्ये27midst288
-T	विषीदन्तमिदं	विषीदन्तम्being dejectedइदम्this	विषीदन्तम्123despair1012इदम्24this28
-T	वचः	वचःword	वचः11statement729
-V	bg	2.11	The Blessed Lord said:	Thou grievest for those that should not be grieved for, yet speakest words of wisdom. The wise grieve neither for the living nor for the dead.	Words that sound wise, but miss the deeper sense of wisdom.	श्रीभगवानुवाच~।अशोच्यानन्वशोचस्त्वंप्रज्ञावादांश्चभाषसे~।गतासूनगतासूंश्चनानुशोचन्तिपण्डिताः~॥ ११ ॥	7
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री0mister73भगवान्2Krishna67उवाच41say11
-T	अशोच्यानन्वशोचस्त्वं	अशोच्यान्not to be grievedअन्वशोचःyou grievedत्वम्you	अ34not15शोच्यान्235mourn231अन्वशोचः217mourn501त्वम्21you9
-T	प्रज्ञावादांश्च	प्रज्ञा-वादान्wisdom-talksचand	प्रज्ञा0wisdom267वादान्42words999च4and1
-T	भाषसे	भाषसेyou speak	भाषसे51speak1467
-T	गतासूनगतासूंश्च	गतासून्deadअगतासून्not deadचand	गतासून्83dead1328अ34not15गतासून्83dead1328च4and1
-T	नानुशोचन्ति	नnotअनुशोचन्तिgrieve	न1not0अनुशोचन्ति25grieve501
-T	पण्डिताः	पण्डिताःlearned ones	पण्डिताः20intellectual542

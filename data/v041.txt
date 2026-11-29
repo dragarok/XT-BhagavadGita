@@ -1,144 +1,0 @@
-V	bg	12.13		He who beareth no ill-will to any being, friendly and compassionate, without attachment and egoism, balanced in pleasure and pain, and forgiving,		अद्वेष्टासर्वभूतानांमैत्रःकरुणएवच~।निर्ममोनिरहङ्कारःसमदुःखसुखःक्षमी~॥ १३ ॥	10
-T	अद्वेष्टा	अद्वेष्टाnot hating	अ34not15द्वेष्टा6hating925
-T	सर्वभूतानां	सर्व-भूतानाम्of all-beings	सर्व13all(a)19भूतानाम्47being35
-T	मैत्रः	मैत्रःfriendly	मैत्रः6friendly3041
-T	करुण	करुणःcompassionate	करुणः6compassionate2519
-T	एव	एवindeed	एव1indeed4
-T	च	चand	च4and1
-T	निर्ममो	निर्ममःunpossessive	निर्ममः6unselfish327
-T	निरहङ्कारः	निरहंकारःunconceited	निरहंकारः6unconceited538
-T	समदुःखसुखः	सम-दुःख-सुखःequal-pain-happiness	सम13same123दुःख0sorrow101सुखः2joy53
-T	क्षमी	क्षमीpatient	क्षमी6patient2571
-V	bg	12.14		Ever content, harmonious, with the self-controlled, resolute, with mind and Reason dedicated to Me, he, My devotee, is dear to Me.	Manah.Buddhi.	सन्तुष्टःसततंयोगीयतात्मादृढनिश्चयः~।मय्यर्पितमनोबुद्धिर्योमेभक्तःसमेप्रियः~॥ १४ ॥	11
-T	सन्तुष्टः	संतुष्टःcontent	संतुष्टः15rejoice389
-T	सततं	सततम्always	सततम्3always110
-T	योगी	योगीyogi	योगी2yogin48
-T	यतात्मा	यत-आत्माcontrolled-self	यत19concentrate251आत्मा2self7
-T	दृढनिश्चयः	दृढ-निश्चयःfirm-certainty	दृढ8resolute609निश्चयः2determination541
-T	मय्यर्पितमनोबुद्धिर्यो	मयिin meअर्पित-मनः-बुद्धिःdirected-mind-intellectयःwho	मयि61I2अर्पित19direct1255मनः0mind32बुद्धिः2intelligence42यः10who5
-T	मे	मेmy	मे23mine2
-T	भक्तः	मद्-भक्तःmy-devotee	मत्13I2भक्तः2Bhakta155
-T	स	सhe	स10he,she,it (pers. pron.)3
-T	मे	मेmy	मे23I2
-T	प्रियः	प्रियःdear	प्रियः6dear127
-V	bg	12.15		He from whom the world doth not shrink away, who doth not shrink away from the world, freed from the anxieties of joy, anger, and fear, he is dear to me.		यस्मान्नोद्विजतेलोकोलोकान्नोद्विजतेचयः~।हर्षामर्षभयोद्वेगैर्मुक्तोयःसचमेप्रियः~॥ १५ ॥	11
-T	यस्मान्नोद्विजते	यस्मात्from whomनnotउद्विजतेis agitated	यस्मात्119who5न1not0उद्विजते7fear516
-T	लोको	लोकःworld	लोकः2world51
-T	लोकान्नोद्विजते	लोकात्from worldनnotउद्विजतेis agitated	लोकात्35world51न1not0उद्विजते7fear516
-T	च	चand	च4and1
-T	यः	यःwho	यः10who5
-T	हर्षामर्षभयोद्वेगैर्मुक्तो	हर्ष-अमर्ष-भय-उद्वेगैःwith joy-anger-fear-agitationsमुक्तःfreed	हर्ष0excitement599अमर्ष0anger1924भय0fear398उद्वेगैः70agitation2462मुक्तः15get rid of45
-T	यः	यःwho	यः10who5
-T	स	सhe	स10he,she,it (pers. pron.)3
-T	च	चand	च4and1
-T	मे	मेmy	मे23I2
-T	प्रियः	प्रियःdear	प्रियः6dear127
-V	bg	12.16		He who wants nothing, is pure, expert, passionless, untroubled, renouncing every undertaking, he, My devotee, is dear to Me.		अनपेक्षःशुचिर्दक्षउदासीनोगतव्यथः~।सर्वारम्भपरित्यागीयोमद्भक्तःसमेप्रियः~॥ १६ ॥	10
-T	अनपेक्षः	अनपेक्षःimpartial	अनपेक्षः6impartial2197
-T	शुचिर्दक्ष	शुचिःpureदक्षःdeft	शुचिः6clean751दक्षः6deft1363
-T	उदासीनो	उदासीनःneutral	उदासीनः6unprejudiced2453
-T	गतव्यथः	गत-व्यथःgone-agitation	गत19disappear41व्यथः2agitation3215
-T	सर्वारम्भपरित्यागी	सर्व-आरम्भ-परित्यागीall-undertaking-relinquisher	सर्व13all(a)19आरम्भ0undertaking1200परित्यागी6renouncing948
-T	यो	यःwho	यः10who5
-T	मद्भक्तः	मद्-भक्तःmy-devotee	मत्13mine2भक्तः2Bhakta155
-T	स	सhe	स10he,she,it (pers. pron.)3
-T	मे	मेmy	मे23I2
-T	प्रियः	प्रियःdear	प्रियः6dear127
-V	bg	12.17		He who neither loveth nor hateth, nor grieveth, nor desireth, renouncing good and evil, full of devotion, he is dear to Me.		योनहृष्यतिनद्वेष्टिनशोचतिनकाङ्क्षति~।शुभाशुभपरित्यागीभक्तिमान्यःसमेप्रियः~॥ १७ ॥	14
-T	यो	यःwho	यः10who5
-T	न	नnot	न1not0
-T	हृष्यति	हृष्यतिrejoices	हृष्यति7rejoice346
-T	न	नnot	न1not0
-T	द्वेष्टि	द्वेष्टिhates	द्वेष्टि7hate278
-T	न	नnot	न1not0
-T	शोचति	शोचतिgrieves	शोचति7mourn231
-T	न	नnot	न1not0
-T	काङ्क्षति	काङ्क्षतिdesires	काङ्क्षति7desire367
-T	शुभाशुभपरित्यागी	शुभ-अशुभ-परित्यागीauspicious-evil-relinquisher	शुभ8good632अशुभ8bad1140परित्यागी6renouncing948
-T	भक्तिमान्यः	भक्तिमान्devotedयःwho	भक्तिमान्6devoted1463यः10who5
-T	स	सhe	स10he,she,it (pers. pron.)3
-T	मे	मेmy	मे23mine2
-T	प्रियः	प्रियःdear	प्रियः6dear127
-V	bg	12.18		Alike to foe and friend, and also in fame and ignominy, alike in cold and heat, pleasures and pains, destitute of attachment,		समःशत्रौचमित्रेचतथामानपमानयोः~।शीतोष्णसुखदुःखेषुसमःसङ्गविवर्जितः~॥ १८ ॥	10
-T	समः	समःequal	समः10impartial113
-T	शत्रौ	शत्रौin enemy	शत्रौ22enemy749
-T	च	चand	च4and1
-T	मित्रे	मित्रेin friend	मित्रे22friend1478
-T	च	चand	च4and1
-T	तथा	तथाlikewise	तथा3so25
-T	मानपमानयोः	मान-अवमानयोःin honour-dishonours	मान0honor404अवमानयोः139dishonor865
-T	शीतोष्णसुखदुःखेषु	शीत-उष्ण-सुख-दुःखेषुin cold-heat-happiness-pains	शीत0coldness799उष्ण0hotness814सुख0joy150दुःखेषु67sorrow97
-T	समः	समःequal	समः10imperturbable113
-T	सङ्गविवर्जितः	सङ्ग-विवर्जितःattachment-avoided	सङ्ग0attachment413विवर्जितः15refrain from741
-V	bg	12.19		Taking equally praise and reproach, silent, wholly content with what cometh, homeless, firm in mind, full of devotion, that man is dear to Me.		तुल्यनिन्दास्तुतिर्मौनीसन्तुष्टोयेनकेनचित्~।अनिकेतःस्थिरमतिर्भक्तिमान्मेप्रियोनरः~॥ १९ ॥	7
-T	तुल्यनिन्दास्तुतिर्मौनी	तुल्य-निन्दा-स्तुतिःequal-blame-praiseमौनीtaciturn	तुल्य8equal608निन्दा0blame1079स्तुतिः2praise1596मौनी6taciturn3045
-T	सन्तुष्टो	संतुष्टःcontent	संतुष्टः15rejoice389
-T	येनकेनचित्	येनby whichकेनचित्someone	येन102which5केनचित्102any(a)57
-T	अनिकेतः	अनिकेतःdispossessed	अनिकेतः6dispossessed2216
-T	स्थिरमतिर्भक्तिमान्मे	स्थिर-मतिःsteady-mindभक्तिमान्devotedमेmy	स्थिर8firm808मतिः2decision456भक्तिमान्6devoted1463मे23I2
-T	प्रियो	प्रियःdear	प्रियः6dear127
-T	नरः	नरःman	नरः2man224
-V	bg	12.20		They verily who partake of this life-giving wisdom as taught herein, endued with faith, I their supreme Object, devotees, they are surpassingly dear to Me.	Amrita-Dharma.	येतुधर्म्यामृतमिदंयथोक्तंपर्युपासते~।श्रद्दधानामत्परमाभक्तास्तेऽतीवमेप्रियाः~॥ २० ॥	10
-T	ये	येwho	ये31who5
-T	तु	तुbut	तु1but23
-T	धर्म्यामृतमिदं	धर्म्य-अमृतम्righteous-immortalइदम्this	धर्म्य8lawful1878अमृतम्11ambrosia365इदम्24this28
-T	यथोक्तं	यथाasउक्तम्said	यथा1as49उक्तम्81describe11
-T	पर्युपासते	पर्युपासतेworships	पर्युपासते7worship543
-T	श्रद्दधाना	श्रद्दधानाःfaithing	श्रद्दधानाः82believe564
-T	मत्परमा	मद्-परमाःmy-supreme	मत्13I2परमाः28devoted(p)98
-T	भक्तास्तेऽतीव	भक्ताःdevoteesतेtheyअतीवvery	भक्ताः20Bhakta155ते31he,she,it (pers. pron.)3अतीव3very1806
-T	मे	मेmy	मे23I2
-T	प्रियाः	प्रियाःdear	प्रियाः28dear127
-V	bg	13.1	Arjuna said:	Matter and Spirit, even the Field and the Knower of the Field, wisdom and that which ought to be known, these I fain would learn, O Keshava.	Prakriti and Purusha.	अर्जुनउवाच~।प्रकृतिंपुरुषंचैवक्षेत्रंक्षेत्रज्ञमेवच~।एतद्वेदितुमिच्छामिज्ञानंज्ञेयंचकेशव~॥ १ ॥	13
-T	अर्जुन	अर्जुनःArjuna	अर्जुनः2Arjuna87
-T	उवाच	उवाचsaid	उवाच41say11
-T	प्रकृतिं	प्रकृतिम्nature	प्रकृतिम्3678
-T	पुरुषं	पुरुषम्person	पुरुषम्9man81
-T	चैव	चandएवindeed	च4and1एव1indeed4
-T	क्षेत्रं	क्षेत्रम्field	क्षेत्रम्5275
-T	क्षेत्रज्ञमेव	क्षेत्रज्ञमेव	
-T	च	चand	च4and1
-T	एतद्वेदितुमिच्छामि	एतद्वेदितुमिच्छामि	
-T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्1129
-T	ज्ञेयं	ज्ञेयम्to be known	ज्ञेयम्5934
-T	च	चand	च4and1
-T	केशव	केशवO Keshava	केशव16Krishna402
-V	bg	13.2	The Blessed Lord said:	This body, son of Kuntî, is called the Field; that which knoweth it is called the Knower of the Field by the Sages.		श्रीभगवानुवाच~।इदंशरीरंकौन्तेयक्षेत्रमित्यभिधीयते~।एतद्योवेत्तितंप्राहुःक्षेत्रज्ञइतितद्विदः~॥ २ ॥	12
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री0mister73भगवान्2Krishna67उवाच41say11
-T	इदं	इदम्this	इदम्17this28
-T	शरीरं	शरीरम्body	शरीरम्5body177
-T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेय16Arjuna90
-T	क्षेत्रमित्यभिधीयते	क्षेत्रम्fieldइतिthusअभिधीयतेis called	क्षेत्रम्5field275इति1so17अभिधीयते37name504
-T	एतद्यो	एतत्thisयःwho	एतत्24this22यः10who5
-T	वेत्ति	वेत्तिknows	वेत्ति7know26
-T	तं	तम्him	तम्46he,she,it (pers. pron.)3
-T	प्राहुः	प्राहुःcalled	प्राहुः87call453
-T	क्षेत्रज्ञ	क्षेत्रज्ञःknower of the field	क्षेत्रज्ञः2672
-T	इति	इतिthus	इति1so17
-T	तद्विदः	तद्-विदःthat-know	तत्13this3विदः28conversant(p)176
-V	bg	13.3		Understand Me as the Knower of the Field in all Fields, O Bhârata. Wisdom as to the Field and the Knower of the Field, that in My opinion is the wisdom.		क्षेत्रज्ञंचापिमांविद्धिसर्वक्षेत्रेषुभारत~।क्षेत्रक्षेत्रज्ञयोर्ज्ञानंयत्तज्ज्ञानंमतंमम~॥ ३ ॥	10
-T	क्षेत्रज्ञं	क्षेत्रज्ञम्knower of the field	क्षेत्रज्ञम्9672
-T	चापि	चandअपिalso	च4and1अपि1besides6
-T	मां	माम्me	माम्38I2
-T	विद्धि	विद्धिknow!	विद्धि26know26
-T	सर्वक्षेत्रेषु	सर्व-क्षेत्रेषुin all-fields	सर्व13all(a)19क्षेत्रेषु67field275
-T	भारत	भारतO Bharata	भारत16Bhârata99
-T	क्षेत्रक्षेत्रज्ञयोर्ज्ञानं	क्षेत्र-क्षेत्रज्ञयोःof field-knowers of the fieldज्ञानम्knowledge	क्षेत्र0field617क्षेत्रज्ञयोः113672ज्ञानम्5knowledge29
-T	यत्तज्ज्ञानं	यत्whichतत्thatज्ञानम्knowledge	यत्17which5तत्17this3ज्ञानम्5knowledge29
-T	मतं	मतम्thought	मतम्29think of68
-T	मम	ममmy	मम23I2
-V	bg	13.4		What that Field is and of what nature, how modified, and whence it is, and what He is and what His powers, hear that now briefly from Me.	Kshetrajna, the Knower of the Field.	तत्क्षेत्रंयच्चयादृक्चयद्विकारियतश्चयत्~।सचयोयत्प्रभावश्चतत्समासेनमेशृणु~॥ ४ ॥	14
-T	तत्क्षेत्रं	तत्thatक्षेत्रम्field	तत्17this3क्षेत्रम्5field275
-T	यच्च	यत्whichचand	यत्17which5च4and1
-T	यादृक्	यादृश्which likeचand	यादृश्18which like2132च4and1
-T	च	चand	च4and1
-T	यद्विकारि	यत्whichविकारिchangeable	यत्17which5विकारि18changeable3122
-T	यतश्च	यतःwhenceचand	यतः4from which336च4and1
-T	यत्	यत्which	यत्17which5
-T	स	सhe	स10he,she,it (pers. pron.)3
-T	च	चand	च4and1
-T	यो	यःwho	यः10who5
-T	यत्प्रभावश्च	यद्-प्रभावःwhich-powerचand	यत्13which5प्रभावः2power2926च4and1
-T	तत्समासेन	तत्thatसमासेनbriefly	तत्24this3समासेन3concisely801
-T	मे	मेmy	मे23I2
-T	शृणु	शृणुhear!	शृणु26learn55

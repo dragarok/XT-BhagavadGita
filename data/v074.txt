@@ -1,80 +1,0 @@
-V	ys	4.21		The essence of knowledge (the Purusha) being unchangeable, when the mind takes its form, it becomes conscious.	Patanjali says this to make it more clear that knowledge is not a quality of the Purusha. When the mind comes near the Purusha it is reflected, as it were, upon the mind, and the mind, for the time being, becomes knowing and seems as if it were itself the Purusha.	चितेरप्रतिसंक्रमायास्तदाकारापत्तौस्वबुद्धिसंवेदनम्~॥ २१ ॥	2
-T	चितेरप्रतिसंक्रमायास्तदाकारापत्तौ	चितेःof consciousnessअप्रतिसंक्रमायाःunchangingतद्-आकार-आपत्तौin that-form-assuming	चितेः932621अप्रतिसंक्रमायाः1942274तत्133आकार01820आपत्तौ662401
-T	स्वबुद्धिसंवेदनम्	स्व-बुद्धि-संवेदनम्own-intellect-knowing	स्व843बुद्धि0165संवेदनम्51561
-V	ys	4.22		Coloured by the seer and the seen the mind is able to understand everything.	On one side of the mind the external world, the seen, is being reflected, and on the other, the seer is being reflected. Thus comes the power of all knowledge to the mind.	द्रष्टृदृश्योपरक्तंचित्तंसर्वार्थम्~॥ २२ ॥	3
-T	द्रष्टृदृश्योपरक्तं	द्रष्टृ-दृश्य-उपरक्तम्seer-seen-coloured	द्रष्टृ01161दृश्य1918उपरक्तम्182474
-T	चित्तं	चित्तम्mind	चित्तम्560
-T	सर्वार्थम्	सर्व-अर्थम्all-grasping	सर्व1319अर्थम्544
-V	ys	4.23		The mind, though variegated by innumerable desires, acts for another (the Purusha), because it acts in combination.	The mind is a compound of various things and therefore it cannot work for itself. Everything that is a combination in this world has some object for that combination, some third thing for which this combination is going on. So this combination of the mind is for the Purusha.	तदसंख्येयवासनाभिश्चित्रमपिपरार्थंसंहत्यकारित्वात्~॥ २३ ॥	3
-T	तदसंख्येयवासनाभिश्चित्रमपि	तत्thatअसंख्येय-वासनाभिःwith countless-tendenciesचित्रम्variegatedअपिalso	तत्173असंख्येय81863वासनाभिः138733चित्रम्182623अपि16
-T	परार्थं	पर-अर्थम्for another	पर13235अर्थम्544
-T	संहत्यकारित्वात्	संहत्य-कारित्वात्from acting in combination	संहत्य193317कारित्वात्432535
-V	ys	4.24		For the discriminating, the perception of the mind as Atman ceases.	Through discrimination the Yogi knows that the Purusha is not mind.	विशेषदर्शिनआत्मभावभावनाविनिवृत्तिः~॥ २४ ॥	2
-T	विशेषदर्शिन	विशेष-दर्शिनःof one who sees the difference	विशेष0484दर्शिनः49534
-T	आत्मभावभावनाविनिवृत्तिः	आत्म-भाव-भावना-विनिवृत्तिःself-state-cultivation-cessation	आत्म07भाव0181भावना0793विनिवृत्तिः123154
-V	ys	4.25		Then, bent on discriminating, the mind attains the previous state of Kaivalya (isolation).	Thus the practice of Yoga leads to discriminating power, to clearness of vision. The veil drops from the eyes, and we see things as they are. We find that nature is a compound, and is showing the panorama for the Purusha, who is the witness; that nature is not the Lord, that all the combinations of nature are simply for the sake of showing these phenomena to the Purusha, the enthroned king within. When discrimination comes by long practice, fear ceases, and the mind attains isolation.Note: There is another reading  -  kaivalyaprâgbhâram The meaning then would be: "Then the mind becomes deep in discrimination and gravitates towards Kaivalya."  - Ed.	तदाविवेकनिम्नंकैवल्यप्राग्भावंचित्तम्~॥ २५ ॥	4
-T	तदा	तदाthen	तदा385
-T	विवेकनिम्नं	विवेक-निम्नम्discrimination-inclined	विवेक0397निम्नम्182767
-T	कैवल्यप्राग्भावं	कैवल्य-प्राग्भावम्isolation-tending to	कैवल्य01871प्राग्भावम्52947
-T	चित्तम्	चित्तम्mind	चित्तम्560
-V	ys	4.26		The thoughts that arise as obstructions to that are from impressions.	All the various ideas that arise, making us believe that we require something external to make us happy, are obstructions to that perfection. The Purusha is happiness and blessedness by its own nature. But that knowledge is covered over by past impressions. These impressions have to work themselves out.	तच्छिद्रेषुप्रत्ययान्तराणिसंस्कारेभ्यः~॥ २६ ॥	3
-T	तच्छिद्रेषु	तत्-छिद्रेषुin that-gaps	तत्133छिद्रेषु672631
-T	प्रत्ययान्तराणि	प्रत्यय-अन्तराणिother cognitions	प्रत्यय0394अन्तराणि1151236
-T	संस्कारेभ्यः	संस्कारेभ्यःfrom impressions	संस्कारेभ्यः135569
-V	ys	4.27		Their destruction is in the same manner as of ignorance, egoism, etc., as said before (II.10).		हानमेषांक्लेशवदुक्तम्~॥ २७ ॥	2
-T	हानमेषां	हानम्removalएषाम्of these	हानम्51044एषाम्8016
-T	क्लेशवदुक्तम्	क्लेश-वत्affliction-likeउक्तम्said	क्लेश0405वत्172उक्तम्14311
-V	ys	4.28		Even when arriving at the right discriminating knowledge of the essences, he who gives up the fruits, unto him comes, as the result of perfect discrimination, the Samadhi called the cloud of virtue.	When the Yogi has attained to this discrimination, all the powers mentioned in the last chapter come to him, but the true Yogi rejects them all. Unto him comes a peculiar knowledge, a particular light, called the Dharma-megha, the cloud of virtue. All the great prophets of the world whom history has recorded had this. They had found the whole foundation of knowledge within themselves. Truth to them had become real. Peace and calmness, and perfect purity became their own nature, after they had given up the vanities of powers.	प्रसंख्यानेऽप्यकुसीदस्यसर्वथाविवेकख्यातेर्धर्ममेघःसमाधिः~॥ २८ ॥	4
-T	प्रसंख्यानेऽप्यकुसीदस्य	प्रसंख्यानेin highest knowledgeअपिalsoअकुसीदस्यdisinterested	प्रसंख्याने272938अपि16अकुसीदस्य492150
-T	सर्वथा	सर्वथाin every way	सर्वथा3615
-T	विवेकख्यातेर्धर्ममेघः	विवेक-ख्यातेःof discrimination-discernmentधर्म-मेघःcloud of virtue	विवेक0397ख्यातेः93526धर्म0164मेघः23037
-T	समाधिः	समाधिःsamadhi	समाधिः2148
-V	ys	4.29		From that comes cessation of pain and works.	When that cloud of virtue has come, then no more is there fear of falling, nothing can drag the Yogi down. No more will there be evils for him. No more pains.	ततःक्लेशकर्मनिवृत्तिः~॥ २९ ॥	2
-T	ततः	ततःthen	ततः346
-T	क्लेशकर्मनिवृत्तिः	क्लेश-कर्म-निवृत्तिःaffliction-action-cessation	क्लेश0405कर्म08निवृत्तिः12540
-V	ys	4.30		The knowledge, bereft of covering and impurities, becoming infinite, the knowable becomes small.	Knowledge itself is there; its covering is gone. One of the Buddhistic scriptures defines what is meant by the Buddha (which is the name of a state) as infinite knowledge, infinite as the sky. Jesus attained to that and became the Christ. All of you will attain to that state. Knowledge becoming infinite, the knowable becomes small. The whole universe, with all its objects of knowledge, becomes as nothing before the Purusha. The ordinary man thinks himself very small, because to him the knowable seems to be infinite.	तदासर्वावरणमलापेतस्यज्ञानस्याऽनन्त्याज्ज्ञेयमल्पम्~॥ ३० ॥	3
-T	तदा	तदाthen	तदा385
-T	सर्वावरणमलापेतस्य	सर्व-आवरण-मल-अपेतस्यall-covering-impurity-freed from	सर्व1319आवरण01180मल01773अपेतस्य1802268
-T	ज्ञानस्याऽनन्त्याज्ज्ञेयमल्पम्	ज्ञानस्यof knowledgeआनन्त्यात्from infiniteज्ञेयम्to be knownअल्पम्small	ज्ञानस्य6029आनन्त्यात्432399ज्ञेयम्5934अल्पम्18864
-V	ys	4.31		Then are finished the successive transformations of the qualities, they having attained the end.	Then all these various transformations of the qualities, which change from species to species, cease for ever.	ततःकृतार्थानांपरिणामक्रमसमाप्तिर्गुणानाम्~॥ ३१ ॥	3
-T	ततः	ततःthen	ततः346
-T	कृतार्थानां	कृत-अर्थानाम्of fulfilled ones	कृत1913अर्थानाम्4744
-T	परिणामक्रमसमाप्तिर्गुणानाम्	परिणाम-क्रम-समाप्तिःtransformation-sequence-completionगुणानाम्of gunas	परिणाम0396क्रम01062समाप्तिः123336गुणानाम्47102
-V	ys	4.32		The changes that exist in relation to moments and which are perceived at the other end (at the end of a series) are succession.	Patanjali here defines the word succession, the changes that exist in relation to moments. While I think, many moments pass, and with each moment there is a change of idea, but I only perceive these changes at the end of a series. This is called succession, but for the mind that has realised omnipresence there is no succession. Everything has become present for it; to it the present alone exists, the past and future are lost. Time stands controlled, all knowledge is there in one second. Everything is known like a flash.	क्षणप्रतियोगीपरिणामापरान्तनिर्ग्राह्यःक्रमः~॥ ३२ ॥	3
-T	क्षणप्रतियोगी	क्षण-प्रतियोगीcorresponding to moments	क्षण0816प्रतियोगी62910
-T	परिणामापरान्तनिर्ग्राह्यः	परिणाम-अपरान्त-निर्ग्राह्यःgrasped at the end of change	परिणाम0396अपरान्त01187निर्ग्राह्यः62781
-T	क्रमः	क्रमःsequence	क्रमः21320
-V	ys	4.33		The resolution in the inverse order of the qualities, bereft of any motive of action for the Purusha, is Kaivalya, or it is the establishment of the power of knowledge in its own nature.	Nature's task is done, this unselfish task which our sweet nurse, nature, had imposed upon herself. She gently took the self-forgetting soul by the hand, as it were, and showed him all the experiences in the universe, all manifestations, bringing him higher and higher through various bodies, till his lost glory came back, and he remembered his own nature. Then the kind mother went back the same way she came, for others who also have lost their way in the trackless desert of life. And thus is she working, without beginning and without end. And thus through pleasure and pain, through good and evil, the infinite river of souls is flowing into the ocean of perfection, of self-realisation.Glory unto those who have realised their own nature. May their blessing be on us all!	पुरुषार्थशून्यानांगुणानांप्रतिप्रसवःकैवल्यंस्वरूपप्रतिष्ठावाचितिशक्तेरिति~॥ ३३ ॥	7
-T	पुरुषार्थशून्यानां	पुरुष-अर्थ-शून्यानाम्void of purpose for Purusha	पुरुष0259अर्थ0115शून्यानाम्75387
-T	गुणानां	गुणानाम्of gunas	गुणानाम्47102
-T	प्रतिप्रसवः	प्रतिप्रसवःinvolution	प्रतिप्रसवः22906
-T	कैवल्यं	कैवल्यम्isolation	कैवल्यम्5368
-T	स्वरूपप्रतिष्ठा	स्व-रूप-प्रतिष्ठाgrounding in own nature	स्व843रूप0160प्रतिष्ठा121171
-T	वा	वाor	वा414
-T	चितिशक्तेरिति	चिति-शक्तेःof power of consciousnessइतिthus	चिति02109शक्तेः931542इति117
-V	av	1.1	Janaka:	How is knowledge to be acquired? How is liberation to be attained? And how is dispassion to be reached? Tell me this, sir.		जनकउवाच~।कथंज्ञानमवाप्नोतिकथंमुक्तिर्भविष्यति~।वैराग्यंचकथंप्राप्तमेतद्ब्रूहिममप्रभो~॥ १ ॥	13
-T	जनक	जनकःJanaka	जनकः2Janaka319
-T	उवाच	उवाचsaid	उवाच4111
-T	कथं	कथम्how	कथम्3124
-T	ज्ञानमवाप्नोति	ज्ञानम्knowledgeअवाप्नोतिattains	ज्ञानम्1129अवाप्नोति7get169
-T	कथं	कथम्how	कथम्3124
-T	मुक्तिर्भविष्यति	मुक्तिःliberationभविष्यतिwill be	मुक्तिः12458भविष्यति10320
-T	वैराग्यं	वैराग्यम्dispassion	वैराग्यम्5254
-T	च	चand	च41
-T	कथं	कथम्how	कथम्3124
-T	प्राप्तमेतद्	प्राप्तम्attainedएतत्this	प्राप्तम्2974एतत्2422
-T	ब्रूहि	ब्रूहिtell!	ब्रूहि26226
-T	मम	ममmy	मम232
-T	प्रभो	प्रभोO lord	प्रभो84704
-V	av	1.2	Ashtavakra:	If you are seeking liberation, my son, shun the objects of the senses like poison. Practise tolerance, sincerity, compassion, contentment and truthfulness like nectar.		अष्टावक्रउवाच~।मुक्तिमिच्छसिचेत्तातविषयान्विषवत्त्यज~।क्षमार्जवदयातोषसत्यंपीयूषवद्भज~॥ २ ॥	11
-T	अष्टावक्र	अष्टावक्रःAshtavakra	अष्टावक्रः2186
-T	उवाच	उवाचsaid	उवाच4111
-T	मुक्तिमिच्छसि	मुक्तिम्liberationइच्छसिyou desire	मुक्तिम्36458इच्छसि5188
-T	चेत्	चेत्if	चेत्4371
-T	तात	तातO dear son	तात16391
-T	विषयान्	विषयान्sense-objects	विषयान्42146
-T	विषवत्	विष-वत्poison-like	विष01966वत्372
-T	त्यज	त्यजabandon!	त्यज2661
-T	क्षमार्जवदयातोषसत्यं	क्षमा-आर्जव-दया-तोष-सत्यम्forgiveness-uprightness-sympathy-satisfaction-truth	क्षमा0624आर्जव01174दया01177तोष01999सत्यम्11570
-T	पीयूषवद्	पीयूष-वत्nectar-like	पीयूष01072वत्372
-T	भज	भजworship!	भज26172

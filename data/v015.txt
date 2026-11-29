@@ -1,148 +1,0 @@
-V	bg	4.8		For the protection of the good, for the destruction of evil-doers, for the sake of firmly establishing righteousness, I am born from age to age.	Dharma.	परित्राणायसाधूनांविनाशायचदुष्कृताम्~।धर्मसंस्थापनार्थायसम्भवामियुगेयुगे~॥ ८ ॥	9
-T	परित्राणाय	परित्राणायfor rescue	परित्राणाय1222837
-T	साधूनां	साधूनाम्righteous	साधूनाम्75761
-T	विनाशाय	विनाशायfor destruction	विनाशाय89738
-T	च	चand	च41
-T	दुष्कृताम्	दुष्कृताम्acting wickedly	दुष्कृताम्752712
-T	धर्मसंस्थापनार्थाय	धर्म-संस्थापन-अर्थायfor dharma-fixing-purpose	धर्म0164संस्थापन01814अर्थाय8944
-T	सम्भवामि	सम्भवामिI come into being	सम्भवामि39572
-T	युगे	युगेin age	युगे271487
-T	युगे	युगेin age	युगे271487
-V	bg	4.9		He who thus knoweth My divine birth and action, in its essence, having abandoned the body, cometh not to birth again, but cometh unto Me, O Arjuna.		जन्मकर्मचमेदिव्यमेवंयोवेत्तितत्त्वतः~।त्यक्त्वादेहंपुनर्जन्मनैतिमामेतिसोऽर्जुन~॥ ९ ॥	14
-T	जन्म	जन्मbirth	जन्म1196
-T	कर्म	कर्मaction	कर्म118
-T	च	चand	च41
-T	मे	मेmy	मे232
-T	दिव्यमेवं	दिव्यम्divineएवम्thus	दिव्यम्30191एवम्340
-T	यो	यःwho	यः105
-T	वेत्ति	वेत्तिknows	वेत्ति726
-T	तत्त्वतः	तत्त्वतःfrom truth	तत्त्वतः43144
-T	त्यक्त्वा	त्यक्त्वाhaving abandoned	त्यक्त्वा14get rid of61
-T	देहं	देहम्body	देहम्9body65
-T	पुनर्जन्म	पुनर्जन्मrebirth	पुनर्जन्म11reincarnation951
-T	नैति	नnotएतिgoes	न1not0एति7enter (a state)272
-T	मामेति	माम्meएतिgoes	माम्38I2एति7272
-T	सोऽर्जुन	सःheअर्जुनO Arjuna	सः10this3अर्जुन16Arjuna93
-V	bg	4.10		Freed from passion, fear and anger, filled with Me, taking refuge in Me, purified in the fire of wisdom, many have entered into My Being.	Tapas, from tap, blazing like fire.	वीतरागभयक्रोधामन्मयामामुपाश्रिताः~।बहवोज्ञानतपसापूतामद्भावमागताः~॥ १० ॥	7
-T	वीतरागभयक्रोधा	वीत-राग-भय-क्रोधाःpassed-passion-fear-angers	वीत19340राग0201भय0398क्रोधाः20243
-T	मन्मया	मद्-मयाःmy-made of	मत्132मयाः28289
-T	मामुपाश्रिताः	माम्meउपाश्रिताःresorted to	माम्382उपाश्रिताः48658
-T	बहवो	बहवःmany	बहवः28225
-T	ज्ञानतपसा	ज्ञान-तपसाwith knowledge-austerity	ज्ञान056तपसा5271
-T	पूता	पूताःpurified	पूताः48952
-T	मद्भावमागताः	मद्-भावम्my-stateआगताःcome	मत्132भावम्954आगताः48424
-V	bg	4.11		However men approach Me, even so do I welcome them, for the path men take from every side is Mine, O Pârtha.		येयथामांप्रपद्यन्तेतांस्तथैवभजाम्यहम्~।ममवर्त्मानुवर्तन्तेमनुष्याःपार्थसर्वशः~॥ ११ ॥	11
-T	ये	येwho	ये315
-T	यथा	यथाas	यथा149
-T	मां	माम्me	माम्382
-T	प्रपद्यन्ते	प्रपद्यन्तेtake refuge in	प्रपद्यन्ते25378
-T	तांस्तथैव	तान्themतथाlikewiseएवindeed	तान्683तथा325एव14
-T	भजाम्यहम्	भजामिI worshipअहम्I	भजामि39172अहम्212
-T	मम	ममmy	मम232
-T	वर्त्मानुवर्तन्ते	वर्त्मpathअनुवर्तन्तेfollow	वर्त्म11996अनुवर्तन्ते25645
-T	मनुष्याः	मनुष्याःhumans	मनुष्याः20457
-T	पार्थ	पार्थO son of Pritha	पार्थ1652
-T	सर्वशः	सर्वशःwholly	सर्वशः3344
-V	bg	4.12		They who long after success in action on earth worship the Shining Ones; for in brief space verily, in this world of men, success is born of action.		काङ्क्षन्तःकर्मणांसिद्धिंयजन्तइहदेवताः~।क्षिप्रंहिमानुषेलोकेसिद्धिर्भवतिकर्मजा~॥ १२ ॥	12
-T	काङ्क्षन्तः	काङ्क्षन्तःdesiring	काङ्क्षन्तः82367
-T	कर्मणां	कर्मणाम्of actions	कर्मणाम्628
-T	सिद्धिं	सिद्धिम्success	सिद्धिम्36108
-T	यजन्त	यजन्तःsacrificing	यजन्तः82174
-T	इह	इहhere	इह369
-T	देवताः	देवताःdeities	देवताः99535
-T	क्षिप्रं	क्षिप्रम्quickly	क्षिप्रम्3626
-T	हि	हिfor	हि121
-T	मानुषे	मानुषेhuman	मानुषे109979
-T	लोके	लोकेin world	लोके2251
-T	सिद्धिर्भवति	सिद्धिःsuccessभवतिis	सिद्धिः12108भवति720
-T	कर्मजा	कर्म-जाaction-born	कर्म08जा5695
-V	bg	4.13		The four castes were emanated by Me, by the different distribution of qualities and actions; know Me to be the author of them, though the actionless and inexhaustible.	Gunas.	चातुर्वर्ण्यंमयासृष्टंगुणकर्मविभागशः~।तस्यकर्तारमपिमांविद्ध्यकर्तारमव्ययम्~॥ १३ ॥	8
-T	चातुर्वर्ण्यं	चातुर्वर्ण्यम्four castes	चातुर्वर्ण्यम्52618
-T	मया	मयाby me	मया712
-T	सृष्टं	सृष्टम्created	सृष्टम्29577
-T	गुणकर्मविभागशः	गुण-कर्म-विभागशःquality-action-according to their parts	गुण0109कर्म08विभागशः31695
-T	तस्य	तस्यof that	तस्य1013
-T	कर्तारमपि	कर्तारम्doerअपिalso	कर्तारम्9221अपि16
-T	मां	माम्me	माम्382
-T	विद्ध्यकर्तारमव्ययम्	विद्धिknow!अकर्तारम्not an agentअव्ययम्imperishable	विद्धि2626अकर्तारम्91210अव्ययम्3394
-V	bg	4.14		Nor do actions affect Me, nor is the fruit of action desired by Me. He who thus knoweth Me is not bound by actions.		नमांकर्माणिलिम्पन्तिनमेकर्मफलेस्पृहा~।इतिमांयोऽभिजानातिकर्मभिर्नसबद्ध्यते~॥ १४ ॥	14
-T	न	नnot	न10
-T	मां	माम्me	माम्382
-T	कर्माणि	कर्माणिactions	कर्माणि508
-T	लिम्पन्ति	लिम्पन्तिstain	लिम्पन्ति25461
-T	न	नnot	न10
-T	मे	मेmy	मे232
-T	कर्मफले	कर्म-फलेin action-fruit	कर्म08फले2782
-T	स्पृहा	स्पृहाlonging	स्पृहा12350
-T	इति	इतिthus	इति117
-T	मां	माम्me	माम्382
-T	योऽभिजानाति	यःwhoअभिजानातिknows	यः105अभिजानाति7503
-T	कर्मभिर्न	कर्मभिःwith actionsनnot	कर्मभिः778न10
-T	स	सhe	स103
-T	बद्ध्यते	बध्यतेis bound	बध्यते37331
-V	bg	4.15		Having thus known, our forefathers, ever seeking liberation, performed action; therefore do thou also perform action, as did our forefathers in the olden time.		एवंज्ञात्वाकृतंकर्मपूर्वैरपिमुमुक्षुभिः~।कुरुकर्मैवतस्मात्त्वंपूर्वैःपूर्वतरंकृतम्~॥ १५ ॥	12
-T	एवं	एवम्thus	एवम्340
-T	ज्ञात्वा	ज्ञात्वाhaving known	ज्ञात्वा1434
-T	कृतं	कृतम्done	कृतम्8113
-T	कर्म	कर्मaction	कर्म118
-T	पूर्वैरपि	पूर्वैःformerअपिalso	पूर्वैः108330अपि16
-T	मुमुक्षुभिः	मुमुक्षुभिःdesirous of freeing	मुमुक्षुभिः92459
-T	कुरु	कुरुdo!	कुरु2613
-T	कर्मैव	कर्मactionएवindeed	कर्म118एव14
-T	तस्मात्त्वं	तस्मात्thereforeत्वम्you	तस्मात्377त्वम्219
-T	पूर्वैः	पूर्वैःformer	पूर्वैः108330
-T	पूर्वतरं	पूर्वतरम्earlier	पूर्वतरम्302882
-T	कृतम्	कृतम्done	कृतम्8113
-V	bg	4.16		"What is action, what inaction"? Even the wise are herein perplexed. Therefore I will declare to thee the action by knowing which thou shalt be loosed from evil.		किंकर्मकिमकर्मेतिकवयोऽप्यत्रमोहिताः~।तत्तेकर्मप्रवक्ष्यामियज्ज्ञात्वामोक्ष्यसेऽशुभात्~॥ १६ ॥	10
-T	किं	किम्what	किम्1727
-T	कर्म	कर्मaction	कर्म58
-T	किमकर्मेति	किम्whatअकर्मinactionइतिthus	किम्1727अकर्म5420इति117
-T	कवयोऽप्यत्र	कवयःseersअपिalsoअत्रhere	कवयः20522अपि16अत्र3198
-T	मोहिताः	मोहिताःdeluded	मोहिताः48983
-T	तत्ते	तत्thatतेfor you	तत्243ते739
-T	कर्म	कर्मaction	कर्म118
-T	प्रवक्ष्यामि	प्रवक्ष्यामिI will declare	प्रवक्ष्यामि88126
-T	यज्ज्ञात्वा	यत्whichज्ञात्वाhaving known	यत्245ज्ञात्वा1434
-T	मोक्ष्यसेऽशुभात्	मोक्ष्यसेyou will freeअशुभात्evil	मोक्ष्यसे6445अशुभात्134366
-V	bg	4.17		It is needful to discriminate action, to discriminate unlawful action, and to discriminate inaction; mysterious is the path of action.		कर्मणोह्यपिबोद्धव्यंबोद्धव्यंचविकर्मणः~।अकर्मणश्चबोद्धव्यंगहनाकर्मणोगतिः~॥ १७ ॥	11
-T	कर्मणो	कर्मणःof action	कर्मणः608
-T	ह्यपि	हिforअपिalso	हि121अपि16
-T	बोद्धव्यं	बोद्धव्यम्to be understood	बोद्धव्यम्59333
-T	बोद्धव्यं	बोद्धव्यम्to be understood	बोद्धव्यम्59333
-T	च	चand	च41
-T	विकर्मणः	विकर्मणःof prohibited	विकर्मणः603120
-T	अकर्मणश्च	अकर्मणःof inactionचand	अकर्मणः60420च41
-T	बोद्धव्यं	बोद्धव्यम्to be understood	बोद्धव्यम्59333
-T	गहना	गहनाdeep	गहना562587
-T	कर्मणो	कर्मणःof action	कर्मणः608
-T	गतिः	गतिःgoal	गतिः12117
-V	bg	4.18		He who seeth inaction in action, and action in inaction, he is wise among men, he is harmonious, even while performing all action.		कर्मण्यकर्मयःपश्येदकर्मणिचकर्मयः~।सबुद्धिमान्मनुष्येषुसयुक्तःकृत्स्नकर्मकृत्~॥ १८ ॥	11
-T	कर्मण्यकर्म	कर्मणिin actionअकर्मinaction	कर्मणि278अकर्म11420
-T	यः	यःwho	यः105
-T	पश्येदकर्मणि	पश्येत्should seeअकर्मणिin inaction	पश्येत्53139अकर्मणि27420
-T	च	चand	च41
-T	कर्म	कर्मaction	कर्म118
-T	यः	यःwho	यः105
-T	स	सhe	स103
-T	बुद्धिमान्मनुष्येषु	बुद्धिमान्wiseमनुष्येषुin humans	बुद्धिमान्6715मनुष्येषु58457
-T	स	सhe	स103
-T	युक्तः	युक्तःharmonized	युक्तः1537
-T	कृत्स्नकर्मकृत्	कृत्स्न-कर्म-कृत्whole-action-making	कृत्स्न8785कर्म08कृत्6354
-V	bg	4.19		Whose works are all free from the moulding of desire, whose actions are burned up by the fire of wisdom, him the wise have called a Sage.		यस्यसर्वेसमारम्भाःकामसङ्कल्पवर्जिताः~।ज्ञानाग्निदग्धकर्माणंतमाहुःपण्डितंबुधाः~॥ १९ ॥	8
-T	यस्य	यस्यwhose	यस्य455
-T	सर्वे	सर्वेall	सर्वे3124
-T	समारम्भाः	समारम्भाःundertakings	समारम्भाः203338
-T	कामसङ्कल्पवर्जिताः	काम-संकल्प-वर्जिताःdesire-intention-avoided	काम0112संकल्प0482वर्जिताः48994
-T	ज्ञानाग्निदग्धकर्माणं	ज्ञान-अग्नि-दग्ध-कर्माणम्knowledge-fire-burnt-action	ज्ञान056अग्नि01813दग्ध19921कर्माणम्98
-T	तमाहुः	तम्himआहुःsaid	तम्463आहुः87271
-T	पण्डितं	पण्डितम्learned one	पण्डितम्9542
-T	बुधाः	बुधाःwise one	बुधाः28332
-V	bg	4.20		Having abandoned attachment to the fruit of action, always content, nowhere seeking refuge, he is not doing anything, although doing actions.		त्यक्त्वाकर्मफलासङ्गंनित्यतृप्तोनिराश्रयः~।कर्मण्यभिप्रवृत्तोऽपिनैवकिञ्चित्करोतिसः~॥ २० ॥	8
-T	त्यक्त्वा	त्यक्त्वाhaving abandoned	त्यक्त्वा1461
-T	कर्मफलासङ्गं	कर्म-फल-आसङ्गम्action-fruit-act of clinging to	कर्म08फल0132आसङ्गम्92421
-T	नित्यतृप्तो	नित्य-तृप्तःeternal-satisfied	नित्य8162तृप्तः15244
-T	निराश्रयः	निराश्रयःshelterless	निराश्रयः61405
-T	कर्मण्यभिप्रवृत्तोऽपि	कर्मणिin actionअभिप्रवृत्तःadvanced up toअपिalso	कर्मणि278अभिप्रवृत्तः152286अपि16
-T	नैव	नnotएवindeed	न10एव14
-T	किञ्चित्करोति	किंचित्someoneकरोतिdoes	किंचित्2457करोति713
-T	सः	सःhe	सः103

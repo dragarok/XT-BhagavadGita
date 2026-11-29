@@ -1,0 +1,126 @@
+# The Katha, Mundaka and Shvetashvatara Upanishads: words the Digital Corpus of Sanskrit leaves out
+# or analyses without a form, written for this app in the corpus's terms. build_up.py gives a
+# printed word these words in place of the corpus's.
+#
+# = book chapter.verse printed word (as Sanskrit Wikisource prints it, after build_up.CORRECT)
+# then a line per word of it, in tools/av_words.txt's format: surface<TAB>word ; word ; ...
+#   word = unsandhied lemma[#LemmaId] UPOS features|-   (tools/build_ys.py, FEATS)
+# Mundaka's chapters are its six sections in order (1.1 1.2 2.1 2.2 3.1 3.2).
+
+# Katha 1.17: brahma-ja-jña "the knower of what is born of Brahma" (Hume: "the knower of what is born of Brahma")
+= katha 1.17 ब्रह्मजज्ञं
+brahmajajñaṃ	brahma brahman NOUN Cpd ; ja ja ADJ Cpd ; jñam jña ADJ Acc,Masc,Sg
+# Katha 2.5: the intensive participle of dram, "running hither and thither" (the corpus leaves it out)
+= katha 2.5 दन्द्रम्यमाणाः
+dandramyamāṇāḥ	dandramyamāṇāḥ dram VERB Nom,Masc,Pl,Part,Pres
+
+# Mundaka 1.1.2: the corpus has only the second half of the verse
+= mundaka 1.2 अथर्वणे
+atharvaṇe	atharvaṇe atharvan NOUN Dat,Masc,Sg
+= mundaka 1.2 यां
+yāṃ	yām yad PRON Acc,Fem,Sg
+= mundaka 1.2 प्रवदेत
+pravadeta	pravadeta pravad VERB Opt,3,Sg
+= mundaka 1.2 ब्रह्माऽथर्वा
+brahmā	brahmā brahman NOUN Nom,Masc,Sg
+'tharvā	atharvā atharvan NOUN Nom,Masc,Sg
+= mundaka 1.2 तां
+tāṃ	tām tad PRON Acc,Fem,Sg
+= mundaka 1.2 पुरोवाचाङ्गिरे
+purovācāṅgire	purā purā ADV - ; uvāca vac VERB Past,Ind,3,Sg ; aṅgire aṅgir NOUN Dat,Masc,Sg
+= mundaka 1.2 ब्रह्मविद्याम्
+brahmavidyām	brahma brahman NOUN Cpd ; vidyām vidyā NOUN Acc,Fem,Sg
+= mundaka 1.2 सत्यवाहाय
+satyavāhāya	satyavāhāya satyavāha NOUN Dat,Masc,Sg
+# Mundaka 1.1.9: nāma (name and form) is left out
+= mundaka 1.9 नाम
+nāma	nāma nāman NOUN Nom,Neut,Sg
+# Mundaka 1.2.5: hy ādadāyan, "taking (him)", an old participle of ā-dā (Shankara: ādadānāḥ)
+= mundaka 2.5 ह्याददायन्
+hyādadāyan	hi hi PART - ; ādadāyan ādā VERB Nom,Fem,Pl,Part,Pres
+# Mundaka 3.2.6: te is left out
+= mundaka 6.6 ते
+te	te tad PRON Nom,Masc,Pl
+
+# Shvetashvatara 1.1: kiṃ kāraṇam "what is the cause?" (the corpus reads one compound)
+= shvet 1.1 किं
+kiṃ	kim kim PRON Nom,Neut,Sg
+= shvet 1.1 कारणं
+kāraṇaṃ	kāraṇam kāraṇa NOUN Nom,Neut,Sg
+# Shvetashvatara 4.1: vi caiti cānte viśvam ādau sa devaḥ (the corpus leaves the line's start out)
+= shvet 4.1 वि
+vi	vi vi ADP -
+= shvet 4.1 चैति
+caiti	ca ca CONJ - ; eti i VERB Pres,Ind,3,Sg
+= shvet 4.1 चान्ते
+cānte	ca ca CONJ - ; ante anta NOUN Loc,Masc,Sg
+= shvet 4.1 विश्वमादौ
+viśvamādau	viśvam viśva ADJ Nom,Neut,Sg ; ādau ādi NOUN Loc,Masc,Sg
+# Shvetashvatara 5.4: yad v anaḍvān "as the sun (the draught-ox)"
+= shvet 5.4 यद्वनड्वान्
+yadvanaḍvān	yat yad PRON Nom,Neut,Sg ; u u PART - ; anaḍvān anaḍuh NOUN Nom,Masc,Sg
+# Shvetashvatara 5.6: upaniṣatsu has no grammar in the corpus
+= shvet 5.6 तद्वेदगुह्योपनिषत्सु
+tadvedaguhyopaniṣatsu	tat tad PRON Nom,Neut,Sg ; veda veda NOUN Cpd ; guhya guhya ADJ Cpd ; upaniṣatsu upaniṣad NOUN Loc,Fem,Pl
+# Shvetashvatara 6.13: tat kāraṇam is left out
+= shvet 6.13 तत्कारणं
+tatkāraṇaṃ	tat tad PRON Acc,Neut,Sg ; kāraṇam kāraṇa NOUN Acc,Neut,Sg
+# Shvetashvatara 6.21: the corpus has only the verse's second half
+= shvet 6.21 तपःप्रभावाद्
+tapaḥprabhāvād	tapaḥ tapas NOUN Cpd ; prabhāvāt prabhāva NOUN Abl,Masc,Sg
+= shvet 6.21 देवप्रसादाच्च
+devaprasādācca	deva deva NOUN Cpd ; prasādāt prasāda NOUN Abl,Masc,Sg ; ca ca CONJ -
+= shvet 6.21 ब्रह्म
+brahma	brahma brahman NOUN Acc,Neut,Sg
+= shvet 6.21 ह
+ha	ha ha PART -
+= shvet 6.21 श्वेताश्वतरोऽथ
+śvetāśvataro'tha	śvetāśvataraḥ śvetāśvatara NOUN Nom,Masc,Sg ; atha atha PART -
+= shvet 6.21 विद्वान्
+vidvān	vidvān vid VERB Nom,Masc,Sg,Part,Past
+
+# words the corpus gives to the wrong printed word, or analyses for another reading
+= katha 1.13 त्वं
+tvaṃ	tvam tvad PRON Nom,Sg
+= mundaka 2.2 प्रतिपादयेत्
+pratipādayet	pratipādayet pratipāday VERB Opt,3,Sg
+= mundaka 2.7 पुनरेवापि
+punarevāpi	punar punar ADV - ; eva eva PART - ; api api PART -
+= mundaka 2.7 यन्ति
+yanti	yanti i VERB Pres,Ind,3,Pl
+= mundaka 3.1 चैवापि
+caivāpi	ca ca CONJ - ; eva eva PART - ; api api PART -
+= mundaka 3.1 यन्ति
+yanti	yanti i VERB Pres,Ind,3,Pl
+= mundaka 4.6 जायमानः
+jāyamānaḥ	jāyamānaḥ jan VERB Nom,Masc,Sg,Part,Pres
+= mundaka 4.6 ओमित्येवं
+omityevaṃ	om oṃ INTJ - ; iti iti PART - ; evam evam ADV -
+= shvet 1.12 किञ्चित्
+kiñcit	kiṃcit kaścit PRON Nom,Neut,Sg
+= shvet 2.12 मृत्युः
+mṛtyuḥ	mṛtyuḥ mṛtyu NOUN Nom,Masc,Sg
+# sudhāntam: su-dhmātam, "well smelted" (Shankara); tadvat: "so"
+= shvet 2.14 तत्सुधान्तम्
+tatsudhāntam	tat tad PRON Nom,Neut,Sg ; su su ADV - ; dhāntam dhmā VERB Nom,Neut,Sg,Part,Past
+= shvet 2.14 तद्वाऽऽत्मतत्त्वं
+tadvā''tmatattvaṃ	tadvat tadvat ADV - ; ātma ātman NOUN Cpd ; tattvam tattva NOUN Acc,Neut,Sg
+= shvet 3.5 रुद्रा
+rudrā	rudra rudra NOUN Voc,Masc,Sg
+= shvet 3.6 गिरिशन्त
+giriśanta	giriśanta giriśanta ADJ Voc,Masc,Sg
+= shvet 3.9 कश्चित्
+kaścit	kaścit kaścit PRON Nom,Masc,Sg
+= shvet 4.21 यत्ते
+yatte	yat yad PRON Nom,Neut,Sg ; te tvad PRON Gen,Sg
+= shvet 4.21 रुद्र
+rudra	rudra rudra NOUN Voc,Masc,Sg
+= shvet 4.22 रुद्र
+rudra	rudra rudra NOUN Voc,Masc,Sg
+= shvet 6.17 य
+ya	yaḥ yad PRON Nom,Masc,Sg
+= shvet 6.17 जगतो
+jagato	jagataḥ jagant NOUN Gen,Neut,Sg
+# Shvetashvatara 1.7: su-pratiṣṭhā "the firm support" (Hume); the corpus reads sva-pratiṣṭha
+= shvet 1.7 सुप्रतिष्ठाऽक्षरं
+supratiṣṭhā'kṣaraṃ	su su ADV - ; pratiṣṭhā pratiṣṭhā NOUN Nom,Fem,Sg ; akṣaram akṣara NOUN Nom,Neut,Sg

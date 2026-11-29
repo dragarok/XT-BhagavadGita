@@ -1,122 +1,0 @@
-V	bg	17.12		The sacrifice offered with a view verily to fruit, and also indeed for self-glorification, O best of the Bhâratas; know thou that to be of passion.		अभिसन्धायतुफलंदम्भार्थमपिचैवयत्~।इज्यतेभरतश्रेष्ठतंयज्ञंविद्धिराजसम्~॥ १२ ॥	12
-T	अभिसन्धाय	अभिसंधायhaving snaped at for devouring	अभिसंधाय141248
-T	तु	तुbut	तु123
-T	फलं	फलम्fruit	फलम्1182
-T	दम्भार्थमपि	दम्भ-अर्थम्hypocrisy-purposeअपिalso	दम्भ0805अर्थम्944अपि16
-T	चैव	चandएवindeed	च41एव14
-T	यत्	यत्which	यत्175
-T	इज्यते	इज्यतेis sacrificed	इज्यते37174
-T	भरतश्रेष्ठ	भरत-श्रेष्ठO best of the Bharatas	भरत0262श्रेष्ठ841897
-T	तं	तम्him	तम्463
-T	यज्ञं	यज्ञम्sacrifice	यज्ञम्962
-T	विद्धि	विद्धिknow!	विद्धि2626
-T	राजसम्	राजसम्passionate	राजसम्33157
-V	bg	17.13		The sacrifice contrary to the ordinances, without distributing food, devoid of words of power and without gifts, empty of faith, is said to be of darkness.	Mantras.To the officiating priests.	विधिहीनमसृष्टान्नंमन्त्रहीनमदक्षिणम्~।श्रद्धाविरहितंयज्ञंतामसंपरिचक्षते~॥ १३ ॥	6
-T	विधिहीनमसृष्टान्नं	विधि-हीनम्ordinance-cast offअसृष्ट-अन्नम्not created-food	विधि0779हीनम्72129अ34not15सृष्ट19577अन्नम्9858
-T	मन्त्रहीनमदक्षिणम्	मन्त्र-हीनम्speech-cast offअदक्षिणम्not dexterous	मन्त्र01170हीनम्72129अदक्षिणम्332180
-T	श्रद्धाविरहितं	श्रद्धा-विरहितम्faith-abandoned	श्रद्धा0486विरहितम्333172
-T	यज्ञं	यज्ञम्sacrifice	यज्ञम्962
-T	तामसं	तामसम्dull	तामसम्33170
-T	परिचक्षते	परिचक्षतेoverlook	परिचक्षते251423
-V	bg	17.14		Worship given to the Gods, to the twice-born, to the teachers and to the wise, purity, straightforwardness, continence and harmlessness, are called the austerity of the body.	Gurus.	देवद्विजगुरुप्राज्ञपूजनंशौचमार्जवम्~।ब्रह्मचर्यमहिंसाचशारीरंतपउच्यते~॥ १४ ॥	7
-T	देवद्विजगुरुप्राज्ञपूजनं	देव-द्विज-गुरु-प्राज्ञ-पूजनम्god-man of any one of the-elder-intellectual-reverencing	देव0233द्विज01650गुरु01709प्राज्ञ81120पूजनम्52879
-T	शौचमार्जवम्	शौचम्purityआर्जवम्uprightness	शौचम्5469आर्जवम्5653
-T	ब्रह्मचर्यमहिंसा	ब्रह्मचर्यम्study of the Vedaअहिंसाnon-violence	ब्रह्मचर्यम्51462अहिंसा12403
-T	च	चand	च41
-T	शारीरं	शारीरम्bodily	शारीरम्181547
-T	तप	तपःausterity	तपः571
-T	उच्यते	उच्यतेis said	उच्यते3711
-V	bg	17.15		Speech causing no annoyance, truthful, pleasant and beneficial, the practice of the study of the Scriptures, are called the austerity of speech.		अनुद्वेगकरंवाक्यंसत्यंप्रियहितंचयत्~।स्वाध्यायाभ्यसनंचैववाङ्मयंतपउच्यते~॥ १५ ॥	11
-T	अनुद्वेगकरं	अनुद्वेग-करम्not trembling-making	अन्34not15उद्वेग02105करम्18661
-T	वाक्यं	वाक्यम्word	वाक्यम्5731
-T	सत्यं	सत्यम्truth	सत्यम्181569
-T	प्रियहितं	प्रिय-हितम्dear-welfare	प्रिय8598हितम्181605
-T	च	चand	च41
-T	यत्	यत्which	यत्175
-T	स्वाध्यायाभ्यसनं	स्वाध्याय-अभ्यसनम्scripture study-practice	स्वाध्याय0627अभ्यसनम्52300
-T	चैव	चandएवindeed	च41एव14
-T	वाङ्मयं	वाच्-मयम्speech-made of	वाच्0412मयम्18289
-T	तप	तपःausterity	तपः571
-T	उच्यते	उच्यतेis said	उच्यते3711
-V	bg	17.16		Mental happiness, equilibrium, silence, self-control, purity of nature - these are called the austerity of the mind.	Manah.	मनःप्रसादःसौम्यत्वंमौनमात्मविनिग्रहः~।भावसंशुद्धिरित्येतत्तपोमानसमुच्यते~॥ १६ ॥	5
-T	मनःप्रसादः	मनः-प्रसादःmind-serenity	मनः032प्रसादः2283
-T	सौम्यत्वं	सौम्य-त्वम्gentleness	सौम्य81157त्वम्538
-T	मौनमात्मविनिग्रहः	मौनम्officeआत्म-विनिग्रहःself-separation	मौनम्51482आत्म07विनिग्रहः21510
-T	भावसंशुद्धिरित्येतत्तपो	भाव-संशुद्धिःstate-perfect purificationइतिthusएतत्thisतपःausterity	भाव0181संशुद्धिः121562इति117एतत्1722तपः571
-T	मानसमुच्यते	मानसम्mindउच्यतेis said	मानसम्181477उच्यते3711
-V	bg	17.17		This threefold austerity, performed by men with the utmost faith, without desire for fruit, harmonised, is said to be pure.		श्रद्धयापरयातप्तंतपस्तत्त्रिविधंनरैः~।अफलाकाङ्क्षिभिर्युक्तैःसात्त्विकंपरिचक्षते~॥ १७ ॥	8
-T	श्रद्धया	श्रद्धयाwith faith	श्रद्धया54295
-T	परया	परयाsupreme	परया9730
-T	तप्तं	तप्तम्heated	तप्तम्81531
-T	तपस्तत्त्रिविधं	तपःausterityतत्thatत्रिविधम्threefold	तपः1171तत्243त्रिविधम्30206
-T	नरैः	नरैःwith men	नरैः70224
-T	अफलाकाङ्क्षिभिर्युक्तैः	अफल-आकाङ्क्षिभिःnot fruit-desiringयुक्तैःharmonized	अ34not15फल0132आकाङ्क्षिभिः92871युक्तैः21037
-T	सात्त्विकं	सात्त्विकम्pure	सात्त्विकम्30179
-T	परिचक्षते	परिचक्षतेoverlook	परिचक्षते251423
-V	bg	17.18		The austerity which is practised with the object of gaining respect, honour and worship, and for ostentation, is said to be of passion, unstable and fleeting.		सत्कारमानपूजार्थंतपोदम्भेनचैवयत्~।क्रियतेतदिहप्रोक्तंराजसंचलमध्रुवम्~॥ १८ ॥	10
-T	सत्कारमानपूजार्थं	सत्कार-मान-पूजा-अर्थम्kind treatment-honour-honour-purpose	सत्कार01123मान0404पूजा01112अर्थम्944
-T	तपो	तपःausterity	तपः571
-T	दम्भेन	दम्भेनwith hypocrisy	दम्भेन44918
-T	चैव	चandएवindeed	च41एव14
-T	यत्	यत्which	यत्175
-T	क्रियते	क्रियतेis done	क्रियते3713
-T	तदिह	तत्thatइहhere	तत्173इह369
-T	प्रोक्तं	प्रोक्तम्declared	प्रोक्तम्29126
-T	राजसं	राजसम्passionate	राजसम्18157
-T	चलमध्रुवम्	चलम्movingअध्रुवम्not firm	चलम्181342अध्रुवम्182193
-V	bg	17.19		That austerity done under a deluded understanding, with self-torture, or with the object of destroying another, that is declared of darkness.		मूढग्राहेणात्मनोयत्पीडयाक्रियतेतपः~।परस्योत्सादनार्थंवातत्तामसमुदाहृतम्~॥ १९ ॥	7
-T	मूढग्राहेणात्मनो	मूढ-ग्राहेणwith deluded-rapacious animal livingआत्मनःof self	मूढ1983ग्राहेण441336आत्मनः327
-T	यत्पीडया	यत्whichपीडयाwith pain	यत्175पीडया542869
-T	क्रियते	क्रियतेis done	क्रियते3713
-T	तपः	तपःausterity	तपः571
-T	परस्योत्सादनार्थं	परस्यsupremeउत्सादन-अर्थम्putting away-purpose	परस्य4530उत्सादन01977अर्थम्944
-T	वा	वाor	वा414
-T	तत्तामसमुदाहृतम्	तत्thatतामसम्dullउदाहृतम्declared	तत्173तामसम्18170उदाहृतम्29312
-V	bg	17.20		That alms given to one who does nothing in return, believing that a gift ought to be made in a fit place and time to a worthy person, that alms is accounted pure.		दातव्यमितियद्दानंदीयतेऽनुपकारिणे~।देशेकालेचपात्रेचतद्दानंसात्त्विकंस्मृतम्~॥ २० ॥	11
-T	दातव्यमिति	दातव्यम्to be givenइतिthus	दातव्यम्59207इति117
-T	यद्दानं	यत्whichदानम्giving	यत्175दानम्5190
-T	दीयतेऽनुपकारिणे	दीयतेis givenअनुपकारिणेnot assisting	दीयते37207अनुपकारिणे1332229
-T	देशे	देशेin place	देशे22437
-T	काले	कालेin time	काले22106
-T	च	चand	च41
-T	पात्रे	पात्रेin drinking-vessel	पात्रे272862
-T	च	चand	च41
-T	तद्दानं	तत्thatदानम्giving	तत्173दानम्5190
-T	सात्त्विकं	सात्त्विकम्pure	सात्त्विकम्18179
-T	स्मृतम्	स्मृतम्remembered	स्मृतम्29232
-V	bg	17.21		That given with a view to receiving in return, or looking for fruit again, or grudgingly, that alms is accounted of passion.		यत्तुप्रत्युपकारार्थंफलमुद्दिश्यवापुनः~।दीयतेचपरिक्लिष्टंतद्दानंराजसंस्मृतम्~॥ २१ ॥	11
-T	यत्तु	यत्whichतुbut	यत्175तु123
-T	प्रत्युपकारार्थं	प्रत्युपकार-अर्थम्returning a service-purpose	प्रत्युपकार01987अर्थम्944
-T	फलमुद्दिश्य	फलम्fruitउद्दिश्यhaving intended	फलम्1182उद्दिश्य14intend2455
-T	वा	वाor	वा414
-T	पुनः	पुनःagain	पुनः3120
-T	दीयते	दीयतेis given	दीयते37207
-T	च	चand	च41
-T	परिक्लिष्टं	परिक्लिष्टम्pained	परिक्लिष्टम्292833
-T	तद्दानं	तत्thatदानम्giving	तत्173दानम्5190
-T	राजसं	राजसम्passionate	राजसम्18157
-T	स्मृतम्	स्मृतम्remembered	स्मृतम्29232
-V	bg	17.22		That alms given at unfit place and time, and to unworthy persons, disrespectfully and contemptuously, that is declared of darkness.		अदेशकालेयद्दानमपात्रेभ्यश्चदीयते~।असत्कृतमवज्ञातंतत्तामसमुदाहृतम्~॥ २२ ॥	5
-T	अदेशकाले	अदेश-कालेin not place-time	अ34not15देश0406काले22106
-T	यद्दानमपात्रेभ्यश्च	यत्whichदानम्givingअपात्रेभ्यःfor worthlessesचand	यत्175दानम्5190अपात्रेभ्यः2482264च41
-T	दीयते	दीयतेis given	दीयते37207
-T	असत्कृतमवज्ञातं	असत्कृतम्treated badlyअवज्ञातम्disesteemed	असत्कृतम्291268अवज्ञातम्291259
-T	तत्तामसमुदाहृतम्	तत्thatतामसम्dullउदाहृतम्declared	तत्173तामसम्18170उदाहृतम्29312
-V	bg	17.23		"Aum Tat Sat," this has been considered to be the threefold designation of the Eternal. Bythat were ordained of old Brâhmanas, Vedas and sacrifices.		ओंतत्सदितिनिर्देशोब्रह्मणस्त्रिविधःस्मृतः~।ब्राह्मणास्तेनवेदाश्चयज्ञाश्चविहिताःपुरा~॥ २३ ॥	10
-T	ओं	ॐOm	ॐ76783
-T	तत्सदिति	तत्thatसत्beingइतिthus	तत्173सत्15912इति117
-T	निर्देशो	निर्देशःpointing out	निर्देशः22784
-T	ब्रह्मणस्त्रिविधः	ब्रह्मणःof Brahmanत्रिविधःthreefold	ब्रह्मणः6033त्रिविधः6206
-T	स्मृतः	स्मृतःremembered	स्मृतः15232
-T	ब्राह्मणास्तेन	ब्राह्मणाःbrahminतेनby him	ब्राह्मणाः282973तेन783
-T	वेदाश्च	वेदाःVedasचand	वेदाः20294च41
-T	यज्ञाश्च	यज्ञाःsacrificesचand	यज्ञाः2062च41
-T	विहिताः	विहिताःordained	विहिताः48464
-T	पुरा	पुराof old	पुरा3796
-V	bg	17.24		Therefore with the pronunciation of "Aum" the acts of sacrifice, gift and austerity as laid down in the ordinances are always commenced by the knowers of the Eternal.		तस्मादोमित्युदाहृत्ययज्ञदानतपःक्रियाः~।प्रवर्तन्तेविधानोक्ताःसततंब्रह्मवादिनाम्~॥ २४ ॥	6
-T	तस्मादोमित्युदाहृत्य	तस्मात्thereforeॐOmइतिthusउदाहृत्यhaving declared	तस्मात्377ॐ76783इति117उदाहृत्य14312
-T	यज्ञदानतपःक्रियाः	यज्ञ-दान-तपः-क्रियाःsacrifice-giving-austerity-activities	यज्ञ0202दान0635तपः071क्रियाः69369
-T	प्रवर्तन्ते	प्रवर्तन्तेengage	प्रवर्तन्ते25379
-T	विधानोक्ताः	विधान-उक्ताःorder-said	विधान01149उक्ताः14011
-T	सततं	सततम्always	सततम्3110
-T	ब्रह्मवादिनाम्	ब्रह्म-वादिनाम्Brahman-saying	ब्रह्म033वादिनाम्751500

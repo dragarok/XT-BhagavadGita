@@ -170,7 +170,8 @@ return kit
 end)()
 
 -- A Sanskrit library for the X4 Pro (XT Licorice, API 2.18), offline: the Bhagavad Gita, the
--- Yoga Sutras of Patanjali and the Ashtavakra Gita so far, every book read the same way.
+-- Yoga Sutras of Patanjali, the Ashtavakra Gita and five Upanishads so far, every book read the
+-- same way.
 --
 -- A verse shows the Sanskrit in Devanagari, its padachheda with a short English meaning under
 -- every word (on or off), the translation, and the translator's notes or commentary. A long press
@@ -181,14 +182,20 @@ end)()
 -- with a pixel size): with Tiro Devanagari Hindi the reader joins the letters correctly. The app
 -- lays out every word itself, so it knows where each one is for the long press.
 --
--- Data (data/, read with ctx.package:open_text; tools/write_data.py says more):
---   books.txt      the books (B lines), their chapters (C) and the About text (A)
---   index.txt      record file: verse k of the library -> its data file and byte offset
---   vNNN.txt       a V line per verse, then one T line per printed word (small files: when the
---                  reader cannot seek, the file is read from the top, and that stays quick)
---   gram.txt       the grammar labels, which the words give by number
---   xNN.txt        the lexicon (base form and dictionary meaning), which the words give by number
---                  k: file k // X (X from books.txt), whose first line has the entries' offsets
+-- Data (tools/write_data.py says more). Every book is its own set of files, and only the open book
+-- is read. The package (data/, ctx.package:open_text) has books.txt (a B line per book), about.txt
+-- and a bundle per book (pack-<id>.txt). The first time a book is opened, its bundle is unpacked
+-- into the app's storage folder on the SD card (ctx.storage, XTApps/<app id>/files/), a part at a
+-- tick behind a progress screen, and the book's stamp goes into <id>-ok.txt; after that the book
+-- is read from storage, where a file is read whole and fast (package files are decrypted from the
+-- top: a deep read in a big one took 15 s). A book's files:
+--   <id>-head.txt  its chapters (C lines), the first verse of each verse file (F), the first
+--                  entry of each lexicon file (X)
+--   <id>-vNN.txt   about 24 KB of verses: the first line has their byte offsets; a V line per
+--                  verse, then one T line per printed word
+--   <id>-g.txt     the grammar labels, which the words give by number
+--   <id>-xNN.txt   the lexicon (base form and dictionary meaning), which the words give by number;
+--                  the first line has the entries' byte offsets
 -- The slow work (reading a verse, laying it out) runs when a verse is opened, not while drawing,
 -- and asks the host for more time (ctx.budget:extend): a callback gets about one second.
 -- Every ctx.* function is a method: colon calls everywhere.
@@ -204,10 +211,10 @@ local DEVA = { small = { 24, 20, 26, 28 }, medium = { 28, 24, 30, 32 }, large = 
 local UNIT_GAP = 16                   -- between the words of the padachheda
 
 -- cfg.last: the verse last read in each book, by book id; cfg.book: the book last read
-local cfg = { pada = true, en = true, notes = true, size = 'medium', dsize = 'medium', book = '', last = {} }
+local cfg = { pada = true, en = true, notes = true, size = 'medium', dsize = 'medium', book = '', last = {}, prep = {} }
 local S = { screen = 'library', back_to = 'library', b = 1, c = 1, v = 1, page = 1, tok = 1, wpage = 1, apage = 1,
             lpage = 1, err = nil, held = false, leaving = false }
-local D = { books = {}, about = {}, stride = {}, verse = nil, grams = nil, lex_per = 0 }
+local D = { books = {}, about = nil, verse = nil, grams = {} }
 local V = {}                          -- the pages of the verse (V.pages), word (V.wpages) and About (V.apages)
 local FONTS = {}                      -- fonts by name or pixel size (opening a .ttf size is slow)
 
@@ -254,6 +261,8 @@ local function load_cfg()
   for k, v in pairs(t) do
     local id = k:match('^last_(%w+)$')
     if id and v:match('^%d+%.%d+$') then cfg.last[id] = v end
+    local pid = k:match('^prep_(%w+)$')
+    if pid and v:match('^%d+ %d+$') then cfg.prep[pid] = v end
   end
   -- 0.3 read the Gita alone, and kept its last verse as last=
   if not cfg.last.bg and t.last and t.last:match('^%d+%.%d+$') then
@@ -268,6 +277,7 @@ local function save_cfg()
   for id in pairs(cfg.last) do ids[#ids + 1] = id end
   table.sort(ids)
   for _i, id in ipairs(ids) do out[#out + 1] = 'last_' .. id .. '=' .. cfg.last[id] .. '\n' end
+  for id, v in pairs(cfg.prep) do out[#out + 1] = 'prep_' .. id .. '=' .. v .. '\n' end
   kit.write(CFG_FILE, table.concat(out))
 end
 
@@ -280,99 +290,165 @@ local function open_text(name)
   if ok and r ~= nil and type(r) ~= 'string' then return r end
   return nil
 end
-local function close(r) pcall(function() r:close() end) end
+local function close(r) if r then pcall(function() r:close() end) end end
 
--- the first line at byte offset off, and the more(first) lines after it. ok(first) says the
--- seek landed right; when the host cannot seek, the file is read from the top, counting bytes
--- up to the offset (every line ends in one "\n"). The files are small, so that stays quick.
-local function read_block(r, more, out)
-  local first = r:read_line()
-  if first == nil then return end
-  out[1] = first
-  for _i = 1, more(first) do
-    local l = r:read_line()
-    if l == nil then break end
-    out[#out + 1] = l
-  end
-end
-function D.lines(name, off, ok, more)
-  more = more or function() return 0 end
+-- every line of a (small) package file
+local function package_lines(name, fn)
   local r = open_text(name)
-  if not r then return nil end
-  local out = {}
-  local good = pcall(function() r:seek(off); read_block(r, more, out) end)
-  close(r)
-  if good and out[1] and ok(out[1]) then return out end
-  r = open_text(name)
-  if not r then return nil end
-  out = {}
-  pcall(function()
-    local pos = 0
-    while pos < off do
-      local l = r:read_line()
-      if l == nil then return end
-      pos = pos + #l + 1
-    end
-    if pos == off then read_block(r, more, out) end
-  end)
-  close(r)
-  return (out[1] and ok(out[1])) and out or nil
-end
-
--- the stride of the record files, from the banks.tsv that xtpack writes
-local function load_banks()
-  D.stride = { ['index.txt'] = 11 }
-  local r = open_text('banks.tsv')
-  if not r then return end
-  pcall(function()
-    while true do
-      local l = r:read_line()
-      if l == nil then break end
-      local name, _count, stride = l:match('^([^\t]+)\t(%d+)\t(%d+)')
-      if name and tonumber(stride) > 0 then D.stride[name] = tonumber(stride) end
-    end
-  end)
-  close(r)
-end
-
--- books.txt: a book's words for its parts (Chapter / Pada, verse / sutra), its chapters, its About
-local function load_books()
-  D.books, D.about = {}, {}
-  local byid = {}
-  local r = open_text('books.txt')
   if not r then return false end
   pcall(function()
     while true do
       local l = r:read_line()
       if l == nil then break end
-      local f = split(l, '\t')
-      if f[1] == 'B' and f[2] then
-        local bk = { id = f[2], title = f[3] or '', deva = f[4] or '', short = f[5] or '', tag = f[6] or '',
-                     chapter = f[7] or 'Chapter', verse = f[8] or 'verse', verses = f[9] or 'verses', sub = f[10] or '',
-                     notes = f[11] or 'notes', chapters = {}, start = {}, total = 0, about = {} }
-        D.books[#D.books + 1] = bk
-        byid[bk.id] = bk
-      elseif f[1] == 'C' and byid[f[2]] and tonumber(f[3]) then
-        local n = tonumber(f[3])
-        byid[f[2]].chapters[n] = { n = n, count = tonumber(f[4]) or 0, title = f[5] or '', name = f[6] or '' }
-      elseif f[1] == 'A' then
-        local list = byid[f[2]] and byid[f[2]].about or D.about
-        list[#list + 1] = f[3] or ''
-      elseif f[1] == 'X' then
-        D.lex_per = tonumber(f[2]) or 0
-      end
+      fn(l)
     end
   end)
   close(r)
-  local first = 0                     -- the books' verses follow each other in index.txt
-  for _i, bk in ipairs(D.books) do
-    for c = 1, #bk.chapters do
-      bk.start[c] = first + bk.total
-      bk.total = bk.total + bk.chapters[c].count
-    end
-    first = first + bk.total
+  return true
+end
+
+-- storage: whole files
+local function sread(name)
+  local ok, s = pcall(function() return ctx.storage:read(name) end)
+  if ok and type(s) == 'string' then return s end
+  return nil
+end
+local function swrite(name, s)
+  local ok, r, why = pcall(function() return ctx.storage:write(name, s) end)
+  if not ok then return false, tostring(r) end
+  if r == false or (r == nil and why ~= nil) then return false, tostring(why or 'not saved') end
+  return true
+end
+
+-- the storage files read lately, and their offset lines: the verse files (two: paging back over a
+-- file's start stays quick) and the lexicon files (a word page needs a few), kept apart so that
+-- word pages do not push the verses out
+local CACHE = { v = { keep = 2 }, x = { keep = 5 } }
+local function cache_clear() CACHE.v, CACHE.x = { keep = 2 }, { keep = 5 } end
+local function sfile(name, kind)
+  local c = CACHE[kind]
+  local e = c[name]
+  if e then return e.s end
+  local s = sread(name)
+  if not s then return nil end
+  c[#c + 1] = name
+  c[name] = { s = s }
+  if #c > c.keep then c[table.remove(c, 1)] = nil end
+  return s
+end
+local function offsets(name, kind)
+  local e = CACHE[kind][name]
+  if not e.o then
+    e.o = {}
+    for x in (e.s:match('^[^\n]*') or ''):gmatch('%d+') do e.o[#e.o + 1] = tonumber(x) end
   end
+  return e.o
+end
+-- the line at byte offset off of s, and the more(first) lines after it
+local function lines_at(s, off, more)
+  local out, pos = {}, off + 1
+  local function line()
+    if pos > #s then return nil end
+    local e = s:find('\n', pos, true) or (#s + 1)
+    local l = s:sub(pos, e - 1)
+    pos = e + 1
+    return l
+  end
+  local first = line()
+  if not first then return out end
+  out[1] = first
+  for _i = 1, (more and more(first) or 0) do
+    local l = line()
+    if l == nil then break end
+    out[#out + 1] = l
+  end
+  return out
+end
+-- the file holding item k: the last f with firsts[f] <= k
+local function file_of(firsts, k)
+  local f = nil
+  for i, x in ipairs(firsts) do
+    if x <= k then f = i else break end
+  end
+  return f
+end
+
+-- books.txt: a B line per book, with what the library shows; the rest is in the book's head file
+local function load_books()
+  D.books = {}
+  package_lines('books.txt', function(l)
+    local f = split(l, '\t')
+    if f[1] == 'B' and f[2] and f[2]:match('^%w+$') then
+      local bk = { id = f[2], title = f[3] or '', deva = f[4] or '', short = f[5] or '', tag = f[6] or '',
+                   chapter = f[7] or 'Chapter', verse = f[8] or 'verse', verses = f[9] or 'verses', sub = f[10] or '',
+                   notes = f[11] or 'notes', nchap = tonumber(f[12]) or 0, total = tonumber(f[13]) or 0,
+                   single = f[14] == '-', label = {}, pack = f[15] or '', stamp = f[16] or '',
+                   bytes = tonumber(f[17]) or 0, chapters = {}, start = {}, vfirst = {}, xfirst = {},
+                   about = {}, ready = false }
+      if f[14] and f[14] ~= '' and f[14] ~= '-' then bk.label = split(f[14], ',') end
+      D.books[#D.books + 1] = bk
+    end
+  end)
   return #D.books > 0
+end
+
+-- about.txt, when About opens
+local function load_about()
+  if D.about then return end
+  D.about = {}
+  local byid = {}
+  for _i, bk in ipairs(D.books) do byid[bk.id] = bk; bk.about = {} end
+  package_lines('about.txt', function(l)
+    local f = split(l, '\t')
+    if f[1] == 'A' then
+      local list = byid[f[2]] and byid[f[2]].about or D.about
+      list[#list + 1] = f[3] or ''
+    end
+  end)
+end
+
+-- how a verse is cited: 2.47, or 1.2.3 for a book whose chapters have labels, or 7 for a book
+-- of one chapter
+local function chapter_label(bk, c) return bk.label[c] or tostring(c) end
+local function cite(bk, c, v)
+  if bk.single then return tostring(v) end
+  return chapter_label(bk, c) .. '.' .. v
+end
+local function cite_ref(bk, ref)
+  local c, v = (ref or ''):match('^(%d+)%.(%d+)$')
+  if not c then return ref end
+  return cite(bk, tonumber(c), tonumber(v))
+end
+
+-- the book's head file, from storage: its chapters and where its verses and entries are
+local function load_head(bk)
+  local s = sread(bk.id .. '-head.txt')
+  if not s then return false end
+  local chapters, vfirst, xfirst = {}, {}, {}
+  for l in s:gmatch('[^\n]+') do
+    local f = split(l, '\t')
+    if f[1] == 'C' and tonumber(f[2]) then
+      local n = tonumber(f[2])
+      chapters[n] = { n = n, count = tonumber(f[3]) or 0, title = f[4] or '', name = f[5] or '' }
+    elseif f[1] == 'F' then
+      for x in (f[2] or ''):gmatch('%d+') do vfirst[#vfirst + 1] = tonumber(x) end
+    elseif f[1] == 'X' then
+      for x in (f[2] or ''):gmatch('%d+') do xfirst[#xfirst + 1] = tonumber(x) end
+    end
+  end
+  local start, first = {}, 0
+  for c = 1, #chapters do start[c] = first; first = first + chapters[c].count end
+  if #chapters == 0 or #vfirst == 0 or first ~= bk.total then return false end
+  bk.chapters, bk.start, bk.vfirst, bk.xfirst = chapters, start, vfirst, xfirst
+  return true
+end
+
+-- a book is ready when its files in storage are those of this version of the app (its stamp)
+local function book_ready(bk)
+  if bk.ready then return true end
+  local st = sread(bk.id .. '-ok.txt')
+  if st and st:match('^%s*(.-)%s*$') == bk.stamp and load_head(bk) then bk.ready = true end
+  return bk.ready
 end
 
 local function book() return D.books[S.b] end
@@ -380,27 +456,21 @@ local function book_index(id)
   for i, bk in ipairs(D.books) do if bk.id == id then return i end end
 end
 
--- line k of a record file (every line stride - 1 bytes long)
-local function record(name, k)
-  local stride = D.stride[name]
-  local lines = D.lines(name, (k - 1) * stride, function(l) return #l == stride - 1 end)
-  return lines and lines[1]
-end
-
--- the verse c.v of book b with its printed words, or nil and a reason
+-- the verse c.v of book b (ready) with its printed words, or nil and a reason
 function D.load_verse(b, c, v)
   local bk = D.books[b]
   local ch = bk and bk.chapters[c]
   if not ch or v < 1 or v > ch.count then return nil, 'no such verse' end
   local ref = c .. '.' .. v
-  local rec = record('index.txt', bk.start[c] + v)
-  local ff, off = (rec or ''):match('^(%d+) (%d+)$')
-  if not ff then return nil, 'index: ' .. tostring(rec) end
-  local file = string.format('v%03d.txt', tonumber(ff))
+  local k = bk.start[c] + v - 1
+  local fi = file_of(bk.vfirst, k)
+  local name = string.format('%s-v%02d.txt', bk.id, (fi or 1) - 1)
+  local s = fi and sfile(name, 'v')
+  if not s then return nil, 'missing ' .. name end
+  local off = offsets(name, 'v')[k - bk.vfirst[fi] + 1]
   local head = 'V\t' .. bk.id .. '\t' .. ref .. '\t'
-  local lines = D.lines(file, tonumber(off), function(l) return l:sub(1, #head) == head end,
-    function(first) return tonumber(first:match('\t(%d+)$')) or 0 end)
-  if not lines then return nil, 'verse ' .. ref .. ' not found' end
+  local lines = off and lines_at(s, off, function(first) return tonumber(first:match('\t(%d+)$')) or 0 end)
+  if not lines or not lines[1] or lines[1]:sub(1, #head) ~= head then return nil, 'verse ' .. cite(bk, c, v) .. ' not found' end
   local f = split(lines[1], '\t')
   local vs = { b = b, c = c, v = v, ref = ref, speaker = f[4] or '', en = f[5] or '', notes = split(f[6] or '', '\x1f'),
                lines = {}, toks = {}, ntok = tonumber(f[8]) or 0 }
@@ -581,12 +651,115 @@ local function word_at(x, y)
   end
 end
 
+------------------------------------------------------------------ a book into storage
+
+-- the first time a book is opened (or when the app brings a new version of it), its bundle is
+-- unpacked into storage: a part at each tick (INST_BYTES or INST_MS, whichever comes first), so no
+-- callback runs long, with a progress screen; any tap moves it on too, should ticks not come
+local INST = nil
+local INST_BYTES, INST_MS = 48000, 450
+
+local function install_fail(why)
+  local I = INST
+  if not I then return end
+  close(I.r)
+  I.r, I.err = nil, why
+end
+
+local function install_finish()
+  local I = INST
+  local bk = D.books[I.b]
+  close(I.r)
+  I.r = nil
+  if I.left > 0 or I.nfiles == 0 then return install_fail('the bundle ends early') end
+  local ok, names = pcall(function() return ctx.storage:list() end)
+  if ok and type(names) == 'table' then         -- files of an earlier version that this one has not
+    local pre = bk.id .. '-'
+    for _i, n in ipairs(names) do
+      if type(n) == 'string' and n:sub(1, #pre) == pre and not I.names[n] and n ~= bk.id .. '-ok.txt' then
+        pcall(function() ctx.storage:remove(n) end)
+      end
+    end
+  end
+  cache_clear()
+  D.grams[bk.id] = nil
+  if not load_head(bk) then return install_fail('the book does not read back from storage') end
+  local wrote, why = swrite(bk.id .. '-ok.txt', bk.stamp)
+  if not wrote then return install_fail(why) end
+  bk.ready = true
+  cfg.prep[bk.id] = I.pos .. ' ' .. math.max(0, (kit.now_ms() or I.t0) - I.t0)
+  INST = nil
+  pcall(function() ctx:set_tick(60000) end)   -- nothing more to do: ticks seldom
+  I.after()
+end
+
+local function install_step()
+  local I = INST
+  if not I or not I.r then return end
+  more_time()
+  local t0, got = kit.now_ms(), 0
+  local ok, e = pcall(function()
+    while got < INST_BYTES do
+      if t0 and (kit.now_ms() or t0) - t0 > INST_MS then break end
+      local l = I.r:read_line()
+      if l == nil then I.eof = true; break end
+      got = got + #l + 1
+      if I.left == 0 then
+        local name, n = l:match('^\1([%w%-%.]+)\t(%d+)$')
+        if not name then error('the bundle is damaged') end
+        I.name, I.left, I.buf = name, tonumber(n), {}
+      else
+        I.buf[#I.buf + 1] = l
+        I.left = I.left - 1
+      end
+      if I.left == 0 and I.name then
+        local wrote, why = swrite(I.name, table.concat(I.buf, '\n') .. '\n')
+        if not wrote then error('could not save ' .. I.name .. ': ' .. why) end
+        I.names[I.name], I.nfiles = true, I.nfiles + 1
+        I.name, I.buf = nil, nil
+      end
+    end
+  end)
+  I.pos = I.pos + got
+  if not ok then return install_fail(tostring(e)) end
+  if I.eof then install_finish() end
+end
+
+local function start_install(b, after)
+  local bk = D.books[b]
+  local r = open_text(bk.pack)
+  if not r then S.err = 'this package has no ' .. bk.pack; return end
+  INST = { b = b, after = after, r = r, pos = 0, left = 0, nfiles = 0, names = {}, t0 = kit.now_ms() or 0,
+           back = S.screen }
+  S.screen = 'install'
+  pcall(function() ctx:set_tick(40) end)
+  install_step()
+end
+
+local function install_cancel()
+  local I = INST
+  if not I then return end
+  close(I.r)
+  INST = nil
+  pcall(function() ctx:set_tick(60000) end)
+  S.screen = (I.back == 'install' or not I.back) and 'library' or I.back
+end
+
+-- after(): once book b is in storage (at once when it is)
+local function with_book(b, after)
+  local bk = D.books[b]
+  if not bk or INST then return end
+  more_time()
+  if book_ready(bk) then after() else start_install(b, after) end
+end
+
 ------------------------------------------------------------------ navigation
 
 local function chapter_of(c) return book().chapters[c] end
 
 local function open_verse(b, c, v, page)
   more_time()
+  if not book_ready(D.books[b]) then S.err = 'the book is not in storage'; return false end
   local vs, err = D.load_verse(b, c, v)
   if not vs then S.err = err; return false end
   D.verse = vs
@@ -617,84 +790,47 @@ local function page_verse(d)
   else step_verse(d) end
 end
 
--- gram.txt, read when a word page first needs it
-local function load_grams()
-  if D.grams then return end
-  D.grams = {}
-  local r = open_text('gram.txt')
-  if not r then return end
-  pcall(function()
-    while true do
-      local l = r:read_line()
-      if l == nil then break end
-      D.grams[#D.grams + 1] = l
-    end
-  end)
-  close(r)
+-- the book's grammar labels, read when a word page first needs them
+local function grams(bk)
+  local g = D.grams[bk.id]
+  if g then return g end
+  g = {}
+  local s = sread(bk.id .. '-g.txt') or ''
+  for l in s:gmatch('([^\n]*)\n') do g[#g + 1] = l end
+  D.grams[bk.id] = g
+  return g
 end
 
--- the lexicon entries of file f: lines (n from 0 -> key k) into out[k] = { base, mean }. The file's
--- first line has the entries' offsets, so each is one seek; when that fails, one pass from the
--- top as far as the last entry wanted (the frequent entries are near the top)
-local function lex_file(f, lines, out)
-  local name = string.format('x%02d.txt', f)
-  local function take(k, l)
-    local pre = k .. '\t'
-    if l == nil or l:sub(1, #pre) ~= pre then return false end
-    local q = split(l:sub(#pre + 1), '\x1f')
-    out[k] = { base = q[1] or '', mean = q[2] or '' }
-    return true
-  end
-  local r = open_text(name)
-  if not r then return end
-  local ok = pcall(function()
-    local offs = split(r:read_line() or '', ' ')
-    for n, k in pairs(lines) do
-      r:seek(tonumber(offs[n + 1]) or 0)
-      if not take(k, r:read_line()) then error('missed') end
-    end
-  end)
-  close(r)
-  if ok then return end
-  r = open_text(name)
-  if not r then return end
-  local last = 0
-  for n in pairs(lines) do if n > last then last = n end end
-  pcall(function()
-    r:read_line()
-    for n = 0, last do
-      local l = r:read_line()
-      if l == nil then break end
-      if lines[n] then take(lines[n], l) end
-    end
-  end)
-  close(r)
-end
-
--- the lexicon entries keys (numbers from 0) -> { base, mean }
-local function lexicon(keys)
-  local per, want, out = D.lex_per, {}, {}
-  if per <= 0 then return out end
+-- the book's lexicon entries keys (numbers from 0) -> { base, mean }
+local function lexicon(bk, keys)
+  local out = {}
   for _i, k in ipairs(keys) do
-    local f = k // per
-    want[f] = want[f] or {}
-    want[f][k % per] = k
+    local fi = file_of(bk.xfirst, k)
+    local name = string.format('%s-x%02d.txt', bk.id, (fi or 1) - 1)
+    local s = fi and sfile(name, 'x')
+    local off = s and offsets(name, 'x')[k - bk.xfirst[fi] + 1]
+    local l = off and lines_at(s, off)[1]
+    local pre = k .. '\t'
+    if l and l:sub(1, #pre) == pre then
+      local q = split(l:sub(#pre + 1), '\x1f')
+      out[k] = { base = q[1] or '', mean = q[2] or '' }
+    end
   end
-  for f, lines in pairs(want) do lex_file(f, lines, out) end
   return out
 end
 
 -- a printed word's words get their grammar and meaning (once)
 local function resolve_words(tok)
   if tok.resolved then return end
-  load_grams()
+  local bk = D.books[D.verse.b]
+  local g = grams(bk)
   local keys = {}
   for _i, wd in ipairs(tok.words) do if wd.lex_k then keys[#keys + 1] = wd.lex_k end end
-  local lx = lexicon(keys)
+  local lx = lexicon(bk, keys)
   for _i, wd in ipairs(tok.words) do
     local e = (wd.lex_k and lx[wd.lex_k]) or { base = '', mean = '' }
     wd.label = e.base ~= '' and (wd.d .. '  (' .. e.base .. ')') or wd.d
-    wd.gram = (wd.gram_k and D.grams[wd.gram_k + 1]) or ''
+    wd.gram = (wd.gram_k and g[wd.gram_k + 1]) or ''
     wd.mean = e.mean
   end
   tok.resolved = true
@@ -793,9 +929,10 @@ local function lib_pages() return math.max(1, -((-#D.books) // lib_per_page())) 
 local function continue_label()
   local b = book_index(cfg.book)
   local bk = D.books[b or 1]
-  local ref = b and cfg.last[bk.id]
+  local ref = b and cfg.last[bk.id] and cite_ref(bk, cfg.last[bk.id])
   if ref then return { 'Continue ' .. bk.tag .. ' ' .. ref, bk.tag .. ' ' .. ref, 'Read ' .. ref } end
-  return { 'Start ' .. bk.tag .. ' 1.1', bk.tag .. ' 1.1', 'Start 1.1' }
+  local one = cite(bk, 1, 1)
+  return { 'Start ' .. bk.tag .. ' ' .. one, bk.tag .. ' ' .. one, 'Start ' .. one }
 end
 local function draw_library(gg)
   local np = lib_pages()
@@ -812,8 +949,8 @@ local function draw_library(gg)
     y = y + lh('medium') + 4
     gg:text(M, y, fit(bk.sub, 'small', CW), { font = font('small') })
     y = y + lh('small') + 2
-    local info = #bk.chapters .. ' ' .. bk.chapter:lower() .. (#bk.chapters > 1 and 's' or '') .. ', ' .. bk.total .. ' '
-      .. bk.verses .. (cfg.last[bk.id] and ('; read up to ' .. cfg.last[bk.id]) or '')
+    local info = (bk.single and '' or (bk.nchap .. ' ' .. bk.chapter:lower() .. (bk.nchap > 1 and 's' or '') .. ', '))
+      .. bk.total .. ' ' .. bk.verses .. (cfg.last[bk.id] and ('; read up to ' .. cite_ref(bk, cfg.last[bk.id])) or '')
     gg:text(M, y, fit(info, 'small', CW), { font = font('small') })
     local ly = LIB_Y + k * LIB_H - 10
     gg:line(M, ly, W - M, ly)
@@ -829,9 +966,10 @@ local function home_rows(bk)
   return 112, 84, true
 end
 local function read_label(bk)
-  local ref = cfg.last[bk.id]
+  local ref = cfg.last[bk.id] and cite_ref(bk, cfg.last[bk.id])
   if ref then return { 'Continue ' .. ref, 'Read ' .. ref, ref } end
-  return { 'Start at 1.1', 'Start 1.1' }
+  local one = cite(bk, 1, 1)
+  return { 'Start at ' .. one, 'Start ' .. one }
 end
 local function draw_home(gg)
   local bk = book()
@@ -839,14 +977,16 @@ local function draw_home(gg)
   centred(gg, bk.short .. ' - ' .. bk.sub, 'small', 66)
   gg:line(M, 96, W - M, 96)
   local y0, rh, roomy = home_rows(bk)
+  local nw = 34                       -- the chapter numbers' column: wider for labels like 2.1
+  for c = 1, #bk.chapters do nw = math.max(nw, width('medium', chapter_label(bk, c)) + 12) end
   for c = 1, #bk.chapters do
     local ch = bk.chapters[c]
     local y = y0 + (c - 1) * rh
-    gg:text(M, y + 6, tostring(c), { font = font('medium') })
+    gg:text(M, y + 6, chapter_label(bk, c), { font = font('medium') })
     local cnt = tostring(ch.count)
     gg:text(W - M - width('small', cnt), y + 9, cnt, { font = font('small') })
-    gg:text(M + 34, y + 6, fit(ch.title, 'medium', CW - 34 - 40), { font = font('medium') })
-    if roomy and ch.name ~= '' then gg:text(M + 34, y + 6 + lh('medium') + 4, ch.name, { font = font(px(2)) }) end
+    gg:text(M + nw, y + 6, fit(ch.title, 'medium', CW - nw - 40), { font = font('medium') })
+    if roomy and ch.name ~= '' then gg:text(M + nw, y + 6 + lh('medium') + 4, ch.name, { font = font(px(2)) }) end
   end
   bar(gg, { 'Books', read_label(bk), 'Settings' })
 end
@@ -863,7 +1003,7 @@ end
 local function draw_chapter(gg)
   local ch = chapter_of(S.c)
   local bk = book()
-  title_bar(gg, bk.chapter .. ' ' .. S.c, ch.count .. ' ' .. bk.verses)
+  title_bar(gg, bk.single and bk.short or (bk.chapter .. ' ' .. chapter_label(bk, S.c)), ch.count .. ' ' .. bk.verses)
   for i, l in ipairs(kit.wrap(ch.title, 'small', CW)) do
     if i > 2 then break end
     gg:text(M, TOP + (i - 1) * (lh('small') + 2), l, { font = font('small') })
@@ -884,7 +1024,7 @@ local function draw_verse(gg)
   local vs = D.verse
   local pages = verse_pages()
   local ch = chapter_of(vs.c)
-  title_bar(gg, D.books[vs.b].short .. ' ' .. vs.ref, (#pages > 1 and (S.page .. '/' .. #pages .. '   ') or '') .. vs.v .. ' of ' .. ch.count)
+  title_bar(gg, D.books[vs.b].short .. ' ' .. cite(D.books[vs.b], vs.c, vs.v), (#pages > 1 and (S.page .. '/' .. #pages .. '   ') or '') .. vs.v .. ' of ' .. ch.count)
   for _i, it in ipairs(pages[S.page] or {}) do
     if it.kind == 'deva' then
       local f = font(it.px)
@@ -912,7 +1052,7 @@ local function draw_word(gg)
   local tok = vs.toks[S.tok]
   local pages = V.wpages or {}
   if S.wpage > #pages then S.wpage = math.max(1, #pages) end
-  title_bar(gg, vs.ref .. '  word ' .. S.tok .. ' of ' .. vs.ntok, #pages > 1 and (S.wpage .. '/' .. #pages) or nil)
+  title_bar(gg, cite(D.books[vs.b], vs.c, vs.v) .. '  word ' .. S.tok .. ' of ' .. vs.ntok, #pages > 1 and (S.wpage .. '/' .. #pages) or nil)
   centred(gg, tok.printed, px(4), TOP + 4)
   gg:line(M, TOP + dlh(px(4)) + 8, W - M, TOP + dlh(px(4)) + 8)
   local wf, sf, wlh = font(px(3)), font('small'), dlh(px(3))
@@ -967,6 +1107,16 @@ local function layout_about()
     para(bk.title, 'medium', true)
     for _j, p in ipairs(bk.about) do para(p, 'small') end
   end
+  local done = {}
+  for _i, bk in ipairs(D.books) do
+    local kb, ms = (cfg.prep[bk.id] or ''):match('^(%d+) (%d+)$')
+    if kb then done[#done + 1] = string.format('%s %d KB in %.1f s', bk.short, tonumber(kb) // 1000, tonumber(ms) / 1000) end
+  end
+  if #done > 0 then
+    items[#items + 1] = { h = 8 }
+    para('Put into storage on this reader', 'medium', true)
+    para(table.concat(done, '; ') .. '.', 'small')
+  end
   local pages, cur, y = {}, {}, TOP + 6
   for _i, it in ipairs(items) do
     local need = it.head and it.h + 3 * (lh('small') + 2) or it.h   -- a heading keeps a few lines with it
@@ -986,8 +1136,47 @@ local function draw_about(gg)
   bar(gg, about_bar())
 end
 
+-- a book going into storage: how far, and about how long it still takes
+local function draw_install(gg)
+  local I = INST
+  local bk = I and D.books[I.b]
+  title_bar(gg, 'Sanskrit Library')
+  if not bk then return end
+  local y = TOP + 70
+  centred(gg, bk.deva, px(4), y)
+  y = y + dlh(px(4)) + 6
+  centred(gg, bk.title, 'medium', y)
+  y = y + 90
+  if I.err then
+    for _i, l in ipairs(kit.wrap('The book could not be put into storage: ' .. I.err, 'medium', CW)) do
+      gg:text(M, y, l, { font = font('medium') }); y = y + lh('medium') + 4
+    end
+    bar(gg, { 'Back' })
+    return
+  end
+  local pct = bk.bytes > 0 and math.min(100, I.pos * 100 // bk.bytes) or 0
+  centred(gg, 'Preparing the book: ' .. pct .. '%', 'medium', y)
+  y = y + lh('medium') + 16
+  gg:rect(M + 30, y, CW - 60, 26)
+  local w = (CW - 64) * pct // 100
+  if w > 0 then gg:rect(M + 32, y + 2, w, 22, { fill = true }) end
+  y = y + 44
+  local ms = (kit.now_ms() or I.t0) - I.t0
+  if pct >= 5 and ms > 0 then
+    local left = math.max(1, (ms * (bk.bytes - I.pos) // math.max(1, I.pos) + 999) // 1000)
+    centred(gg, 'About ' .. left .. ' s more', 'small', y)
+  end
+  y = y + lh('small') + 30
+  for _i, l in ipairs(kit.wrap('This happens once for each book (and again when an update brings a new version of it): '
+      .. "the book is copied into the app's storage on the SD card, and from then on it opens from there, quickly.",
+      'small', CW)) do
+    gg:text(M, y, l, { font = font('small') }); y = y + lh('small') + 2
+  end
+  bar(gg, { 'Cancel' })
+end
+
 local DRAW = { library = draw_library, home = draw_home, chapter = draw_chapter, verse = draw_verse, word = draw_word,
-               settings = draw_settings, about = draw_about }
+               settings = draw_settings, about = draw_about, install = draw_install }
 
 ------------------------------------------------------------------ input
 
@@ -1009,15 +1198,20 @@ local function leave_settings()
   S.screen = S.back_to or 'library'
   if S.screen == 'verse' then V.pages = nil; verse_pages() end
 end
-local function open_about() S.apage, S.screen = 1, 'about'; layout_about() end
+local function open_about() more_time(); load_about(); S.apage, S.screen = 1, 'about'; layout_about() end
 local function go_library() S.screen = 'library' end
-local function go_book(b) more_time(); S.b, S.screen = b, 'home' end
+local function go_book(b) with_book(b, function() S.b, S.screen = b, 'home' end) end
 local function go_home() S.screen = 'home' end
 local function go_chapter(c) more_time(); S.c = c; S.screen = 'chapter' end
 
 local function continue_reading(b)
   local c, v = (cfg.last[D.books[b].id] or ''):match('^(%d+)%.(%d+)$')
-  open_verse(b, tonumber(c) or 1, tonumber(v) or 1, 1)
+  with_book(b, function()
+    local bk = D.books[b]
+    c, v = tonumber(c) or 1, tonumber(v) or 1
+    if not bk.chapters[c] or v > bk.chapters[c].count then c, v = 1, 1 end
+    open_verse(b, c, v, 1)
+  end)
 end
 local function page_about(d)
   local n = #(V.apages or {})
@@ -1026,7 +1220,9 @@ end
 
 local function tap(x, y)
   local sc = S.screen
-  if sc == 'library' then
+  if sc == 'install' then
+    if bar_hit(x, y, 1) then install_cancel() else install_step() end
+  elseif sc == 'library' then
     local b = bar_hit(x, y, 2)
     if b == 1 then continue_reading(book_index(cfg.book) or 1) elseif b == 2 then open_settings('library')
     elseif y >= LIB_Y then
@@ -1089,7 +1285,8 @@ end
 
 local function back()
   local sc = S.screen
-  if sc == 'word' then back_to_verse()
+  if sc == 'install' then install_cancel()
+  elseif sc == 'word' then back_to_verse()
   elseif sc == 'verse' then go_chapter(S.c)
   elseif sc == 'chapter' then go_home()
   elseif sc == 'home' then go_library()
@@ -1179,9 +1376,22 @@ end
 function on_load(c)
   more_time()                         -- the first .ttf sizes open here
   load_cfg()
-  load_banks()
   if not load_books() then S.err = 'no data' end
   S.b = book_index(cfg.book) or 1
+end
+
+-- ticks unpack a book into storage; the screen is drawn again every few percent (an e-ink
+-- refresh takes time the unpacking can use), and when it is done or failed
+function on_tick(c)
+  local I = INST
+  if not I or not I.r then return end
+  local ok, e = pcall(install_step)
+  if not ok then install_fail(tostring(e)) end
+  local pct = I.pos * 100 // math.max(1, D.books[I.b].bytes)
+  if INST ~= I or not I.r or pct >= (I.drawn or 0) + 4 then
+    I.drawn = pct
+    refresh()
+  end
 end
 
 function on_leave()
@@ -1190,4 +1400,5 @@ end
 
 __TEST = __TEST or {}
 __TEST.api = { S = S, D = D, V = V, cfg = cfg, word_at = word_at, verse_pages = verse_pages, book_index = book_index,
-               open_verse = open_verse, open_word = open_word, go_book = go_book, V_reset = function() V.pages = nil end }
+               open_verse = open_verse, open_word = open_word, go_book = go_book, V_reset = function() V.pages = nil end,
+               cite = cite, inst = function() return INST end, with_book = with_book, cache = CACHE }

@@ -1,119 +1,0 @@
-V	bg	10.21		Of the Adityas I am Vishnu; of radiances the glorious sun; I am Marîchi of the Maruts; of the asterisms the Moon am I.		आदित्यानामहंविष्णुर्ज्योतिषांरविरंशुमान्~।मरीचिर्मरुतामस्मिनक्षत्राणामहंशशी~॥ २१ ॥	6
-T	आदित्यानामहं	आदित्यानाम्of Adityasअहम्I	आदित्यानाम्47875अहम्212
-T	विष्णुर्ज्योतिषां	विष्णुःVishnuज्योतिषाम्of lights	विष्णुः21015ज्योतिषाम्62436
-T	रविरंशुमान्	रविःparticular form of the sunअंशुमान्sun	रविः21490अंशुमान्22143
-T	मरीचिर्मरुतामस्मि	मरीचिःPrajâpatiमरुताम्of Marutsअस्मिI am	मरीचिः23012मरुताम्47978अस्मि3912
-T	नक्षत्राणामहं	नक्षत्राणाम्of starsअहम्I	नक्षत्राणाम्622745अहम्212
-T	शशी	शशीmoon	शशी21023
-V	bg	10.22		Of the Vedas I am the Sâma-Veda; I am Vâsava of the Shining Ones; and of the senses I am the mind; I am of living beings the intelligence.	Manah.Chetana.	वेदानांसामवेदोऽस्मिदेवानामस्मिवासवः~।इन्द्रियाणांमनश्चास्मिभूतानामस्मिचेतना~॥ २२ ॥	8
-T	वेदानां	वेदानाम्of Vedas	वेदानाम्47294
-T	सामवेदोऽस्मि	सामवेदःone of the threeअस्मिI am	सामवेदः23377अस्मि3912
-T	देवानामस्मि	देवानाम्of godsअस्मिI am	देवानाम्47171अस्मि3912
-T	वासवः	वासवःIndra	वासवः23112
-T	इन्द्रियाणां	इन्द्रियाणाम्of senses	इन्द्रियाणाम्62sense organ64
-T	मनश्चास्मि	मनःmindचandअस्मिI am	मनः5Manas32च4and1अस्मि39be12
-T	भूतानामस्मि	भूतानाम्of beingsअस्मिI am	भूतानाम्62mahâbhûta35अस्मि39be12
-T	चेतना	चेतनाmind	चेतना12mind1088
-V	bg	10.23		And of the Rudras Shankara am I; Vittesha of the Yakshas and Râkshasas; and of the Vasus I am Pâvaka; Meru of high mountains am I.	Celestial beings.Semi-human beings.Celestial beings.	रुद्राणांशङ्करश्चास्मिवित्तेशोयक्षरक्षसाम्~।वसूनांपावकश्चास्मिमेरुःशिखरिणामहम्~॥ २३ ॥	8
-T	रुद्राणां	रुद्राणाम्of Rudras	रुद्राणाम्47Rudra1493
-T	शङ्करश्चास्मि	शंकरःShivaचandअस्मिI am	शंकरः2Shiva3228च4and1अस्मि39be12
-T	वित्तेशो	वित्तेशःKubera	वित्तेशः2Kubera3143
-T	यक्षरक्षसाम्	यक्ष-रक्षसाम्of Yaksha-demons	यक्ष0Yaksha826रक्षसाम्62Râkshasa988
-T	वसूनां	वसूनाम्of Vasus	वसूनाम्47997
-T	पावकश्चास्मि	पावकःfireचandअस्मिI am	पावकः2950च41अस्मि3912
-T	मेरुः	मेरुःfabulous mountain	मेरुः23040
-T	शिखरिणामहम्	शिखरिणाम्of peaked mountainsअहम्I	शिखरिणाम्473244अहम्212
-V	bg	10.24		And know Me, O Pârtha, of household priests the chief, Brihaspati: of generals I am Skanda; of lakes I am the ocean.		पुरोधसांचमुख्यंमांविद्धिपार्थबृहस्पतिम्~।सेनानीनामहंस्कन्दःसरसामस्मिसागरः~॥ २४ ॥	11
-T	पुरोधसां	पुरोधसाम्of chief priests of a king	पुरोधसाम्472875
-T	च	चand	च41
-T	मुख्यं	मुख्यम्being in	मुख्यम्331479
-T	मां	माम्me	माम्382
-T	विद्धि	विद्धिknow!	विद्धि2626
-T	पार्थ	पार्थO son of Pritha	पार्थ1652
-T	बृहस्पतिम्	बृहस्पतिम्deity	बृहस्पतिम्92969
-T	सेनानीनामहं	सेना-नीनाम्army-leadअहम्I	सेना01653नीनाम्752814अहम्212
-T	स्कन्दः	स्कन्दःanything which jumps	स्कन्दः23404
-T	सरसामस्मि	सरसाम्of lakesअस्मिI am	सरसाम्623362अस्मि3912
-T	सागरः	सागरःocean	सागरः2576
-V	bg	10.25		Of the great Rishis Bhriigu; of speech I am the one syllable; of sacrifices I am the sacrifice of silent repetitions; of immovable things the Himâlaya.	Om.Japa.	महर्षीणांभृगुरहंगिरामस्म्येकमक्षरम्~।यज्ञानांजपयज्ञोऽस्मिस्थावराणांहिमालयः~॥ २५ ॥	7
-T	महर्षीणां	महा-ऋषीणाम्of great-sages	महा831ऋषीणाम्47220
-T	भृगुरहं	भृगुःmythical race of beingsअहम्I	भृगुः22991अहम्212
-T	गिरामस्म्येकमक्षरम्	गिराम्of invocationsअस्मिI amएकम्oneअक्षरम्imperishable	गिराम्1161332अस्मि3912एकम्13159अक्षरम्5497
-T	यज्ञानां	यज्ञानाम्of sacrifices	यज्ञानाम्4762
-T	जपयज्ञोऽस्मि	जप-यज्ञःmuttering prayers-sacrificeअस्मिI am	जप01900यज्ञः262अस्मि3912
-T	स्थावराणां	स्थावराणाम्of mountains	स्थावराणाम्47mountain3409
-T	हिमालयः	हिमालयःHimalayas	हिमालयः2Himalayas3438
-V	bg	10.26		Asvattha of all tree; and of divine Rishis Nârada; of Gandharvas Chitraratha; of the perfected the Muni Kapila.	Celestial Singers.	अश्वत्थःसर्ववृक्षाणांदेवर्षीणांचनारदः~।गन्धर्वाणांचित्ररथःसिद्धानांकपिलोमुनिः~॥ २६ ॥	10
-T	अश्वत्थः	अश्वत्थःfig tree	अश्वत्थः2867
-T	सर्ववृक्षाणां	सर्व-वृक्षाणाम्of all-trees	सर्व1319वृक्षाणाम्473201
-T	देवर्षीणां	देव-ऋषीणाम्of god-sages	देव0233ऋषीणाम्47220
-T	च	चand	च41
-T	नारदः	नारदःRishi	नारदः21389
-T	गन्धर्वाणां	गन्धर्वाणाम्of Gandharvas	गन्धर्वाणाम्472585
-T	चित्ररथः	चित्ररथःsun	चित्ररथः22624
-T	सिद्धानां	सिद्धानाम्of perfected ones	सिद्धानाम्473383
-T	कपिलो	कपिलःbrown	कपिलः22516
-T	मुनिः	मुनिःsage	मुनिः2228
-V	bg	10.27		Uchchaishravas of horses know me, nectar-born; Airâvata of lordly elephants, and of men the Monarch.	Amrita, the nectar of immortality.	उच्चैःश्रवसमश्वानांविद्धिमाममृतोद्भवम्~।ऐरावतंगजेन्द्राणांनराणांचनराधिपम्~॥ २७ ॥	8
-T	उच्चैःश्रवसमश्वानां	उच्चैःश्रवसम्Uccaihshravasअश्वानाम्of stallions	उच्चैःश्रवसम्9Uccaihshravas2436अश्वानाम्472349
-T	विद्धि	विद्धिknow!	विद्धि2626
-T	माममृतोद्भवम्	माम्meअमृत-उद्भवम्immortal-arising	माम्382अमृत0601उद्भवम्9887
-T	ऐरावतं	ऐरावतम्descendant of Irâvat	ऐरावतम्92504
-T	गजेन्द्राणां	गज-इन्द्राणाम्of elephant-gods of the atmosphere and	गज01703इन्द्राणाम्472430
-T	नराणां	नराणाम्of men	नराणाम्47224
-T	च	चand	च41
-T	नराधिपम्	नराधिपम्kind of plant	नराधिपम्92749
-V	bg	10.28		Of weapons I am the thunderbolt; of cows I am Kâmadhuk; I am Kandarpa of the progenitors; of serpents Vâsuki am I.		आयुधानामहंवज्रंधेनूनामस्मिकामधुक्~।प्रजनश्चास्मिकन्दर्पःसर्पाणामस्मिवासुकिः~॥ २८ ॥	8
-T	आयुधानामहं	आयुधानाम्of weaponsअहम्I	आयुधानाम्621277अहम्212
-T	वज्रं	वज्रम्thunderbolt	वज्रम्53088
-T	धेनूनामस्मि	धेनूनाम्of milch cowsअस्मिI am	धेनूनाम्1162742अस्मि3912
-T	कामधुक्	कामधुक्cow of plenty	कामधुक्121311
-T	प्रजनश्चास्मि	प्रजनःbegettingचandअस्मिI am	प्रजनः22896च41अस्मि3912
-T	कन्दर्पः	कन्दर्पःKâma	कन्दर्पः22514
-T	सर्पाणामस्मि	सर्पाणाम्of snakesअस्मिI am	सर्पाणाम्471582अस्मि3912
-T	वासुकिः	वासुकिःdivine being	वासुकिः23114
-V	bg	10.29		And I am Ananta of Nâgas, Varuna of sea-dwellers I; and of ancestors Aryaman; Yama of governors am I.	Serpents, who were Teachers of Wisdom.	अनन्तश्चास्मिनागानांवरुणोयादसामहम्~।पितॄणामर्यमाचास्मियमःसंयमतामहम्~॥ २९ ॥	8
-T	अनन्तश्चास्मि	अनन्तःendlessचandअस्मिI am	अनन्तः2Shesha2195च41अस्मि3912
-T	नागानां	नागानाम्of Nâgas	नागानाम्47Nâga2751
-T	वरुणो	वरुणःÂditya	वरुणः21497
-T	यादसामहम्	यादसाम्of voluptuousnessअहम्I	यादसाम्623051अहम्212
-T	पितॄणामर्यमा	पितॄणाम्of fathersअर्यमाAryaman	पितॄणाम्47Pitri282अर्यमा2Aryaman2316
-T	चास्मि	चandअस्मिI am	च41अस्मि3912
-T	यमः	यमःYama	यमः2Yama985
-T	संयमतामहम्	संयमताम्restrainingअहम्I	संयमताम्124471अहम्212
-V	bg	10.30		And I am Prahlâda of Daityas; of calculators Time am I; and of wild beasts I the imperial beast; and Vainateya of birds.	Semi-human beings.Lion.	प्रह्लादश्चास्मिदैत्यानांकालःकलयतामहम्~।मृगाणांचमृगेन्द्रोऽहंवैनतेयश्चपक्षिणाम्~॥ ३० ॥	9
-T	प्रह्लादश्चास्मि	प्रह्लादःjoyful excitementचandअस्मिI am	प्रह्लादः22946च41अस्मि3912
-T	दैत्यानां	दैत्यानाम्of sons of Diti	दैत्यानाम्472723
-T	कालः	कालःtime	कालः2106
-T	कलयतामहम्	कलयताम्impelingअहम्I	कलयताम्1242522अहम्212
-T	मृगाणां	मृगाणाम्of forest animals	मृगाणाम्473034
-T	च	चand	च41
-T	मृगेन्द्रोऽहं	मृगेन्द्रःlionअहम्I	मृगेन्द्रः23035अहम्212
-T	वैनतेयश्च	वैनतेयःVinatâचand	वैनतेयः23205च41
-T	पक्षिणाम्	पक्षिणाम्of birds	पक्षिणाम्47bird2824
-V	bg	10.31		Of purifiers I am the wind; Rama of warriors I; and I am Makara of fishes; of streams the Gangâ am I.		पवनःपवतामस्मिरामःशस्त्रभृतामहम्~।झषाणांमकरश्चास्मिस्रोतसामस्मिजाह्नवी~॥ ३१ ॥	8
-T	पवनः	पवनःwind	पवनः22856
-T	पवतामस्मि	पवताम्purifyingअस्मिI am	पवताम्124952अस्मि3912
-T	रामः	रामःParashurama	रामः2Parashurama3072
-T	शस्त्रभृतामहम्	शस्त्रभृताम्of warriorsअहम्I	शस्त्रभृताम्47warrior3240अहम्212
-T	झषाणां	झषाणाम्of large fishes	झषाणाम्472657
-T	मकरश्चास्मि	मकरःkind of sea-monsterचandअस्मिI am	मकरः23003च41अस्मि3912
-T	स्रोतसामस्मि	स्रोतसाम्of currentsअस्मिI am	स्रोतसाम्623418अस्मि3912
-T	जाह्नवी	जाह्नवीGangâ	जाह्नवी122049
-V	bg	10.32		Of creations the beginning and the ending, and also the middle am I, O Arjuna. Of sciences the science concerning the Self; the speech of orators I.		सर्गाणामादिरन्तश्चमध्यंचैवाहमर्जुन~।अध्यात्मविद्याविद्यानांवादःप्रवदतामहम्~॥ ३२ ॥	7
-T	सर्गाणामादिरन्तश्च	सर्गाणाम्of creationsआदिःbeginningअन्तःendचand	सर्गाणाम्47574आदिः2116अन्तः2133च41
-T	मध्यं	मध्यम्middle	मध्यम्5288
-T	चैवाहमर्जुन	चandएवindeedअहम्Iअर्जुनO Arjuna	च41एव14अहम्212अर्जुन1693
-T	अध्यात्मविद्या	अध्यात्म-विद्याinner Self-learning	अध्यात्म0414विद्या12488
-T	विद्यानां	विद्यानाम्of learnings	विद्यानाम्1163147
-T	वादः	वादःtalk	वादः2999
-T	प्रवदतामहम्	प्रवदताम्declaringअहम्I	प्रवदताम्124961अहम्212
-V	bg	10.33		Of letters the letter A I am, and the duality of a compound; I also everlasting Time; I the Supporter, whose face turns everywhere.	Dvanda.	अक्षराणामकारोऽस्मिद्वन्द्वःसामासिकस्यच~।अहमेवाक्षयःकालोधाताऽहंविश्वतोमुखः~॥ ३३ ॥	8
-T	अक्षराणामकारोऽस्मि	अक्षराणाम्of imperishablesअकारःletterअस्मिI am	अक्षराणाम्62497अकारः22146अस्मि3912
-T	द्वन्द्वः	द्वंद्वःduality	द्वंद्वः2Dvamdva2730
-T	सामासिकस्य	सामासिकस्यof Sanskrit compound	सामासिकस्य32Sanskrit compound3378
-T	च	चand	च41
-T	अहमेवाक्षयः	अहम्Iएवindeedअक्षयःexempt from decay	अहम्212एव14अक्षयः6849
-T	कालो	कालःtime	कालः2106
-T	धाताऽहं	धाताsupporterअहम्I	धाता2930अहम्212
-T	विश्वतोमुखः	विश्वतोमुखःfacing everywhere	विश्वतोमुखः61011

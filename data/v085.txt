@@ -1,157 +1,0 @@
-V	av	15.7		Your nature is the consciousness, in which the whole world wells up, like waves in the sea. That is what you are, without any doubt, so be free of disturbance.		विश्वंस्फुरतियत्रेदंतरङ्गाइवसागरे~।तत्त्वमेवनसन्देहश्चिन्मूर्तेविज्वरोभव~॥ ७ ॥	13
-T	विश्वं	विश्वम्universe	विश्वम्1863
-T	स्फुरति	स्फुरतिflashes	स्फुरति71041
-T	यत्रेदं	यत्रwhereइदम्this	यत्र4151इदम्1728
-T	तरङ्गा	तरंगाःwaves	तरंगाः20910
-T	इव	इवlike	इव147
-T	सागरे	सागरेin ocean	सागरे22576
-T	तत्	तत्that	तत्173
-T	त्वमेव	त्वम्youएवindeed	त्वम्219एव14
-T	न	नnot	न10
-T	सन्देहश्	संदेहःdoubt	संदेहः21031
-T	चिन्मूर्ते	चित्-मूर्तेO embodiment of consciousness	चित्0166मूर्ते16982
-T	विज्वरो	विज्वरःfree of fever	विज्वरः63136
-T	भव	भवbe!	भव2620
-V	av	15.8		Have faith, my son, have faith. Don't let yourself be deluded in this, sir. You are yourself the Lord, whose property is knowledge, and are beyond natural causation.		श्रद्धत्स्वतातश्रद्धत्स्वनात्रमोहंकुरुष्वभोः~।ज्ञानस्वरूपोभगवानात्मात्वंप्रकृतेःपरः~॥ ८ ॥	12
-T	श्रद्धत्स्व	श्रद्धत्स्वhave faith!	श्रद्धत्स्व26564
-T	तात	तातO dear son	तात16391
-T	श्रद्धत्स्व	श्रद्धत्स्वhave faith!	श्रद्धत्स्व26564
-T	नात्र	नnotअत्रhere	न10अत्र3198
-T	मोहं	मोहम्delusion	मोहम्9156
-T	कुरुष्व	कुरुष्वdo!	कुरुष्व2613
-T	भोः	भोःO	भोः31845
-T	ज्ञानस्वरूपो	ज्ञान-स्व-रूपःknowledge itself	ज्ञान056स्व843रूपः258
-T	भगवानात्मा	भगवान्blessed oneआत्माself	भगवान्62974आत्मा27
-T	त्वं	त्वम्you	त्वम्219
-T	प्रकृतेः	प्रकृत्याःof nature	प्रकृत्याः9378
-T	परः	परःsupreme	परः1030
-V	av	15.9		The body invested with the senses stands still, and comes and goes. You yourself neither come nor go, so why bother about them?		गुणैःसंवेष्टितोदेहस्तिष्ठत्यायातियातिच~।आत्मानगन्तानागन्ताकिमेनमनुशोचसि~॥ ९ ॥	11
-T	गुणैः	गुणैःwith qualities	गुणैः70102
-T	संवेष्टितो	संवेष्टितःenveloped	संवेष्टितः153299
-T	देहस्	देहःbody	देहः265
-T	तिष्ठत्यायाति	तिष्ठतिstandsआयातिcomes	तिष्ठति739आयाति7308
-T	याति	यातिgoes	याति779
-T	च	चand	च41
-T	आत्मा	आत्माself	आत्मा27
-T	न	नnot	न10
-T	गन्ता	गन्ताgoer	गन्ता61329
-T	नागन्ता	नnotआगन्ताcomer	न10आगन्ता61272
-T	किमेनमनुशोचसि	किम्whatएनम्himअनुशोचसिyou grieve	किम्3361एनम्4691अनुशोचसि51501
-V	av	15.10		Let the body last to the end of the Age, or let it come to an end right now. What have you gained or lost, who consist of pure consciousness?		देहस्तिष्ठतुकल्पान्तंगच्छत्वद्यैववापुनः~।क्ववृद्धिःक्वचवाहानिस्तवचिन्मात्ररूपिणः~॥ १० ॥	14
-T	देहस्	देहःbody	देहः265
-T	तिष्ठतु	तिष्ठतुlet it stand	तिष्ठतु10439
-T	कल्पान्तं	कल्प-अन्तम्end of the aeon	कल्प0817अन्तम्9133
-T	गच्छत्वद्यैव	गच्छतुlet it goअद्यtodayएवindeed	गच्छतु10441अद्य3359एव14
-T	वा	वाor	वा414
-T	पुनः	पुनःagain	पुनः3120
-T	क्व	क्वwhere	क्व310
-T	वृद्धिः	वृद्धिःgrowth	वृद्धिः121018
-T	क्व	क्वwhere	क्व310
-T	च	चand	च41
-T	वा	वाor	वा414
-T	हानिस्	हानिःloss	हानिः121045
-T	तव	तेyour	ते239
-T	चिन्मात्ररूपिणः	चित्-मात्र-रूपिणःpure consciousness itself	चित्0166मात्र0260रूपिणः49557
-V	av	15.11		Let the world wave rise or subside according to its own nature in you, the great ocean. It is no gain or loss to you.		त्वय्यनन्तमहाम्भोधौविश्ववीचिःस्वभावतः~।उदेतुवास्तमायातुनतेवृद्धिर्नवाक्षतिः~॥ ११ ॥	10
-T	त्वय्यनन्तमहाम्भोधौ	त्वयिin youअनन्त-महा-अम्भोधौin infinite great ocean	त्वयि619अनन्त8161महा831अम्भोधौ22307
-T	विश्ववीचिः	विश्व-वीचिःwaves of the universe	विश्व8477वीचिः2745
-T	स्वभावतः	स्वभावात्from own nature	स्वभावात्35180
-T	उदेतु	उदेतुlet it arise	उदेतु104427
-T	वास्तमायातु	वाorअस्तम्settingआयातुlet it come	वा414अस्तम्92370आयातु104308
-T	न	नnot	न10
-T	ते	तेyour	ते239
-T	वृद्धिर्न	वृद्धिःgrowthनnot	वृद्धिः121018न10
-T	वा	वाor	वा414
-T	क्षतिः	क्षतिःloss	क्षतिः121322
-V	av	15.12		My son, you consist of pure consciousness, and the world is not separate from you. So who is to accept or reject it, and how, and why?		तातचिन्मात्ररूपोऽसिनतेभिन्नमिदंजगत्~।अतःकस्यकथंकुत्रहेयोपादेयकल्पना~॥ १२ ॥	11
-T	तात	तातO dear son	तात16391
-T	चिन्मात्ररूपोऽसि	चित्-मात्र-रूपःpure consciousness itselfअसिyou are	चित्0166मात्र0260रूपः258असि5112
-T	न	नnot	न10
-T	ते	तेyour	ते239
-T	भिन्नमिदं	भिन्नम्splitedइदम्this	भिन्नम्29551इदम्1728
-T	जगत्	जगन्त्world	जगन्त्5264
-T	अतः	अतःhence	अतः3268
-T	कस्य	कस्यwhose	कस्य4527
-T	कथं	कथम्how	कथम्3124
-T	कुत्र	कुत्रwhere	कुत्र3419
-T	हेयोपादेयकल्पना	हेय-उपादेय-कल्पनाnotion of rejecting and accepting	हेय19129उपादेय19519कल्पना12400
-V	av	15.13		How can there be either birth, karma or responsibility in that one unchanging, peaceful, unblemished and infinite consciousness which is you?		एकस्मिन्नव्ययेशान्तेचिदाकाशेऽमलेत्वयि~।कुतोजन्मकुतःकर्मकुतोऽहंकारएवच~॥ १३ ॥	11
-T	एकस्मिन्नव्यये	एकस्मिन्oneअव्ययेimperishable	एकस्मिन्25459अव्यये10994
-T	शान्ते	शान्तेcalm	शान्ते11889
-T	चिदाकाशेऽमले	चित्-आकाशेin space of consciousnessअमलेstainless	चित्0166आकाशे22423अमले109648
-T	त्वयि	त्वयिin you	त्वयि619
-T	कुतो	कुतःwhence	कुतः3315
-T	जन्म	जन्मbirth	जन्म596
-T	कुतः	कुतःwhence	कुतः3315
-T	कर्म	कर्मaction	कर्म58
-T	कुतोऽहंकार	कुतःwhenceअहंकारःegoism	कुतः3315अहंकारः2240
-T	एव	एवindeed	एव14
-T	च	चand	च41
-V	av	15.14		Whatever you see, it is you alone manifest in it. How could bracelets, armlets and anklets be different from the gold?		यत्त्वंपश्यसितत्रैकस्त्वमेवप्रतिभाससे~।किंपृथक्भासतेस्वर्णात्कटकाङ्गदनूपुरम्~॥ १४ ॥	11
-T	यत्	यत्which	यत्245
-T	त्वं	त्वम्you	त्वम्219
-T	पश्यसि	पश्यसिyou see	पश्यसि51139
-T	तत्रैकस्	तत्रthereएकःone	तत्र380एकः10659
-T	त्वमेव	त्वम्youएवindeed	त्वम्219एव14
-T	प्रतिभाससे	प्रतिभाससेyou appear	प्रतिभाससे512908
-T	किं	किम्what	किम्3361
-T	पृथक्	पृथक्separately	पृथक्3266
-T	भासते	भासतेlights	भासते7717
-T	स्वर्णात्	स्वर्णात्from gold	स्वर्णात्433423
-T	कटकाङ्गदनूपुरम्	कटक-अङ्गद-नूपुरम्bracelets, armlets, anklets	कटक02040अङ्गद01622नूपुरम्52817
-V	av	15.15		Giving up such distinctions as 'This is what I am', and 'I am not that', recognise that 'Everything is myself', and be without distinction and happy.		अयंसोऽहमयम्नाहंविभागमितिसंत्यज~।सर्वमात्मेतिनिश्चित्यनिःसंकल्पःसुखीभव~॥ १५ ॥	10
-T	अयं	अयम्this	अयम्1016
-T	सोऽहमयम्	सःheअहम्Iअयम्this	सः103अहम्212अयम्1016
-T	नाहं	नnotअहम्I	न10अहम्212
-T	विभागमिति	विभागम्divisionइतिthus	विभागम्91517इति117
-T	संत्यज	संत्यजrelinquish altogether!	संत्यज263284
-T	सर्वमात्मेति	सर्वम्allआत्माselfइतिthus	सर्वम्1724आत्मा27इति117
-T	निश्चित्य	निश्चित्यhaving ascertained	निश्चित्य14246
-T	निःसंकल्पः	निःसंकल्पःfree of intentions	निःसंकल्पः62757
-T	सुखी	सुखीhappy	सुखी6149
-T	भव	भवbe!	भव2620
-V	av	15.16		It is through your ignorance that all this exists. In reality you alone exist. Apart from you there is no one within or beyond samsara.		तवैवाज्ञानतोविश्वंत्वमेकःपरमार्थतः~।त्वत्तोऽन्योनास्तिसंसारीनासंसारीचकश्चन~॥ १६ ॥	10
-T	तवैवाज्ञानतो	तेyourएवindeedअज्ञानात्from ignorance	ते239एव14अज्ञानात्43167
-T	विश्वं	विश्वम्universe	विश्वम्1863
-T	त्वमेकः	त्वम्youएकःone	त्वम्219एकः10659
-T	परमार्थतः	परमार्थात्from ultimate truth	परमार्थात्352831
-T	त्वत्तोऽन्यो	त्वत्तःfrom youअन्यःother	त्वत्तः1199अन्यः1050
-T	नास्ति	नnotअस्तिis	न10अस्ति712
-T	संसारी	संसारीworldly one	संसारी63306
-T	नासंसारी	नnotअसंसारीfree of samsara	न10असंसारी62357
-T	च	चand	च41
-T	कश्चन	कश्चनanyone	कश्चन10411
-V	av	15.17		Knowing that all this is an illusion, one becomes free from desire, pure receptivity and at peace, as if nothing existed.		भ्रान्तिमात्रमिदंविश्वंनकिंचिदितिनिश्चयी~।निर्वासनःस्फूर्तिमात्रोनकिंचिदिवशाम्यति~॥ १७ ॥	10
-T	भ्रान्तिमात्रमिदं	भ्रान्ति-मात्रम्illusion-onlyइदम्this	भ्रान्ति01204मात्रम्5103इदम्1728
-T	विश्वं	विश्वम्universe	विश्वम्1863
-T	न	नnot	न10
-T	किंचिदिति	किंचित्someoneइतिthus	किंचित्1757इति117
-T	निश्चयी	निश्चयीcertain	निश्चयी6245
-T	निर्वासनः	निर्वासनःfree of desires	निर्वासनः6444
-T	स्फूर्तिमात्रो	स्फूर्ति-मात्रःflashing-only	स्फूर्ति01155मात्रः2103
-T	न	नnot	न10
-T	किंचिदिव	किंचित्someoneइवlike	किंचित्1757इव147
-T	शाम्यति	शाम्यतिis calm	शाम्यति789
-V	av	15.18		Only one thing has existed, exists and will exist in the ocean of being. You have no bondage or liberation. Live happily and fulfilled.		एकएवभवाम्भोधावासीदस्तिभविष्यति~।नतेबन्धोऽस्तिमोक्षोवाकृतकृत्यःसुखंचर~॥ १८ ॥	12
-T	एक	एकःone	एकः10659
-T	एव	एवindeed	एव14
-T	भवाम्भोधावासीदस्ति	भवbe!अम्भोधौin oceanआसीत्wasअस्तिis	भव2620अम्भोधौ22307आसीत्11012अस्ति712
-T	भविष्यति	भविष्यतिwill be	भविष्यति10320
-T	न	नnot	न10
-T	ते	तेyour	ते239
-T	बन्धोऽस्ति	बन्धःbondageअस्तिis	बन्धः2154अस्ति712
-T	मोक्षो	मोक्षःliberation	मोक्षः2128
-T	वा	वाor	वा414
-T	कृतकृत्यः	कृतकृत्यःone who has done all	कृतकृत्यः61316
-T	सुखं	सुखम्happily	सुखम्3182
-T	चर	चरmove!	चर26204
-V	av	15.19		Being pure consciousness, do not disturb your mind with thoughts of for and against. Be at peace and remain happily in yourself, the essence of joy.		मासङ्कल्पविकल्पाभ्यांचित्तंक्षोभयचिन्मय~।उपशाम्यसुखंतिष्ठस्वात्मन्यानन्दविग्रहे~॥ १९ ॥	9
-T	मा	माnot	मा1163
-T	सङ्कल्पविकल्पाभ्यां	संकल्प-विकल्पाभ्याम्with will and doubt	संकल्प0482विकल्पाभ्याम्247735
-T	चित्तं	चित्तम्mind	चित्तम्1160
-T	क्षोभय	क्षोभयdisturb!	क्षोभय262579
-T	चिन्मय	चित्-मयैःO pure consciousness	चित्0166मयैः84289
-T	उपशाम्य	उपशाम्यbecome calm!	उपशाम्य26657
-T	सुखं	सुखम्happily	सुखम्3182
-T	तिष्ठ	तिष्ठstand!	तिष्ठ2639
-T	स्वात्मन्यानन्दविग्रहे	स्व-आत्मनिin own-selfआनन्द-विग्रहेin bliss itself	स्व843आत्मनि227आनन्द0811विग्रहे221504

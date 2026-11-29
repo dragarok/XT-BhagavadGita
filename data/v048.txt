@@ -1,123 +1,0 @@
-V	bg	15.18		Since I excel the destructible, and am more excellent also than the indestructible, in the world and in the Veda I am proclaimed the Supreme Spirit.	Purushottama, the highest Purusha.	यस्मात्क्षरमतीतोऽहमक्षरादपिचोत्तमः~।अतोऽस्मिलोकेवेदेचप्रथितःपुरुषोत्तमः~॥ १८ ॥	8
-T	यस्मात्क्षरमतीतोऽहमक्षरादपि	यस्मात्becauseक्षरम्perishableअतीतःtranscendedअहम्Iअक्षरात्imperishableअपिalso	यस्मात्4because1723क्षरम्33perishable671अतीतः15transgress422अहम्21I2अक्षरात्149imperishable306अपि1besides6
-T	चोत्तमः	चandउत्तमःhighest	च4and1उत्तमः6better311
-T	अतोऽस्मि	अतःhenceअस्मिI am	अतः3therefore268अस्मि39be12
-T	लोके	लोकेin world	लोके22Earth51
-T	वेदे	वेदेin Veda	वेदे22Veda294
-T	च	चand	च4and1
-T	प्रथितः	प्रथितःknown	प्रथितः15be known2916
-T	पुरुषोत्तमः	पुरुषोत्तमःSupreme Person	पुरुषोत्तमः2supreme spirit1430
-V	bg	15.19		He who undeluded knoweth Me thus as the Supreme Spirit, he, all-knowing, worshippeth Me with his whole being, O Bhârata.	Purushottama, the highest Purusha.	योमामेवमसंमूढोजानातिपुरुषोत्तमम्~।ससर्वविद्भजतिमांसर्वभावेनभारत~॥ १९ ॥	9
-T	यो	यःwho	यः10who5
-T	मामेवमसंमूढो	माम्meएवम्thusअसंमूढःundeluded	माम्38I2एवम्3so40असंमूढः6unbaffled868
-T	जानाति	जानातिknows	जानाति7know34
-T	पुरुषोत्तमम्	पुरुषोत्तमम्Supreme Person	पुरुषोत्तमम्9supreme spirit1430
-T	स	सhe	स10that3
-T	सर्वविद्भजति	सर्व-वित्all-knowभजतिworships	सर्व13all(a)19वित्6conversant(p)176भजति7love172
-T	मां	माम्me	माम्38I2
-T	सर्वभावेन	सर्व-भावेनwith all-state	सर्व13complete19भावेन44feeling54
-T	भारत	भारतO Bharata	भारत16Bhârata99
-V	bg	15.20		Thus by Me this most secret teaching hath been told O sinless one. This known, he hath become illuminated and hath finished his work, O Bhârata.		इतिगुह्यतमंशास्त्रमिदमुक्तंमयाऽनघ~।एतद्‌बुध्वाबुद्धिमान्स्यात्कृतकृत्यश्चभारत~॥ २० ॥	8
-T	इति	इतिthus	इति1so17
-T	गुह्यतमं	गुह्यतमम्most secret	गुह्यतमम्18top-secret902
-T	शास्त्रमिदमुक्तं	शास्त्रम्scriptureइदम्thisउक्तम्said	शास्त्रम्5Shâstra467इदम्17this28उक्तम्29declare11
-T	मयाऽनघ	मयाby meअनघO sinless one	मया71I2अनघ84blameless833
-T	एतद्‌बुध्वा	एतत्thisबुद्ध्वाhaving understood	एतत्24this22बुद्ध्वा14understand333
-T	बुद्धिमान्	बुद्धिमान्	
-T	स्यात्कृतकृत्यश्च	बुद्धिमान्wiseस्यात्should beकृतकृत्यःone who has done his dutyचand	बुद्धिमान्6715स्यात्5312कृतकृत्यः61316च41
-T	भारत	भारतO Bharata	भारत16Bhârata99
-V	bg	16.1	The Blessed Lord said:	Fearlessness, cleanness of life, steadfastness in the Yoga of wisdom, almsgiving, self-restraint and sacrifice and study of the Scriptures, austerity and straightforwardness,		श्रीभगवानुवाच~।अभयंसत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः~।दानंदमश्चयज्ञश्चस्वाध्यायस्तपआर्जवम्~॥ १ ॥	8
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री073भगवान्267उवाच4111
-T	अभयं	अभयम्fearlessness	अभयम्5860
-T	सत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः	सत्त्व-संशुद्धिःgoodness-perfect purificationज्ञान-योग-व्यवस्थितिःknowledge-yoga-staying	सत्त्व0216संशुद्धिः121562ज्ञान056योग070व्यवस्थितिः121538
-T	दानं	दानम्giving	दानम्5190
-T	दमश्च	दमःself-controlचand	दमः2917च41
-T	यज्ञश्च	यज्ञःsacrificeचand	यज्ञः262च41
-T	स्वाध्यायस्तप	स्वाध्यायःscripture studyतपःausterity	स्वाध्यायः21601तपः571
-T	आर्जवम्	आर्जवम्uprightness	आर्जवम्5653
-V	bg	16.2		Harmlessness, truth, absence of wrath, renunciation, peacefulness, absence of crookedness, compassion to living beings, uncovetousness, mildness, modesty, absence of fickleness,		अहिंसासत्यमक्रोधस्त्यागःशान्तिरपैशुनम्~।दयाभूतेष्वलोलुप्त्वंमार्दवंह्रीरचापलम्~॥ २ ॥	7
-T	अहिंसा	अहिंसाnon-violence	अहिंसा12403
-T	सत्यमक्रोधस्त्यागः	सत्यम्truthअक्रोधःsuppression of angerत्यागःrelinquishment	सत्यम्5570अक्रोधः22155त्यागः2119
-T	शान्तिरपैशुनम्	शान्तिःpeaceअपैशुनम्not tale-bearing	शान्तिः12194अ34not15पैशुनम्52886
-T	दया	दयाsympathy	दया121177
-T	भूतेष्वलोलुप्त्वं	भूतेषुin beingsअलोलुप्त्वम्freedom from any desire	भूतेषु5835अलोलुप्त्वम्52318
-T	मार्दवं	मार्दवम्softness	मार्दवम्53027
-T	ह्रीरचापलम्	ह्रीःshameअचापलम्constancy	ह्रीः123445अचापलम्52162
-V	bg	16.3		Vigour, forgiveness, fortitude, purity, absence of envy and pride - these are his who is born with the divine properties, O Bhârata.		तेजःक्षमाधृतिःशौचमद्रोहोनातिमानिता~।भवन्तिसम्पदंदैवीमभिजातस्यभारत~॥ ३ ॥	9
-T	तेजः	तेजःsplendour	तेजः5189
-T	क्षमा	क्षमाforgiveness	क्षमा12624
-T	धृतिः	धृतिःfirmness	धृतिः12223
-T	शौचमद्रोहो	शौचम्purityअद्रोहःfreedom from malice	शौचम्5469अद्रोहः22181
-T	नातिमानिता	नnotअतिमानि-ताvery haughty-ifc. abstracta	न10अतिमानि82175ता1275
-T	भवन्ति	भवन्तिare	भवन्ति2520
-T	सम्पदं	संपदम्endowment	संपदम्36298
-T	दैवीमभिजातस्य	दैवीम्divineअभिजातस्यborn	दैवीम्79322अभिजातस्य65363
-T	भारत	भारतO Bharata	भारत1699
-V	bg	16.4		Hypocrisy, arrogance and conceit, wrath and also harshness and unwisdom are his who is born, O Pârtha, with demoniacal properties.	Asuric; the Asuras were the enemies of the Suras or Gods.	दम्भोदर्पोऽभिमानश्चक्रोधःपारुष्यमेवच~।अज्ञानंचाभिजातस्यपार्थसम्पदमासुरीम्~॥ ४ ॥	9
-T	दम्भो	दम्भःhypocrisy	दम्भः2918
-T	दर्पोऽभिमानश्च	दर्पःprideअतिमानःgreat haughtinessचand	दर्पः2919अतिमानः22174च41
-T	क्रोधः	क्रोधःanger	क्रोधः2243
-T	पारुष्यमेव	पारुष्यम्roughnessएवindeed	पारुष्यम्52865एव14
-T	च	चand	च41
-T	अज्ञानं	अज्ञानम्ignorance	अज्ञानम्5167
-T	चाभिजातस्य	चandअभिजातस्यborn	च41अभिजातस्य65363
-T	पार्थ	पार्थO son of Pritha	पार्थ1652
-T	सम्पदमासुरीम्	संपदम्endowmentआसुरीम्demonic	संपदम्36298आसुरीम्79310
-V	bg	16.5		The divine properties are deemed to be for liberation, the demoniacal for bondage. Grieve not, thou art born with divine properties, O Pândava.		दैवीसम्पद्विमोक्षायनिबन्धायासुरीमता~।माशुचःसम्पदंदैवीमभिजातोऽसिपाण्डव~॥ ५ ॥	9
-T	दैवी	दैवीdivine	दैवी56322
-T	सम्पद्विमोक्षाय	संपत्endowmentविमोक्षायfor being loosened	संपत्12298विमोक्षाय893168
-T	निबन्धायासुरी	निबन्धायfor binding onआसुरीdemonic	निबन्धाय892764आसुरी56310
-T	मता	मताthought	मता8568
-T	मा	माnot	मा1163
-T	शुचः	शुचःgrieve	शुचः148231
-T	सम्पदं	संपदम्endowment	संपदम्36298
-T	दैवीमभिजातोऽसि	दैवीम्divineअभिजातःbornअसिyou are	दैवीम्79322अभिजातः15363असि5112
-T	पाण्डव	पाण्डवO son of Pandu	पाण्डव16393
-V	bg	16.6		Twofold is the animal creation in this world, the divine and the demoniacal: the divine hath been described at length: hear from Me, O Pârtha, the demoniacal.		द्वौभूतसर्गौलोकेऽस्मिन्दैवआसुरएवच~।दैवोविस्तरशःप्रोक्तआसुरंपार्थमेशृणु~॥ ६ ॥	13
-T	द्वौ	द्वौtwo	द्वौ2041376
-T	भूतसर्गौ	भूत-सर्गौbeing-creations	भूत076सर्गौ94574
-T	लोकेऽस्मिन्दैव	लोकेin worldअस्मिन्in thisदैवःdivine	लोके2251अस्मिन्12616दैवः6322
-T	आसुर	आसुरःdemonic	आसुरः6310
-T	एव	एवindeed	एव14
-T	च	चand	च41
-T	दैवो	दैवःdivine	दैवः6322
-T	विस्तरशः	विस्तरशःextensively	विस्तरशः31097
-T	प्रोक्त	प्रोक्तःdeclared	प्रोक्तः15126
-T	आसुरं	आसुरम्demonic	आसुरम्33310
-T	पार्थ	पार्थO son of Pritha	पार्थ1652
-T	मे	मेmy	मे232
-T	शृणु	शृणुhear!	शृणु2655
-V	bg	16.7		Demoniacal men know neither right energy nor right abstinence; nor purity, nor even propriety, nor truth is in them.		प्रवृत्तिंचनिवृत्तिंचजनानविदुरासुराः~।नशौचंनापिचाचारोनसत्यंतेषुविद्यते~॥ ७ ॥	15
-T	प्रवृत्तिं	प्रवृत्तिम्activity	प्रवृत्तिम्36193
-T	च	चand	च41
-T	निवृत्तिं	निवृत्तिम्returning	निवृत्तिम्36540
-T	च	चand	च41
-T	जना	जनाःpeople	जनाः20137
-T	न	नnot	न10
-T	विदुरासुराः	विदुःknewआसुराःdemonic	विदुः8726आसुराः28310
-T	न	नnot	न10
-T	शौचं	शौचम्purity	शौचम्5469
-T	नापि	नnotअपिalso	न10अपि16
-T	चाचारो	चandआचारःconduct	च41आचारः2872
-T	न	नnot	न10
-T	सत्यं	सत्यम्truth	सत्यम्5570
-T	तेषु	तेषुin them	तेषु1143
-T	विद्यते	विद्यतेis known	विद्यते37158
-V	bg	16.8		"The universe is without truth, without basis," they say, "without a God; brought about by mutual union, and caused by lust and nothing else."	Isvara; the ruler of a universe.	असत्यमप्रतिष्ठंतेजगदाहुरनीश्वरम्~।अपरस्परसंभूतंकिमन्यत्कामहैतुकम्~॥ ८ ॥	5
-T	असत्यमप्रतिष्ठं	असत्यम्untrueअप्रतिष्ठम्having no solid ground	असत्यम्302361अप्रतिष्ठम्301242
-T	ते	तेthey	ते313
-T	जगदाहुरनीश्वरम्	जगत्worldआहुःsaidअनीश्वरम्without a superior	जगत्11118आहुः87271अनीश्वरम्302220
-T	अपरस्परसंभूतं	अपरस्पर-सम्भूतम्not mutual-come into being	अ34not15परस्पर131901सम्भूतम्81572
-T	किमन्यत्कामहैतुकम्	किम्whatअन्यत्otherकाम-हैतुकम्desire-having a cause	किम्1727अन्यत्1750काम0112हैतुकम्183443
-V	bg	16.9		Holding this view, these ruined selves of small understanding, of fierce deeds, come forth as enemies for the destruction of the world.	Buddhi.	एतवदृष्टिमवष्टभ्यनष्टात्मानोऽल्पबुद्धयः~।प्रभवन्त्युग्रकर्माणःक्षयायजगतोऽहिताः~॥ ९ ॥	6
-T	एतव	एताम्this	एताम्7422
-T	दृष्टिमवष्टभ्य	दृष्टिम्seeingअवष्टभ्यhaving leaned	दृष्टिम्36277अवष्टभ्य141261
-T	नष्टात्मानोऽल्पबुद्धयः	नष्ट-आत्मानःperished-selvesअल्पबुद्धयःweak-minded	नष्ट19280आत्मानः207अल्पबुद्धयः282319
-T	प्रभवन्त्युग्रकर्माणः	प्रभवन्तिcome forthउग्र-कर्माणःfierce-actions	प्रभवन्ति25959उग्र81154कर्माणः208
-T	क्षयाय	क्षयायfor destruction	क्षयाय89316
-T	जगतोऽहिताः	जगतःof worldअहिताःunfit	जगतः60118अहिताः281269
-V	bg	16.10		Surrendering themselves to insatiable desires, possessed with vanity, conceit and arrogance, holding evil ideas through delusion, they engage in action with impure resolves.		काममाश्रित्यदुष्पूरंदम्भमानमदान्विताः~।मोहाद्‌गृहीत्वाऽसद्ग्राहान्प्रवर्तन्तेऽशुचिव्रताः~॥ १० ॥	4
-T	काममाश्रित्य	कामम्desireआश्रित्यhaving resorted to	कामम्992आश्रित्य14242
-T	दुष्पूरं	दुष्पूरम्difficult to be filled	दुष्पूरम्331368
-T	दम्भमानमदान्विताः	दम्भ-मान-मद-अन्विताःhypocrisy-honour-arrogance-endowed with	दम्भ0805मान0arrogance404मद01108अन्विताः28362
-T	मोहाद्‌गृहीत्वाऽसद्ग्राहान्प्रवर्तन्तेऽशुचिव्रताः	मोहात्from delusionगृहीत्वाhaving graspedअसत्-ग्राहान्unreal-notionsप्रवर्तन्तेengageअशुचि-व्रताःimpure-vows	मोहात्35156गृहीत्वा14188असत्8360ग्राहान्42notion1336प्रवर्तन्ते25379अशुचि81113व्रताः20341

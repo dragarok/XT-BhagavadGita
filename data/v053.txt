@@ -1,148 +1,0 @@
-V	bg	18.9		He who performeth a prescribed action, saying, "it ought to be done," O Arjuna, relinquishing attachment and also fruit, that relinquishment is regarded as pure.		कार्यमित्येवयत्कर्मनियतंक्रियतेऽर्जुन~।सङ्गंत्यक्त्वाफलंचैवसत्यागःसात्त्विकोमतः~॥ ९ ॥	12
-T	कार्यमित्येव	कार्यम्to be doneइतिthusएवindeed	कार्यम्5913इति117एव14
-T	यत्कर्म	यत्whichकर्मaction	यत्175कर्म58
-T	नियतं	नियतम्certainly	नियतम्31082
-T	क्रियतेऽर्जुन	क्रियतेis doneअर्जुनO Arjuna	क्रियते3713अर्जुन1693
-T	सङ्गं	सङ्गम्attachment	सङ्गम्9147
-T	त्यक्त्वा	त्यक्त्वाhaving abandoned	त्यक्त्वा1461
-T	फलं	फलम्fruit	फलम्1182
-T	चैव	चandएवindeed	च41एव14
-T	स	सhe	स103
-T	त्यागः	त्यागःrelinquishment	त्यागः2119
-T	सात्त्विको	सात्त्विकःpure	सात्त्विकः6179
-T	मतः	मतःthought	मतः1568
-V	bg	18.10		The relinquisher pervaded by purity, intelligent and with doubts cut away, hateth not unpleasurable action nor is attached to pleasurable.		नद्वेष्ट्यकुशलंकर्मकुशलेनानुषज्जते~।त्यागीसत्त्वसमाविष्टोमेधावीछिन्नसंशयः~॥ १० ॥	9
-T	न	नnot	न10
-T	द्वेष्ट्यकुशलं	द्वेष्टिhatesअकुशलम्inauspicious	द्वेष्टि7dislike278अकुशलम्30inauspicious2149
-T	कर्म	कर्मaction	कर्म11action8
-T	कुशले	कुशलेgood	कुशले112good1315
-T	नानुषज्जते	नnotअनुषज्जतेadheres	न1not0अनुषज्जते7adhere1234
-T	त्यागी	त्यागीrelinquisher	त्यागी6renouncing914
-T	सत्त्वसमाविष्टो	सत्त्व-समाविष्टःgoodness-endowed	सत्त्व0wisdom216समाविष्टः15endow3339
-T	मेधावी	मेधावीintelligent	मेधावी6intelligent3039
-T	छिन्नसंशयः	छिन्न-संशयःcut-doubt	छिन्न19destroy276संशयः2doubt297
-V	bg	18.11		Nor indeed can embodied beings completely relinquish action; verily he who relinquisheth the fruit of action, he is said to be a relinquisher.		नहिदेहभृताशक्यंत्यक्तुंकर्माण्यशेषतः~।यस्तुकर्मफलत्यागीसत्यागीत्यभिधीयते~॥ ११ ॥	10
-T	न	नnot	न1not0
-T	हि	हिfor	हि1for21
-T	देहभृता	देहभृताwith embodied one	देहभृता44creature1369
-T	शक्यं	शक्यम्possible	शक्यम्18possible748
-T	त्यक्तुं	त्यक्तुम्to abandon	त्यक्तुम्57avoid61
-T	कर्माण्यशेषतः	कर्माणिactionsअशेषतःfully	कर्माणि55action8अशेषतः3wholly649
-T	यस्तु	यःwhoतुbut	यः105तु1now23
-T	कर्मफलत्यागी	कर्म-फल-त्यागीaction-fruit-relinquisher	कर्म0action8फल0result132त्यागी6renouncing914
-T	स	सhe	स10this3
-T	त्यागीत्यभिधीयते	त्यागीrelinquisherइतिthusअभिधीयतेis called	त्यागी6renouncing914इति1thus17अभिधीयते37call504
-V	bg	18.12		Good, evil and mixed - threefold is the fruit of action hereafter for the non-relinquisher; but there is none ever for the renouncer.		अनिष्टमिष्टंमिश्रंचत्रिविधंकर्मणःफलम्~।भवत्यत्यागिनांप्रेत्यनतुसंन्यासिनांक्वचित्~॥ १२ ॥	12
-T	अनिष्टमिष्टं	अनिष्टम्unwishedइष्टम्desired	अनिष्टम्182218इष्टम्2988
-T	मिश्रं	मिश्रम्mixed	मिश्रम्183031
-T	च	चand	च41
-T	त्रिविधं	त्रिविधम्threefold	त्रिविधम्18206
-T	कर्मणः	कर्मणःof action	कर्मणः608
-T	फलम्	फलम्fruit	फलम्582
-T	भवत्यत्यागिनां	भवतिisअत्यागिनाम्not renouncing	भवति720अत्यागिनाम्752179
-T	प्रेत्य	प्रेत्यhaving come forth	प्रेत्य141457
-T	न	नnot	न10
-T	तु	तुbut	तु123
-T	संन्यासिनां	संन्यासिनाम्renouncer	संन्यासिनाम्75567
-T	क्वचित्	क्वचित्anywhere	क्वचित्31321
-V	bg	18.13		These five causes, O mighty-armed, learn of Me as declared in the Sânkhya system for the accomplishment of all actions:		पञ्चैतानिमहाबाहोकारणानिनिबोधमे~।साङ्ख्येकृतान्तेप्रोक्तानिसिद्धयेसर्वकर्मणाम्~॥ १३ ॥	10
-T	पञ्चैतानि	पञ्चfiveएतानिthese	पञ्च178691एतानि9522
-T	महाबाहो	महा-बाहोO mighty-armed	महा831बाहो16145
-T	कारणानि	कारणानिcauses	कारणानि55523
-T	निबोध	निबोधknow!	निबोध26935
-T	मे	मेmy	मे232
-T	साङ्ख्ये	सांख्येin Sankhya	सांख्ये27575
-T	कृतान्ते	कृतान्तेin destiny	कृतान्ते222551
-T	प्रोक्तानि	प्रोक्तानिdeclared	प्रोक्तानि156126
-T	सिद्धये	सिद्धयेfor success	सिद्धये130108
-T	सर्वकर्मणाम्	सर्व-कर्मणाम्of all-actions	सर्व1319कर्मणाम्628
-V	bg	18.14		The body, the actor, the various organs, the diverse kinds of energies, and the presiding deities also, the fifth.		अधिष्ठानंतथाकर्ताकरणंचपृथग्विधम्~।विविधाश्चपृथक्चेष्टादैवंचैवात्रपञ्चमम्~॥ १४ ॥	11
-T	अधिष्ठानं	अधिष्ठानम्standing by	अधिष्ठानम्51221
-T	तथा	तथाlikewise	तथा325
-T	कर्ता	कर्ताdoer	कर्ता2221
-T	करणं	करणम्act of making	करणम्51304
-T	च	चand	च41
-T	पृथग्विधम्	पृथग्विधम्diverse	पृथग्विधम्18953
-T	विविधाश्च	विविधाःvariousचand	विविधाः1111008च41
-T	पृथक्चेष्टा	पृथक्separatelyचेष्टाःmoving any limbs	पृथक्3266चेष्टाः691346
-T	दैवं	दैवम्divine	दैवम्5923
-T	चैवात्र	चandएवindeedअत्रhere	च41एव14अत्र3198
-T	पञ्चमम्	पञ्चमम्fifth	पञ्चमम्182826
-V	bg	18.15		Whatever action a man performeth by his body, speech and mind, whether right or the reverse, these five are the cause thereof.	Manah.	शरीरवाङ्‌मनोभिर्यत्कर्मप्रारभतेनरः~।न्याय्यंवाविपरीतंवापञ्चैतेतस्यहेतवः~॥ १५ ॥	10
-T	शरीरवाङ्‌मनोभिर्यत्कर्म	शरीर-वाच्-मनोभिःwith body-speech-mindsयत्whichकर्मaction	शरीर0358वाच्0412मनोभिः7732यत्245कर्म118
-T	प्रारभते	प्रारभतेseizes	प्रारभते71455
-T	नरः	नरःman	नरः2224
-T	न्याय्यं	न्याय्यम्regular	न्याय्यम्302822
-T	वा	वाor	वा414
-T	विपरीतं	विपरीतम्contrary	विपरीतम्301004
-T	वा	वाor	वा414
-T	पञ्चैते	पञ्चाfiveएतेthese	पञ्चा106691एते3122
-T	तस्य	तस्यof that	तस्य1013
-T	हेतवः	हेतवःcauses	हेतवः20215
-V	bg	18.16		That being so, he verily who - owing to untrained Reason - looketh on his Self, which is isolated, as the actor, he of perverted intelligence, seeth not.	Buddhi.	तत्रैवंसतिकर्तारमात्मानंकेवलंतुयः~।पश्यत्यकृतबुद्धित्वान्नसपश्यतिदुर्मतिः~॥ १६ ॥	10
-T	तत्रैवं	तत्रthereएवम्thus	तत्र380एवम्340
-T	सति	सतिbeing	सति15812
-T	कर्तारमात्मानं	कर्तारम्doerआत्मानम्self	कर्तारम्9221आत्मानम्97
-T	केवलं	केवलम्only	केवलम्31148
-T	तु	तुbut	तु123
-T	यः	यःwho	यः105
-T	पश्यत्यकृतबुद्धित्वान्न	पश्यतिseesअकृतबुद्धि-त्वात्from having an unformed mindnessनnot	पश्यति718अकृतबुद्धि81837त्वात्4338न10
-T	स	सhe	स103
-T	पश्यति	पश्यतिsees	पश्यति718
-T	दुर्मतिः	दुर्मतिःweak-minded	दुर्मतिः62704
-V	bg	18.17		He who is free from the egoistic notion, whose Reason is not affected, though he slay these peoples, he slayeth not, nor is bound.	Buddhi.	यस्यनाहंकृतोभावोबुद्धिर्यस्यनलिप्यते~।हत्वाऽपिसइमाँल्लोकान्नहन्तिननिबध्यते~॥ १७ ॥	12
-T	यस्य	यस्यwhose	यस्य455
-T	नाहंकृतो	नnotअहंकृतःconscious of one's	न10अहंकृतः62374
-T	भावो	भावःstate	भावः254
-T	बुद्धिर्यस्य	बुद्धिःintellectयस्यwhose	बुद्धिः1242यस्य455
-T	न	नnot	न10
-T	लिप्यते	लिप्यतेis stained	लिप्यते37461
-T	हत्वाऽपि	हत्वाhaving slainअपिalso	हत्वा1484अपि16
-T	स	सःhe	सः103
-T	इमाँल्लोकान्न	इमान्theseलोकान्worldsनnot	इमान्6816लोकान्4251न10
-T	हन्ति	हन्तिslays	हन्ति784
-T	न	नnot	न10
-T	निबध्यते	निबध्यतेis bound	निबध्यते37281
-V	bg	18.18		Knowledge, the knowable and the knower, the threefold impulse to action; the organ, the action, the actor, the threefold constituents of action.		ज्ञानंज्ञेयंपरिज्ञातात्रिविधाकर्मचोदना~।करणंकर्मकर्तेतित्रिविधःकर्मसङ्ग्रहः~॥ १८ ॥	10
-T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्529
-T	ज्ञेयं	ज्ञेयम्to be known	ज्ञेयम्5934
-T	परिज्ञाता	परिज्ञाताone who knows	परिज्ञाता62835
-T	त्रिविधा	त्रिविधाthreefold	त्रिविधा56206
-T	कर्मचोदना	कर्म-चोदनाaction-impelling	कर्म08चोदना122628
-T	करणं	करणम्act of making	करणम्51304
-T	कर्म	कर्मaction	कर्म58
-T	कर्तेति	कर्ताdoerइतिthus	कर्ता2221इति117
-T	त्रिविधः	त्रिविधःthreefold	त्रिविधः6206
-T	कर्मसङ्ग्रहः	कर्म-संग्रहःaction-welfare	कर्म08संग्रहः2755
-V	bg	18.19		Knowledge, action and actor in the category of qualities are also said to be severally threefold, from the difference of qualities; hear thou duly these also.	Gunas.Gunas.	ज्ञानंकर्मचकर्ताचत्रिधैवगुणभेदतः~।प्रोच्यतेगुणसङ्ख्यानेयथावच्छृणुतान्यपि~॥ १९ ॥	11
-T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्529
-T	कर्म	कर्मaction	कर्म58
-T	च	चand	च41
-T	कर्ता	कर्ताdoer	कर्ता2221
-T	च	चand	च41
-T	त्रिधैव	त्रिधाin 3 waysएवindeed	त्रिधा31851एव14
-T	गुणभेदतः	गुण-भेदतःfrom quality-distinction	गुण0109भेदतः35335
-T	प्रोच्यते	प्रोच्यतेis declared	प्रोच्यते37126
-T	गुणसङ्ख्याने	गुण-संख्यानेin quality-becoming seen	गुण0109संख्याने273270
-T	यथावच्छृणु	यथावत्dulyशृणुhear!	यथावत्31786शृणु2655
-T	तान्यपि	तानिthoseअपिalso	तानि953अपि16
-V	bg	18.20		That by which one indestructible Being is seen in all beings, inseparate in the separated, know thou that knowledge as pure.		सर्वभूतेषुयेनैकंभावमव्ययमीक्षते~।अविभक्तंविभक्तेषुतज्ज्ञानंविद्धिसात्त्विकम्~॥ २० ॥	8
-T	सर्वभूतेषु	सर्व-भूतेषुin all-beings	सर्व1319भूतेषु6735
-T	येनैकं	येनby whichएकम्one	येन1025एकम्15359
-T	भावमव्ययमीक्षते	भावम्stateअव्ययम्imperishableईक्षतेsees	भावम्954अव्ययम्3394ईक्षते71287
-T	अविभक्तं	अविभक्तम्undivided	अविभक्तम्331262
-T	विभक्तेषु	विभक्तेषुdivided	विभक्तेषु2641005
-T	तज्ज्ञानं	तत्thatज्ञानम्knowledge	तत्243ज्ञानम्1129
-T	विद्धि	विद्धिknow!	विद्धि2626
-T	सात्त्विकम्	सात्त्विकम्pure	सात्त्विकम्30179
-V	bg	18.21		But that knowledge which regardeth theseveral manifold existences in all beings as separate, that knowledge know thou as of passion;		पृथक्त्वेनतुयज्ज्ञानंनानाभावान्पृथग्विधान्~।वेत्तिसर्वेषुभूतेषुतज्ज्ञानंविद्धिराजसम्~॥ २१ ॥	10
-T	पृथक्त्वेन	पृथक्त्वेनwith separateness	पृथक्त्वेन521433
-T	तु	तुbut	तु123
-T	यज्ज्ञानं	यत्whichज्ञानम्knowledge	यत्245ज्ञानम्1129
-T	नानाभावान्पृथग्विधान्	नानाvariousभावान्statesपृथग्विधान्diverse	नाना3349भावान्4254पृथग्विधान्83953
-T	वेत्ति	वेत्तिknows	वेत्ति726
-T	सर्वेषु	सर्वेषुall	सर्वेषु14524
-T	भूतेषु	भूतेषुin beings	भूतेषु6735
-T	तज्ज्ञानं	तत्thatज्ञानम्knowledge	तत्243ज्ञानम्1129
-T	विद्धि	विद्धिknow!	विद्धि2626
-T	राजसम्	राजसम्passionate	राजसम्30157

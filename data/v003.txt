@@ -1,126 +1,0 @@
-V	bg	1.25		Over against Bhîshma, Drona and all the rulers of the world, said: "O Pârtha, behold these Kurus gathered together."		भीष्मद्रोणप्रमुखतःसर्वेषांचमहीक्षिताम्~।उवाचपार्थपश्यैतान्समवेतान्कुरूनिति~॥ २५ ॥	7
-T	भीष्मद्रोणप्रमुखतः	भीष्म-द्रोण-प्रमुखतःBhishma-Drona-in front of	भीष्म0Bhîshma1050द्रोण0Drona1643प्रमुखतः3in front of2930
-T	सर्वेषां	सर्वेषाम्all	सर्वेषाम्80all(a)24
-T	च	चand	च4and1
-T	महीक्षिताम्	महीक्षिताम्of kings	महीक्षिताम्47king3018
-T	उवाच	उवाचsaid	उवाच41say11
-T	पार्थ	पार्थO son of Pritha	पार्थ16Arjuna52
-T	पश्यैतान्समवेतान्कुरूनिति	पश्यsee!एतान्theseसमवेतान्assembledकुरून्Kurusइतिthus	पश्य26watch139एतान्68this22समवेतान्107meet1573कुरून्42Kuru2544इति1so17
-V	bg	1.26		Then saw Pârtha standing there, uncles and grandfathers, teachers, mother's brothers, cousins, sons and grandsons, comrades,		तत्रापश्यत्स्थितान्पार्थःपितॄनथपितामहान्~।आचार्यान्मातुलान्भ्रातॄन्पुत्रान्पौत्रान्सखींस्तथा~॥ २६ ॥	4
-T	तत्रापश्यत्स्थितान्पार्थः	तत्रthereअपश्यत्sawस्थितान्stoodपार्थःson of Pritha	तत्र3there80अपश्यत्110see139स्थितान्107stand39पार्थः2Arjuna695
-T	पितॄनथ	पितॄन्fathersअथnow	पितॄन्42father282अथ3then131
-T	पितामहान्	पितामहान्grandfathers	पितामहान्42paternal grandfather696
-T	आचार्यान्मातुलान्भ्रातॄन्पुत्रान्पौत्रान्सखींस्तथा	आचार्यान्teachersमातुलान्maternal unclesभ्रातॄन्brothersपुत्रान्sonsपौत्रान्grandsonsसखीन्friendsतथाlikewise	आचार्यान्42guru873मातुलान्42maternal uncle1476भ्रातॄन्42brother3000पुत्रान्42son329पौत्रान्42grandson1435सखीन्42friend473तथा3and25
-V	bg	1.27		Fathers-in-law and benefactors also in both armies; seeing all these kinsmen thus standing arrayed, Kaunteya,	The son of Kuntî, Arjuna.	श्वशुरान्सुहृदश्चैवसेनयोरुभयोरपि~।तान्समीक्ष्यसकौन्तेयःसर्वान्बन्धूनवस्थितान्~॥ २७ ॥	6
-T	श्वशुरान्सुहृदश्चैव	श्वशुरान्father-in-lawsसुहृदःwell-wishersचandएवindeed	श्वशुरान्42father-in-law1555सुहृदः42friend763च4and1एव1indeed4
-T	सेनयोरुभयोरपि	सेनयोःin armiesउभयोःbothअपिalso	सेनयोः172army765उभयोः226both(a)428अपि1surely6
-T	तान्समीक्ष्य	तान्themसमीक्ष्यhaving seen	तान्68he,she,it (pers. pron.)3समीक्ष्य14see3344
-T	स	सhe	स10he,she,it (pers. pron.)3
-T	कौन्तेयः	कौन्तेयःson of Kunti	कौन्तेयः2Arjuna2561
-T	सर्वान्बन्धूनवस्थितान्	सर्वान्allबन्धून्kinsmansअवस्थितान्situated	सर्वान्68all(a)24बन्धून्42relative713अवस्थितान्107stand153
-V	bg	1.28	Arjuna said:	Deeply moved to pity, thus uttered in sadness: Seeing these my kinsmen, O Krishna, arrayed, eager to fight,		कृपयापरयाऽऽविष्टोविषीदन्निदमब्रवीत्~।अर्जुनउवाच~।दृष्ट्वेमंस्वजनंकृष्णयुयुत्सुंसमुपस्थितम्~॥ २८ ॥	10
-T	कृपया	कृपयाwith compassion	कृपया54compassion1318
-T	परयाऽऽविष्टो	परयाsupremeआविष्टःentered	परया97extreme30आविष्टः15overwhelm513
-T	विषीदन्निदमब्रवीत्	विषीदन्being dejectedइदम्thisअब्रवीत्told	विषीदन्40despair1012इदम्24this28अब्रवीत्110say226
-T	अर्जुन	अर्जुनःArjuna	अर्जुनः2Arjuna87
-T	उवाच	उवाचsaid	उवाच41say11
-T	दृष्ट्वेमं	दृष्ट्वाhaving seenइमान्theseस्व-जनान्own-peopleकृष्णO Krishna	दृष्ट्वा14see18इमान्68this16स्व8own(a)43जनान्42relative137कृष्ण16Krishna238
-T	स्वजनं	स्व-जनम्own-person	स्व8own(a)43जनम्9relative137
-T	कृष्ण	कृष्णO Krishna	कृष्ण16Krishna238
-T	युयुत्सुं	युयुत्सुं	
-T	समुपस्थितम्	युयुत्सून्eager to fightसमवस्थितान्stayed	युयुत्सून्83pugnacious1488समवस्थितान्107stay1572
-V	bg	1.29		My limbs fail and my mouth is parched, my body quivers, and my hair stands on end,		सीदन्तिममगात्राणिमुखंचपरिशुष्यति~।वेपथुश्चशरीरेमेरोमहर्षश्चजायते~॥ २९ ॥	11
-T	सीदन्ति	सीदन्तिsink	सीदन्ति25sink3324
-T	मम	ममmy	मम23mine2
-T	गात्राणि	गात्राणिbody parts	गात्राणि50body part2591
-T	मुखं	मुखम्face	मुखम्5mouth721
-T	च	चand	च4and1
-T	परिशुष्यति	परिशुष्यतिdehydrates	परिशुष्यति7dehydrate2845
-T	वेपथुश्च	वेपथुःtremorचand	वेपथुः2tremor3204च4and1
-T	शरीरे	शरीरेin body	शरीरे27body177
-T	मे	मेmy	मे23mine2
-T	रोमहर्षश्च	रोमहर्षःthrillचand	रोमहर्षः2thrill3079च4and1
-T	जायते	जायतेis born	जायते7happen143
-V	bg	1.30		Gândîva slips from my hand, and my skin burns all over, I am not able to stand, my mind is whirling,		गाण्डीवंस्रंसतेहस्तात्त्वक्चैवपरिदह्यते~।नचशक्नोम्यवस्थातुंभ्रमतीवचमेमनः~॥ ३० ॥	11
-T	गाण्डीवं	गाण्डीवम्Gandiva	गाण्डीवम्5Gândîva2590
-T	स्रंसते	स्रंसतेfalls down	स्रंसते7fall down3417
-T	हस्तात्त्वक्चैव	हस्तात्from handत्वच्skinचandएवindeed	हस्तात्35hand1602त्वच्12skin2021च4and1एव1indeed4
-T	परिदह्यते	परिदह्यतेis burnt	परिदह्यते37burn2838
-T	न	नnot	न1not0
-T	च	चand	च4and1
-T	शक्नोम्यवस्थातुं	शक्नोमिI am ableअवस्थातुम्to be situated	शक्नोमि39can561अवस्थातुम्57stand153
-T	भ्रमतीव	भ्रमतिconfusesइवlike	भ्रमति7confuse973इव147
-T	च	चand	च4and1
-T	मे	मेmy	मे23mine2
-T	मनः	मनःmind	मनः5mind32
-V	bg	1.31		And I see adverse omens, O Keshava. Nor do I foresee any advantage from slaying kinsmen in battle.	"He who has luxurious hair," or, "He who sleeps on the waters."	निमित्तानिचपश्यामिविपरीतानिकेशव~।नचश्रेयोऽनुपश्यामिहत्वास्वजनमाहवे~॥ ३१ ॥	10
-T	निमित्तानि	निमित्तानिomens	निमित्तानि55omen1399
-T	च	चand	च4and1
-T	पश्यामि	पश्यामिI see	पश्यामि39see139
-T	विपरीतानि	विपरीतानिcontrary	विपरीतानि98inauspicious1004
-T	केशव	केशवO Keshava	केशव16Krishna402
-T	न	नnot	न1not0
-T	च	चand	च4and1
-T	श्रेयोऽनुपश्यामि	श्रेयःbetterअनुपश्यामिI see	श्रेयः11well-being754अनुपश्यामि39notice644
-T	हत्वा	हत्वाhaving slain	हत्वा14kill84
-T	स्वजनमाहवे	स्व-जनम्own-personआहवेin battle	स्व8own(a)43जनम्9relative137आहवे22battle2428
-V	bg	1.32		For I desire not victory, O Krishna, nor kingdom, nor pleasures; what is kingdom to us, O Govinda, what enjoyment or even life?		नकाङ्क्षेविजयंकृष्णनचराज्यंसुखानिच~।किंनोराज्येनगोविन्दकिंभोगैर्जीवितेनवा~॥ ३२ ॥	16
-T	न	नnot	न1not0
-T	काङ्क्षे	काङ्क्षेI desire	काङ्क्षे39desire367
-T	विजयं	विजयम्victory	विजयम्9victory1506
-T	कृष्ण	कृष्णO Krishna	कृष्ण16Krishna238
-T	न	नnot	न1not0
-T	च	चand	च4and1
-T	राज्यं	राज्यम्kingdom	राज्यम्11kingship383
-T	सुखानि	सुखानिhappiness	सुखानि55pleasure53
-T	च	चand	च4and1
-T	किं	किम्what	किम्17what27
-T	नो	नःour	नः125I2
-T	राज्येन	राज्येनwith kingdom	राज्येन52kingship383
-T	गोविन्द	गोविन्दO Govinda	गोविन्द16Krishna1617
-T	किं	किम्what	किम्17what27
-T	भोगैर्जीवितेन	भोगैःwith enjoymentsजीवितेनwith life	भोगैः70enjoyment173जीवितेन52life529
-T	वा	वाor	वा4or14
-V	bg	1.33		Those for whose sake we desire kingdom, enjoyments and pleasures, they stand here in battle, abandoning life and riches - 		येषामर्थेकाङ्क्षितंनोराज्यंभोगाःसुखानिच~।तइमेऽवस्थितायुद्धेप्राणांस्त्यक्त्वाधनानिच~॥ ३३ ॥	13
-T	येषामर्थे	येषाम्whoseअर्थेin purpose	येषाम्80which5अर्थे22for44
-T	काङ्क्षितं	काङ्क्षितम्desired	काङ्क्षितम्29desire367
-T	नो	नःour	नः125I2
-T	राज्यं	राज्यम्kingdom	राज्यम्5kingship383
-T	भोगाः	भोगाःenjoyments	भोगाः20enjoyment173
-T	सुखानि	सुखानिhappiness	सुखानि50pleasure53
-T	च	चand	च4and1
-T	त	तेthey	ते31he,she,it (pers. pron.)3
-T	इमेऽवस्थिता	इमेtheseअवस्थिताःsituated	इमे31this16अवस्थिताः48stay153
-T	युद्धे	युद्धेin battle	युद्धे27battle382
-T	प्राणांस्त्यक्त्वा	प्राणान्breathsत्यक्त्वाhaving abandoned	प्राणान्42life284त्यक्त्वा14abandon61
-T	धनानि	धनानिwealths	धनानि55wealth927
-T	च	चand	च4and1
-V	bg	1.34		Teachers, fathers, sons, as well as grandfathers, mother's brothers, fathers-in-law, grandsons, brothers-in-law, and other relatives.		आचार्याःपितरःपुत्रास्तथैवचपितामहाः~।मातुलाःश्वशुराःपौत्राःश्यालाःसम्बन्धिनस्तथा~॥ ३४ ॥	10
-T	आचार्याः	आचार्याःteachers	आचार्याः20guru873
-T	पितरः	पितरःfathers	पितरः20father282
-T	पुत्रास्तथैव	पुत्राःsonsतथाlikewiseएवindeed	पुत्राः20son329तथा3and25एव1indeed4
-T	च	चand	च4and1
-T	पितामहाः	पितामहाःgrandfathers	पितामहाः20paternal grandfather696
-T	मातुलाः	मातुलाःmaternal uncles	मातुलाः20maternal uncle1476
-T	श्वशुराः	श्वशुराःfather-in-laws	श्वशुराः20father-in-law1555
-T	पौत्राः	पौत्राःgrandsons	पौत्राः20grandson1435
-T	श्यालाः	स्यालाःbrother-in-laws	स्यालाः20brother-in-law3416
-T	सम्बन्धिनस्तथा	सम्बन्धिनःrelatedतथाlikewise	सम्बन्धिनः28related3360तथा3and25
-V	bg	1.35		These I do not wish to kill, though myself slain, O Madhusûdana, even for the sake of the kingship of the three worlds; how then for earth?	The slayer of Madhu, a demon.	एतान्नहन्तुमिच्छामिघ्नतोऽपिमधुसूदन~।अपित्रैलोक्यराज्यस्यहेतोःकिंनुमहीकृते~॥ ३५ ॥	10
-T	एतान्न	एतान्theseनnot	एतान्68this22न1not0
-T	हन्तुमिच्छामि	हन्तुम्to slayइच्छामिI desire	हन्तुम्57kill84इच्छामि39desire88
-T	घ्नतोऽपि	घ्नतःslayingअपिalso	घ्नतः212kill84अपि1even6
-T	मधुसूदन	मधुसूदनO Madhusudana	मधुसूदन16Krishna587
-T	अपि	अपिalso	अपि1even6
-T	त्रैलोक्यराज्यस्य	त्रैलोक्य-राज्यस्यof Triloka-kingdom	त्रैलोक्य0Triloka2047राज्यस्य60kingdom383
-T	हेतोः	हेतोःfrom cause	हेतोः35for215
-T	किं	किम्what	किम्17what27
-T	नु	नुnow	नु1now1144
-T	महीकृते	मही-कृतेEarth-for	मही0Earth2063कृते3for1819
-V	bg	1.36		Slaying these sons of Dhritarâshtra, what pleasure can be ours, O Janârdana? Killing these desperadoes, sin will but take hold of us.	"Destroyer of the people." Shri Krishna as the warrior conquering all forms of evil.	निहत्यधार्तराष्ट्रान्नःकाप्रीतिःस्याज्जनार्दन~।पापमेवाश्रयेदस्मान्हत्वैतानाततायिनः~॥ ३६ ॥	6
-T	निहत्य	निहत्यhaving killed	निहत्य14kill1413
-T	धार्तराष्ट्रान्नः	धार्तराष्ट्रान्sons of Dhritarashtraनःour	धार्तराष्ट्रान्42Dhârtarâshtra373नः125I2
-T	का	काwho	का63what27
-T	प्रीतिः	प्रीतिःlove	प्रीतिः12joy964
-T	स्याज्जनार्दन	स्यात्should beजनार्दनO Janardana	स्यात्53exist12जनार्दन16Krishna390
-T	पापमेवाश्रयेदस्मान्हत्वैतानाततायिनः	पापम्sinएवindeedआश्रयेत्should resort toअस्मान्usहत्वाhaving slainएतान्theseआततायिनःkilling	पापम्5sin192एव1indeed4आश्रयेत्53inhere242अस्मान्68I2हत्वा14kill84एतान्68he,she,it (pers. pron.)22आततायिनः83killing2389

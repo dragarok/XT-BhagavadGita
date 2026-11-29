@@ -1,165 +1,0 @@
-V	av	2.9		All this appears in me imagined due to ignorance, just as a snake appears in the rope, the mirage of water in the sunlight, and silver in mother of pearl.		अहोविकल्पितंविश्वमज्ञानान्मयिभासते~।रूप्यंशुक्तौफणीरज्जौवारिसूर्यकरेयथा~॥ ९ ॥	12
-T	अहो	अहोoh	अहो76141
-T	विकल्पितं	विकल्पितम्chosen one of two	विकल्पितम्293121
-T	विश्वमज्ञानान्	विश्वम्universeअज्ञानात्from ignorance	विश्वम्1863अज्ञानात्43167
-T	मयि	मयिin me	मयि612
-T	भासते	भासतेlights	भासते7717
-T	रूप्यं	रूप्यम्silver	रूप्यम्53076
-T	शुक्तौ	शुक्तौin oyster shell	शुक्तौ661550
-T	फणी	फणीsnake	फणी22960
-T	रज्जौ	रज्जौin rope	रज्जौ663061
-T	वारि	वारिwater	वारि52125
-T	सूर्यकरे	सूर्य-करेin sunlight	सूर्य0841करे222518
-T	यथा	यथाas	यथा149
-V	av	2.10		All this, which has originated out of me, is resolved back into me too, like a jug back into clay, a wave into water, and a bracelet into gold.		मत्तोविनिर्गतंविश्वंमय्येवलयमेष्यति~।मृदिकुम्भोजलेवीचिःकनकेकटकंयथा~॥ १० ॥	12
-T	मत्तो	मत्तःfrom me	मत्तः1192
-T	विनिर्गतं	विनिर्गतम्gone out	विनिर्गतम्291512
-T	विश्वं	विश्वम्universe	विश्वम्1863
-T	मय्येव	मयिin meएवindeed	मयि612एव14
-T	लयमेष्यति	लयम्dissolutionएष्यतिwill go	लयम्9229एष्यति103272
-T	मृदि	मृदिin clay	मृदि663036
-T	कुम्भो	कुम्भःjar	कुम्भः22543
-T	जले	जलेin water	जले271349
-T	वीचिः	वीचिःwave	वीचिः2745
-T	कनके	कनकेin gold	कनके272513
-T	कटकं	कटकम्string	कटकम्52512
-T	यथा	यथाas	यथा149
-V	av	2.11		How wonderful I am! Glory be to me, for whom there is no destruction, remaining even beyond the destruction of the world from Brahma down to the last clump of grass.		अहोअहंनमोमह्यंविनाशोयस्यनास्तिमे~।ब्रह्मादिस्तम्बपर्यन्तंजगन्नाशेऽपितिष्ठतः~॥ ११ ॥	11
-T	अहो	अहोoh	अहो76141
-T	अहं	अहम्I	अहम्212
-T	नमो	नमःsalutation	नमः5208
-T	मह्यं	मेfor me	मे732
-T	विनाशो	विनाशःdestruction	विनाशः2738
-T	यस्य	यस्यwhose	यस्य455
-T	नास्ति	नnotअस्तिis	न10अस्ति712
-T	मे	ममmy	मम232
-T	ब्रह्मादिस्तम्बपर्यन्तं	ब्रह्म-आदि-स्तम्ब-पर्यन्तम्from Brahma to a blade of grass	ब्रह्म0247आदि0303स्तम्ब01054पर्यन्तम्9693
-T	जगन्नाशेऽपि	जगत्-नाशेin destruction of the worldअपिalso	जगत्0118नाशे22325अपि16
-T	तिष्ठतः	तिष्ठतःstanding	तिष्ठतः8639
-V	av	2.12		How wonderful I am! Glory be to me, solitary even though with a body, neither going or coming anywhere, I who abide forever, filling all that is.		अहोअहंनमोमह्यंएकोऽहंदेहवानपि~।क्वचिन्नगन्तानागन्ताव्याप्यविश्वमवस्थितः~॥ १२ ॥	12
-T	अहो	अहोoh	अहो76141
-T	अहं	अहम्I	अहम्212
-T	नमो	नमःsalutation	नमः5208
-T	मह्यं	मेfor me	मे732
-T	एकोऽहं	एकःoneअहम्I	एकः10659अहम्212
-T	देहवानपि	देहवान्furnished with a bodyअपिalso	देहवान्61370अपि16
-T	क्वचिन्	क्वचित्anywhere	क्वचित्31321
-T	न	नnot	न10
-T	गन्ता	गन्ताgoer	गन्ता61329
-T	नागन्ता	नnotआगन्ताcomer	न10आगन्ता61272
-T	व्याप्य	व्याप्यhaving reached	व्याप्य14466
-T	विश्वमवस्थितः	विश्वम्universeअवस्थितःsituated	विश्वम्3063अवस्थितः15153
-V	av	2.13		How wonderful I am! Glory be to me! There is no one so clever as me! I who have borne all that is forever, without even touching it with my body!		अहोअहंनमोमह्यंदक्षोनास्तीहमत्समः~।असंस्पृश्यशरीरेणयेनविश्वंचिरंधृतम्~॥ १३ ॥	13
-T	अहो	अहोoh	अहो76141
-T	अहं	अहम्I	अहम्212
-T	नमो	नमःsalutation	नमः5208
-T	मह्यं	मेfor me	मे732
-T	दक्षो	दक्षःable	दक्षः61363
-T	नास्तीह	नnotअस्तिisइहhere	न10अस्ति712इह369
-T	मत्समः	मद्-समःlike me	मत्132समः10113
-T	असंस्पृश्य	असंस्पृश्यnot having touched	अ34not15संस्पृश्य143315
-T	शरीरेण	शरीरेणwith body	शरीरेण52177
-T	येन	येनby which	येन1025
-T	विश्वं	विश्वम्universe	विश्वम्1863
-T	चिरं	चिरम्for a long time	चिरम्31102
-T	धृतम्	धृतम्held	धृतम्291382
-V	av	2.14		How wonderful I am! Glory be to me! I who possess nothing at all, or alternatively possess everything that speech and mind can refer to.		अहोअहंनमोमह्यंयस्यमेनास्तिकिंचन~।अथवायस्यमेसर्वंयद्वाङ्मनसगोचरम्~॥ १४ ॥	14
-T	अहो	अहोoh	अहो76141
-T	अहं	अहम्I	अहम्212
-T	नमो	नमःsalutation	नमः5208
-T	मह्यं	मेfor me	मे732
-T	यस्य	यस्यwhose	यस्य455
-T	मे	ममmy	मम232
-T	नास्ति	नnotअस्तिis	न10अस्ति712
-T	किंचन	किंचनanyone	किंचन17314
-T	अथवा	अथवाor	अथवा4829
-T	यस्य	यस्यwhose	यस्य455
-T	मे	ममmy	मम232
-T	सर्वं	सर्वम्all	सर्वम्1724
-T	यद्	यत्which	यत्175
-T	वाङ्मनसगोचरम्	वाच्-मनस-गोचरम्object of speech and mind	वाच्0412मनस01894गोचरम्18903
-V	av	2.15		Knowledge, what is to be known, and the knower - these three do not exist in reality. I am the spotless reality in which they appear because of ignorance.		ज्ञानंज्ञेयंतथाज्ञातात्रितयंनास्तिवास्तवम्~।अज्ञानाद्भातियत्रेदंसोऽहमस्मिनिरञ्जनः~॥ १५ ॥	12
-T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्529
-T	ज्ञेयं	ज्ञेयम्to be known	ज्ञेयम्5934
-T	तथा	तथाlikewise	तथा325
-T	ज्ञाता	ज्ञाताone who knows	ज्ञाता62653
-T	त्रितयं	त्रितयम्triad	त्रितयम्52671
-T	नास्ति	नnotअस्तिis	न10अस्ति712
-T	वास्तवम्	वास्तवम्real	वास्तवम्183115
-T	अज्ञानाद्	अज्ञानात्from ignorance	अज्ञानात्43167
-T	भाति	भातिshines	भाति7716
-T	यत्रेदं	यत्रwhereइदम्this	यत्र4151इदम्1728
-T	सोऽहमस्मि	सःheअहम्Iअस्मिI am	सः103अहम्212अस्मि3912
-T	निरञ्जनः	निरञ्जनःspotless	निरञ्जनः6443
-V	av	2.16		Truly dualism is the root of suffering. There is no other remedy for it than the realization that all this that we see is unreal, and that I am the one stainless reality, consisting of consciousness.		द्वैतमूलमहोदुःखंनान्यत्तस्यास्तिभेषजम्~।दृश्यमेतन्मृषासर्वंएकोऽहंचिद्रसोऽमलः~॥ १६ ॥	10
-T	द्वैतमूलमहो	द्वैत-मूलम्root of dualityअहोoh	द्वैत01785मूलम्5381अहो76141
-T	दुःखं	दुःखम्pain	दुःखम्597
-T	नान्यत्	नnotअन्यत्other	न10अन्यत्1750
-T	तस्यास्ति	तस्यhisअस्तिis	तस्य453अस्ति712
-T	भेषजम्	भेषजम्remedy	भेषजम्52994
-T	दृश्यमेतन्	दृश्यम्to be seenएतत्this	दृश्यम्5918एतत्1722
-T	मृषा	मृषाfalsely	मृषा31854
-T	सर्वं	सर्वम्all	सर्वम्1724
-T	एकोऽहं	एकःoneअहम्I	एकः10659अहम्212
-T	चिद्रसोऽमलः	चित्-रसःessence of consciousnessअमलःstainless	चित्0166रसः2460अमलः6648
-V	av	2.17		I am pure awareness though through ignorance I have imagined myself to have additional attributes. By continually reflecting like this, my dwelling place is in the Unimagined.		बोधमात्रोऽहमज्ञानादुपधिःकल्पितोमया~।एवंविमृशतोनित्यंनिर्विकल्पेस्थितिर्मम~॥ १७ ॥	8
-T	बोधमात्रोऽहमज्ञानादुपधिः	बोध-मात्रःpure awarenessअहम्Iअज्ञानात्from ignoranceउपधिःlimiting adjunct	बोध0846मात्रः2103अहम्212अज्ञानात्43167उपधिः22470
-T	कल्पितो	कल्पितःimagined	कल्पितः15521
-T	मया	मयाby me	मया712
-T	एवं	एवम्thus	एवम्340
-T	विमृशतो	विमृशतःreflecting	विमृशतः861006
-T	नित्यं	नित्यम्always	नित्यम्3110
-T	निर्विकल्पे	निर्विकल्पेfree of distinctions	निर्विकल्पे112445
-T	स्थितिर्मम	स्थितिःsteadinessममmy	स्थितिः12300मम232
-V	av	2.18		For me there is neither bondage nor liberation. The illusion has lost its basis and ceased. Truly all this exists in me, though ultimately it does not even exist in me.		नमेबन्धोऽस्तिमोक्षोवाभ्रान्तिःशान्तानिराश्रया~।अहोमयिस्थितंविश्वंवस्तुतोनमयिस्थितम्~॥ १८ ॥	16
-T	न	नnot	न10
-T	मे	ममmy	मम232
-T	बन्धोऽस्ति	बन्धःbondageअस्तिis	बन्धः2154अस्ति712
-T	मोक्षो	मोक्षःliberation	मोक्षः2128
-T	वा	वाor	वा414
-T	भ्रान्तिः	भ्रान्तिःillusion	भ्रान्तिः123001
-T	शान्ता	शान्ताcalm	शान्ता8589
-T	निराश्रया	निराश्रयाunsupported	निराश्रया561405
-T	अहो	अहोoh	अहो76141
-T	मयि	मयिin me	मयि612
-T	स्थितं	स्थितम्stood	स्थितम्2939
-T	विश्वं	विश्वम्universe	विश्वम्1863
-T	वस्तुतो	वस्तुतःin reality	वस्तुतः33103
-T	न	नnot	न10
-T	मयि	मयिin me	मयि612
-T	स्थितम्	स्थितम्stood	स्थितम्2939
-V	av	2.19		I have recognized that all this and my body are nothing, While my true self is nothing but pure consciousness, so what can the imagination work on now?		सशरीरमिदंविश्वंनकिंचिदितिनिश्चितम्~।शुद्धचिन्मात्रआत्माचतत्कस्मिन्कल्पनाधुना~॥ १९ ॥	11
-T	सशरीरमिदं	सwithशरीरम्bodyइदम्this	स3114शरीरम्5177इदम्1728
-T	विश्वं	विश्वम्universe	विश्वम्1863
-T	न	नnot	न10
-T	किंचिदिति	किंचित्someoneइतिthus	किंचित्1757इति117
-T	निश्चितम्	निश्चितम्ascertained	निश्चितम्29246
-T	शुद्धचिन्मात्र	शुद्ध-चित्-मात्रःpure consciousness	शुद्ध19195चित्0166मात्रः2103
-T	आत्मा	आत्माself	आत्मा27
-T	च	चand	च41
-T	तत्	तत्that	तत्173
-T	कस्मिन्	कस्मिन्in whom	कस्मिन्12627
-T	कल्पनाधुना	कल्पनाimaginingअधुनाnow	कल्पना12400अधुना3794
-V	av	2.20		The body, heaven and hell, bondage and liberation, and fear too, All this is pure imagination. What is there left to do for me whose very nature is consciousness?		शरीरंस्वर्गनरकौबन्धमोक्षौभयंतथा~।कल्पनामात्रमेवैतत्किंमेकार्यंचिदात्मनः~॥ २० ॥	10
-T	शरीरं	शरीरम्body	शरीरम्5177
-T	स्वर्गनरकौ	स्वर्ग-नरकौheaven and hell	स्वर्ग0612नरकौ94442
-T	बन्धमोक्षौ	बन्ध-मोक्षौbondage and liberation	बन्ध0395मोक्षौ94128
-T	भयं	भयम्fear	भयम्5286
-T	तथा	तथाlikewise	तथा325
-T	कल्पनामात्रमेवैतत्	कल्पना-मात्रम्imagining-onlyएवindeedएतत्this	कल्पना0400मात्रम्5103एव14एतत्1722
-T	किं	किम्what	किम्1727
-T	मे	ममmy	मम232
-T	कार्यं	कार्यम्duty	कार्यम्11664
-T	चिदात्मनः	चित्-आत्मनःof the conscious self	चित्0166आत्मनः327
-V	av	2.21		Truly I do not see dualism even in a crowd of people. What pleasure should I have when it has turned into a wilderness?		अहोजनसमूहेऽपिनद्वैतंपश्यतोमम~।अरण्यमिवसंवृत्तंक्वरतिंकरवाण्यहम्~॥ २१ ॥	11
-T	अहो	अहोoh	अहो76141
-T	जनसमूहेऽपि	जन-समूहेin crowdअपिalso	जन0819समूहे223352अपि16
-T	न	नnot	न10
-T	द्वैतं	द्वैतम्duality	द्वैतम्11926
-T	पश्यतो	पश्यतःseeing	पश्यतः8618
-T	मम	ममmy	मम232
-T	अरण्यमिव	अरण्यम्forestइवlike	अरण्यम्51252इव147
-T	संवृत्तं	संवृत्तम्turned	संवृत्तम्291560
-T	क्व	क्वwhere	क्व310
-T	रतिं	रतिम्delight	रतिम्36990
-T	करवाण्यहम्	करवाणिlet me doअहम्I	करवाणि30213अहम्212

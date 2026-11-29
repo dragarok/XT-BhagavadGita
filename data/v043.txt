@@ -1,129 +1,0 @@
-V	bg	13.18		That, the Light of all lights, is said to be beyond darkness; Wisdom, the Object of Wisdom, by Wisdom to be reached, seated in the hearts of all.		ज्योतिषामपितज्ज्योतिस्तमसःपरमुच्यते~।ज्ञानंज्ञेयंज्ञानगम्यंहृदिसर्वस्यधिष्ठितम्~॥ १८ ॥	9
-T	ज्योतिषामपि	ज्योतिषाम्of lightsअपिalso	ज्योतिषाम्62436अपि16
-T	तज्ज्योतिस्तमसः	तज्ज्योतिस्तमसः	
-T	परमुच्यते	परम्supremeउच्यतेis said	परम्1730उच्यते3711
-T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्529
-T	ज्ञेयं	ज्ञेयम्to be known	ज्ञेयम्5934
-T	ज्ञानगम्यं	ज्ञान-गम्यम्knowledge-to be gone	ज्ञान056गम्यम्5941
-T	हृदि	हृदिin heart	हृदि27301
-T	सर्वस्य	सर्वस्यall	सर्वस्य4524
-T	धिष्ठितम्	विष्ठितम्stood apart	विष्ठितम्293191
-V	bg	13.19		Thus the Field, Wisdom and the Object of Wisdom, have been briefly told. My devotee, thus knowing, enters into My Being.		इतिक्षेत्रंतथाज्ञानंज्ञेयंचोक्तंसमासतः~।मद्भक्तएतद्विज्ञायमद्भावायोपपद्यते~॥ १९ ॥	10
-T	इति	इतिthus	इति117
-T	क्षेत्रं	क्षेत्रम्field	क्षेत्रम्5275
-T	तथा	तथाlikewise	तथा325
-T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्529
-T	ज्ञेयं	ज्ञेयम्to be known	ज्ञेयम्5934
-T	चोक्तं	चandउक्तम्said	च41उक्तम्2911
-T	समासतः	समासतःin a summary manner	समासतः33340
-T	मद्भक्त	मद्-भक्तःmy-devotee	मत्132भक्तः2155
-T	एतद्विज्ञाय	एतत्thisविज्ञायhaving understood	एतत्2422विज्ञाय14213
-T	मद्भावायोपपद्यते	मद्-भावायfor my-stateउपपद्यतेis fitting	मत्132भावाय8954उपपद्यते7518
-V	bg	13.20		Know thou that Matter and Spirit are both without beginning; and know thou also that modifications and qualities are all Matter-born.	Prakriti.Purusha.Gunas.Prakriti.	प्रकृतिंपुरुषंचैवविद्ध्यनादीउभावपि~।विकारांश्चगुणांश्चैवविद्धिप्रकृतिसंभवान्~॥ २० ॥	9
-T	प्रकृतिं	प्रकृतिम्nature	प्रकृतिम्3678
-T	पुरुषं	पुरुषम्person	पुरुषम्981
-T	चैव	चandएवindeed	च41एव14
-T	विद्ध्यनादी	विद्धिknow!अनादीbeginningless	विद्धि2626अनादी1641227
-T	उभावपि	उभौbothअपिalso	उभौ214659अपि16
-T	विकारांश्च	विकारान्changes of formचand	विकारान्42736च41
-T	गुणांश्चैव	गुणान्qualitiesचandएवindeed	गुणान्42102च41एव14
-T	विद्धि	विद्धिknow!	विद्धि2626
-T	प्रकृतिसंभवान्	प्रकृति-संभवान्nature-origins	प्रकृति0239संभवान्42474
-V	bg	13.21		Matter is called the cause of the generation of causes and effects; Spirit is called the cause of the enjoyment of pleasure and pain.	Prakriti.Purusha.	कार्यकारणकर्तृत्वेहेतुःप्रकृतिरुच्यते~।पुरुषःसुखदुःखानांभोक्तृत्वेहेतुरुच्यते~॥ २१ ॥	7
-T	कार्यकारणकर्तृत्वे	कार्य-कारण-कर्तृ-त्वेin duty-cause-doerness	कार्य0848कारण01081कर्तृ0836त्वे2738
-T	हेतुः	हेतुःcause	हेतुः2215
-T	प्रकृतिरुच्यते	प्रकृतिःnatureउच्यतेis said	प्रकृतिः1278उच्यते3711
-T	पुरुषः	पुरुषःperson	पुरुषः281
-T	सुखदुःखानां	सुख-दुःखानाम्of happiness-pains	सुख0150दुःखानाम्6297
-T	भोक्तृत्वे	भोक्तृ-त्वेin enjoyerness	भोक्तृ81095त्वे2738
-T	हेतुरुच्यते	हेतुःcauseउच्यतेis said	हेतुः2215उच्यते3711
-V	bg	13.22		Spirit seated in Matter useth the qualities born of Matter; attachment to the qualities is the cause of his births in good and evil wombs.	Purusha.Prakriti.Prakriti.Gunas.	पुरुषःप्रकृतिस्थोहिभुङ्‌क्तेप्रकृतिजान्गुणान्~।कारणंगुणसङ्गोऽस्यसदसद्योनिजन्मसु~॥ २२ ॥	8
-T	पुरुषः	पुरुषःperson	पुरुषः281
-T	प्रकृतिस्थो	प्रकृति-स्थःnature-abiding	प्रकृति0239स्थः6104
-T	हि	हिfor	हि121
-T	भुङ्‌क्ते	भुङ्क्तेenjoys	भुङ्क्ते7211
-T	प्रकृतिजान्गुणान्	प्रकृति-जान्nature-bornगुणान्qualities	प्रकृति0239जान्8395गुणान्42102
-T	कारणं	कारणम्cause	कारणम्5523
-T	गुणसङ्गोऽस्य	गुण-सङ्गःquality-attachmentअस्यof this	गुण0109सङ्गः2147अस्य4516
-T	सदसद्योनिजन्मसु	सत्-असत्-योनि-जन्मसुin been-unreal-womb-births	सत्1912असत्8360योनि02088जन्मसु6796
-V	bg	13.23		Supervisor and permitter, supporter, enjoyer, the great Lord, and also the supreme Self; thus is styled in this body the supreme Spirit.	Prakriti.	उपद्रष्टाऽनुमन्ताचभर्ताभोक्तामहेश्वरः~।परमात्मेतिचाप्युक्तोदेहेऽस्मिन्पुरुषःपरः~॥ २३ ॥	9
-T	उपद्रष्टाऽनुमन्ता	उपद्रष्टाlooker-onअनुमन्ताconsenting to	उपद्रष्टा22469अनुमन्ता62233
-T	च	चand	च41
-T	भर्ता	भर्ताsupporter	भर्ता21464
-T	भोक्ता	भोक्ताenjoyer	भोक्ता61471
-T	महेश्वरः	महेश्वरःgreat lord	महेश्वरः21475
-T	परमात्मेति	परमात्माSupreme Selfइतिthus	परमात्मा2446इति117
-T	चाप्युक्तो	चandअपिalsoउक्तःsaid	च41अपि16उक्तः1511
-T	देहेऽस्मिन्पुरुषः	देहेin bodyअस्मिन्in thisपुरुषःperson	देहे2265अस्मिन्12616पुरुषः281
-T	परः	परःsupreme	परः1030
-V	bg	13.24		He who thus knoweth Spirit and Matter with its qualities, in whatsoever condition he may be, he shall not be born again.	Purusha.Prakriti.Gunas.	यएवंवेत्तिपुरुषंप्रकृतिंचगुणैःसह~।सर्वथावर्तमानोऽपिनसभूयोऽभिजायते~॥ २४ ॥	13
-T	य	यःwho	यः105
-T	एवं	एवम्thus	एवम्340
-T	वेत्ति	वेत्तिknows	वेत्ति726
-T	पुरुषं	पुरुषम्person	पुरुषम्981
-T	प्रकृतिं	प्रकृतिम्nature	प्रकृतिम्3678
-T	च	चand	च41
-T	गुणैः	गुणैःwith qualities	गुणैः70102
-T	सह	सहwith	सह3418
-T	सर्वथा	सर्वथाin everyway	सर्वथा3615
-T	वर्तमानोऽपि	वर्तमानःabidingअपिalso	वर्तमानः40140अपि16
-T	न	नnot	न10
-T	स	सhe	स103
-T	भूयोऽभिजायते	भूयःagainअभिजायतेis born	भूयः3again212अभिजायते7be born363
-V	bg	13.25		Some by meditation behold the Self in the self by the Self; others by the Sânkhya Yoga, and others by the Yoga of Action;		ध्यानेनात्मनिपश्यन्तिकेचिदात्मानमात्मना~।अन्येसाङ्ख्येनयोगेनकर्मयोगेनचापरे~॥ २५ ॥	8
-T	ध्यानेनात्मनि	ध्यानेनwith meditationआत्मनिin self	ध्यानेन52324आत्मनि227
-T	पश्यन्ति	पश्यन्तिsee	पश्यन्ति2518
-T	केचिदात्मानमात्मना	केचित्someoneआत्मानम्selfआत्मनाwith self	केचित्3157आत्मानम्97आत्मना447
-T	अन्ये	अन्येothers	अन्ये3150
-T	साङ्ख्येन	सांख्येनwith Sankhya	सांख्येन52575
-T	योगेन	योगेनwith yoga	योगेन4436
-T	कर्मयोगेन	कर्म-योगेनwith action-yoga	कर्म08योगेन4436
-T	चापरे	चandअपरेother	च41अपरे31168
-V	bg	13.26		Others also, ignorant of this, having heard of itfrom others, worship; and these also cross beyond death, adhering to what they had heard.		अन्येत्वेवमजानन्तःश्रुत्वाऽन्येभ्यउपासते~।तेऽपिचातितरन्त्येवमृत्युंश्रुतिपरायणाः~॥ २६ ॥	8
-T	अन्ये	अन्येothers	अन्ये3150
-T	त्वेवमजानन्तः	तुbutएवम्thusअजानन्तःnot knowing	तु123एवम्340अ34not15जानन्तः8234
-T	श्रुत्वाऽन्येभ्य	श्रुत्वाhaving heardअन्येभ्यःothers	श्रुत्वा1455अन्येभ्यः18550
-T	उपासते	उपासतेworships	उपासते7520
-T	तेऽपि	तेtheyअपिalso	ते313अपि16
-T	चातितरन्त्येव	चandअतितरन्तिpass throughएवindeed	च41अतितरन्ति252172एव14
-T	मृत्युं	मृत्युम्death	मृत्युम्9290
-T	श्रुतिपरायणाः	श्रुति-परायणाःhearing-devoted tos	श्रुति01106परायणाः20447
-V	bg	13.27		Whatsoever creature is born immobile or mobile, know thou, O best of the Bhâratas, that it is from the union between the Field and the Knower of the Field.		यावत्सञ्जायतेकिञ्चित्सत्त्वंस्थावरजङ्गमम्~।क्षेत्रक्षेत्रज्ञसंयोगात्तद्विद्धिभरतर्षभ~॥ २७ ॥	5
-T	यावत्सञ्जायते	यावत्as long asसंजायतेarises	यावत्4792संजायते71029
-T	किञ्चित्सत्त्वं	किंचित्someoneसत्त्वम्goodness	किंचित्1757सत्त्वम्5178
-T	स्थावरजङ्गमम्	स्थावर-जङ्गमम्standing still-moving	स्थावर82035जङ्गमम्182635
-T	क्षेत्रक्षेत्रज्ञसंयोगात्तद्विद्धि	क्षेत्र-क्षेत्रज्ञ-संयोगात्from field-knower of the field-contactतत्thatविद्धिknow!	क्षेत्र0617क्षेत्रज्ञ02070संयोगात्35472तत्243विद्धि2626
-T	भरतर्षभ	भरत-ऋषभO best of the Bharatas	भरत0262ऋषभ16302
-V	bg	13.28		Seated equally in all beings, the supreme Lord, unperishing within the perishing - he who thus seeth, he seeth.		समंसर्वेषुभूतेषुतिष्ठन्तंपरमेश्वरम्~।विनश्यत्स्वविनश्यन्तंयःपश्यतिसपश्यति~॥ २८ ॥	10
-T	समं	समम्equal	समम्46113
-T	सर्वेषु	सर्वेषुall	सर्वेषु14524
-T	भूतेषु	भूतेषुin beings	भूतेषु6735
-T	तिष्ठन्तं	तिष्ठन्तम्standing	तिष्ठन्तम्12339
-T	परमेश्वरम्	परमेश्वरम्supreme lord	परमेश्वरम्91420
-T	विनश्यत्स्वविनश्यन्तं	विनश्यत्सुbeing destroyedअविनश्यन्तम्not perishing	विनश्यत्सु280737अविनश्यन्तम्332333
-T	यः	यःwho	यः105
-T	पश्यति	पश्यतिsees	पश्यति718
-T	स	सhe	स103
-T	पश्यति	पश्यतिsees	पश्यति718
-V	bg	13.29		Seeing indeed everywhere the same Lord equally dwelling, he doth not destroy the Self, and thus treads the highest Path.		समंपश्यन्हिसर्वत्रसमवस्थितमीश्वरम्~।नहिनस्त्यात्मनाऽऽत्मानंततोयातिपरांगतिम्~॥ २९ ॥	10
-T	समं	समम्equal	समम्24113
-T	पश्यन्हि	पश्यन्seeingहिfor	पश्यन्4018हि121
-T	सर्वत्र	सर्वत्रeverywhere	सर्वत्र3105
-T	समवस्थितमीश्वरम्	समवस्थितम्stayedईश्वरम्Lord	समवस्थितम्721572ईश्वरम्9187
-T	न	नnot	न10
-T	हिनस्त्यात्मनाऽऽत्मानं	हिनस्तिinjuresआत्मनाwith selfआत्मानम्self	हिनस्ति73437आत्मना447आत्मानम्97
-T	ततो	ततःthen	ततः346
-T	याति	यातिgoes	याति779
-T	परां	पराम्supreme	पराम्7430
-T	गतिम्	गतिम्goal	गतिम्36117
-V	bg	13.30		He who seeth that Matter verily performeth all actions, and that the Self is actionless, he seeth.	Prakriti.	प्रकृत्यैवचकर्माणिक्रियमाणानिसर्वशः~।यःपश्यतितथाऽऽत्मानमकर्तारंसपश्यति~॥ ३० ॥	10
-T	प्रकृत्यैव	प्रकृत्याwith natureएवindeed	प्रकृत्या5478एव14
-T	च	चand	च41
-T	कर्माणि	कर्माणिactions	कर्माणि558
-T	क्रियमाणानि	क्रियमाणानिbeing done	क्रियमाणानि16613
-T	सर्वशः	सर्वशःwholly	सर्वशः3344
-T	यः	यःwho	यः105
-T	पश्यति	पश्यतिsees	पश्यति718
-T	तथाऽऽत्मानमकर्तारं	तथाlikewiseआत्मानम्selfअकर्तारम्not an agent	तथा325आत्मानम्97अकर्तारम्91210
-T	स	सhe	स103
-T	पश्यति	पश्यतिsees	पश्यति718

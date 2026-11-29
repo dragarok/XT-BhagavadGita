@@ -1,114 +1,0 @@
-V	bg	16.11		Giving themselves over to unmeasured thought whose end is death, regarding the gratification of desires as the highest, feeling sure that this is all,		चिन्तामपरिमेयांचप्रलयान्तामुपाश्रिताः~।कामोपभोगपरमाएतावदितिनिश्चिताः~॥ ११ ॥	6
-T	चिन्तामपरिमेयां	चिन्ताम्thoughtअपरिमेयाम्immeasurable	चिन्ताम्36906अपरिमेयाम्792260
-T	च	चand	च41
-T	प्रलयान्तामुपाश्रिताः	प्रलय-अन्ताम्dissolution-endउपाश्रिताःresorted to	प्रलय01777अन्ताम्36133उपाश्रिताः48658
-T	कामोपभोगपरमा	काम-उपभोग-परमाःdesire-enjoyment-supreme	काम0112उपभोग01801परमाः2898
-T	एतावदिति	एतावत्so greatइतिthus	एतावत्301166इति117
-T	निश्चिताः	निश्चिताःascertained	निश्चिताः48246
-V	bg	16.12		Held in bondage by a hundred ties of expectation, given over to lust and anger, they strive to obtain by unlawful means hoards of wealth for sensual enjoyments.		आशापाशशतैर्बद्धाःकामक्रोधपरायणाः~।ईहन्तेकामभोगार्थमन्यायेनार्थसञ्चयान्~॥ १२ ॥	4
-T	आशापाशशतैर्बद्धाः	आशा-पाश-शतैःwish-snare-hundredबद्धाःbound	आशा01207पाश01676शतैः2063232बद्धाः48331
-T	कामक्रोधपरायणाः	काम-क्रोध-परायणाःdesire-anger-devoted tos	काम0112क्रोध0594परायणाः20447
-T	ईहन्ते	ईहन्तेendeavour to obtain	ईहन्ते25883
-T	कामभोगार्थमन्यायेनार्थसञ्चयान्	काम-भोग-अर्थम्desire-enjoyment-purposeअन्यायेनwith unjustअर्थ-संचयान्purpose-collections	काम0112भोग0352अर्थम्944अन्यायेन442253अर्थ0115संचयान्423275
-V	bg	16.13		"This to-day by me hath been won, that purpose I shall gain; this wealth is mine already, and also this shall be mine in future.		इदमद्यमयालब्धमिमंप्राप्स्येमनोरथम्~।इदमस्तीदमपिमेभविष्यतिपुनर्धनम्~॥ १३ ॥	9
-T	इदमद्य	इदम्thisअद्यtoday	इदम्1728अद्य3359
-T	मया	मयाby me	मया712
-T	लब्धमिमं	लब्धम्obtainedइदम्this	लब्धम्29121इदम्2428
-T	प्राप्स्ये	प्राप्स्येI will attain	प्राप्स्ये8874
-T	मनोरथम्	मनोरथम्wish	मनोरथम्91474
-T	इदमस्तीदमपि	इदम्thisअस्तिisइदम्thisअपिalso	इदम्1728अस्ति712इदम्1728अपि16
-T	मे	मेmy	मे232
-T	भविष्यति	भविष्यतिwill be	भविष्यति10320
-T	पुनर्धनम्	पुनःagainधनम्wealth	पुनः3120धनम्5927
-V	bg	16.14		"I have slain this enemy, and others also I shall slay. I am the Lord, I am the enjoyer, I am perfect, powerful, happy;		असौमयाहतःशत्रुर्हनिष्येचापरानपि~।ईश्वरोऽहमहंभोगीसिद्धोऽहंबलवान्सुखी~॥ १४ ॥	9
-T	असौ	असौthat	असौ10185
-T	मया	मयाby me	मया712
-T	हतः	हतःslain	हतः1584
-T	शत्रुर्हनिष्ये	शत्रुःenemyहनिष्येI will slay	शत्रुः2749हनिष्ये8884
-T	चापरानपि	चandअपरान्otherअपिalso	च41अपरान्68168अपि16
-T	ईश्वरोऽहमहं	ईश्वरःLordअहम्Iअहम्I	ईश्वरः2187अहम्212अहम्212
-T	भोगी	भोगीenjoying	भोगी62996
-T	सिद्धोऽहं	सिद्धःaccomplishedअहम्I	सिद्धः151589अहम्212
-T	बलवान्सुखी	बलवान्strongसुखीhappy	बलवान्61458सुखी6149
-V	bg	16.15		"I am wealthy, well-born; what other is there that is like unto me? I will sacrifice, I will give alms, I will rejoice." Thus deluded by unwisdom,		आढ्योऽभिजनवानस्मिकोऽन्योऽस्तिसदृशोमया~।यक्ष्येदास्यामिमोदिष्यइत्यज्ञानविमोहिताः~॥ १५ ॥	8
-T	आढ्योऽभिजनवानस्मि	आढ्यःopulentअभिजनवान्of noble descentअस्मिI am	आढ्यः62388अभिजनवान्62284अस्मि3912
-T	कोऽन्योऽस्ति	कःwhoअन्यःotherअस्तिis	कः1027अन्यः1050अस्ति712
-T	सदृशो	सदृशःlike	सदृशः6757
-T	मया	मयाby me	मया712
-T	यक्ष्ये	यक्ष्येI will sacrifice	यक्ष्ये88174
-T	दास्यामि	दास्यामिI will give	दास्यामि88207
-T	मोदिष्य	मोदिष्येI will be merry	मोदिष्ये883033
-T	इत्यज्ञानविमोहिताः	इतिthusअज्ञान-विमोहिताःignorance-confounded	इति117अज्ञान0356विमोहिताः481520
-V	bg	16.16		Bewildered by numerous thoughts, enmeshed in the web of delusion, addicted to the gratification of desire, they fall downwards into a foul hell.		अनेकचित्तविभ्रान्तामोहजालसमावृताः~।प्रसक्ताःकामभोगेषुपतन्तिनरकेऽशुचौ~॥ १६ ॥	6
-T	अनेकचित्तविभ्रान्ता	अनेक-चित्त-विभ्रान्ताःmany-mind-wandered	अनेक13305चित्त0111विभ्रान्ताः483166
-T	मोहजालसमावृताः	मोह-जाल-समावृताःdelusion-net-covered all over	मोह0618जाल01656समावृताः481575
-T	प्रसक्ताः	प्रसक्ताःhanged on	प्रसक्ताः481450
-T	कामभोगेषु	काम-भोगेषुin desire-enjoyments	काम0112भोगेषु58173
-T	पतन्ति	पतन्तिfall	पतन्ति25692
-T	नरकेऽशुचौ	नरकेin hellअशुचौimpure	नरके22442अशुचौ1091264
-V	bg	16.17		Self-glorifying, stubborn, filled with the pride and intoxication of wealth, they perform lip-sacrifices for ostentation, contrary to scriptural ordinance.		आत्मसंभाविताःस्तब्धाधनमानमदान्विताः~।यजन्तेनामयज्ञैस्तेदम्भेनाविधिपूर्वकम्~॥ १७ ॥	6
-T	आत्मसंभाविताः	आत्म-संभाविताःself-caused to be born	आत्म07संभाविताः481580
-T	स्तब्धा	स्तब्धाःfixed firmly	स्तब्धाः481595
-T	धनमानमदान्विताः	धन-मान-मद-अन्विताःwealth-honour-arrogance-endowed with	धन01194मान0404मद01108अन्विताः28362
-T	यजन्ते	यजन्तेsacrifice	यजन्ते25174
-T	नामयज्ञैस्ते	नाम-यज्ञैःwith characteristic mark-sacrificesतेthey	नाम01388यज्ञैः7062ते313
-T	दम्भेनाविधिपूर्वकम्	दम्भेनwith hypocrisyअविधि-पूर्वकम्not ordinance-preceded by	दम्भेन44918अ34not15विधि0779पूर्वकम्30545
-V	bg	16.18		Given over to egoism, power, insolence, lust and wrath, these malicious ones hate Me in the bodies of others and in their own.		अहङ्कारंबलंदर्पंकामंक्रोधंचसंश्रिताः~।मामात्मपरदेहेषुप्रद्विषन्तोऽभ्यसूयकाः~॥ १८ ॥	9
-T	अहङ्कारं	अहंकारम्egoism	अहंकारम्9240
-T	बलं	बलम्strength	बलम्11285
-T	दर्पं	दर्पम्pride	दर्पम्9919
-T	कामं	कामम्desire	कामम्992
-T	क्रोधं	क्रोधम्anger	क्रोधम्9243
-T	च	चand	च41
-T	संश्रिताः	संश्रिताःjoined together with	संश्रिताः483301
-T	मामात्मपरदेहेषु	माम्meआत्म-पर-देहेषुin self-supreme-bodies	माम्382आत्म07पर13235देहेषु5865
-T	प्रद्विषन्तोऽभ्यसूयकाः	प्रद्विषन्तःfeeling dislikeअभ्यसूयकाःindignant	प्रद्विषन्तः822922अभ्यसूयकाः282301
-V	bg	16.19		These haters, evil, pitiless, vilest among men in the world, I ever throw down into demoniacal wombs.		तानहंद्विषतःक्रूरान्संसारेषुनराधमान्~।क्षिपाम्यजस्रमशुभानासुरीष्वेवयोनिषु~॥ १९ ॥	6
-T	तानहं	तान्themअहम्I	तान्683अहम्212
-T	द्विषतः	द्विषतःhating	द्विषतः212278
-T	क्रूरान्संसारेषु	क्रूरान्woundedसंसारेषुin worldly existences	क्रूरान्832564संसारेषु58256
-T	नराधमान्	नर-अधमान्man-lowest	नर0591अधमान्83851
-T	क्षिपाम्यजस्रमशुभानासुरीष्वेव	क्षिपामिI castअजस्रम्perpetuallyअशुभान्evilआसुरीषुdemonicएवindeed	क्षिपामि391325अजस्रम्31959अशुभान्83366आसुरीषु227310एव14
-T	योनिषु	योनिषुin wombs	योनिषु117291
-V	bg	16.20		Cast into demoniacal wombs, deluded birth after birth, attaining not to Me, O Kaunteya, they sink into the lowest depths.		आसुरींयोनिमापन्नामूढाजन्मनिजन्मनि~।मामप्राप्यैवकौन्तेयततोयान्त्यधमांगतिम्~॥ २० ॥	10
-T	आसुरीं	आसुरीम्female demon	आसुरीम्362425
-T	योनिमापन्ना	योनिम्wombआपन्नाःcome	योनिम्36291आपन्नाः48877
-T	मूढा	मूढाःdeluded	मूढाः4883
-T	जन्मनि	जन्मनिin birth	जन्मनि2796
-T	जन्मनि	जन्मनिin birth	जन्मनि2796
-T	मामप्राप्यैव	माम्meअप्राप्यnot having attainedएवindeed	माम्382अ34not15प्राप्य1474एव14
-T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेय1690
-T	ततो	ततःthen	ततः346
-T	यान्त्यधमां	यान्तिgoअधमाम्lowest	यान्ति2579अधमाम्79851
-T	गतिम्	गतिम्goal	गतिम्36117
-V	bg	16.21		Triple is the gate of this hell, destructive of the self - lust, wrath, and greed; therefore let man renounce these three.		त्रिविधंनरकस्येदंद्वारंनाशनमात्मनः~।कामःक्रोधस्तथालोभस्तस्मादेतत्त्रयंत्यजेत्~॥ २१ ॥	8
-T	त्रिविधं	त्रिविधम्threefold	त्रिविधम्18206
-T	नरकस्येदं	नरकस्यof hellइदम्this	नरकस्य32442इदम्1728
-T	द्वारं	द्वारम्gate	द्वारम्5440
-T	नाशनमात्मनः	नाशनम्destroyingआत्मनःof self	नाशनम्181391आत्मनः327
-T	कामः	कामःdesire	कामः292
-T	क्रोधस्तथा	क्रोधःangerतथाlikewise	क्रोधः2243तथा325
-T	लोभस्तस्मादेतत्त्रयं	लोभःgreedतस्मात्from thatएतत्thisत्रयम्triad	लोभः2558तस्मात्1623एतत्2422त्रयम्11915
-T	त्यजेत्	त्यजेत्should abandon	त्यजेत्5361
-V	bg	16.22		A man liberated from these three gates of darkness, O son of Kunti, accomplisheth his own welfare, and thus reacheth the highest goal.		एतैर्विमुक्तःकौन्तेयतमोद्वारैस्त्रिभिर्नरः~।आचरत्यात्मनःश्रेयस्ततोयातिपरांगतिम्~॥ २२ ॥	8
-T	एतैर्विमुक्तः	एतैःby theseविमुक्तःliberated	एतैः18922विमुक्तः15292
-T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेय1690
-T	तमोद्वारैस्त्रिभिर्नरः	तमः-द्वारैःwith darkness-gatesत्रिभिःthreeनरःman	तमः0138द्वारैः77440त्रिभिः206321नरः2224
-T	आचरत्यात्मनः	आचरतिperformsआत्मनःof self	आचरति7650आत्मनः327
-T	श्रेयस्ततो	श्रेयःbetterततःthen	श्रेयः11754ततः346
-T	याति	यातिgoes	याति779
-T	परां	पराम्supreme	पराम्7430
-T	गतिम्	गतिम्goal	गतिम्36117
-V	bg	16.23		He who, having cast aside the ordinances of the Scriptures, followeth the promptings of desire, attaineth not to perfection, nor happiness, nor the highest goal.		यःशास्त्रविधिमुत्सृज्यवर्ततेकामकारतः~।नससिद्धिमवाप्नोतिनसुखंनपरांगतिम्~॥ २३ ॥	12
-T	यः	यःwho	यः105
-T	शास्त्रविधिमुत्सृज्य	शास्त्र-विधिम्scripture-ordinanceउत्सृज्यhaving given up	शास्त्र0593विधिम्91003उत्सृज्य14885
-T	वर्तते	वर्ततेabides	वर्तते7140
-T	कामकारतः	कामकारतःfrom act of following one's	कामकारतः351310
-T	न	नnot	न10
-T	स	सhe	स103
-T	सिद्धिमवाप्नोति	सिद्धिम्successअवाप्नोतिattains	सिद्धिम्36108अवाप्नोति7169
-T	न	नnot	न10
-T	सुखं	सुखम्happiness	सुखम्1153
-T	न	नnot	न10
-T	परां	पराम्supreme	पराम्7430
-T	गतिम्	गतिम्goal	गतिम्36117

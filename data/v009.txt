@@ -1,120 +1,0 @@
-V	bg	2.48		Perform action, O Dhananjaya, dwelling in union with the divine, renouncing attachments and balanced evenly in success and failure: equilibrium is called yoga.	Dwelling in yoga, union.	योगस्थःकुरुकर्माणिसङ्गंत्यक्त्वाधनञ्जय~।सिद्ध्यसिद्ध्योःसमोभूत्वासमत्वंयोगउच्यते~॥ ४८ ॥	12
-T	योगस्थः	योग-स्थःyoga-abiding	योग070स्थः6104
-T	कुरु	कुरुdo!	कुरु2613
-T	कर्माणि	कर्माणिactions	कर्माणि558
-T	सङ्गं	सङ्गम्attachment	सङ्गम्9147
-T	त्यक्त्वा	त्यक्त्वाhaving abandoned	त्यक्त्वा1461
-T	धनञ्जय	धनंजयO Dhananjaya	धनंजय16304
-T	सिद्ध्यसिद्ध्योः	सिद्धि-असिद्ध्योःin success-failures	सिद्धि01068असिद्ध्योः172870
-T	समो	समःequal	समः10113
-T	भूत्वा	भूत्वाhaving been	भूत्वा1420
-T	समत्वं	सम-त्वम्equalness	सम13123त्वम्538
-T	योग	योगःyoga	योगः236
-T	उच्यते	उच्यतेis said	उच्यते3711
-V	bg	2.49		Far lower than the Yoga of Discrimination is action, O Dhananjaya. Take thou refuge in the Pure Reason; pitiable are they who work for fruit.	Union with Buddhi, the innermost sheath (or vehicle) of Atma.Buddhi.	दूरेणह्यवरंकर्मबुद्धियोगाद्धनञ्जय~।बुद्धौशरणमन्विच्छकृपणाःफलहेतवः~॥ ४९ ॥	8
-T	दूरेण	दूरेणdistant	दूरेण962714
-T	ह्यवरं	हिforअवरम्below	हि121अवरम्182325
-T	कर्म	कर्मaction	कर्म58
-T	बुद्धियोगाद्धनञ्जय	बुद्धि-योगात्from intellect-yogaधनंजयO Dhananjaya	बुद्धि0165योगात्3536धनंजय16304
-T	बुद्धौ	बुद्धौin intellect	बुद्धौ6642
-T	शरणमन्विच्छ	शरणम्refugeअन्विच्छseek!	शरणम्11750अन्विच्छ262255
-T	कृपणाः	कृपणाःpitiable	कृपणाः282556
-T	फलहेतवः	फल-हेतवःfruit-causes	फल0132हेतवः20215
-V	bg	2.50		United to the Pure Reason one abandoneth here both good and evil deeds; therefore cleave thou to yoga; yoga is skill in action.	Buddhi.	बुद्धियुक्तोजहातीहउभेसुकृतदुष्कृते~।तस्माद्योगाययुज्यस्वयोगःकर्मसुकौशलम्~॥ ५० ॥	9
-T	बुद्धियुक्तो	बुद्धि-युक्तःintellect-harmonized	बुद्धि0165युक्तः1537
-T	जहातीह	जहातिcasts offइहhere	जहाति7129इह369
-T	उभे	उभेboth	उभे187659
-T	सुकृतदुष्कृते	सुकृत-दुष्कृतेgood deed-evil deeds	सुकृत01637दुष्कृते1522710
-T	तस्माद्योगाय	तस्मात्thereforeयोगायfor yoga	तस्मात्377योगाय8936
-T	युज्यस्व	युज्यस्वlet it be harmonized	युज्यस्व21937
-T	योगः	योगःyoga	योगः236
-T	कर्मसु	कर्मसुin actions	कर्मसु678
-T	कौशलम्	कौशलम्well-being	कौशलम्51319
-V	bg	2.51		The Sages, united to the Pure Reason, renounce the fruit which action yieldeth, and, liberated from the bonds of birth, they go to the blissful seat.	Buddhi.	कर्मजंबुद्धियुक्ताहिफलंत्यक्त्वामनीषिणः~।जन्मबन्धविनिर्मुक्ताःपदंगच्छन्त्यनामयम्~॥ ५१ ॥	9
-T	कर्मजं	कर्म-जम्action-born	कर्म08जम्3095
-T	बुद्धियुक्ता	बुद्धि-युक्ताःintellect-harmonized	बुद्धि0165युक्ताः4837
-T	हि	हिfor	हि121
-T	फलं	फलम्fruit	फलम्1182
-T	त्यक्त्वा	त्यक्त्वाhaving abandoned	त्यक्त्वा1461
-T	मनीषिणः	मनीषिणःwise	मनीषिणः28974
-T	जन्मबन्धविनिर्मुक्ताः	जन्म-बन्ध-विनिर्मुक्ताःbirth-bondage-abandoned	जन्म096बन्ध0395विनिर्मुक्ताः481513
-T	पदं	पदम्abode	पदम्11210
-T	गच्छन्त्यनामयम्	गच्छन्तिgoअनामयम्healthy	गच्छन्ति2541अनामयम्301228
-V	bg	2.52		When thy mind shall escape from this tangle of delusion, then thou shalt rise to indifference as to what has been heard and shall be heard.	Buddhi.	यदातेमोहकलिलंबुद्धिर्व्यतितरिष्यति~।तदागन्तासिनिर्वेदंश्रोतव्यस्यश्रुतस्यच~॥ ५२ ॥	10
-T	यदा	यदाwhen	यदा486
-T	ते	तेyour	ते239
-T	मोहकलिलं	मोह-कलिलम्delusion-large heap	मोह0618कलिलम्112523
-T	बुद्धिर्व्यतितरिष्यति	बुद्धिःintellectव्यतितरिष्यतिwill pass completely across	बुद्धिः1242व्यतितरिष्यति1033212
-T	तदा	तदाthen	तदा385
-T	गन्तासि	गन्तासिyou will go	गन्तासि6441
-T	निर्वेदं	निर्वेदम्despair	निर्वेदम्9943
-T	श्रोतव्यस्य	श्रोतव्यस्यto be heard	श्रोतव्यस्य19955
-T	श्रुतस्य	श्रुतस्यheard	श्रुतस्य18055
-T	च	चand	च41
-V	bg	2.53		When thy mind, bewildered by the Scriptures, shall stand immovable, fixed in contemplation, then shalt thou attain unto yoga.	Buddhi.Sruti.To union with Atma, the Self; yoga implies harmony with the divine will. The word translated contemplation is, as before, Samâdhi.	श्रुतिविप्रतिपन्नातेयदास्थास्यतिनिश्चला~।समाधावचलाबुद्धिस्तदायोगमवाप्स्यसि~॥ ५३ ॥	8
-T	श्रुतिविप्रतिपन्ना	श्रुति-विप्रतिपन्नाhearing-gone in different	श्रुति01106विप्रतिपन्ना853162
-T	ते	तेyour	ते239
-T	यदा	यदाwhen	यदा486
-T	स्थास्यति	स्थास्यतिwill stand	स्थास्यति10339
-T	निश्चला	निश्चलाmotionless	निश्चला561412
-T	समाधावचला	समाधौin samadhiअचलाunmoving	समाधौ22148अचला56421
-T	बुद्धिस्तदा	बुद्धिःintellectतदाthen	बुद्धिः1242तदा385
-T	योगमवाप्स्यसि	योगम्yogaअवाप्स्यसिyou will attain	योगम्936अवाप्स्यसि64169
-V	bg	2.54	Arjuna said:	What the mark, of him who is stable of mind, steadfast in contemplation, O Keshava? How doth the stable-minded talk, how doth he sit, how walk?	Prajnâ.Dhî.	अर्जुनउवाच~।स्थितप्रज्ञस्यकाभाषासमाधिस्थस्यकेशव~।स्थितधीःकिंप्रभाषेतकिमासीतव्रजेतकिम्~॥ ५४ ॥	13
-T	अर्जुन	अर्जुनःArjuna	अर्जुनः2Arjuna87
-T	उवाच	उवाचsaid	उवाच4111
-T	स्थितप्रज्ञस्य	स्थित-प्रज्ञस्यof stood-wisdom	स्थित1939प्रज्ञस्य32700
-T	का	काwho	का6327
-T	भाषा	भाषाspeech	भाषा122028
-T	समाधिस्थस्य	समाधि-स्थस्यsamadhi-abiding	समाधि0407स्थस्य49104
-T	केशव	केशवO Keshava	केशव16402
-T	स्थितधीः	स्थित-धीःstood-thought	स्थित1939धीः2279
-T	किं	किम्what	किम्2427
-T	प्रभाषेत	प्रभाषेतshould speak	प्रभाषेत532927
-T	किमासीत	किम्whatआसीतshould sit	किम्3361आसीत53125
-T	व्रजेत	व्रजेतshould go	व्रजेत53386
-T	किम्	किम्what	किम्3361
-V	bg	2.55	The Blessed Lord said:	When a man abandoneth, O Pârtha, all the desires of the heart, and is satisfied in the Self by the Self, then is he called stable in mind.	Manah.Prajnâ.	श्रीभगवानुवाच~।प्रजहातियदाकामान्सर्वान्पार्थमनोगतान्~।आत्मन्येवात्मनातुष्टःस्थितप्रज्ञस्तदोच्यते~॥ ५५ ॥	8
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री073भगवान्267उवाच4111
-T	प्रजहाति	प्रजहातिcasts off	प्रजहाति7963
-T	यदा	यदाwhen	यदा486
-T	कामान्सर्वान्पार्थ	कामान्desiresसर्वान्allपार्थO son of Pritha	कामान्4292सर्वान्6824पार्थ1652
-T	मनोगतान्	मनः-गतान्mind-gone	मनः032गतान्26641
-T	आत्मन्येवात्मना	आत्मनिin selfएवindeedआत्मनाwith self	आत्मनि227एव14आत्मना447
-T	तुष्टः	तुष्टःpleased	तुष्टः142678
-T	स्थितप्रज्ञस्तदोच्यते	स्थित-प्रज्ञःstood-wisdomतदाthenउच्यतेis said	स्थित1939प्रज्ञः2700तदा385उच्यते3711
-V	bg	2.56		He whose mind is free from anxiety amid pains, indifferent amid pleasures, loosed frompassion, fear and anger, is called a sage of stable mind.	Prajnâ.A Muni, i.e., a saint or ascetic: in its original meaning, one who observed the vow of silence.Dhî.	दुःखेष्वनुद्विग्नमनाःसुखेषुविगतस्पृहः~।वीतरागभयक्रोधःस्थितधीर्मुनिरुच्यते~॥ ५६ ॥	5
-T	दुःखेष्वनुद्विग्नमनाः	दुःखेषुin painsअनुद्विग्न-मनाःfree from apprehension-mind	दुःखेषु6797अनुद्विग्न81821मनाः232
-T	सुखेषु	सुखेषुin happiness	सुखेषु6753
-T	विगतस्पृहः	विगत-स्पृहःgone away-longing	विगत19339स्पृहः21040
-T	वीतरागभयक्रोधः	वीत-राग-भय-क्रोधःpassed-passion-fear-anger	वीत19340राग0201भय0398क्रोधः2243
-T	स्थितधीर्मुनिरुच्यते	स्थित-धीःstood-thoughtमुनिःsageउच्यतेis said	स्थित1939धीः2279मुनिः2228उच्यते3711
-V	bg	2.57		He who on every side is without attachments, whatever hap of fair and foul, who neither likes nor dislikes, of such a one the understanding is well poised.	Prajnâ.	यःसर्वत्रानभिस्नेहस्तत्तत्प्राप्यशुभाशुभम्~।नाभिनन्दतिनद्वेष्टितस्यप्रज्ञाप्रतिष्ठिता~॥ ५७ ॥	9
-T	यः	यःwho	यः105
-T	सर्वत्रानभिस्नेहस्तत्तत्प्राप्य	सर्वत्रeverywhereअनभिस्नेहःwithout affectionतत्thatतत्thatप्राप्यhaving attained	सर्वत्र3105अनभिस्नेहः62199तत्243तत्243प्राप्य1474
-T	शुभाशुभम्	शुभ-अशुभम्auspicious-evil	शुभ8632अशुभम्30366
-T	नाभिनन्दति	नnotअभिनन्दतिpleases	न10अभिनन्दति71244
-T	न	नnot	न10
-T	द्वेष्टि	द्वेष्टिhates	द्वेष्टि7278
-T	तस्य	तस्यhis	तस्य453
-T	प्रज्ञा	प्रज्ञाwisdom	प्रज्ञा12267
-T	प्रतिष्ठिता	प्रतिष्ठिताestablished	प्रतिष्ठिता85547
-V	bg	2.58		When, again, as a tortoise draws in on all sides its limbs, he withdraws his senses from the objects of sense, then is his understanding well poised.	Prajnâ.	यदासंहरतेचायंकूर्मोऽङ्गानीवसर्वशः~।इन्द्रियाणीन्द्रियार्थेभ्यस्तस्यप्रज्ञाप्रतिष्ठिता~॥ ५८ ॥	8
-T	यदा	यदाwhen	यदा486
-T	संहरते	संहरतेbrings	संहरते73319
-T	चायं	चandअयम्this	च41अयम्1016
-T	कूर्मोऽङ्गानीव	कूर्मःtortoiseअङ्गानिlimbs of the bodyइवlike	कूर्मः22549अङ्गानि551214इव147
-T	सर्वशः	सर्वशःwholly	सर्वशः3344
-T	इन्द्रियाणीन्द्रियार्थेभ्यस्तस्य	इन्द्रियाणिsensesइन्द्रिय-अर्थेभ्यःfrom sense-purposesतस्यhis	इन्द्रियाणि5564इन्द्रिय0100अर्थेभ्यः13544तस्य453
-T	प्रज्ञा	प्रज्ञाwisdom	प्रज्ञा12267
-T	प्रतिष्ठिता	प्रतिष्ठिताestablished	प्रतिष्ठिता85547
-V	bg	2.59		The objects of sense, but not the relish for them, turn away from an abstemious dweller in the body; and even relish turneth away from him after the Supreme is seen.	The objects turn away when rejected, but still desire for them remains; even desire is lost when the Supreme is seen.	विषयाविनिवर्तन्तेनिराहारस्यदेहिनः~।रसवर्जंरसोऽप्यस्यपरंदृष्ट्वानिवर्तते~॥ ५९ ॥	9
-T	विषया	विषयाःsense-objects	विषयाः20146
-T	विनिवर्तन्ते	विनिवर्तन्तेturn back	विनिवर्तन्ते251514
-T	निराहारस्य	निराहारस्यhaving no food	निराहारस्य492775
-T	देहिनः	देहिनःof embodied one	देहिनः32222
-T	रसवर्जं	रस-वर्जम्taste-with the exception of	रस0637वर्जम्31608
-T	रसोऽप्यस्य	रसःtasteअपिalsoअस्यof this	रसः2460अपि16अस्य4516
-T	परं	परम्supreme	परम्2430
-T	दृष्ट्वा	दृष्ट्वाhaving seen	दृष्ट्वा1418
-T	निवर्तते	निवर्ततेturns back	निवर्तते7328

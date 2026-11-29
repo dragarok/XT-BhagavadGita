@@ -1,118 +1,0 @@
-V	bg	14.22	The Blessed Lord said:	He, O Pândava, who hateth not radiance, nor outgoing energy, nor even delusion, when present, nor longeth after them, absent;		श्रीभगवानुवाच~।प्रकाशंचप्रवृत्तिंचमोहमेवचपाण्डव~।नद्वेष्टिसंप्रवृत्तानिननिवृत्तानिकाङ्क्षति~॥ २२ ॥	14
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री073भगवान्267उवाच4111
-T	प्रकाशं	प्रकाशम्light	प्रकाशम्9546
-T	च	चand	च41
-T	प्रवृत्तिं	प्रवृत्तिम्activity	प्रवृत्तिम्36193
-T	च	चand	च41
-T	मोहमेव	मोहम्delusionएवindeed	मोहम्9156एव14
-T	च	चand	च41
-T	पाण्डव	पाण्डवO son of Pandu	पाण्डव16393
-T	न	नnot	न10
-T	द्वेष्टि	द्वेष्टिhates	द्वेष्टि7278
-T	संप्रवृत्तानि	सम्प्रवृत्तानिcome forth	सम्प्रवृत्तानि1563357
-T	न	नnot	न10
-T	निवृत्तानि	निवृत्तानिturned back	निवृत्तानि156328
-T	काङ्क्षति	काङ्क्षतिdesires	काङ्क्षति7367
-V	bg	14.23		He who, seated as a neutral, is unshaken by the qualities; who, saying, "The qualities revolve," standeth apart immovable.	Gunas.Gunas.	उदासीनवदासीनोगुणैर्योनविचाल्यते~।गुणावर्तन्तइत्येवयोऽवतिष्ठतिनेङ्गते~॥ २३ ॥	9
-T	उदासीनवदासीनो	उदासीन-वत्neutral-likeआसीनःsat	उदासीन01063वत्372आसीनः15125
-T	गुणैर्यो	गुणैःwith qualitiesयःwho	गुणैः70102यः105
-T	न	नnot	न10
-T	विचाल्यते	विचाल्यतेis unsettled	विचाल्यते371002
-T	गुणा	गुणाःqualities	गुणाः20102
-T	वर्तन्त	वर्तन्तेabide	वर्तन्ते25140
-T	इत्येव	इतिthusएवindeed	इति117एव14
-T	योऽवतिष्ठति	यःwhoअवतिष्ठतिis situated	यः105अवतिष्ठति7153
-T	नेङ्गते	नnotइङ्गतेtravels	न10इङ्गते7travel1284
-V	bg	14.24		Balanced in pleasure and pain, self-reliant, to whom a lump of earth, a rock and gold are alike, the same to loved and unloved, firm, the same in censure and in praise,		समदुःखसुखःस्वस्थःसमलोष्टाश्मकाञ्चनः~।तुल्यप्रियाप्रियोधीरस्तुल्यनिन्दात्मसंस्तुतिः~॥ २४ ॥	5
-T	समदुःखसुखः	सम-दुःख-सुखःequal-pain-happiness	सम13123दुःख0101सुखः253
-T	स्वस्थः	स्वस्थःself-abiding	स्वस्थः6476
-T	समलोष्टाश्मकाञ्चनः	सम-लोष्ट-अश्म-काञ्चनःequal-lump of earth-stone-gold	सम13123लोष्ट0777अश्म0866काञ्चनः2895
-T	तुल्यप्रियाप्रियो	तुल्य-प्रिय-अप्रियःequal-dear-disagreeable	तुल्य8608प्रिय8598अप्रियः61243
-T	धीरस्तुल्यनिन्दात्मसंस्तुतिः	धीरःwiseतुल्य-निन्दा-आत्म-संस्तुतिःequal-blame-self-praise	धीरः666तुल्य8608निन्दा01079आत्म07संस्तुतिः23310
-V	bg	14.25		The same in honour and ignominy, the same to friend and foe, abandoning all undertakings - he is said to have crossed over the qualities.	Gunas.	मानापमानयोस्तुल्यस्तुल्योमित्रारिपक्षयोः~।सर्वारंभपरित्यागीगुणातीतःसउच्यते~॥ २५ ॥	6
-T	मानापमानयोस्तुल्यस्तुल्यो	मान-अवमानयोःin honour-dishonoursतुल्यःequalतुल्यःequal	मान0404अवमानयोः139865तुल्यः6913तुल्यः6913
-T	मित्रारिपक्षयोः	मित्र-अरि-पक्षयोःin friend-foe-wings	मित्र0589अरि0786पक्षयोः1392823
-T	सर्वारंभपरित्यागी	सर्व-आरम्भ-परित्यागीall-undertaking-relinquisher	सर्व1319आरम्भ01200परित्यागी6948
-T	गुणातीतः	गुण-अतीतःquality-transcended	गुण0109अतीतः15422
-T	स	सःhe	सः103
-T	उच्यते	उच्यतेis said	उच्यते3711
-V	bg	14.26		And he who serveth Me exclusively by the Yoga of devotion, he, crossing beyond the qualities, he is fit to become the Eternal.	Gunas.	मांचयोऽव्यभिचारेणभक्तियोगेनसेवते~।सगुणान्समतीत्यैतान्ब्रह्मभूयायकल्पते~॥ २६ ॥	9
-T	मां	माम्me	माम्382
-T	च	चand	च41
-T	योऽव्यभिचारेण	यःwhoअव्यभिचारेणwith non-failure	यः105अव्यभिचारेण442337
-T	भक्तियोगेन	भक्ति-योगेनwith devotion-yoga	भक्ति01093योगेन4436
-T	सेवते	सेवतेserves	सेवते71037
-T	स	सhe	स103
-T	गुणान्समतीत्यैतान्	गुणान्qualitiesसमतीत्यhaving goneएतान्theseब्रह्म-भूयायfor Brahman-more	गुणान्42102समतीत्य141570एतान्6822ब्रह्म033भूयाय122970
-T	ब्रह्मभूयाय	ब्रह्म-भूयायfor Brahman-more	ब्रह्म033भूयाय122970
-T	कल्पते	कल्पतेis fitting	कल्पते7430
-V	bg	14.27		For I am the abode of the Eternal, and of the indestructible nectar of immortality, of immemorial righteousness, and of unending bliss.	Dharma.	ब्रह्मणोहिप्रतिष्ठाऽहममृतस्याव्ययस्यच~।शाश्वतस्यचधर्मस्यसुखस्यैकान्तिकस्यच~॥ २७ ॥	9
-T	ब्रह्मणो	ब्रह्मणःof Brahman	ब्रह्मणः6033
-T	हि	हिfor	हि121
-T	प्रतिष्ठाऽहममृतस्याव्ययस्य	प्रतिष्ठाbe establishedअहम्Iअमृतस्यimmortalअव्ययस्यimperishable	प्रतिष्ठा121171अहम्212अमृतस्य1282304अव्ययस्य12894
-T	च	चand	च41
-T	शाश्वतस्य	शाश्वतस्यeverlasting	शाश्वतस्य49342
-T	च	चand	च41
-T	धर्मस्य	धर्मस्यof dharma	धर्मस्य32107
-T	सुखस्यैकान्तिकस्य	सुखस्यof happinessऐकान्तिकस्यabsolute	सुखस्य6053ऐकान्तिकस्य1282503
-T	च	चand	च41
-V	bg	15.1	The Blessed Lord said:	With roots above, branches below, the Asvattha is said to be indestructible; the leaves of it are hymns; he who knoweth it is a Veda-knower.		श्रीभगवानुवाच~।ऊर्ध्वमूलमधःशाखमश्वत्थंप्राहुरव्ययम्~।छन्दांसियस्यपर्णानियस्तंवेदसवेदवित्~॥ १ ॥	10
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री0mister73भगवान्2Krishna67उवाच41say11
-T	ऊर्ध्वमूलमधःशाखमश्वत्थं	ऊर्ध्व-मूलम्upward-rootअधःbelowशाखम्branchअश्वत्थम्fig tree	ऊर्ध्व8upward1989मूलम्9root381अधः3down642शाखम्9branch1546अश्वत्थम्9pipal867
-T	प्राहुरव्ययम्	प्राहुःcalledअव्ययम्imperishable	प्राहुः87call453अव्ययम्33imperishable94
-T	छन्दांसि	छन्दांसिhymns	छन्दांसि50Veda907
-T	यस्य	यस्यwhose	यस्य45which5
-T	पर्णानि	पर्णानिleafs	पर्णानि50leaf2848
-T	यस्तं	यःwhoतम्him	यः105तम्46this3
-T	वेद	वेदknew	वेद41know26
-T	स	सhe	स10this3
-T	वेदवित्	वेद-वित्Veda-know	वेद0Veda489वित्6conversant(p)176
-V	bg	15.2		Downwards and upwards spread the branches of it, nourished by the qualities; the objects of the senses its buds; and its roots growdownwards, the bonds of action in the world of men.	Gunas.	अधश्चोर्ध्वंप्रसृतास्तस्यशाखाःगुणप्रवृद्धाविषयप्रवालाः~।अधश्चमूलान्यनुसन्ततानिकर्मानुबन्धीनिमनुष्यलोके~॥ २ ॥	9
-T	अधश्चोर्ध्वं	अधःbelowचandऊर्ध्वम्upward	अधः3down642च4and1ऊर्ध्वम्3up810
-T	प्रसृतास्तस्य	प्रसृताःspreadतस्यhis	प्रसृताः140spread1451तस्य45this3
-T	शाखाः	शाखाःbranches	शाखाः69branch1546
-T	गुणप्रवृद्धा	गुण-प्रवृद्धाःquality-grown	गुण0guna109प्रवृद्धाः140increase962
-T	विषयप्रवालाः	विषय-प्रवालाःsense-object-branchlets	विषय0object of sense142प्रवालाः69branchlet2935
-T	अधश्च	अधःbelowचand	अधः3down642च4and1
-T	मूलान्यनुसन्ततानि	मूलानिrootsअनुसंततानिextended	मूलानि50root381अनुसंततानि132extend2246
-T	कर्मानुबन्धीनि	कर्म-अनुबन्धीनिaction-connected	कर्म0action8अनुबन्धीनि115connected2231
-T	मनुष्यलोके	मनुष्य-लोकेin human-world	मनुष्य0man1651लोके22world51
-V	bg	15.3		Nor here may be acquired knowledge of its form, nor its end, nor its origin, nor its rooting-place; this strongly rooted Asvattha having been cut down by the unswerving weapon of non-attachment,		नरूपमस्येहतथोपलभ्यतेनान्तोनचादिर्नचसंप्रतिष्ठा~।अश्वत्थमेनंसुविरूढमूलमसङ्गशस्त्रेणदृढेनछित्त्वा~॥ ३ ॥	12
-T	न	नnot	न1not0
-T	रूपमस्येह	रूपम्formअस्यof thisइहhere	रूपम्5form58अस्य45this16इह3in this world69
-T	तथोपलभ्यते	तथाlikewiseउपलभ्यतेis perceived	तथा3so25उपलभ्यते37perceive2476
-T	नान्तो	नnotअन्तःend	न1not0अन्तः2end133
-T	न	नnot	न1not0
-T	चादिर्न	चandआदिःbeginningनnot	च4and1आदिः2beginning116न1not0
-T	च	चand	च4and1
-T	संप्रतिष्ठा	संप्रतिष्ठाfoundation	संप्रतिष्ठा12foundation3356
-T	अश्वत्थमेनं	अश्वत्थम्fig treeएनम्him	अश्वत्थम्9pipal867एनम्46this91
-T	सुविरूढमूलमसङ्गशस्त्रेण	सुwellविरूढ-मूलम्grown-rootअसङ्ग-शस्त्रेणwith non-attachment-weapon	सु3well130विरूढ19grow3174मूलम्9root381असङ्ग0non-attachment1922शस्त्रेण52knife1545
-T	दृढेन	दृढेनfirm	दृढेन96firm2717
-T	छित्त्वा	छित्त्वाhaving cut	छित्त्वा14cut off276
-V	bg	15.4		That path beyond may be sought, treading which there is no return. I go indeed to that Primal Man, whence the ancient energy forth-streamed.	Purusha.	ततःपदंतत्परिमार्गितव्यम्यस्मिन्गताननिवर्तन्तिभूयः~।तमेवचाद्यंपुरुषंप्रपद्येयतःप्रवृत्तिःप्रसृतापुराणी~॥ ४ ॥	15
-T	ततः	ततःthen	ततः3then46
-T	पदं	पदम्abode	पदम्5location210
-T	तत्परिमार्गितव्यम्	तत्thatपरिमार्गितव्यम्to be searched	तत्17this3परिमार्गितव्यम्59search2843
-T	यस्मिन्गता	यस्मिन्in whichगताःgone	यस्मिन्136which5गताः48go41
-T	न	नnot	न1not0
-T	निवर्तन्ति	निवर्तन्तिturn back	निवर्तन्ति25return328
-T	भूयः	भूयःagain	भूयः3again212
-T	तमेव	तम्himएवindeed	तम्46this3एव1indeed4
-T	चाद्यं	चandआद्यम्primal	च4and1आद्यम्33first511
-T	पुरुषं	पुरुषम्person	पुरुषम्9man81
-T	प्रपद्ये	प्रपद्येI take refuge in	प्रपद्ये39approach378
-T	यतः	यतःwhence	यतः4from which336
-T	प्रवृत्तिः	प्रवृत्तिःactivity	प्रवृत्तिः12activity193
-T	प्रसृता	प्रसृताissued	प्रसृता85issue1451
-T	पुराणी	पुराणीancient	पुराणी56age-old698
-V	bg	15.5		Without pride and delusion, victorious over the vice of attachment, dwelling constantly in the Self, desire pacified, liberated from the pairs of opposites known as pleasure and pain, they tread, undeluded, that indestructible path.		निर्मानमोहाजितसङ्गदोषाःअध्यात्मनित्याविनिवृत्तकामाः~।द्वन्द्वैर्विमुक्ताःसुखदुःखसंज्ञै-र्गच्छन्त्यमूढाःपदमव्ययंतत्~॥ ५ ॥	9
-T	निर्मानमोहा	निर्मान-मोहाःprideless-delusions	निर्मान8prideless2137मोहाः20confusion156
-T	जितसङ्गदोषाः	जित-सङ्ग-दोषाःconquered-attachment-faults	जित19overcome205सङ्ग0attachment413दोषाः20fault438
-T	अध्यात्मनित्या	अध्यात्म-नित्याःinner Self-eternal	अध्यात्म0supreme spirit414नित्याः28devoted(p)326
-T	विनिवृत्तकामाः	विनिवृत्त-कामाःaverted-desires	विनिवृत्त19avert1514कामाः20desire92
-T	द्वन्द्वैर्विमुक्ताः	द्वंद्वैःwith dualitiesविमुक्ताःliberated	द्वंद्वैः77inverse439विमुक्ताः48get rid of292
-T	सुखदुःखसंज्ञै-	सुख-दुःख-संज्ञैःwith happiness-pain-agreements	सुख0150दुःख0101संज्ञैः773280
-T	र्गच्छन्त्यमूढाः	गच्छन्तिgoअमूढाःnot deluded	गच्छन्ति2541अ34not15मूढाः4883
-T	पदमव्ययं	पदम्abodeअव्ययम्imperishable	पदम्11location210अव्ययम्30imperishable94
-T	तत्	तत्that	तत्24that3

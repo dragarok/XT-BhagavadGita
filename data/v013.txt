@@ -1,121 +1,0 @@
-V	bg	3.25		As the ignorant act from attachment to action, O Bhârata, so should the wise act without attachment, desiring the welfare of the world.		सक्ताःकर्मण्यविद्वांसोयथाकुर्वन्तिभारत~।कुर्याद्विद्वांस्तथाऽसक्तश्चिकीर्षुर्लोकसङ्ग्रहम्~॥ २५ ॥	6
-T	सक्ताः	सक्ताःclung	सक्ताः48122
-T	कर्मण्यविद्वांसो	कर्मणिin actionअविद्वांसःnot known	कर्मणि278अ34not15विद्वांसः18226
-T	यथा	यथाas	यथा149
-T	कुर्वन्ति	कुर्वन्तिdo	कुर्वन्ति2513
-T	भारत	भारतO Bharata	भारत1699
-T	कुर्याद्विद्वांस्तथाऽसक्तश्चिकीर्षुर्लोकसङ्ग्रहम्	कुर्यात्should doविद्वान्knownतथाlikewiseअसक्तःnot clungचिकीर्षुःintending to makeलोक-संग्रहम्world-welfare	कुर्यात्5313विद्वान्14226तथा325अ34not15सक्तः15122चिकीर्षुः61345लोक0197संग्रहम्9755
-V	bg	3.26		Let no wise man unsettle the mind of ignorant people attached to action; but acting in harmony with Me let him render all action attractive.		नबुद्धिभेदंजनयेदज्ञानांकर्मसङ्गिनाम्~।जोषयेत्सर्वकर्माणिविद्वान्युक्तःसमाचरन्~॥ २६ ॥	7
-T	न	नnot	न10
-T	बुद्धिभेदं	बुद्धि-भेदम्intellect-distinction	बुद्धि0165भेदम्9335
-T	जनयेदज्ञानां	जनयेत्should generateअज्ञानाम्not knowing	जनयेत्532636अज्ञानाम्752165
-T	कर्मसङ्गिनाम्	कर्म-सङ्गिनाम्action-hanging on	कर्म08सङ्गिनाम्751566
-T	जोषयेत्सर्वकर्माणि	जोषयेत्should loveसर्व-कर्माणिall-actions	जोषयेत्532651सर्व1319कर्माणि558
-T	विद्वान्युक्तः	विद्वान्one who knowsयुक्तःharmonized	विद्वान्61508युक्तः1537
-T	समाचरन्	समाचरन्performing	समाचरन्401033
-V	bg	3.27		All actions are wrought by the qualities of nature only. The self, deluded by egoism, thinketh: "I am the doer."	Gunas.Ahamkâra, the separate "I am."	प्रकृतेःक्रियमाणानिगुणैःकर्माणिसर्वशः~।अहङ्कारविमूढात्माकर्ताऽहमितिमन्यते~॥ २७ ॥	8
-T	प्रकृतेः	प्रकृतेःof nature	प्रकृतेः9378
-T	क्रियमाणानि	क्रियमाणानिbeing done	क्रियमाणानि16613
-T	गुणैः	गुणैःwith qualities	गुणैः70102
-T	कर्माणि	कर्माणिactions	कर्माणि558
-T	सर्वशः	सर्वशःwholly	सर्वशः3344
-T	अहङ्कारविमूढात्मा	अहंकार-विमूढ-आत्माegoism-bewildered-self	अहंकार01085विमूढ19230आत्मा27
-T	कर्ताऽहमिति	कर्ताहम्I will doइतिthus	कर्ताहम्8813इति117
-T	मन्यते	मन्यतेthinks	मन्यते768
-V	bg	3.28		But he, O mighty-armed, who knoweth the essence of the divisions of the qualities and functions, holding that "the qualities move amid the qualities," is not attached.	The Gunas, qualities, as sense-organs move amid the Gunas, qualities, as sense-objects. A suggested reading is "The functions dwell in the propensities." Sankarâchârya says, "of the class of qualities and the class of actions;" or the arrangement, or relations of qualities and actions.	तत्त्ववित्तुमहाबाहोगुणकर्मविभागयोः~।गुणागुणेषुवर्तन्तइतिमत्वानसज्जते~॥ २८ ॥	10
-T	तत्त्ववित्तु	तत्त्व-वित्truth-knowतुbut	तत्त्व0183वित्6176तु123
-T	महाबाहो	महा-बाहोO mighty-armed	महा831बाहो16145
-T	गुणकर्मविभागयोः	गुण-कर्म-विभागयोःof quality-action-distributions	गुण0109कर्म08विभागयोः1131517
-T	गुणा	गुणाःqualities	गुणाः20102
-T	गुणेषु	गुणेषुin qualities	गुणेषु58102
-T	वर्तन्त	वर्तन्तेabide	वर्तन्ते25140
-T	इति	इतिthus	इति117
-T	मत्वा	मत्वाhaving thought	मत्वा1468
-T	न	नnot	न10
-T	सज्जते	सज्जतेclings	सज्जते7122
-V	bg	3.29		Those deluded by the qualities of nature are attached to the functions of the qualities. The man of perfect knowledge should not unsettle the foolish whose knowledge is imperfect.		प्रकृतेर्गुणसम्मूढाःसज्जन्तेगुणकर्मसु~।तानकृत्स्नविदोमन्दान्कृत्स्नविन्नविचालयेत्~॥ २९ ॥	6
-T	प्रकृतेर्गुणसम्मूढाः	प्रकृतेःof natureगुण-संमूढाःquality-become quite stupefied	प्रकृतेः9378गुण0109संमूढाः481581
-T	सज्जन्ते	सज्जन्तेcling	सज्जन्ते25122
-T	गुणकर्मसु	गुण-कर्मसुin quality-actions	गुण0109कर्मसु678
-T	तानकृत्स्नविदो	तान्themअकृत्स्न-विदःincomplete-know	तान्683अकृत्स्न81856विदः83176
-T	मन्दान्कृत्स्नविन्न	मन्दान्slowकृत्स्न-वित्whole-knowनnot	मन्दान्83976कृत्स्न8785वित्6176न10
-T	विचालयेत्	विचालयेत्should unsettle	विचालयेत्531002
-V	bg	3.30		Surrendering all actions to Me, with thy thoughts resting on the supreme Self, from hope and egoism freed, and of mental fever cured, engage in battle.		मयिसर्वाणिकर्माणिसंन्यस्याऽध्यात्मचेतसा~।निराशीर्निर्ममोभूत्वायुध्यस्वविगतज्वरः~॥ ३० ॥	8
-T	मयि	मयिin me	मयि612
-T	सर्वाणि	सर्वाणिall	सर्वाणि9524
-T	कर्माणि	कर्माणिactions	कर्माणि558
-T	संन्यस्याऽध्यात्मचेतसा	संन्यस्यhaving renouncedअध्यात्म-चेतसाwith inner Self-mind	संन्यस्य14566अध्यात्म0414चेतसा52136
-T	निराशीर्निर्ममो	निराशीःdesirelessनिर्ममःunpossessive	निराशीः6940निर्ममः6327
-T	भूत्वा	भूत्वाhaving been	भूत्वा1420
-T	युध्यस्व	युध्यस्वfight!	युध्यस्व26fight337
-T	विगतज्वरः	विगत-ज्वरःgone away-fever	विगत19339ज्वरः22654
-V	bg	3.31		Who abide ever in this teaching of Mine full of faith and free from caviling, they too are released from actions.		येमेमतमिदंनित्यमनुतिष्ठन्तिमानवाः~।श्रद्धावन्तोऽनसूयन्तोमुच्यन्तेतेऽपिकर्मभिः~॥ ३१ ॥	9
-T	ये	येwho	ये315
-T	मे	मेmy	मे232
-T	मतमिदं	मतम्opinionइदम्this	मतम्11718इदम्2428
-T	नित्यमनुतिष्ठन्ति	नित्यम्alwaysअनुतिष्ठन्तिfollow	नित्यम्3110अनुतिष्ठन्ति25502
-T	मानवाः	मानवाःmen	मानवाः20719
-T	श्रद्धावन्तोऽनसूयन्तो	श्रद्धावन्तःfull of faithअनसूयन्तःnot spiteful	श्रद्धावन्तः28753अनसूयन्तः282205
-T	मुच्यन्ते	मुच्यन्तेare freed	मुच्यन्ते14745
-T	तेऽपि	तेtheyअपिalso	ते313अपि16
-T	कर्मभिः	कर्मभिःwith actions	कर्मभिः778
-V	bg	3.32		Who carp at My teaching and act not thereon, senseless, deluded in all knowledge, know thou these mindless ones as fated to be destroyed.		येत्वेतदभ्यसूयन्तोनानुतिष्ठन्तिमेमतम्~।सर्वज्ञानविमूढांस्तान्विद्धिनष्टानचेतसः~॥ ३२ ॥	7
-T	ये	येwho	ये315
-T	त्वेतदभ्यसूयन्तो	तुbutएतत्thisअभ्यसूयन्तःshowing indignation	तु123एतत्2422अभ्यसूयन्तः821249
-T	नानुतिष्ठन्ति	नnotअनुतिष्ठन्तिfollow	न10अनुतिष्ठन्ति25502
-T	मे	मेmy	मे232
-T	मतम्	मतम्opinion	मतम्11718
-T	सर्वज्ञानविमूढांस्तान्विद्धि	सर्व-ज्ञान-विमूढान्all-knowledge-bewilderedतान्themविद्धिknow!	सर्व1319ज्ञान056विमूढान्107230तान्683विद्धि2626
-T	नष्टानचेतसः	नष्टान्perishedअचेतसःsenseless	नष्टान्107280अचेतसः83850
-V	bg	3.33		Even the man of knowledge behaves in conformity with his own nature; beings follow nature; what shall restraint avail?		सदृशंचेष्टतेस्वस्याःप्रकृतेर्ज्ञानवानपि~।प्रकृतिंयान्तिभूतानिनिग्रहःकिंकरिष्यति~॥ ३३ ॥	10
-T	सदृशं	सदृशम्like	सदृशम्30757
-T	चेष्टते	चेष्टतेmoves the limbs	चेष्टते7676
-T	स्वस्याः	स्वस्याःown	स्वस्याः194257
-T	प्रकृतेर्ज्ञानवानपि	प्रकृतेःof natureज्ञानवान्wiseअपिalso	प्रकृतेः9378ज्ञानवान्6677अपि16
-T	प्रकृतिं	प्रकृतिम्nature	प्रकृतिम्3678
-T	यान्ति	यान्तिgo	यान्ति2579
-T	भूतानि	भूतानिbeings	भूतानि5035
-T	निग्रहः	निग्रहःkeeping down	निग्रहः21395
-T	किं	किम्what	किम्2427
-T	करिष्यति	करिष्यतिwill do	करिष्यति10313
-V	bg	3.34		Affection and aversion for the objects of sense abide in the senses; let none come under the dominion of these two; they are obstructors of the path.		इन्द्रियस्येन्द्रियस्यार्थेरागद्वेषौव्यवस्थितौ~।तयोर्नवशमागच्छेत्तौह्यस्यपरिपन्थिनौ~॥ ३४ ॥	7
-T	इन्द्रियस्येन्द्रियस्यार्थे	इन्द्रियस्यof senseइन्द्रियस्यof senseअर्थेin purpose	इन्द्रियस्य6064इन्द्रियस्य6064अर्थे2244
-T	रागद्वेषौ	राग-द्वेषौpassion-hatreds	राग0passion201द्वेषौ94hate323
-T	व्यवस्थितौ	व्यवस्थितौgone apart	व्यवस्थितौ155747
-T	तयोर्न	तयोःtheirनnot	तयोः1863न10
-T	वशमागच्छेत्तौ	वशम्controlआगच्छेत्should comeतौthey	वशम्9730आगच्छेत्53424तौ1613
-T	ह्यस्य	हिforअस्यof this	हि1because21अस्य45this16
-T	परिपन्थिनौ	परिपन्थिनौstanding in the way	परिपन्थिनौ1702840
-V	bg	3.35		Better one's own duty, though destitute of merit, than the duty of another, well discharged. Better death in the discharge of one's own duty; the duty of another is full of danger.	Dharma.Dharma.Dharma.Dharma.	श्रेयान्स्वधर्मोविगुणःपरधर्मात्स्वनुष्ठितात्~।स्वधर्मेनिधनंश्रेयःपरधर्मोभयावहः~॥ ३५ ॥	8
-T	श्रेयान्स्वधर्मो	श्रेयान्betterस्वधर्मःown dharma	श्रेयान्6255स्वधर्मः2582
-T	विगुणः	विगुणःwithout a string	विगुणः61503
-T	परधर्मात्स्वनुष्ठितात्	पर-धर्मात्from supreme-dharmaसुwellअनुष्ठितात्followed	पर13235धर्मात्35107सु3130अनुष्ठितात्209502
-T	स्वधर्मे	स्वधर्मेin own dharma	स्वधर्मे22582
-T	निधनं	निधनम्settling down	निधनम्51398
-T	श्रेयः	श्रेयःbetter	श्रेयः18255
-T	परधर्मो	पर-धर्मःsupreme-dharma	पर13235धर्मः2107
-T	भयावहः	भय-आवहःfear-bringing	भय0398आवहः62414
-V	bg	3.36	Arjuna said:	But dragged on by what does a man commitsin, reluctantly indeed, O Varshneya, as it were by force constrained?		अर्जुनउवाच~।अथकेनप्रयुक्तोऽयंपापंचरतिपूरुषः~।अनिच्छन्नपिवार्ष्णेयबलादिवनियोजितः~॥ ३६ ॥	12
-T	अर्जुन	अर्जुनःArjuna	अर्जुनः2Arjuna87
-T	उवाच	उवाचsaid	उवाच4111
-T	अथ	अथnow	अथ3131
-T	केन	केनby whom	केन7827
-T	प्रयुक्तोऽयं	प्रयुक्तःyokedअयम्this	प्रयुक्तः151445अयम्1016
-T	पापं	पापम्sin	पापम्11192
-T	चरति	चरतिmoves	चरति7204
-T	पूरुषः	पूरुषः?	पूरुषः21432
-T	अनिच्छन्नपि	अनिच्छन्not desiringअपिalso	अन्34not15इच्छन्4088अपि16
-T	वार्ष्णेय	वार्ष्णेयO Shûsha	वार्ष्णेय161151
-T	बलादिव	बलात्from strengthइवlike	बलात्43285इव147
-T	नियोजितः	नियोजितःput	नियोजितः151400
-V	bg	3.37	The Blessed Lord said:	It is desire, it is wrath, begotten by the quality of motion; all-consuming, all-polluting, know thou this as our foe here on earth.	Rajah.	श्रीभगवानुवाच~।कामएषक्रोधएषरजोगुणसमुद्भवः~।महाशनोमहापाप्माविद्ध्येनमिहवैरिणम्~॥ ३७ ॥	10
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री073भगवान्267उवाच4111
-T	काम	कामःdesire	कामः292
-T	एष	एषthis	एष1022
-T	क्रोध	क्रोधःanger	क्रोधः2243
-T	एष	एषthis	एष1022
-T	रजोगुणसमुद्भवः	रजः-गुण-समुद्भवःpassion-quality-arising	रजः0175गुण0109समुद्भवः2571
-T	महाशनो	महा-अशनःgreat-eating	महा831अशनः22341
-T	महापाप्मा	महा-पाप्माgreat-evil	महा831पाप्मा22863
-T	विद्ध्येनमिह	विद्धिknow!एनम्himइहhere	विद्धि2626एनम्4691इह369
-T	वैरिणम्	वैरिणम्hostile	वैरिणम्331019

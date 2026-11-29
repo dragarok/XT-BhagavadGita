@@ -1,149 +1,0 @@
-V	av	18.21		He who is desireless, self-reliant, independent and free of bonds functions like a dead leaf blown about by the wind of causality.		निर्वासनोनिरालम्बःस्वच्छन्दोमुक्तबन्धनः~।क्षिप्तःसंस्कारवातेनचेष्टतेशुष्कपर्णवत्~॥ २१ ॥	8
-T	निर्वासनो	निर्वासनःfree of desires	निर्वासनः6444
-T	निरालम्बः	निरालम्बःunsupported	निरालम्बः61404
-T	स्वच्छन्दो	स्वच्छन्दःfree	स्वच्छन्दः61599
-T	मुक्तबन्धनः	मुक्त-बन्धनःfree of bondage	मुक्त1945बन्धनः2549
-T	क्षिप्तः	क्षिप्तःthrown	क्षिप्तः151325
-T	संस्कारवातेन	संस्कार-वातेनwith wind of past impressions	संस्कार0491वातेन44732
-T	चेष्टते	चेष्टतेacts	चेष्टते7676
-T	शुष्कपर्णवत्	शुष्क-पर्ण-वत्like a dry leaf	शुष्क8dry1784पर्ण0leaf1661वत्3equally72
-V	av	18.22		There is neither joy nor sorrow for one who has transcended samsara. He lives always with a peaceful mind and as if without a body.		असंसारस्यतुक्वापिनहर्षोनविषादिता~।सशीतलमनानित्यंविदेहइवराजते~॥ २२ ॥	13
-T	असंसारस्य	असंसारस्यfree of samsara	असंसारस्य492356
-T	तु	तुbut	तु123
-T	क्वापि	क्वापिanywhere	क्वापि3791
-T	न	नnot	न10
-T	हर्षो	हर्षःjoy	हर्षः2584
-T	न	नnot	न10
-T	विषादिता	विषादि-ताdejection	विषादि81014ता1275
-T	स	सःhe	सः103
-T	शीतलमना	शीतल-मनाःcool mind	शीतल8800मनाः232
-T	नित्यं	नित्यम्always	नित्यम्3110
-T	विदेह	विदेहःbodiless	विदेहः63146
-T	इव	इवlike	इव147
-T	राजते	राजतेreigns	राजते7726
-V	av	18.23		He whose joy is in himself, and who is peaceful and pure within has no desire for renunciation or sense of loss in anything.		कुत्रापिनजिहासास्तिनाशोवापिनकुत्रचित्~।आत्मारामस्यधीरस्यशीतलाच्छतरात्मनः~॥ २३ ॥	10
-T	कुत्रापि	कुत्रwhereअपिalso	कुत्र3419अपि16
-T	न	नnot	न10
-T	जिहासास्ति	जिहासाwish to give upअस्तिis	जिहासा121769अस्ति712
-T	नाशो	नाशःloss	नाशः2325
-T	वापि	वाorअपिalso	वा414अपि16
-T	न	नnot	न10
-T	कुत्रचित्	कुत्रचित्anywhere	कुत्रचित्31314
-T	आत्मारामस्य	आत्म-आरामस्यof self-delighting	आत्म07आरामस्य32512
-T	धीरस्य	धीरस्यwise	धीरस्य4966
-T	शीतलाच्छतरात्मनः	शीतल-अच्छतर-आत्मनःof cool and clear in self	शीतल8800अच्छतर81981आत्मनः327
-V	av	18.24		For the man with a naturally empty mind, doing just as he pleases, there is no such thing as pride or false humility, as there is for the natural man.		प्रकृत्याशून्यचित्तस्यकुर्वतोऽस्ययदृच्छया~।प्राकृतस्येवधीरस्यनमानोनावमानता~॥ २४ ॥	9
-T	प्रकृत्या	प्रकृत्याwith nature	प्रकृत्या5478
-T	शून्यचित्तस्य	शून्य-चित्तस्यof empty-minded	शून्य8605चित्तस्य3260
-T	कुर्वतोऽस्य	कुर्वतःdoingअस्यof this	कुर्वतः8613अस्य4516
-T	यदृच्छया	यदृच्छयाwith chance	यदृच्छया54724
-T	प्राकृतस्येव	प्राकृतस्यordinaryइवlike	प्राकृतस्य491453इव147
-T	धीरस्य	धीरस्यwise	धीरस्य4966
-T	न	नnot	न10
-T	मानो	मानःhonour	मानः23023
-T	नावमानता	नnotअवमान-ताdishonour	न10अवमान01776ता1275
-V	av	18.25		'This action was done by the body but not by me'. The pure-natured person thinking like this, is not acting even when acting.		कृतंदेहेनकर्मेदंनमयाशुद्धरूपिणा~।इतिचिन्तानुरोधीयःकुर्वन्नपिकरोतिन~॥ २५ ॥	12
-T	कृतं	कृतम्done	कृतम्2913
-T	देहेन	देहेनwith body	देहेन4465
-T	कर्मेदं	कर्मactionइदम्this	कर्म58इदम्1728
-T	न	नnot	न10
-T	मया	मयाby me	मया712
-T	शुद्धरूपिणा	शुद्ध-रूपिणाpure in form	शुद्ध19195रूपिणा105557
-T	इति	इतिthus	इति117
-T	चिन्तानुरोधी	चिन्ता-अनुरोधीfollowing thoughts	चिन्ता0417अनुरोधी62238
-T	यः	यःwho	यः105
-T	कुर्वन्नपि	कुर्वन्doingअपिalso	कुर्वन्4013अपि16
-T	करोति	करोतिdoes	करोति713
-T	न	नnot	न10
-V	av	18.26		He who acts without being able to say why, but not because he is a fool, he is one liberated while still alive, happy and blessed. He thrives even in samsara.		अतद्वादीवकुरुतेनभवेदपिबालिशः~।जीवन्मुक्तःसुखीश्रीमान्संसरन्नपिशोभते~॥ २६ ॥	10
-T	अतद्वादीव	अतद्-वादीnot that-speakerइवlike	अ34not15तत्133वादी23109इव147
-T	कुरुते	कुरुतेdoes	कुरुते7act13
-T	न	नnot	न10
-T	भवेदपि	भवेत्should beअपिalso	भवेत्5320अपि16
-T	बालिशः	बालिशःfool	बालिशः22967
-T	जीवन्मुक्तः	जीवन्मुक्तःliberated while living	जीवन्मुक्तः61352
-T	सुखी	सुखीhappy	सुखी6149
-T	श्रीमान्	श्रीमान्glorious	श्रीमान्61553
-T	संसरन्नपि	संसरन्wanderingअपिalso	संसरन्403307अपि16
-T	शोभते	शोभतेshines	शोभते7468
-V	av	18.27		He who has had enough of endless considerations and has attained to peace, does not think, know, hear or see.		नानाविचारसुश्रान्तोधीरोविश्रान्तिमागतः~।नकल्पतेनजानातिनशृणोतिनपश्यति~॥ २७ ॥	11
-T	नानाविचारसुश्रान्तो	नानाvariousविचार-सुwith much reflectionश्रान्तःtired	नाना3349विचार01130सु3130श्रान्तः153255
-T	धीरो	धीरःwise	धीरः666
-T	विश्रान्तिमागतः	विश्रान्तिम्restआगतःcome	विश्रान्तिम्363184आगतः15424
-T	न	नnot	न10
-T	कल्पते	कल्पतेimagines	कल्पते7430
-T	न	नnot	न10
-T	जानाति	जानातिknows	जानाति734
-T	न	नnot	न10
-T	शृणोति	शृणोतिhears	शृणोति755
-T	न	नnot	न10
-T	पश्यति	पश्यतिsees	पश्यति718
-V	av	18.28		He who is beyond mental stillness and distraction, does not desire either liberation or anything else. Recognising that things are just constructions of the imagination, that great soul lives as God here and now.		असमाधेरविक्षेपान्नमुमुक्षुर्नचेतरः~।निश्चित्यकल्पितंपश्यन्ब्रह्मैवास्तेमहाशयः~॥ २८ ॥	9
-T	असमाधेरविक्षेपान्	असमाधेःfrom no samadhiअविक्षेपात्from non-distraction	असमाधेः352364अविक्षेपात्352332
-T	न	नnot	न10
-T	मुमुक्षुर्न	मुमुक्षुःseeker of liberationनnot	मुमुक्षुः6459न10
-T	चेतरः	चandइतरःother	च41इतरः10515
-T	निश्चित्य	निश्चित्यhaving ascertained	निश्चित्य14246
-T	कल्पितं	कल्पितम्imagined	कल्पितम्81521
-T	पश्यन्	पश्यन्seeing	पश्यन्4018
-T	ब्रह्मैवास्ते	ब्रह्मBrahmanएवindeedआस्तेsits	ब्रह्म1133एव14आस्ते7125
-T	महाशयः	महा-आशयःgreat-souled	महा831आशयः2219
-V	av	18.29		He who feels responsibility within, acts even when not acting, but there is no sense of done or undone for the wise man who is free from the sense of responsibility.		यस्यान्तःस्यादहङ्कारोनकरोतिकरोतिसः~।निरहङ्कारधीरेणनकिंचिदकृतंकृतम्~॥ २९ ॥	10
-T	यस्यान्तः	यस्यwhoseअन्तःend	यस्य455अन्तः2133
-T	स्यादहङ्कारो	स्यात्should beअहंकारःegoism	स्यात्5312अहंकारः2240
-T	न	नnot	न10
-T	करोति	करोतिdoes	करोति713
-T	करोति	करोतिdoes	करोति713
-T	सः	सःhe	सः103
-T	निरहङ्कारधीरेण	निरहंकार-धीरेणthe wise without ego	निरहंकार81823धीरेण10566
-T	न	नnot	न10
-T	किंचिदकृतं	किंचित्someoneअकृतम्undone	किंचित्1757अकृतम्18496
-T	कृतम्	कृतम्done	कृतम्2913
-V	av	18.30		The mind of the liberated man is not upset or pleased. It shines unmoving, desireless, and free from doubt.		नोद्विग्नंनचसंतुष्टमकर्तृस्पन्दवर्जितम्~।निराशंगतसन्देहंचित्तंमुक्तस्यराजते~॥ ३० ॥	10
-T	नोद्विग्नं	नnotउद्विग्नम्agitated	न10उद्विग्नम्29516
-T	न	नnot	न10
-T	च	चand	च41
-T	संतुष्टमकर्तृ	संतुष्टम्contentअकर्तृnot doer	संतुष्टम्29389अ34not15कर्तृ181950
-T	स्पन्दवर्जितम्	स्पन्द-वर्जितम्without movement	स्पन्द02097वर्जितम्29994
-T	निराशं	निराशम्without expectation	निराशम्18939
-T	गतसन्देहं	गत-संदेहम्free of doubt	गत1941संदेहम्51031
-T	चित्तं	चित्तम्mind	चित्तम्560
-T	मुक्तस्य	मुक्तस्यfreed	मुक्तस्य6545
-T	राजते	राजतेreigns	राजते7726
-V	av	18.31		He whose mind does not set out to meditate or act, meditates and acts without an object.		निर्ध्यातुंचेष्टितुंवापियच्चित्तंनप्रवर्तते~।निर्निमित्तमिदंकिंतुनिर्ध्यायतिविचेष्टते~॥ ३१ ॥	12
-T	निर्ध्यातुं	निर्ध्यातुम्to think of	निर्ध्यातुम्571407
-T	चेष्टितुं	चेष्टितुम्to act	चेष्टितुम्57676
-T	वापि	वाorअपिalso	वा414अपि16
-T	यच्	यत्which	यत्4480
-T	चित्तं	चित्तम्mind	चित्तम्560
-T	न	नnot	न10
-T	प्रवर्तते	प्रवर्ततेengages	प्रवर्तते7379
-T	निर्निमित्तमिदं	निर्निमित्तम्without reasonइदम्this	निर्निमित्तम्182787इदम्1728
-T	किं	किम्what	किम्1727
-T	तु	तुbut	तु123
-T	निर्ध्यायति	निर्ध्यायतिthinks of	निर्ध्यायति71407
-T	विचेष्टते	विचेष्टतेacts	विचेष्टते73131
-V	av	18.32		A stupid man is bewildered when he hears the real truth, while even a clever man is humbled by it just like the fool.		तत्त्वंयथार्थमाकर्ण्यमन्दःप्राप्नोतिमूढताम्~।अथवायातिसङ्कोचममूढःकोऽपिमूढवत्~॥ ३२ ॥	10
-T	तत्त्वं	तत्त्वम्truth	तत्त्वम्11144
-T	यथार्थमाकर्ण्य	यथार्थम्trulyआकर्ण्यhaving given ear to	यथार्थम्31717आकर्ण्य142378
-T	मन्दः	मन्दःdull	मन्दः6976
-T	प्राप्नोति	प्राप्नोतिattains	प्राप्नोति774
-T	मूढताम्	मूढ-ताम्deludedness	मूढ1983ताम्36911
-T	अथ	अथnow	अथ3131
-T	वायाति	वाorआयातिcomes	वा414आयाति7308
-T	सङ्कोचममूढः	संकोचम्contractionअमूढःnot the fool	संकोचम्91028अ34not15मूढः1583
-T	कोऽपि	कःwhoअपिalso	कः1027अपि16
-T	मूढवत्	मूढ-वत्like a fool	मूढ1983वत्372
-V	av	18.33		The ignorant make a great effort to practise one-pointedness and the stopping of thought, while the wise see nothing to be done and remain in themselves like those asleep.		एकाग्रतानिरोधोवामूढैरभ्यस्यतेभृशम्~।धीराःकृत्यंनपश्यन्तिसुप्तवत्स्वपदेस्थिताः~॥ ३३ ॥	12
-T	एकाग्रता	एकाग्र-ताone-pointedness	एकाग्र8828ता1275
-T	निरोधो	निरोधःrestraint	निरोधः2374
-T	वा	वाor	वा414
-T	मूढैरभ्यस्यते	मूढैःwith foolsअभ्यस्यतेis practised	मूढैः21083अभ्यस्यते371250
-T	भृशम्	भृशम्very	भृशम्32121
-T	धीराः	धीराःwise	धीराः2866
-T	कृत्यं	कृत्यम्duty	कृत्यम्11667
-T	न	नnot	न10
-T	पश्यन्ति	पश्यन्तिsee	पश्यन्ति2518
-T	सुप्तवत्	सुप्त-वत्like one asleep	सुप्त19583वत्372
-T	स्वपदे	स्व-पदेin own state	स्व843पदे27210
-T	स्थिताः	स्थिताःstood	स्थिताः4839

@@ -1,177 +1,0 @@
-V	av	18.99		He is not pleased when praised nor upset when blamed. He is not afraid of death nor attached to life.		नप्रीयतेवन्द्यमानोनिन्द्यमानोनकुप्यति~।नैवोद्विजतिमरणेजीवनेनाभिनन्दति~॥ ९९ ॥	10
-T	न	नnot	न10
-T	प्रीयते	प्रीयतेis delighted	प्रीयते37712
-T	वन्द्यमानो	वन्द्यमानःbeing praised	वन्द्यमानः403093
-T	निन्द्यमानो	निन्द्यमानःbeing blamed	निन्द्यमानः40537
-T	न	नnot	न10
-T	कुप्यति	कुप्यतिis angry	कुप्यति7524
-T	नैवोद्विजति	नnotएवindeedउद्विजतिis agitated	न10एव14उद्विजति7516
-T	मरणे	मरणेin act of dying	मरणे27977
-T	जीवने	जीवनेin life	जीवने271351
-T	नाभिनन्दति	नnotअभिनन्दतिpleases	न10अभिनन्दति71244
-V	av	18.100		A man at peace does not run off to popular resorts or to the forest. Whatever and wherever, he remains the same.		नधावतिजनाकीर्णंनारण्यमुपशान्तधीः~।यथातथायत्रतत्रसमएवावतिष्ठते~॥ १०० ॥	8
-T	न	नnot	न10
-T	धावति	धावतिruns	धावति71381
-T	जनाकीर्णं	जन-आकीर्णम्crowded	जन0819आकीर्णम्812381
-T	नारण्यमुपशान्तधीः	नnotअरण्यम्forestउपशान्त-धीःcalm in mind	न10अरण्यम्111252उपशान्त19657धीः2279
-T	यथातथा	यथाasतथाlikewise	यथा149तथा325
-T	यत्रतत्र	यत्रwhereतत्रthere	यत्र4151तत्र380
-T	सम	समःsame	समः10113
-T	एवावतिष्ठते	एवindeedअवतिष्ठतेis situated	एव14अवतिष्ठते7153
-V	av	19.1	Janaka:	Using the tweezers of the knowledge of the truth I have managed to extract the painful thorn of endless opinions from the recesses of my heart.		जनकउवाच~।तत्त्वविज्ञानसन्दंशमादायहृदयोदरात्~।नानाविधपरामर्शशल्योद्धारःकृतोमया~॥ १ ॥	7
-T	जनक	जनकःJanaka	जनकः2319
-T	उवाच	उवाचsaid	उवाच4111
-T	तत्त्वविज्ञानसन्दंशमादाय	तत्त्व-विज्ञान-संदंशम्tongs of knowing the truthआदायhaving taken	तत्त्व0183विज्ञान0415संदंशम्9tongs3285आदाय141274
-T	हृदयोदरात्	हृदय-उदरात्from depths of the heart	हृदय0838उदरात्431293
-T	नानाविधपरामर्शशल्योद्धारः	नानाविध-परामर्श-शल्य-उद्धारःpulling out the thorns of all kinds of judgement	नानाविध81942परामर्श02002शल्य01629उद्धारः22457
-T	कृतो	कृतःdone	कृतः1513
-T	मया	मयाby me	मया712
-V	av	19.2		For me, established in my own glory, there is no religion, sensuality, possessions, philosophy, duality or even non-duality.		क्वधर्मःक्वचवाकामःक्वचार्थःक्वविवेकिता~।क्वद्वैतंक्वचवाद्वैतंस्वमहिम्निस्थितस्यमे~॥ २ ॥	18
-T	क्व	क्वwhere	क्व310
-T	धर्मः	धर्मःdharma	धर्मः2107
-T	क्व	क्वwhere	क्व310
-T	च	चand	च41
-T	वा	वाor	वा414
-T	कामः	कामःdesire	कामः292
-T	क्व	क्वwhere	क्व310
-T	चार्थः	चandअर्थःpurpose	च41अर्थः244
-T	क्व	क्वwhere	क्व310
-T	विवेकिता	विवेकि-ताdiscernment	विवेकि8560ता1275
-T	क्व	क्वwhere	क्व310
-T	द्वैतं	द्वैतम्duality	द्वैतम्5926
-T	क्व	क्वwhere	क्व310
-T	च	चand	च41
-T	वाद्वैतं	वाorअद्वैतम्non-dual	वा414अद्वैतम्181217
-T	स्वमहिम्नि	स्व-महिम्निin own-glory	स्व843महिम्नि22380
-T	स्थितस्य	स्थितस्यstood	स्थितस्य6539
-T	मे	ममmy	मम232
-V	av	19.3		For me established in my own glory, there is no past, future or present. There is no space or even eternity.		क्वभूतंक्वभविष्यद्वावर्तमानमपिक्ववा~।क्वदेशःक्वचवानित्यंस्वमहिम्निस्थितस्यमे~॥ ३ ॥	17
-T	क्व	क्वwhere	क्व310
-T	भूतं	भूतम्been	भूतम्2920
-T	क्व	क्वwhere	क्व310
-T	भविष्यद्	भविष्यत्about to be	भविष्यत्23320
-T	वा	वाor	वा414
-T	वर्तमानमपि	वर्तमानम्abidingअपिalso	वर्तमानम्159140अपि16
-T	क्व	क्वwhere	क्व310
-T	वा	वाor	वा414
-T	क्व	क्वwhere	क्व310
-T	देशः	देशःplace	देशः2437
-T	क्व	क्वwhere	क्व310
-T	च	चand	च41
-T	वा	वाor	वा414
-T	नित्यं	नित्यम्eternal	नित्यम्18326
-T	स्वमहिम्नि	स्व-महिम्निin own-glory	स्व843महिम्नि22380
-T	स्थितस्य	स्थितस्यstood	स्थितस्य6539
-T	मे	ममmy	मम232
-V	av	19.4		For me established in my own glory, there is no self or non-self, no good or evil, no thought or even absence of thought.		क्वचात्माक्वचवानात्माक्वशुभंक्वाशुभंयथा~।क्वचिन्ताक्वचवाचिन्तास्वमहिम्निस्थितस्यमे~॥ ४ ॥	17
-T	क्व	क्वwhere	क्व310
-T	चात्मा	चandआत्माself	च41आत्मा27
-T	क्व	क्वwhere	क्व310
-T	च	चand	च41
-T	वानात्मा	वाorअनात्माnot self	वा414अनात्मा21226
-T	क्व	क्वwhere	क्व310
-T	शुभं	शुभम्auspicious	शुभम्181026
-T	क्वाशुभं	क्वwhereअशुभम्evil	क्व310अशुभम्18366
-T	यथा	यथाas	यथा149
-T	क्व	क्वwhere	क्व310
-T	चिन्ता	चिन्ताworry	चिन्ता12417
-T	क्व	क्वwhere	क्व310
-T	च	चand	च41
-T	वाचिन्ता	वाorअचिन्ताthoughtlessness	वा414अचिन्ता122094
-T	स्वमहिम्नि	स्व-महिम्निin own-glory	स्व843महिम्नि22380
-T	स्थितस्य	स्थितस्यstood	स्थितस्य6539
-T	मे	ममmy	मम232
-V	av	19.5		For me established in my own glory, there is no dreaming or deep sleep, no waking nor fourth state beyond them, and certainly no fear.		क्वस्वप्नःक्वसुषुप्तिर्वाक्वचजागरणंतथा~।क्वतुरीयंभयंवापिस्वमहिम्निस्थितस्यमे~॥ ५ ॥	15
-T	क्व	क्वwhere	क्व310
-T	स्वप्नः	स्वप्नःdream	स्वप्नः21042
-T	क्व	क्वwhere	क्व310
-T	सुषुप्तिर्वा	सुषुप्तिःdeep sleepवाor	सुषुप्तिः121591वा414
-T	क्व	क्वwhere	क्व310
-T	च	चand	च41
-T	जागरणं	जागरणम्waking	जागरणम्52642
-T	तथा	तथाlikewise	तथा325
-T	क्व	क्वwhere	क्व310
-T	तुरीयं	तुरीयम्the fourth state	तुरीयम्52666
-T	भयं	भयम्fear	भयम्5286
-T	वापि	वाorअपिalso	वा414अपि16
-T	स्वमहिम्नि	स्व-महिम्निin own-glory	स्व843महिम्नि22380
-T	स्थितस्य	स्थितस्यstood	स्थितस्य21139
-T	मे	ममmy	मम232
-V	av	19.6		For me established in my own glory, there is nothing far away and nothing near, nothing within or without, nothing large and nothing small.		क्वदूरंक्वसमीपंवाबाह्यंक्वाभ्यन्तरंक्ववा~।क्वस्थूलंक्वचवासूक्ष्मंस्वमहिम्निस्थितस्यमे~॥ ६ ॥	18
-T	क्व	क्वwhere	क्व310
-T	दूरं	दूरम्remoteness	दूरम्52715
-T	क्व	क्वwhere	क्व310
-T	समीपं	समीपम्nearness	समीपम्53345
-T	वा	वाor	वा414
-T	बाह्यं	बाह्यम्outer	बाह्यम्18966
-T	क्वाभ्यन्तरं	क्वwhereअभ्यन्तरम्interior	क्व310अभ्यन्तरम्182298
-T	क्व	क्वwhere	क्व310
-T	वा	वाor	वा414
-T	क्व	क्वwhere	क्व310
-T	स्थूलं	स्थूलम्large	स्थूलम्183410
-T	क्व	क्वwhere	क्व310
-T	च	चand	च41
-T	वा	वाor	वा414
-T	सूक्ष्मं	सूक्ष्मम्subtle	सूक्ष्मम्18764
-T	स्वमहिम्नि	स्व-महिम्निin own-glory	स्व843महिम्नि22380
-T	स्थितस्य	स्थितस्यstood	स्थितस्य6539
-T	मे	ममmy	मम232
-V	av	19.7		For me established in my own glory, there is no life or death, no worlds or things of the world, no distraction and no stillness of mind.		क्वमृत्युर्जीवितंवाक्वलोकाःक्वास्यक्वलौकिकम्~।क्वलयःक्वसमाधिर्वास्वमहिम्निस्थितस्यमे~॥ ७ ॥	15
-T	क्व	क्वwhere	क्व310
-T	मृत्युर्जीवितं	मृत्युःdeathजीवितम्life	मृत्युः2290जीवितम्5529
-T	वा	वाor	वा414
-T	क्व	क्वwhere	क्व310
-T	लोकाः	लोकाःworlds	लोकाः2051
-T	क्वास्य	क्वwhereअस्यof this	क्व310अस्य4516
-T	क्व	क्वwhere	क्व310
-T	लौकिकम्	लौकिकम्worldly	लौकिकम्183087
-T	क्व	क्वwhere	क्व310
-T	लयः	लयःdissolution	लयः2229
-T	क्व	क्वwhere	क्व310
-T	समाधिर्वा	समाधिःsamadhiवाor	समाधिः2148वा414
-T	स्वमहिम्नि	स्व-महिम्निin own-glory	स्व843महिम्नि22380
-T	स्थितस्य	स्थितस्यstood	स्थितस्य6539
-T	मे	ममmy	मम232
-V	av	19.8		For me remaining in myself, there is no need for talk of the three goals of life, of yoga or of knowledge.		अलंत्रिवर्गकथयायोगस्यकथयाप्यलम्~।अलंविज्ञानकथयाविश्रान्तस्यममात्मनि~॥ ८ ॥	8
-T	अलं	अलम्enough	अलम्3607
-T	त्रिवर्गकथया	त्रिवर्ग-कथयाwith talk of the three goals	त्रिवर्ग02084कथया54892
-T	योगस्य	योगस्यof yoga	योगस्य3236
-T	कथयाप्यलम्	कथयाwith talkअपिalsoअलम्enough	कथया54892अपि16अलम्3607
-T	अलं	अलम्enough	अलम्3607
-T	विज्ञानकथया	विज्ञान-कथयाwith talk of realization	विज्ञान0415कथया54892
-T	विश्रान्तस्य	विश्रान्तस्यrested	विश्रान्तस्य65743
-T	ममात्मनि	ममmyआत्मनिin self	मम232आत्मनि227
-V	av	20.1	Janaka:	In my unblemished nature there are no elements, no body, no faculties, no mind.		जनकउवाच~।क्वभूतानिक्वदेहोवाक्वेन्द्रियाणिक्ववामनः~।क्वशून्यंक्वचनैराश्यंमत्स्वरूपेनिरञ्जने~॥ १ ॥	18
-T	जनक	जनकःJanaka	जनकः2319
-T	उवाच	उवाचsaid	उवाच4111
-T	क्व	क्वwhere	क्व310
-T	भूतानि	भूतानिbeings	भूतानि5035
-T	क्व	क्वwhere	क्व310
-T	देहो	देहःbody	देहः265
-T	वा	वाor	वा414
-T	क्वेन्द्रियाणि	क्वwhereइन्द्रियाणिsenses	क्व310इन्द्रियाणि5064
-T	क्व	क्वwhere	क्व310
-T	वा	वाor	वा414
-T	मनः	मनःmind	मनः532
-T	क्व	क्वwhere	क्व310
-T	शून्यं	शून्यम्empty	शून्यम्18387
-T	क्व	क्वwhere	क्व310
-T	च	चand	च41
-T	नैराश्यं	नैराश्यम्freedom from hope	नैराश्यम्5690
-T	मत्स्वरूपे	मद्-स्वरूपेin my-own nature	मत्132स्वरूपे27768
-T	निरञ्जने	निरञ्जनेspotless	निरञ्जने112443
-V	av	20.2		For me, free from the sense of dualism, there are no scriptures, no self-knowledge, no mind free from an object, no satisfaction and no freedom from desire.		क्वशास्त्रंक्वात्मविज्ञानंक्ववानिर्विषयंमनः~।क्वतृप्तिःक्ववितृष्णत्वंगतद्वन्द्वस्यमेसदा~॥ २ ॥	14
-T	क्व	क्वwhere	क्व310
-T	शास्त्रं	शास्त्रम्scripture	शास्त्रम्5467
-T	क्वात्मविज्ञानं	क्वwhereआत्म-विज्ञानम्self-realization	क्व310आत्म07विज्ञानम्5559
-T	क्व	क्वwhere	क्व310
-T	वा	वाor	वा414
-T	निर्विषयं	निर्विषयम्without objects	निर्विषयम्182802
-T	मनः	मनःmind	मनः532
-T	क्व	क्वwhere	क्व310
-T	तृप्तिः	तृप्तिःsatisfaction	तृप्तिः121359
-T	क्व	क्वwhere	क्व310
-T	वितृष्णत्वं	वितृष्ण-त्वम्freedom from thirst	वितृष्ण81825त्वम्538
-T	गतद्वन्द्वस्य	गत-द्वंद्वस्यof free of duality	गत1941द्वंद्वस्य32439
-T	मे	ममmy	मम232
-T	सदा	सदाalways	सदा3196

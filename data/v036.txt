@@ -1,122 +1,0 @@
-V	bg	11.17		Shining, a mass of splendour everywhere, With discus, mace, tiara, I behold: Blazing as fire, as sun dazzling the gaze, From all sides in the sky, immeasurable.		किरीटिनंगदिनंचक्रिणंचतेजोराशिंसर्वतोदीप्तिमन्तम्~।पश्यामित्वांदुर्निरीक्ष्यंसमन्ताद्दीप्तानलार्कद्युतिमप्रमेयम्~॥ १७ ॥	12
-T	किरीटिनं	किरीटिनम्crowned	किरीटिनम्331312
-T	गदिनं	गदिनम्Krishna	गदिनम्92582
-T	चक्रिणं	चक्रिणम्potter	चक्रिणम्92611
-T	च	चand	च41
-T	तेजोराशिं	तेजः-राशिम्splendour-heap	तेजः0189राशिम्93073
-T	सर्वतो	सर्वतःeverywhere	सर्वतः3299
-T	दीप्तिमन्तम्	दीप्तिमन्तम्bright	दीप्तिमन्तम्332689
-T	पश्यामि	पश्यामिI see	पश्यामि3918
-T	त्वां	त्वाम्you	त्वाम्389
-T	दुर्निरीक्ष्यं	दुर्निरीक्ष्यम्difficult to look at	दुर्निरीक्ष्यम्332701
-T	समन्ताद्	समन्तात्all around	समन्तात्3784
-T	दीप्तानलार्कद्युतिमप्रमेयम्	दीप्त-अनल-अर्क-द्युतिम्blazed-fire-ray-splendourअप्रमेयम्not to be measured	दीप्त19682अनल01098अर्क01667द्युतिम्92727अ34not15प्रमेयम्171705
-V	bg	11.18		Lofty beyond all thought, unperishing, Thou treasure-house supreme, all-immanent; Eternal Dharma's changeless Guardian, Thou; As immemorial Man I think of Thee.		त्वमक्षरंपरमंवेदितव्यम्त्वमस्यविश्वस्यपरंनिधानम्~।त्वमव्ययःशाश्वतधर्मगोप्तासनातनस्त्वंपुरुषोमतोमे~॥ १८ ॥	13
-T	त्वमक्षरं	त्वम्youअक्षरम्imperishable	त्वम्219अक्षरम्5497
-T	परमं	परमम्supreme	परमम्1898
-T	वेदितव्यम्	वेदितव्यम्to be known	वेदितव्यम्5926
-T	त्वमस्य	त्वम्youअस्यof this	त्वम्219अस्य10116
-T	विश्वस्य	विश्वस्यall	विश्वस्य12863
-T	परं	परम्supreme	परम्1730
-T	निधानम्	निधानम्treasure-house	निधानम्5934
-T	त्वमव्ययः	त्वम्youअव्ययःimperishable	त्वम्219अव्ययः694
-T	शाश्वतधर्मगोप्ता	शाश्वत-धर्म-गोप्ताeverlasting-dharma-one who conceals anything	शाश्वत81803धर्म0164गोप्ता62598
-T	सनातनस्त्वं	सनातनःeternalत्वम्you	सनातनः6343त्वम्219
-T	पुरुषो	पुरुषःperson	पुरुषः281
-T	मतो	मतःthought	मतः1568
-T	मे	मेmy	मे232
-V	bg	11.19		Nor source, nor midst, nor end; infinite force, Unnumbered arms, the sun and moon Thine eyes I see Thy face, as sacrificial fire Blazing, its splendour burneth up the worlds.		अनादिमध्यान्तमनन्तवीर्य-मनन्तबाहुंशशिसूर्यनेत्रम्~।पश्यामित्वांदीप्तहुताशवक्त्रम्स्वतेजसाविश्वमिदंतपन्तम्~॥ १९ ॥	9
-T	अनादिमध्यान्तमनन्तवीर्य-	अनादि-मध्य-अन्तम्beginningless-middle-endअनन्त-वीर्यम्endless-manlinessअनन्त-बाहुम्endless-arm	अनादि8813मध्य01190अन्तम्9133अनन्त8161वीर्यम्93199अनन्त8161बाहुम्9145
-T	मनन्तबाहुं	मनन्तबाहुं	
-T	शशिसूर्यनेत्रम्	शशि-सूर्य-नेत्रम्moon-sun-eye	शशि01023सूर्य0841नेत्रम्9689
-T	पश्यामि	पश्यामिI see	पश्यामि3918
-T	त्वां	त्वाम्you	त्वाम्389
-T	दीप्तहुताशवक्त्रम्	दीप्त-हुताश-वक्त्रम्blazed-oblation-eater-mouth	दीप्त19682हुताश01940वक्त्रम्9728
-T	स्वतेजसा	स्व-तेजसाwith own-splendour	स्व843तेजसा52189
-T	विश्वमिदं	विश्वम्allइदम्this	विश्वम्3063इदम्2428
-T	तपन्तम्	तपन्तम्heating	तपन्तम्123531
-V	bg	11.20		By Thee alone are filled the earth, the heavens, And all the regions that are stretched between; The triple worlds sink down, O mighty One, Before Thine awful manifested Form.		द्यावापृथिव्योरिदमन्तरंहिव्याप्तंत्वयैकेनदिशश्चसर्वाः~।दृष्ट्वाऽद्भुतंरूपमुग्रंतवेदम्लोकत्रयंप्रव्यथितंमहात्मन्~॥ २० ॥	12
-T	द्यावापृथिव्योरिदमन्तरं	द्यावापृथिव्योःof heaven and earthsइदम्thisअन्तरम्inner	द्यावापृथिव्योः1202726इदम्1728अन्तरम्5646
-T	हि	हिfor	हि121
-T	व्याप्तं	व्याप्तम्reached	व्याप्तम्29466
-T	त्वयैकेन	त्वयाby youएकेनone	त्वया719एकेन20359
-T	दिशश्च	दिशःdirectionsचand	दिशः69681च41
-T	सर्वाः	सर्वाःall	सर्वाः16024
-T	दृष्ट्वाऽद्भुतं	दृष्ट्वाhaving seenअद्भुतम्wondrous	दृष्ट्वा1418अद्भुतम्30640
-T	रूपमुग्रं	रूपम्formइदम्this	रूपम्1158इदम्2428
-T	तवेदम्	तवyourउग्रम्fierce	तव239उग्रम्30884
-T	लोकत्रयं	लोकत्रयम्three worlds	लोकत्रयम्5992
-T	प्रव्यथितं	प्रव्यथितम्shaken	प्रव्यथितम्29710
-T	महात्मन्	महात्मन्O great-souled	महात्मन्841128
-V	bg	11.21		To Thee the troops of Suras enter in, Some with joined palms in awe invoking Thee; Banded Maharshis, Siddhas, cry: "All hail"! Chanting Thy praises with resounding songs.		अमीहित्वांसुरसङ्घाविशन्तिकेचिद्भीताःप्राञ्जलयोगृणन्ति~।स्वस्तीत्युक्त्वामहर्षिसिद्धसङ्घाःस्तुवन्तित्वांस्तुतिभिःपुष्कलाभिः~॥ २१ ॥	14
-T	अमी	अमीthose	अमी31185
-T	हि	हिfor	हि121
-T	त्वां	त्वाyou	त्वा389
-T	सुरसङ्घा	सुर-संघाःgod-hosts	सुर0776संघाः20470
-T	विशन्ति	विशन्तिenter	विशन्ति25252
-T	केचिद्भीताः	केचित्someoneभीताःfeared	केचित्3157भीताः48552
-T	प्राञ्जलयो	प्राञ्जलयःjoining and holding out	प्राञ्जलयः282949
-T	गृणन्ति	गृणन्तिcall	गृणन्ति252595
-T	स्वस्तीत्युक्त्वा	स्वस्तिwell-beingइतिthusउक्त्वाhaving said	स्वस्ति52128इति117उक्त्वा1411
-T	महर्षिसिद्धसङ्घाः	महा-ऋषि-सिद्ध-संघाःgreat-sage-perfected one-hosts	महा831ऋषि01672सिद्ध0595संघाः20470
-T	स्तुवन्ति	स्तुवन्तिpraise	स्तुवन्ति251038
-T	त्वां	त्वाम्you	त्वाम्389
-T	स्तुतिभिः	स्तुतिभिःwith praises	स्तुतिभिः1381596
-T	पुष्कलाभिः	पुष्कलाभिःmuch	पुष्कलाभिः2251431
-V	bg	11.22		Rudras, Vasus, Sâdhyas and Adityas, Vishvas, the Ashvins, Maruts, Ushmapas, Gandharvas, Yakshas, Siddhas, Asuras, In wondering multitudes beholding Thee.	Names of various grades of super-physical beings.	रुद्रादित्यावसवोयेचसाध्याःविश्वेऽश्विनौमरुतश्चोष्मपाश्च~।गन्धर्वयक्षासुरसिद्धसङ्घाःवीक्षन्तेत्वांविस्मिताश्चैवसर्वे~॥ २२ ॥	12
-T	रुद्रादित्या	रुद्र-आदित्याःRudra-Adityas	रुद्र01919आदित्याः20875
-T	वसवो	वसवःVasus	वसवः20997
-T	ये	येwho	ये315
-T	च	चand	च41
-T	साध्याः	साध्याःclasses of celestial beings	साध्याः203376
-T	विश्वेऽश्विनौ	विश्वेallअश्विनौcavaliers	विश्वे2863अश्विनौ941265
-T	मरुतश्चोष्मपाश्च	मरुतःMarutsचandऊष्मपाःfiresचand	मरुतः20978च41ऊष्मपाः202493च41
-T	गन्धर्वयक्षासुरसिद्धसङ्घाः	गन्धर्व-यक्ष-असुर-सिद्ध-संघाःGandharva-Yaksha-demon-perfected one-hosts	गन्धर्व01620यक्ष0826असुर01677सिद्ध0595संघाः20470
-T	वीक्षन्ते	वीक्षन्तेlook at	वीक्षन्ते251017
-T	त्वां	त्वाyou	त्वा389
-T	विस्मिताश्चैव	विस्मिताःwonderedचandएवindeed	विस्मिताः483195च41एव14
-T	सर्वे	सर्वेall	सर्वे3124
-V	bg	11.23		Thy mighty Form, with many mouths and eyes, Long armed, with thighs and feet innumerate, Vast-bosomed, set with many fearful teeth, The worlds see terror-struck, as also I.		रूपंमहत्तेबहुवक्त्रनेत्रम्महाबाहोबहुबाहूरुपादम्~।बहूदरंबहुदंष्ट्राकरालम्दृष्ट्वालोकाप्रव्यथितास्तथाऽहम्~॥ २३ ॥	10
-T	रूपं	रूपम्form	रूपम्1158
-T	महत्ते	महत्greatतेyour	महत्30487ते239
-T	बहुवक्त्रनेत्रम्	बहु-वक्त्र-नेत्रम्many-mouth-eye	बहु8401वक्त्र0840नेत्रम्11689
-T	महाबाहो	महा-बाहोO mighty-armed	महा831बाहो16145
-T	बहुबाहूरुपादम्	बहु-बाहु-ऊरु-पादम्many-arm-thigh-foot	बहु8401बाहु01186ऊरु02083पादम्111428
-T	बहूदरं	बहु-उदरम्many-belly	बहु8401उदरम्111293
-T	बहुदंष्ट्राकरालम्	बहु-दंष्ट्रा-करालम्many-tusk-dreadful	बहु8401दंष्ट्रा0916करालम्30893
-T	दृष्ट्वा	दृष्ट्वाhaving seen	दृष्ट्वा1418
-T	लोका	लोकाःworlds	लोकाः2051
-T	प्रव्यथितास्तथाऽहम्	प्रव्यथिताःshakenतथाlikewiseअहम्I	प्रव्यथिताः48710तथा325अहम्212
-V	bg	11.24		Radiant, Thou touchest heaven, rainbow-hued, With opened mouths and shining vast-orbed eyes. My inmost self is quaking, having seen, My strength is withered, Vishnu, and my peace.		नभःस्पृशंदीप्तमनेकवर्णम्व्यात्ताननंदीप्तविशालनेत्रम्~।दृष्ट्वाहित्वांप्रव्यथितान्तरात्माधृतिंनविन्दामिशमंचविष्णो~॥ २४ ॥	15
-T	नभः	नभः	
-T	स्पृशं	नभः-स्पृशम्mist-touch	नभः01385स्पृशम्333413
-T	दीप्तमनेकवर्णम्	दीप्तम्blazedअनेक-वर्णम्many-caste	दीप्तम्72682अनेक13305वर्णम्9995
-T	व्यात्ताननं	व्यात्त-आननम्opened-mouth	व्यात्त81953आननम्92397
-T	दीप्तविशालनेत्रम्	दीप्त-विशाल-नेत्रम्blazed-spacious-eye	दीप्त19682विशाल82026नेत्रम्9689
-T	दृष्ट्वा	दृष्ट्वाhaving seen	दृष्ट्वा1418
-T	हि	हिfor	हि121
-T	त्वां	त्वाम्you	त्वाम्389
-T	प्रव्यथितान्तरात्मा	प्रव्यथित-अन्तरात्माshaken-soul	प्रव्यथित19710अन्तरात्मा2857
-T	धृतिं	धृतिम्firmness	धृतिम्36223
-T	न	नnot	न10
-T	विन्दामि	विन्दामिI know	विन्दामि39158
-T	शमं	शमम्calm	शमम्9563
-T	च	चand	च41
-T	विष्णो	विष्णोO Vishnu	विष्णो16Vishnu1015
-V	bg	11.25		Like Time's destroying flames I see Thy teeth, Upstanding, spread within expanded jaws; Nought know I anywhere, no shelter find; Mercy, O God! re of all the worlds!		दंष्ट्राकरालानिचतेमुखानिदृष्ट्वैवकालानलसन्निभानि~।दिशोनजानेनलभेचशर्मप्रसीददेवेशजगन्निवास~॥ २५ ॥	16
-T	दंष्ट्राकरालानि	दंष्ट्रा-करालानिtusk-dreadful	दंष्ट्रा0916करालानि98893
-T	च	चand	च41
-T	ते	तेyour	ते239
-T	मुखानि	मुखानिfaces	मुखानि55721
-T	दृष्ट्वैव	दृष्ट्वाhaving seenएवindeed	दृष्ट्वा1418एव14
-T	कालानलसन्निभानि	काल-अनल-संनिभानिtime-fire-like	काल0493अनल01098संनिभानि981557
-T	दिशो	दिशःdirections	दिशः99681
-T	न	नnot	न10
-T	जाने	जानेI know	जाने3934
-T	न	नnot	न10
-T	लभे	लभेI obtain	लभे39121
-T	च	चand	च41
-T	शर्म	शर्मshelter	शर्म113239
-T	प्रसीद	प्रसीदbe gracious!	प्रसीद26452
-T	देवेश	देवेशO lord of gods	देवेश16824
-T	जगन्निवास	जगन्निवासO abode of the universe	जगन्निवास16774

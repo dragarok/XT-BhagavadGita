@@ -1,80 +1,0 @@
-V	bg	18.72		Hath this been heard, O son of Prithâ, with one-pointed mind? Has thy delusion, caused by unwisdom, been destroyed, O Dhananjaya?		कच्चिदेतच्छ्रुतंपार्थत्वयैकाग्रेणचेतसा~।कच्चिदज्ञानसम्मोहःप्रणष्टस्तेधनञ्जय~॥ ७२ ॥	7
-T	कच्चिदेतच्छ्रुतं	कच्चित्is it thatएतत्thisश्रुतम्heard	कच्चित्3772एतत्1722श्रुतम्2955
-T	पार्थ	पार्थO son of Pritha	पार्थ1652
-T	त्वयैकाग्रेण	त्वयाby youएकाग्रेणconcentrated	त्वया719एकाग्रेण96concentrated1300
-T	चेतसा	चेतसाwith mind	चेतसा52mind136
-T	कच्चिदज्ञानसम्मोहः	कच्चित्is it thatअज्ञान-संमोहःignorance-bewilderment	कच्चित्3772अज्ञान0356संमोहः2573
-T	प्रणष्टस्ते	प्रनष्टःperishedतेyour	प्रनष्टः15449ते239
-T	धनञ्जय	धनंजयO Dhananjaya	धनंजय16Arjuna304
-V	bg	18.73	Arjuna said:	Destroyed is my delusion. I have gained knowledge through Thy grace, O Immutable one. I am firm, my doubts have fled away. I will do according to Thy word.	Literally "memory".	अर्जुनउवाच~।नष्टोमोहःस्मूतिर्लब्धात्वत्प्रसादान्मयाऽच्युत~।स्थितोऽस्मिगतसन्देहःकरिष्येवचनंतव~॥ ७३ ॥	11
-T	अर्जुन	अर्जुनःArjuna	अर्जुनः287
-T	उवाच	उवाचsaid	उवाच4111
-T	नष्टो	नष्टःperished	नष्टः15280
-T	मोहः	मोहःdelusion	मोहः2156
-T	स्मूतिर्लब्धा	स्मृतिःmemoryलब्धाobtained	स्मृतिः12581लब्धा85121
-T	त्वत्प्रसादान्मयाऽच्युत	त्वद्-प्रसादात्from your-serenityमयाby meअच्युतO Achyuta	त्वत्139प्रसादात्35283मया712अच्युत16825
-T	स्थितोऽस्मि	स्थितःstoodअस्मिI am	स्थितः1539अस्मि3912
-T	गतसन्देहः	गत-संदेहःgone-conglomeration	गत1941संदेहः21031
-T	करिष्ये	करिष्येI will do	करिष्ये8813
-T	वचनं	वचनम्word	वचनम्11993
-T	तव	तवyour	तव239
-V	bg	18.74	Sanjaya said:	I heard this marvellous dialogue of Vâsudeva, and of the great-souled Partha, causing my hair to stand on end.		सञ्जयउवाच~।इत्यहंवासुदेवस्यपार्थस्यचमहात्मनः~।संवादमिममश्रौषमद्भुतंरोमहर्षणम्~॥ ७४ ॥	9
-T	सञ्जय	संजयःSanjaya	संजयः2388
-T	उवाच	उवाचsaid	उवाच4111
-T	इत्यहं	इतिthusअहम्I	इति117अहम्212
-T	वासुदेवस्य	वासुदेवस्यof Vasudeva	वासुदेवस्य32734
-T	पार्थस्य	पार्थस्यof son of Pritha	पार्थस्य32695
-T	च	चand	च41
-T	महात्मनः	महात्मनःgreat-souled	महात्मनः49248
-T	संवादमिममश्रौषमद्भुतं	संवादम्dialogueइमम्thisअश्रौषम्I heardअद्भुतम्wondrous	संवादम्9dialogue1032इमम्4616अश्रौषम्19155अद्भुतम्33640
-T	रोमहर्षणम्	रोम-हर्षणम्hair on the body of men-causing the hair of the	रोम01494हर्षणम्333433
-V	bg	18.75		By the favour of Vyâsa I listened to this secret and supreme yoga from the Lord of Yoga, Krishna Himself, speaking before mine eyes.		व्यासप्रसादाच्छ्रुतवानेतद्गुह्यमहंपरम्~।योगंयोगेश्वरात्कृष्णात्साक्षात्कथयतःस्वयम्~॥ ७५ ॥	6
-T	व्यासप्रसादाच्छ्रुतवानेतद्	व्यास-प्रसादात्from Vyasa-serenityश्रुतवान्heardएतत्thisगुह्यम्secretअहम्I	व्यास02009प्रसादात्35283श्रुतवान्1555एतत्2422गुह्यम्301334अहम्212
-T	गुह्यमहं	गुह्यमहं	
-T	परम्	परम्supreme	परम्2430
-T	योगं	योगम्yoga	योगम्936
-T	योगेश्वरात्कृष्णात्साक्षात्कथयतः	योगेश्वरात्from Krishnaकृष्णात्from Krishnaसाक्षात्personallyकथयतःtelling	योगेश्वरात्35Krishna1489कृष्णात्35Krishna668साक्षात्3personally2134कथयतः271tell429
-T	स्वयम्	स्वयम्oneself	स्वयम्3personally630
-V	bg	18.76		O King, remembering, remembering this marvellous and holy dialogue between Keshava and Arjuna, I rejoice again and again.		राजन्संस्मृत्यसंस्मृत्यसंवादमिममद्भुतम्~।केशवार्जुनयोःपुण्यंहृष्यामिचमुहुर्मुहुः~॥ ७६ ॥	8
-T	राजन्संस्मृत्य	राजन्O kingसंस्मृत्यhaving remembered	राजन्16590संस्मृत्य14756
-T	संस्मृत्य	संस्मृत्यhaving remembered	संस्मृत्य14756
-T	संवादमिममद्भुतम्	संवादम्dialogueइमम्thisअद्भुतम्wondrous	संवादम्91032इमम्4616अद्भुतम्33640
-T	केशवार्जुनयोः	केशव-अर्जुनयोःof Keshava-Arjunas	केशव0402अर्जुनयोः11387
-T	पुण्यं	पुण्यम्holy	पुण्यम्33697
-T	हृष्यामि	हृष्यामिI rejoice	हृष्यामि39346
-T	च	चand	च41
-T	मुहुर्मुहुः	मुहुःsuddenlyमुहुःsuddenly	मुहुः3722मुहुः3722
-V	bg	18.77		Remembering, remembering, also that most marvellous form of Hari, great is my wonder, O King. I rejoice, again and again.		तच्चसंस्मृत्यसंस्मृत्यरूपमत्यद्भुतंहरेः~।विस्मयोमेमहान्राजन्हृष्यामिचपुनःपुनः~॥ ७७ ॥	13
-T	तच्च	तत्thatचand	तत्243च41
-T	संस्मृत्य	संस्मृत्यhaving remembered	संस्मृत्य14remember756
-T	संस्मृत्य	संस्मृत्यhaving remembered	संस्मृत्य14756
-T	रूपमत्यद्भुतं	रूपम्formअतिveryअद्भुतम्wondrous	रूपम्1158अति100265अद्भुतम्30640
-T	हरेः	हरेःof yellow	हरेः32770
-T	विस्मयो	विस्मयःwonder	विस्मयः23194
-T	मे	मेmy	मे232
-T	महान्	महान्great	महान्631
-T	राजन्	महान्greatराजन्O king	महान्631राजन्16590
-T	हृष्यामि	हृष्यामिI rejoice	हृष्यामि39346
-T	च	चand	च41
-T	पुनः	पुनःagain	पुनः3120
-T	पुनः	पुनःagain	पुनः3120
-V	bg	18.78		Wherever is Krishna, Yoga's Lord, whereveris Pârtha, the archer, assured are there prosperity, victory and happiness. So I think.	Shri Shankaracharya's reading would run, translated: "There is prosperity, victory, happiness, and firm morality."	यत्रयोगेश्वरःकृष्णोयत्रपार्थोधनुर्धरः~।तत्रश्रीर्विजयोभूतिर्ध्रुवानीतिर्मतिर्मम~॥ ७८ ॥	10
-T	यत्र	यत्रwhere	यत्र4151
-T	योगेश्वरः	योगेश्वरःKrishna	योगेश्वरः2Krishna1489
-T	कृष्णो	कृष्णःKrishna	कृष्णः2Krishna668
-T	यत्र	यत्रwhere	यत्र4151
-T	पार्थो	पार्थःson of Pritha	पार्थः2Arjuna695
-T	धनुर्धरः	धनुः-धरःbow-carrying	धनुः0bow1377धरः6carrying1378
-T	तत्र	तत्रthere	तत्र3there80
-T	श्रीर्विजयो	श्रीःblessedविजयःvictory	श्रीः12Lakshmi1552विजयः2victory1506
-T	भूतिर्ध्रुवा	भूतिःwell-beingध्रुवाcertain	भूतिः12well-being2988ध्रुवा56certain536
-T	नीतिर्मतिर्मम	नीतिःgood behaviorमतिःmindममmy	नीतिः12good behavior1414मतिः12opinion456मम23I2
-V	ys	1.1		Now concentration is explained.		अथयोगानुशासनम्~॥ १ ॥	2
-T	अथ	अथnow	अथ3131
-T	योगानुशासनम्	योग-अनुशासनम्yoga-teaching	योग070अनुशासनम्52242
-V	ys	1.2		Yoga is restraining the mind-stuff (Chitta) from taking various forms (Vrittis).	A good deal of explanation is necessary here. We have to understand what Chitta is, and what the Vrittis are. I have eyes. Eyes do not see. Take away the brain centre which is in the head, the eyes will still be there, the retinae complete, as also the pictures of objects on them and yet the eyes will not see. So the eyes are only a secondary instrument, not the organ of vision. The organ of vision is in a nerve centre of the brain. The two eyes will not be sufficient. Sometimes a man is asleep with his eyes open. The light is there and the picture is there, but a third thing is necessary  -  the mind must be joined to the organ. The eye is the external instrument; we need also the brain centre and the agency of the mind. Carriages roll down a street, and you do not hear them. Why? Because your mind has not attached itself to the organ of hearing. First, there is the instrument, then there is the organ, and third, the mind attached to these two. The mind takes the impression farther in, and presents it to the determinative faculty  -  Buddhi  -  which reacts. Along with this reaction flashes the idea of egoism. Then this mixture of action and reaction is presented to the Purusha, the real Soul, who perceives an object in this mixture. The organs (Indriyas), together with the mind (Manas), the determinative faculty (Buddhi), and egoism (Ahamkâra), form the group called the Antahkarana (the internal instrument). They are but various processes in the mind-stuff, called Chitta. The waves of thought in the Chitta are called Vrittis (literally "whirlpool"). What is thought? Thought is a force, as is gravitation or repulsion. From the infinite storehouse of force in nature, the instrument called Chitta takes hold of some, absorbs it and sends it out as thought. Force is supplied to us through food, and out of that food the body obtains the power of motion etc. Others, the finer forces, it throws out in what we call thought. So we see that the mind is not intelligent; yet it appears to be intelligent. Why? Because the intelligent soul is behind it. You are the only sentient being; mind is only the instrument through which you catch the external world. Take this book; as a book it does not exist outside, what exists outside is unknown and unknowable. The unknowable furnishes the suggestion that gives a blow to the mind, and the mind gives out the reaction in the form of a book, in the same manner as when a stone is thrown into the water, the water is thrown against it in the form of waves. The real universe is the occasion of the reaction of the mind. A book form, or an elephant form, or a man form, is not outside; all that we know is our mental reaction from the outer suggestion. "Matter is the permanent possibility of sensations," said John Stuart Mill. It is only the suggestion that is outside. Take an oyster for example. You know how pearls are made. A parasite gets inside the shell and causes irritation, and the oyster throws a sort of enamelling round it, and this makes the pearl. The universe of experience is our own enamel, so to say, and the real universe is the parasite serving as nucleus. The ordinary man will never understand it, because when he tries to do so, he throws out an enamel, and sees only his own enamel. Now we understand what is meant by these Vrittis. The real man is behind the mind; the mind is the instrument in his hands; it is his intelligence that is percolating through the mind. It is only when you stand behind the mind that it becomes intelligent. When man gives it up, it falls to pieces and is nothing. Thus you understand what is meant by Chitta. It is the mind-stuff, and Vrittis are the waves and ripples rising in it when external causes impinge on it. These Vrittis are our universe.The bottom of a lake we cannot see, because its surface is covered with ripples. It is only possible for us to catch a glimpse of the bottom, when the ripples have subsided, and the water is calm. If the water is muddy or is agitated all the time, the bottom will not be seen. If it is clear, and there are no waves, we shall see the bottom. The bottom of the lake is our own true Self; the lake is the Chitta and the waves the Vrittis. Again, the mind is in three states, one of which is darkness, called Tamas, found in brutes and idiots; it only acts to injure. No other idea comes into that state of mind. Then there is the active state of mind, Rajas, whose chief motives are power and enjoyment. "I will be powerful and rule others." Then there is the state called Sattva, serenity, calmness, in which the waves cease, and the water of the mind-lake becomes clear. It is not inactive, but rather intensely active. It is the greatest manifestation of power to be calm. It is easy to be active. Let the reins go, and the horses will run away with you. Anyone can do that, but he who can stop the plunging horses is the strong man. Which requires the greater strength, letting go or restraining? The calm man is not the man who is dull. You must not mistake Sattva for dullness or laziness. The calm man is the one who has control over the mind waves. Activity is the manifestation of inferior strength, calmness, of the superior.The Chitta is always trying to get back to its natural pure state, but the organs draw it out. To restrain it, to check this outward tendency, and to start it on the return journey to the essence of intelligence is the first step in Yoga, because only in this way can the Chitta get into its proper course.Although the Chitta is in every animal, from the lowest to the highest, it is only in the human form that we find it as the intellect. Until the mind-stuff can take the form of intellect it is not possible for it to return through all these steps, and liberate the soul. Immediate salvation is impossible for the cow or the dog, although they have mind, because their Chitta cannot as yet take that form which we call intellect.The Chitta manifests itself in the following forms  -  scattering, darkening, gathering, one-pointed, and concentrated. The scattering form is activity. Its tendency is to manifest in the form of pleasure or of pain. The darkening form is dullness which tends to injury. The commentator says, the third form is natural to the Devas, the angels, and the first and second to the demons. The gathering form is when it struggles to centre itself. The one-pointed form is when it tries to concentrate, and the concentrated form is what brings us to Samâdhi.	योगश्चित्तवृत्तिनिरोधः~॥ २ ॥	1
-T	योगश्चित्तवृत्तिनिरोधः	योगःyogaचित्त-वृत्ति-निरोधःmind-modification-restraint	योगः236चित्त0111वृत्ति0830निरोधः2374
-V	ys	1.3		At that time (After all waves have finished. This is nothing to take with concentration)the seer (Purusha) rests in his own (unmodified) state.	As soon as the waves have stopped, and the lake has become quiet, we see its bottom. So with the mind; when it is calm, we see what our own nature is; we do not mix ourselves but remain our own selves.	तदाद्रष्टुःस्वरूपेऽवस्थानम्~॥ ३ ॥	3
-T	तदा	तदाthen	तदा385
-T	द्रष्टुः	द्रष्टुःof seer	द्रष्टुः321371
-T	स्वरूपेऽवस्थानम्	स्व-रूपेin own natureअवस्थानम्abiding	स्व843रूपे2758अवस्थानम्52330

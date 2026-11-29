@@ -1,150 +1,0 @@
-V	av	3.10		The great souled person sees even his own body in action as if it were some-one else's, so how should he be disturbed by praise or blame?		चेष्टमानंशरीरंस्वंपश्यत्यन्यशरीरवत्~।संस्तवेचापिनिन्दायांकथंक्षुभ्येत्महाशयः~॥ १० ॥	10
-T	चेष्टमानं	चेष्टमानम्acting	चेष्टमानम्276676
-T	शरीरं	शरीरम्body	शरीरम्11177
-T	स्वं	स्वम्own	स्वम्30257
-T	पश्यत्यन्यशरीरवत्	पश्यतिseesअन्य-शरीर-वत्like another's body	पश्यति718अन्य13217शरीर0358वत्372
-T	संस्तवे	संस्तवेin acquaintance	संस्तवे223309
-T	चापि	चandअपिalso	च41अपि16
-T	निन्दायां	निन्दायाम्in blame	निन्दायाम्662763
-T	कथं	कथम्how	कथम्3124
-T	क्षुभ्येत्	क्षुभ्येत्should be agitated	क्षुभ्येत्53900
-T	महाशयः	महा-आशयःgreat-souled	महा831आशयः2219
-V	av	3.11		Seeing this world as pure illusion, and devoid of any interest in it, how should the strong-minded person, feel fear, even at the approach of death?		मायामात्रमिदंविश्वंपश्यन्विगतकौतुकः~।अपिसंनिहितेमृत्यौकथंत्रस्यतिधीरधीः~॥ ११ ॥	10
-T	मायामात्रमिदं	माया-मात्रम्mere illusionइदम्this	माया0479मात्रम्11103इदम्2428
-T	विश्वं	विश्वम्universe	विश्वम्3063
-T	पश्यन्	पश्यन्seeing	पश्यन्4018
-T	विगतकौतुकः	विगत-कौतुकःfree of curiosity	विगत19339कौतुकः22560
-T	अपि	अपिalso	अपि16
-T	संनिहिते	संनिहितेpresent	संनिहिते1183287
-T	मृत्यौ	मृत्यौin death	मृत्यौ22290
-T	कथं	कथम्how	कथम्3124
-T	त्रस्यति	त्रस्यतिtrembles	त्रस्यति72669
-T	धीरधीः	धीर-धीःwise-understanding	धीर81173धीः2279
-V	av	3.12		Who is to be compared to the great souled person whose mind is free of desire even in disappointment, and who has found satisfaction in self-knowledge?		निःस्पृहंमानसंयस्यनैराश्येऽपिमहात्मनः~।तस्यात्मज्ञानतृप्तस्यतुलनाकेनजायते~॥ १२ ॥	9
-T	निःस्पृहं	निःस्पृहम्free of longing	निःस्पृहम्18933
-T	मानसं	मानसम्mind	मानसम्5249
-T	यस्य	यस्यwhose	यस्य455
-T	नैराश्येऽपि	नैराश्येin freedom from hopeअपिalso	नैराश्ये27690अपि16
-T	महात्मनः	महात्मनःgreat-souled	महात्मनः49248
-T	तस्यात्मज्ञानतृप्तस्य	तस्यhisआत्म-ज्ञान-तृप्तस्यcontent in self-knowledge	तस्य453आत्म07ज्ञान056तृप्तस्य65244
-T	तुलना	तुलनाcomparison	तुलना121156
-T	केन	केनby what	केन31206
-T	जायते	जायतेis born	जायते7143
-V	av	3.13		How should a strong-minded person, who knows that what he sees is by its very nature nothing, consider one thing to be grasped and another to be rejected?		स्वभावादेवजानानोदृश्यमेतन्नकिंचन~।इदंग्राह्यमिदंत्याज्यंसकिंपश्यतिधीरधीः~॥ १३ ॥	12
-T	स्वभावादेव	स्वभावात्from own natureएवindeed	स्वभावात्35180एव14
-T	जानानो	जानानःknowing	जानानः4034
-T	दृश्यमेतन्	दृश्यम्to be seenएतत्this	दृश्यम्5918एतत्1722
-T	न	नnot	न10
-T	किंचन	किंचनanyone	किंचन17314
-T	इदं	इदम्this	इदम्1728
-T	ग्राह्यमिदं	ग्राह्यम्to be graspedइदम्this	ग्राह्यम्59188इदम्1728
-T	त्याज्यं	त्याज्यम्to be abandoned	त्याज्यम्5961
-T	स	सःhe	सः103
-T	किं	किम्what	किम्2427
-T	पश्यति	पश्यतिsees	पश्यति718
-T	धीरधीः	धीर-धीःwise-understanding	धीर81173धीः2279
-V	av	3.14		For someone who has eliminated attachment, and who is free from dualism and from desire, an object of enjoyment that comes of itself is neither painful nor pleasurable.		अन्तस्त्यक्तकषायस्यनिर्द्वन्द्वस्यनिराशिषः~।यदृच्छयागतोभोगोनदुःखायनतुष्टये~॥ १४ ॥	9
-T	अन्तस्त्यक्तकषायस्य	अन्तःwithinत्यक्त-कषायस्यof rid of impurities	अन्तः3152त्यक्त1961कषायस्य322527
-T	निर्द्वन्द्वस्य	निर्द्वंद्वस्यbeyond opposites	निर्द्वंद्वस्य49539
-T	निराशिषः	निःwithoutआशिषःof desire	निः1001607आशिषः321282
-T	यदृच्छयागतो	यदृच्छयाwith chanceआगतःcome	यदृच्छया54724आगतः142424
-T	भोगो	भोगःenjoyment	भोगः2173
-T	न	नnot	न10
-T	दुःखाय	दुःखायfor pain	दुःखाय12297
-T	न	नnot	न10
-T	तुष्टये	तुष्टयेfor satisfaction	तुष्टये130679
-V	av	4.1	Ashtavakra:	Certainly the wise person of self-knowledge, playing the game of worldly enjoyment, bears no resemblance whatever to the world's bewildered beasts of burden.		अष्टावक्रउवाच~।हन्तात्मज्ञस्यधीरस्यखेलतोभोगलीलया~।नहिसंसारवाहीकैर्मूढैःसहसमानता~॥ १ ॥	11
-T	अष्टावक्र	अष्टावक्रःAshtavakra	अष्टावक्रः2186
-T	उवाच	उवाचsaid	उवाच4111
-T	हन्तात्मज्ञस्य	हन्तwell nowआत्म-ज्ञस्यself-knower	हन्त76787आत्म07ज्ञस्य49435
-T	धीरस्य	धीरस्यwise	धीरस्य4966
-T	खेलतो	खेलतःplaying	खेलतः861327
-T	भोगलीलया	भोग-लीलयाwith play of enjoyment	भोग0352लीलया543083
-T	न	नnot	न10
-T	हि	हिfor	हि121
-T	संसारवाहीकैर्मूढैः	संसार-वाहीकैःwith worldlingsesमूढैःwith fools	संसार0353वाहीकैः703117मूढैः26883
-T	सह	सहwith	सह3418
-T	समानता	समान-ताsameness	समान81146ता1275
-V	av	4.2		Truly the yogi feels no excitement even at being established in that state which all the Devas from Indra down yearn for disconsolately.		यत्पदंप्रेप्सवोदीनाःशक्राद्याःसर्वदेवताः~।अहोतत्रस्थितोयोगीनहर्षमुपगच्छति~॥ २ ॥	12
-T	यत्	यत्which	यत्245
-T	पदं	पदम्abode	पदम्11210
-T	प्रेप्सवो	प्रेप्सवःwishing to attain	प्रेप्सवः28965
-T	दीनाः	दीनाःwretched	दीनाः281364
-T	शक्राद्याः	शक्र-आद्याःIndra and the rest	शक्र01916आद्याः28511
-T	सर्वदेवताः	सर्व-देवताःall-deities	सर्व1319देवताः69535
-T	अहो	अहोoh	अहो76141
-T	तत्र	तत्रthere	तत्र380
-T	स्थितो	स्थितःstood	स्थितः1539
-T	योगी	योगीyogi	योगी248
-T	न	नnot	न10
-T	हर्षमुपगच्छति	हर्षम्joyउपगच्छतिgoes near to	हर्षम्9584उपगच्छति72466
-V	av	4.3		He who has known That is untouched within by good deeds or bad, just as the sky is not touched by smoke, however much it may appear to be.		तज्ज्ञस्यपुण्यपापाभ्यांस्पर्शोह्यन्तर्नजायते~।नह्याकाशस्यधूमेनदृश्यमानापिसङ्गतिः~॥ ३ ॥	10
-T	तज्ज्ञस्य	तद्-ज्ञस्यwho knows it	तत्133ज्ञस्य49435
-T	पुण्यपापाभ्यां	पुण्य-पापाभ्याम्with virtue and sin	पुण्य0347पापाभ्याम्175192
-T	स्पर्शो	स्पर्शःcontact	स्पर्शः2767
-T	ह्यन्तर्न	हिforअन्तःwithinनnot	हि121अन्तः3152न10
-T	जायते	जायतेis born	जायते7143
-T	न	नnot	न10
-T	ह्याकाशस्य	हिforआकाशस्यof space	हि121आकाशस्य60423
-T	धूमेन	धूमेनwith smoke	धूमेन44685
-T	दृश्यमानापि	दृश्यमानाbeing seenअपिalso	दृश्यमाना27018अपि16
-T	सङ्गतिः	सङ्गतिःcontact	सङ्गतिः123271
-V	av	4.4		Who can prevent the great-souled person who has known this whole world as himself from living as he pleases?		आत्मैवेदंजगत्सर्वंज्ञातंयेनमहात्मना~।यदृच्छयावर्तमानंतंनिषेद्धुंक्षमेतकः~॥ ४ ॥	12
-T	आत्मैवेदं	आत्माselfएवindeedइदम्this	आत्मा27एव14इदम्1728
-T	जगत्	जगन्त्world	जगन्त्5264
-T	सर्वं	सर्वम्all	सर्वम्1724
-T	ज्ञातं	ज्ञातम्known	ज्ञातम्2934
-T	येन	येनby whom	येन785
-T	महात्मना	महात्मनाgreat-souled	महात्मना105248
-T	यदृच्छया	यदृच्छयाwith chance	यदृच्छया54724
-T	वर्तमानं	वर्तमानम्abiding	वर्तमानम्123140
-T	तं	तम्him	तम्463
-T	निषेद्धुं	निषेद्धुम्to drive away	निषेद्धुम्572808
-T	क्षमेत	क्षमेतshould endure	क्षमेत532572
-T	कः	कःwho	कः1027
-V	av	4.5		Of all four categories of beings, from Brahma down to the last clump of grass, only the man of knowledge is capable of eliminating desire and aversion.		आब्रह्मस्तम्बपर्यन्तेभूतग्रामेचतुर्विधे~।विज्ञस्यैवहिसामर्थ्यमिच्छानिच्छाविवर्जने~॥ ५ ॥	7
-T	आ	आup to	आ100586
-T	ब्रह्मस्तम्बपर्यन्ते	ब्रह्म-स्तम्ब-पर्यन्तेin from Brahma to a blade of grass	ब्रह्म0247स्तम्ब01663पर्यन्ते22693
-T	भूतग्रामे	भूत-ग्रामेin all beings	भूत076ग्रामे22433
-T	चतुर्विधे	चतुर्विधेfourfold	चतुर्विधे109905
-T	विज्ञस्यैव	विज्ञस्यof wise oneएवindeed	विज्ञस्य323135एव14
-T	हि	हिfor	हि121
-T	सामर्थ्यमिच्छानिच्छाविवर्जने	सामर्थ्यम्abilityइच्छा-अनिच्छा-विवर्जनेin free of desire and aversion	सामर्थ्यम्51588इच्छा0495अनिच्छा01692विवर्जने273177
-V	av	4.6		Rare is the man who knows himself as the undivided Lord of the world, and no fear occurs to him who knows this from anything.		आत्मानमद्वयंकश्चिज्जानातिजगदीश्वरम्~।यद्वेत्तितत्सकुरुतेनभयंतस्यकुत्रचित्~॥ ६ ॥	13
-T	आत्मानमद्वयं	आत्मानम्selfअद्वयम्non-dual	आत्मानम्97अद्वयम्33641
-T	कश्चिज्	कश्चित्someone	कश्चित्10200
-T	जानाति	जानातिknows	जानाति734
-T	जगदीश्वरम्	जगन्त्worldईश्वरम्Lord	जगन्त्11264ईश्वरम्9187
-T	यद्	यत्which	यत्245
-T	वेत्ति	वेत्तिknows	वेत्ति726
-T	तत्	तत्that	तत्243
-T	स	सःhe	सः103
-T	कुरुते	कुरुतेdoes	कुरुते713
-T	न	नnot	न10
-T	भयं	भयम्fear	भयम्5286
-T	तस्य	तस्यhis	तस्य453
-T	कुत्रचित्	कुत्रचित्anywhere	कुत्रचित्31314
-V	av	5.1	Ashtavakra:	You are not bound by anything. What does a pure person like you need to renounce? Putting the complex organism to rest, you can go to your rest.		अष्टावक्रउवाच~।नतेसङ्गोऽस्तिकेनापिकिंशुद्धस्त्यक्तुमिच्छसि~।सङ्घातविलयंकुर्वन्नेवमेवलयंव्रज~॥ १ ॥	13
-T	अष्टावक्र	अष्टावक्रःAshtavakra	अष्टावक्रः2186
-T	उवाच	उवाचsaid	उवाच4111
-T	न	नnot	न10
-T	ते	तेyour	ते239
-T	सङ्गोऽस्ति	सङ्गःattachmentअस्तिis	सङ्गः2147अस्ति712
-T	केनापि	केनby whomअपिalso	केन7827अपि16
-T	किं	किम्what	किम्2427
-T	शुद्धस्	शुद्धःpure	शुद्धः15195
-T	त्यक्तुमिच्छसि	त्यक्तुम्to abandonइच्छसिyou desire	त्यक्तुम्5761इच्छसि5188
-T	सङ्घातविलयं	संघात-विलयम्dissolution of the body	संघात02039विलयम्91525
-T	कुर्वन्नेवमेव	कुर्वन्doingएवम्thusएवindeed	कुर्वन्4013एवम्340एव14
-T	लयं	लयम्dissolution	लयम्9229
-T	व्रज	व्रजgo!	व्रज26386
-V	av	5.2		All this arises out of you, like a bubble out of the sea. Knowing yourself like this to be but one, you can go to your rest.		उदेतिभवतोविश्वंवारिधेरिवबुद्बुदः~।इतिज्ञात्वैकमात्मानमेवमेवलयंव्रज~॥ २ ॥	9
-T	उदेति	उदेतिarises	उदेति7427
-T	भवतो	भवतःyou, sir	भवतः49287
-T	विश्वं	विश्वम्universe	विश्वम्1863
-T	वारिधेरिव	वारिधेःof oceanइवlike	वारिधेः32ocean3110इव147
-T	बुद्बुदः	बुद्बुदःbubble	बुद्बुदः2bubble1459
-T	इति	इतिthus	इति117
-T	ज्ञात्वैकमात्मानमेवमेव	ज्ञात्वाhaving knownएकम्oneआत्मानम्selfएवम्thusएवindeed	ज्ञात्वा1434एकम्15359आत्मानम्97एवम्340एव14
-T	लयं	लयम्dissolution	लयम्9229
-T	व्रज	व्रजgo!	व्रज26386

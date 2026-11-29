@@ -1,58 +1,8 @@
-B	bg	The Bhagavad Gita	श्रीमद्भगवद्गीता	Bhagavad Gita	Gita	Chapter	verse	verses	Besant translation, padachheda	notes
-C	bg	1	47	The Despondency of Arjuna	अर्जुनविषादयोगः
-C	bg	2	72	Yoga by the Sankhya	साङ्ख्ययोगः
-C	bg	3	43	The Yoga of Action	कर्मयोगः
-C	bg	4	42	The Yoga of Wisdom	ज्ञानविभागयोगः
-C	bg	5	29	The Yoga of the Renunciation of Action	संन्यासयोगः
-C	bg	6	47	The Yoga of Self-Subdual	अध्यात्मयोगः
-C	bg	7	30	The Yoga of Discriminative Knowledge	ज्ञानयोगः
-C	bg	8	28	The Yoga of the Indestructible Supreme Eternal	अक्षरब्रह्मयोगः
-C	bg	9	34	The Yoga of the Kingly Science and the Kingly Secret	राजविद्याराजगुह्ययोगः
-C	bg	10	42	The Yoga of Sovereignty	विभूतियोगः
-C	bg	11	55	The Yoga of the Vision of the Universal Form	विश्वरूपदर्शनयोगः
-C	bg	12	20	The Yoga of Devotion	भक्तियोगः
-C	bg	13	35	The Yoga of the Distinction between the Field and the Knower of the Field	क्षेत्रक्षेत्रज्ञविभागयोगः
-C	bg	14	27	The Yoga of Separation from the Three Qualities	गुणत्रयविभागयोगः
-C	bg	15	20	The Yoga of Attaining the Supreme Spirit	पुरुषोत्तमयोगः
-C	bg	16	24	The Yoga of Division between the Divine and the Demoniacal	दैवासुरसम्पद्विभागयोगः
-C	bg	17	28	The Yoga of the Division of Threefold Faith	श्रद्धात्रयविभागयोगः
-C	bg	18	78	The Yoga of Liberation by Renunciation	संन्यासयोगः
-A	bg	Sanskrit text and translation: Annie Besant, The Bhagavad-Gita, 4th edition (1922), public domain, as proofread on Wikisource.
-A	bg	Padachheda, grammar and meanings: the Digital Corpus of Sanskrit (DCS), Oliver Hellwig 2010-2024, CC BY 4.0.
-A	bg	Chapter 13 follows Besant's numbering (35 verses: Arjuna's question is verse 1).
-B	ys	The Yoga Sutras of Patanjali	पातञ्जलयोगसूत्राणि	Yoga Sutra	Sutras	Pada	sutra	sutras	Vivekananda translation, padachheda	commentary
-C	ys	1	51	Concentration: Its Spiritual Uses	समाधिपादः
-C	ys	2	55	Concentration: Its Practice	साधनपादः
-C	ys	3	56	Powers	विभूतिपादः
-C	ys	4	33	Independence	कैवल्यपादः
-A	ys	Sanskrit text, translation and commentary: Swami Vivekananda, Raja-Yoga (1896), Patanjali's Yoga Aphorisms, public domain, as proofread on Wikisource (The Complete Works of Swami Vivekananda, volume 1).
-A	ys	Padachheda, grammar and meanings: the Digital Corpus of Sanskrit (DCS), Oliver Hellwig 2010-2024, CC BY 4.0. The corpus leaves some sutras out and analyses others only in part; those were analysed for this app in the same terms.
-A	ys	The numbering is Vivekananda's: 51, 55, 56 and 33 sutras. He counts 3.22, and gives the disputed 4.16 in a note, so his 4.16 to 4.33 are 4.17 to 4.34 in most editions.
-B	av	The Ashtavakra Gita	अष्टावक्रगीता	Ashtavakra Gita	Ashtavakra	Chapter	verse	verses	Richards translation, padachheda	notes
-C	av	1	20	Janaka: How is knowledge to be acquired?	प्रथमं प्रकरणम्
-C	av	2	25	Janaka: Truly I am spotless and at peace, the awareness beyond natural...	द्वितीयं प्रकरणम्
-C	av	3	14	Ashtavakra: Knowing yourself as truly one and indestructible, how could a wise...	तृतीयं प्रकरणम्
-C	av	4	6	Ashtavakra: Certainly the wise person of self-knowledge, playing the game of...	चतुर्थं प्रकरणम्
-C	av	5	4	Ashtavakra: You are not bound by anything.	पञ्चमं प्रकरणम्
-C	av	6	4	Ashtavakra: I am infinite like space, and the natural world is like a jar.	षष्ठं प्रकरणम्
-C	av	7	5	Janaka: It is in the infinite ocean of myself that the world bark wanders...	सप्तमं प्रकरणम्
-C	av	8	4	Ashtavakra: Bondage is when the mind longs for something, grieves about...	अष्टमं प्रकरणम्
-C	av	9	8	Ashtavakra: Knowing when the dualism of things done and undone has been put to...	नवमं प्रकरणम्
-C	av	10	8	Ashtavakra: Abandoning desire, the enemy, along with gain, itself so full of...	दशमं प्रकरणम्
-C	av	11	8	Ashtavakra: Unmoved and undistressed, realising that being, non-being and...	एकादशं प्रकरणम्
-C	av	12	8	Janaka: First of all I was averse to physical activity, then to lengthy...	द्वादशं प्रकरणम्
-C	av	13	7	Janaka: The inner freedom of having nothing is hard to achieve, even with...	त्रयोदशं प्रकरणम्
-C	av	14	4	Janaka: He who by nature is empty minded, and who thinks of things only...	चतुर्दशं प्रकरणम्
-C	av	15	20	Ashtavakra: While a man of pure intelligence may achieve the goal by the most...	पञ्चदशं प्रकरणम्
-C	av	16	11	Ashtavakra: My son, you may recite or listen to countless scriptures, but you...	षोडशं प्रकरणम्
-C	av	17	20	Ashtavakra: He who is content, with purified senses, and always enjoys solitude,...	सप्तदशं प्रकरणम्
-C	av	18	100	Ashtavakra: Praise be to that by the awareness of which delusion itself becomes...	अष्टादशं प्रकरणम्
-C	av	19	8	Janaka: Using the tweezers of the knowledge of the truth I have managed to...	एकोनविंशं प्रकरणम्
-C	av	20	14	Janaka: In my unblemished nature there are no elements, no body, no...	विंशं प्रकरणम्
-A	av	Translation: John Richards (1994), presented by him to the public domain, as on Wikisource.
-A	av	Sanskrit text, padachheda, grammar and meanings: the Digital Corpus of Sanskrit (DCS), Oliver Hellwig 2010-2024, CC BY 4.0, which has the whole text verse by verse; the Devanagari is written from it. Eight verses where the corpus has a typo or leaves words out were analysed for this app.
-A	av	The book has no chapter titles: a chapter is listed by who speaks and the first words of its translation.
-A	*	The short meaning under each word is a gloss made for this app from the word analysis. Long press a word for its full grammar and dictionary meanings.
-A	*	Devanagari: drawn by the reader with the .ttf picked in Ink App settings (Tiro Devanagari Hindi, SIL Open Font License).
-A	*	Everything is on the reader: no Wi-Fi is used.
-X	173
+B	bg	The Bhagavad Gita	श्रीमद्भगवद्गीता	Bhagavad Gita	Gita	Chapter	verse	verses	Besant translation, padachheda	notes	18	701		pack-bg.txt	6f0cda2f3ad9	1215033
+B	ys	The Yoga Sutras of Patanjali	पातञ्जलयोगसूत्राणि	Yoga Sutra	Sutras	Pada	sutra	sutras	Vivekananda translation, padachheda	commentary	4	195		pack-ys.txt	53fda0fd376a	335226
+B	av	The Ashtavakra Gita	अष्टावक्रगीता	Ashtavakra Gita	Ashtavakra	Chapter	verse	verses	Richards translation, padachheda	notes	20	298		pack-av.txt	efd91147b256	513398
+B	isha	The Isha Upanishad	ईशोपनिषत्	Isha Upanishad	Isha	Chapter	verse	verses	Hume translation, padachheda	notes	1	18	-	pack-isha.txt	728008c8b27c	44967
+B	katha	The Katha Upanishad	कठोपनिषत्	Katha Upanishad	Katha	Valli	verse	verses	Hume translation, padachheda	notes	6	119		pack-katha.txt	f41e119d43d7	274575
+B	mundaka	The Mundaka Upanishad	मुण्डकोपनिषत्	Mundaka Upanishad	Mundaka	Part	verse	verses	Hume translation, padachheda	notes	6	64	1.1,1.2,2.1,2.2,3.1,3.2	pack-mundaka.txt	f63e889440e3	176167
+B	mandukya	The Mandukya Upanishad	माण्डूक्योपनिषत्	Mandukya Upanishad	Mandukya	Chapter	section	sections	Hume translation, padachheda	notes	1	12	-	pack-mandukya.txt	661d20a1ac4a	34963
+B	shvet	The Shvetashvatara Upanishad	श्वेताश्वतरोपनिषत्	Shvetashvatara	Shvetashvatara	Chapter	verse	verses	Hume translation, padachheda	notes	6	113		pack-shvet.txt	349022d74010	278001

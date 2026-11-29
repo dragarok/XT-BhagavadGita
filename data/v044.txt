@@ -1,128 +1,0 @@
-V	bg	13.31		When he perceiveth the diversified existence of beings as rooted in One, and spreading forth from it, then he reacheth the Eternal		यदाभूतपृथग्भावमेकस्थमनुपश्यति~।ततएवचविस्तारंब्रह्मसंपद्यतेतदा~॥ ३१ ॥	9
-T	यदा	यदाwhen	यदा486
-T	भूतपृथग्भावमेकस्थमनुपश्यति	भूत-पृथग्भावम्being-separate stateएकस्थम्gathered in oneअनुपश्यतिsees	भूत076पृथग्भावम्92883एकस्थम्33891अनुपश्यति7644
-T	तत	ततःthen	ततः346
-T	एव	एवindeed	एव14
-T	च	चand	च41
-T	विस्तारं	विस्तारम्spreading	विस्तारम्93193
-T	ब्रह्म	ब्रह्मBrahman	ब्रह्म11brahman33
-T	संपद्यते	सम्पद्यतेendowments	सम्पद्यते71578
-T	तदा	तदाthen	तदा385
-V	bg	13.32		Being beginningless and without qualities, the imperishable supreme Self, though seated in the body, O Kaunteya, worketh not nor is affected.	Gunas.	अनादित्वान्निर्गुणत्वात्परमात्माऽयमव्ययः~।शरीरस्थोऽपिकौन्तेयनकरोतिनलिप्यते~॥ ३२ ॥	7
-T	अनादित्वान्निर्गुणत्वात्परमात्माऽयमव्ययः	अनादि-त्वात्from beginninglessnessनिर्गुण-त्वात्from having no qualitiesnessपरमात्माSupreme Selfअयम्thisअव्ययःimperishable	अनादि8813त्वात्4338निर्गुण81841त्वात्4338परमात्मा2446अयम्1016अव्ययः694
-T	शरीरस्थोऽपि	शरीर-स्थःbody-abidingअपिalso	शरीर0358स्थः6104अपि16
-T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेय1690
-T	न	नnot	न10
-T	करोति	करोतिdoes	करोति7act13
-T	न	नnot	न10
-T	लिप्यते	लिप्यतेis stained	लिप्यते37461
-V	bg	13.33		As the omnipresent ether is not affected, by reason of its subtlety, so seated everywhere in the body the Self is not affected.		यथासर्वगतंसौक्ष्म्यादाकाशंनोपलिप्यते~।सर्वत्रावस्थितोदेहेतथाऽऽमानोपलिप्यते~॥ ३३ ॥	8
-T	यथा	यथाas	यथा149
-T	सर्वगतं	सर्व-गतम्all-gone	सर्व1319गतम्2941
-T	सौक्ष्म्यादाकाशं	सौक्ष्म्यात्from minutenessआकाशम्space	सौक्ष्म्यात्433401आकाशम्5423
-T	नोपलिप्यते	नnotउपलिप्यतेis defiled	न10उपलिप्यते371295
-T	सर्वत्रावस्थितो	सर्वत्रeverywhereअवस्थितःsituated	सर्वत्र3105अवस्थितः15153
-T	देहे	देहेin body	देहे2265
-T	तथाऽऽमा	तथाlikewiseआत्माself	तथा325आत्मा27
-T	नोपलिप्यते	नnotउपलिप्यतेis defiled	न10उपलिप्यते371295
-V	bg	13.34		As the one sun illumineth the whole earth, so the Lord of the Field illumineth the whole Field, O Bhârata.		यथाप्रकाशयत्येकःकृत्स्नंलोकमिमंरविः~।क्षेत्रंक्षेत्रीतथाकृत्स्नंप्रकाशयतिभारत~॥ ३४ ॥	11
-T	यथा	यथाas	यथा149
-T	प्रकाशयत्येकः	प्रकाशयतिilluminesएकःone	प्रकाशयति7699एकः10659
-T	कृत्स्नं	कृत्स्नम्whole	कृत्स्नम्33273
-T	लोकमिमं	लोकम्worldइमम्this	लोकम्951इमम्4616
-T	रविः	रविःparticular form of the sun	रविः21490
-T	क्षेत्रं	क्षेत्रम्field	क्षेत्रम्11275
-T	क्षेत्री	क्षेत्रीowner of a field	क्षेत्री22576
-T	तथा	तथाlikewise	तथा325
-T	कृत्स्नं	कृत्स्नम्whole	कृत्स्नम्30273
-T	प्रकाशयति	प्रकाशयतिillumines	प्रकाशयति7699
-T	भारत	भारतO Bharata	भारत1699
-V	bg	13.35		They who by the eyes of Wisdom perceive this difference between the Field and the Knower of the Field, and the liberation of beings from Matter they go to the Supreme.	Prakriti	क्षेत्रक्षेत्रज्ञयोरेवमन्तरंज्ञानचक्षुषा~।भूतप्रकृतिमोक्षंचयेविदुर्यान्तितेपरम्~॥ ३५ ॥	8
-T	क्षेत्रक्षेत्रज्ञयोरेवमन्तरं	क्षेत्र-क्षेत्रज्ञयोःof field-knowers of the fieldएवम्thusअन्तरम्inner	क्षेत्र0617क्षेत्रज्ञयोः113672एवम्340अन्तरम्11646
-T	ज्ञानचक्षुषा	ज्ञान-चक्षुषाwith knowledge-eye	ज्ञान056चक्षुषा52370
-T	भूतप्रकृतिमोक्षं	भूत-प्रकृति-मोक्षम्being-nature-liberation	भूत076प्रकृति0239मोक्षम्9128
-T	च	चand	च41
-T	ये	येwho	ये315
-T	विदुर्यान्ति	विदुःknewयान्तिgo	विदुः8726यान्ति2579
-T	ते	तेthey	ते313
-T	परम्	परम्supreme	परम्2430
-V	bg	14.1	The Blessed Lord said:	I will again proclaim that supreme Wisdom, of all wisdom the best, which having known, all the Sages have gone hence to the supreme Perfection.	Munis.	श्रीभगवानुवाच~।परंभूयःप्रवक्ष्यामिज्ञानानांज्ञानमुत्तमम्~।यज्ज्ञात्वामुनयःसर्वेपरांसिद्धिमितोगताः~॥ १ ॥	12
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री073भगवान्267उवाच4111
-T	परं	परम्supreme	परम्2430
-T	भूयः	भूयःagain	भूयः3212
-T	प्रवक्ष्यामि	प्रवक्ष्यामिI will declare	प्रवक्ष्यामि88126
-T	ज्ञानानां	ज्ञानानाम्of knowledge	ज्ञानानाम्6229
-T	ज्ञानमुत्तमम्	ज्ञानम्knowledgeउत्तमम्highest	ज्ञानम्1129उत्तमम्30311
-T	यज्ज्ञात्वा	यत्whichज्ञात्वाhaving known	यत्245ज्ञात्वा1434
-T	मुनयः	मुनयःsages	मुनयः20228
-T	सर्वे	सर्वेall	सर्वे3124
-T	परां	पराम्supreme	पराम्7430
-T	सिद्धिमितो	सिद्धिम्successइतःfrom hence	सिद्धिम्36108इतः3882
-T	गताः	गताःgone	गताः4841
-V	bg	14.2		Having taken refuge in this Wisdom and being assimilated to My own nature, they are not re-born even in the emanation of a universe, nor are disquieted in the dissolution.		इदंज्ञानमुपाश्रित्यममसाधर्म्यमागताः~।सर्गेऽपिनोपजायन्तेप्रलयेनव्यथन्तिच~॥ २ ॥	10
-T	इदं	इदम्this	इदम्2428
-T	ज्ञानमुपाश्रित्य	ज्ञानम्knowledgeउपाश्रित्यhaving resorted to	ज्ञानम्1129उपाश्रित्य14658
-T	मम	ममmy	मम232
-T	साधर्म्यमागताः	साधर्म्यम्communityआगताःcome	साधर्म्यम्113375आगताः48424
-T	सर्गेऽपि	सर्गेin creationअपिalso	सर्गे22574अपि16
-T	नोपजायन्ते	नnotउपजायन्तेarise	न10उपजायन्ते25517
-T	प्रलये	प्रलयेin dissolution	प्रलये22548
-T	न	नnot	न10
-T	व्यथन्ति	व्यथन्तिare troubled	व्यथन्ति251533
-T	च	चand	च41
-V	bg	14.3		My womb is the great Eternal; in that I place the germ; thence cometh the birth of all beings, O Bhârata.		ममयोनिर्महद्ब्रह्मतस्मिन्गर्भंदधाम्यहम्~।सम्भवःसर्वभूतानांततोभवतिभारत~॥ ३ ॥	10
-T	मम	ममmy	मम232
-T	योनिर्महद्ब्रह्म	योनिःwombमहत्greatब्रह्मBrahman	योनिः12291महत्18487ब्रह्म533
-T	तस्मिन्	तस्मिन्	
-T	गर्भं	तस्मिन्in thatगर्भम्womb	तस्मिन्1363गर्भम्91331
-T	दधाम्यहम्	दधामिI putअहम्I	दधामि391379अहम्212
-T	सम्भवः	संभवःorigin	संभवः2474
-T	सर्वभूतानां	सर्व-भूतानाम्of all-beings	सर्व1319भूतानाम्6235
-T	ततो	ततःthen	ततः346
-T	भवति	भवतिis	भवति720
-T	भारत	भारतO Bharata	भारत1699
-V	bg	14.4		In whatsoever wombs mortals are produced, O Kaunteya, the great Eternal is their womb, I their generating father.		सर्वयोनिषुकौन्तेयमूर्तयःसंभवन्तियाः~।तासांब्रह्ममहद्योनिरहंबीजप्रदःपिता~॥ ४ ॥	10
-T	सर्वयोनिषु	सर्व-योनिषुin all-wombs	सर्व1319योनिषु117291
-T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेय1690
-T	मूर्तयः	मूर्तयःforms	मूर्तयः69982
-T	संभवन्ति	सम्भवन्तिcome into being	सम्भवन्ति25572
-T	याः	याःwho	याः1605
-T	तासां	तासाम्their	तासाम्2133
-T	ब्रह्म	ब्रह्मBrahman	ब्रह्म5brahman33
-T	महद्योनिरहं	महत्greatयोनिःwombअहम्I	महत्18487योनिः12birthplace291अहम्21I2
-T	बीजप्रदः	बीज-प्रदःseed-giving	बीज0semen1160प्रदः6giving957
-T	पिता	पिताfather	पिता2father282
-V	bg	14.5		Harmony, Motion, Inertia, such are the qualities, Matter-born; they bind fast in the body, O great-armed one, the indestructible dweller in the body.	More strictly Rhythm.Gunas.Prakriti.	सत्त्वंरजस्तमइतिगुणाःप्रकृतिसंभवाः~।निबध्नन्तिमहाबाहोदेहेदेहिनमव्ययम्~॥ ५ ॥	9
-T	सत्त्वं	सत्त्वम्goodness	सत्त्वम्5Sattva178
-T	रजस्तम	रजःpassionतमःdarkness	रजः5Rajas175तमः5Tamas138
-T	इति	इतिthus	इति1thus17
-T	गुणाः	गुणाःqualities	गुणाः20guna102
-T	प्रकृतिसंभवाः	प्रकृति-संभवाःnature-origins	प्रकृति0prakriti239संभवाः20origin474
-T	निबध्नन्ति	निबध्नन्तिbind	निबध्नन्ति25tie281
-T	महाबाहो	महा-बाहोO mighty-armed	महा831बाहो16arm145
-T	देहे	देहेin body	देहे27body65
-T	देहिनमव्ययम्	देहिनम्embodied oneअव्ययम्imperishable	देहिनम्9soul222अव्ययम्33imperishable94
-V	bg	14.6		Of these Harmony from its stainlessness, luminous and healthy, bindeth by the attachment to bliss and the attachment to wisdom, O sinless one.		तत्रसत्त्वंनिर्मलत्वात्प्रकाशकमनामयम्~।सुखसङ्गेनबध्नातिज्ञानसङ्गेनचानघ~॥ ६ ॥	7
-T	तत्र	तत्रthere	तत्र380
-T	सत्त्वं	सत्त्वम्goodness	सत्त्वम्5Sattva178
-T	निर्मलत्वात्प्रकाशकमनामयम्	निर्मल-त्वात्from spotlessnessप्रकाशकम्clearअनामयम्healthy	निर्मल82031त्वात्4338प्रकाशकम्182891अनामयम्181228
-T	सुखसङ्गेन	सुख-सङ्गेनwith happiness-attachment	सुख0150सङ्गेन44147
-T	बध्नाति	बध्नातिbinds	बध्नाति7331
-T	ज्ञानसङ्गेन	ज्ञान-सङ्गेनwith knowledge-attachment	ज्ञान056सङ्गेन44147
-T	चानघ	चandअनघO sinless one	च41अनघ84833
-V	bg	14.7		Motion, the passion nature, know thou, is the source of attachment and thirst for life, O Kaunteya, that bindeth the dweller in the body by the attachment to action.		रजोरागात्मकंविद्धितृष्णासङ्गसमुद्भवम्~।तन्निबध्नातिकौन्तेयकर्मसङ्गेनदेहिनम्~॥ ७ ॥	8
-T	रजो	रजःpassion	रजः11Rajas175
-T	रागात्मकं	राग-आत्मकम्passion-of the nature of	राग0201आत्मकम्30425
-T	विद्धि	विद्धिknow!	विद्धि2626
-T	तृष्णासङ्गसमुद्भवम्	तृष्णा-सङ्ग-समुद्भवम्thirst-attachment-arising	तृष्णा0842सङ्ग0413समुद्भवम्11571
-T	तन्निबध्नाति	तत्thatनिबध्नातिbinds	तत्173निबध्नाति7281
-T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेय1690
-T	कर्मसङ्गेन	कर्म-सङ्गेनwith action-attachment	कर्म08सङ्गेन44147
-T	देहिनम्	देहिनम्embodied one	देहिनम्9222
-V	bg	14.8		But Inertia, know thou, born of unwisdom, is the deluder of all dwellers in the body; that bindeth by heedlessness, indolence and sloth, O Bharata.		तमस्त्वज्ञानजंविद्धिमोहनंसर्वदेहिनाम्~।प्रमादालस्यनिद्राभिस्तन्निबध्नातिभारत~॥ ८ ॥	6
-T	तमस्त्वज्ञानजं	तमःdarknessतुbutअज्ञान-जम्ignorance-born	तमः11Tamas138तु123अज्ञान0356जम्3095
-T	विद्धि	विद्धिknow!	विद्धि2626
-T	मोहनं	मोहनम्depriving of consciousness	मोहनम्301481
-T	सर्वदेहिनाम्	सर्व-देहिनाम्of all-embodied ones	सर्व1319देहिनाम्47222
-T	प्रमादालस्यनिद्राभिस्तन्निबध्नाति	प्रमाद-आलस्य-निद्राभिःwith heedlessness-sloth-sleepsतत्thatनिबध्नातिbinds	प्रमाद0616आलस्य0614निद्राभिः1381397तत्173निबध्नाति7281
-T	भारत	भारतO Bharata	भारत1699

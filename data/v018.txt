@@ -1,125 +1,0 @@
-V	bg	5.3		He should be known as a perpetual ascetic, who neither hateth nor desireth; free from the pairs of opposites, O mighty-armed, he is easily set free from bondage.	Sannyâsi; one who renounces all.	ज्ञेयःसनित्यसंन्यासीयोनद्वेष्टिनकाङ्क्षति~।निर्द्वन्द्वोहिमहाबाहोसुखंबन्धात्प्रमुच्यते~॥ ३ ॥	13
-T	ज्ञेयः	ज्ञेयःto be known	ज्ञेयः91know34
-T	स	सhe	स10this3
-T	नित्यसंन्यासी	नित्य-संन्यासीeternal-renouncer	नित्य8continuous162संन्यासी6renouncing567
-T	यो	यःwho	यः10who5
-T	न	नnot	न1not0
-T	द्वेष्टि	द्वेष्टिhates	द्वेष्टि7hate278
-T	न	नnot	न1not0
-T	काङ्क्षति	काङ्क्षतिdesires	काङ्क्षति7desire367
-T	निर्द्वन्द्वो	निर्द्वंद्वःindifferent	निर्द्वंद्वः6indifferent539
-T	हि	हिfor	हि1because21
-T	महाबाहो	महा-बाहोO mighty-armed	महा8big31बाहो16arm145
-T	सुखं	सुखम्easily	सुखम्3easily182
-T	बन्धात्प्रमुच्यते	बन्धात्from bondageप्रमुच्यतेis freed	बन्धात्35attachment154प्रमुच्यते37free1442
-V	bg	5.4		Children, not sages, speak of the Sânkhya and the Yoga as different; he who is duly established in one obtaineth the fruits of both.	See footnote, page 32.Ibid.	साङ्ख्ययोगौपृथग्बालाःप्रवदन्तिनपण्डिताः~।एकमप्यास्थितःसम्यगुभयोर्विन्दतेफलम्~॥ ४ ॥	8
-T	साङ्ख्ययोगौ	सांख्य-योगौSankhya-yogas	सांख्य0Sâmkhya1918योगौ121yoga36
-T	पृथग्बालाः	पृथक्separatelyबालाःfools	पृथक्3individually266बालाः20fool2966
-T	प्रवदन्ति	प्रवदन्तिdeclare	प्रवदन्ति25speak of961
-T	न	नnot	न1not0
-T	पण्डिताः	पण्डिताःlearned ones	पण्डिताः20intellectual542
-T	एकमप्यास्थितः	एकम्oneअपिalsoआस्थितःresorted to	एकम्153one59अपि1even6आस्थितः15practice135
-T	सम्यगुभयोर्विन्दते	सम्यक्rightlyउभयोःbothविन्दतेknows	सम्यक्3correctly628उभयोः169both(a)428विन्दते7find158
-T	फलम्	फलम्fruit	फलम्11fruit82
-V	bg	5.5		That place which is gained by the Sânkhyas is reached by the Yogîs also. He seeth, who seeth that the Sânkhya and the Yoga are one.		यत्साङ्ख्यैःप्राप्यतेस्थानंतद्योगैरपिगम्यते~।एकंसाङ्ख्यंचयोगंचयःपश्यतिसपश्यति~॥ ५ ॥	14
-T	यत्साङ्ख्यैः	यत्whichसांख्यैःwith Sankhyas	यत्17which5सांख्यैः77Sâmkhya575
-T	प्राप्यते	प्राप्यतेis attained	प्राप्यते37reach74
-T	स्थानं	स्थानम्place	स्थानम्5goal578
-T	तद्योगैरपि	तत्thatयोगैःwith yogasअपिalso	तत्17this3योगैः70yoga36अपि1besides6
-T	गम्यते	गम्यतेgoes	गम्यते37reach41
-T	एकं	एकम्one	एकम्205one59
-T	साङ्ख्यं	सांख्यम्Sankhya	सांख्यम्11Sâmkhya575
-T	च	चand	च4and1
-T	योगं	योगम्yoga	योगम्9yoga36
-T	च	चand	च4and1
-T	यः	यःwho	यः10who5
-T	पश्यति	पश्यतिsees	पश्यति7see18
-T	स	सhe	स10he,she,it (pers. pron.)3
-T	पश्यति	पश्यतिsees	पश्यति7see18
-V	bg	5.6		But without yoga, O mighty-armed, renunciation is hard to attain to; the yoga-harmonised Muni swiftly goeth to the Eternal.		संन्यासस्तुमहाबाहोदुःखमाप्तुमयोगतः~।योगयुक्तोमुनिर्ब्रह्मनचिरेणाधिगच्छति~॥ ६ ॥	7
-T	संन्यासस्तु	संन्यासःrenunciationतुbut	संन्यासः2renunciation296तु1now23
-T	महाबाहो	महा-बाहोO mighty-armed	महा8large31बाहो16arm145
-T	दुःखमाप्तुमयोगतः	दुःखम्hardlyआप्तुम्to obtainअयोगतःfrom not yoga	दुःखम्3hardly1201आप्तुम्57reach134अ34not15योगतः35yoga36
-T	योगयुक्तो	योग-युक्तःyoga-harmonized	योग0yoga70युक्तः15join37
-T	मुनिर्ब्रह्म	मुनिःsageब्रह्मBrahman	मुनिः2ascetic228ब्रह्म11brahman33
-T	न	नnot	न1not0
-T	चिरेणाधिगच्छति	नचिरेणsoonअधिगच्छतिattains	नचिरेण3soon2024अधिगच्छति7reach269
-V	bg	5.7		He who is harmonised by yoga, the self purified, Self-ruled, the senses subdued, whose Self is the Self of all beings, although acting he is not affected.		योगयुक्तोविशुद्धात्माविजितात्माजितेन्द्रियः~।सर्वभूतात्मभूतात्माकुर्वन्नपिनलिप्यते~॥ ७ ॥	8
-T	योगयुक्तो	योग-युक्तःyoga-harmonized	योग0yoga70युक्तः15join37
-T	विशुद्धात्मा	विशुद्ध-आत्माbecome pure-self	विशुद्ध19become pure1010आत्मा2self7
-T	विजितात्मा	विजित-आत्माovercome-self	विजित19overcome1507आत्मा2self7
-T	जितेन्द्रियः	जित-इन्द्रियःconquered-sense	जित19control205इन्द्रियः2sense organ64
-T	सर्वभूतात्मभूतात्मा	सर्व-भूत-आत्म-भूत-आत्माall-being-self-been-self	सर्व13all(a)19भूत0being76आत्म0self7भूत19become20आत्मा2self7
-T	कुर्वन्नपि	कुर्वन्doingअपिalso	कुर्वन्40act13अपि1even6
-T	न	नnot	न1not0
-T	लिप्यते	लिप्यतेis stained	लिप्यते37tarnish461
-V	bg	5.8		"I do not anything," should think the harmonised one, who knoweth the essence of things; seeing, hearing, touching, smelling, eating, moving, sleeping, breathing.		नैवकिञ्चित्करोमीतियुक्तोमन्येततत्त्ववित्~।पश्यन्शृण्वन्स्पृशञ्जिघ्रन्नश्नन्गच्छन्श्वसन्स्वपन्~॥ ८ ॥	6
-T	नैव	नnotएवindeed	न1not0एव1indeed4
-T	किञ्चित्करोमीति	किंचित्someoneकरोमिI doइतिthus	किंचित्24any(a)57करोमि39do13इति1so17
-T	युक्तो	युक्तःharmonized	युक्तः15to practice Yoga37
-T	मन्येत	मन्येतshould think	मन्येत53understand68
-T	तत्त्ववित्	तत्त्व-वित्truth-know	तत्त्व0truth183वित्6conversant(p)176
-T	पश्यन्शृण्वन्स्पृशञ्जिघ्रन्नश्नन्गच्छन्श्वसन्स्वपन्	पश्यन्seeingशृण्वन्hearingस्पृशन्touchingजिघ्रन्smellingअश्नन्attainingगच्छन्goingस्वपन्sleepingश्वसन्breathing	पश्यन्40see18शृण्वन्40hear55स्पृशन्40touch580जिघ्रन्40smell527अश्नन्40eat270गच्छन्40go41स्वपन्40sleep583श्वसन्40breathe3261
-V	bg	5.9		Speaking, giving, grasping, opening and closingthe eyes, he holdeth: "The senses move among the objects of the senses."		प्रलपन्विसृजन्गृह्णन्नुन्मिषन्निमिषन्नपि~।इन्द्रियाणीन्द्रियार्थेषुवर्तन्तइतिधारयन्~॥ ९ ॥	5
-T	प्रलपन्विसृजन्गृह्णन्नुन्मिषन्निमिषन्नपि	प्रलपन्conversingविसृजन्casting asideगृह्णन्graspingउन्मिषन्opening the eyesनिमिषन्blinkingअपिalso	प्रलपन्40converse2932विसृजन्40emit744गृह्णन्40grasp188उन्मिषन्40open the eyes2463निमिषन्40blink2766अपि1even6
-T	इन्द्रियाणीन्द्रियार्थेषु	इन्द्रियाणिsensesइन्द्रिय-अर्थेषुin sense-purposes	इन्द्रियाणि50sense organ64इन्द्रिय0sense organ100अर्थेषु58object of sense44
-T	वर्तन्त	वर्तन्तेabide	वर्तन्ते25dwell140
-T	इति	इतिthus	इति1so17
-T	धारयन्	धारयन्holding	धारयन्40understand372
-V	bg	5.10		He who acteth, placing all actions in the Eternal, abandoning attachment, is unaffected by sin as a lotus leaf by the waters.		ब्रह्मण्याधायकर्माणिसङ्गंत्यक्त्वाकरोतियः~।लिप्यतेनसपापेनपद्मपत्रमिवाम्भसा~॥ १० ॥	11
-T	ब्रह्मण्याधाय	ब्रह्मणिin Brahmanआधायhaving placed	ब्रह्मणि27brahman33आधाय14put876
-T	कर्माणि	कर्माणिactions	कर्माणि55action8
-T	सङ्गं	सङ्गम्attachment	सङ्गम्9attachment147
-T	त्यक्त्वा	त्यक्त्वाhaving abandoned	त्यक्त्वा14abandon61
-T	करोति	करोतिdoes	करोति7act13
-T	यः	यःwho	यः10who5
-T	लिप्यते	लिप्यतेis stained	लिप्यते37tarnish461
-T	न	नnot	न1not0
-T	स	सhe	स10he,she,it (pers. pron.)3
-T	पापेन	पापेनwith sin	पापेन52evildoing192
-T	पद्मपत्रमिवाम्भसा	पद्म-पत्रम्lotus-leafइवlikeअम्भसाwith water	पद्म0lotus1649पत्रम्5leaf946इव1like47अम्भसा52water1251
-V	bg	5.11		Yogis, having abandoned attachment, perform action only by the body, by the mind, by the Reason, and even by the senses, for the purification of the self.	Manah.Buddhi.	कायेनमनसाबुद्ध्याकेवलैरिन्द्रियैरपि~।योगिनःकर्मकुर्वन्तिसङ्गंत्यक्त्वाऽऽत्मशुद्धये~॥ ११ ॥	9
-T	कायेन	कायेनwith body	कायेन44body663
-T	मनसा	मनसाwith mind	मनसा52mind32
-T	बुद्ध्या	बुद्ध्याwith intellect	बुद्ध्या54intelligence42
-T	केवलैरिन्द्रियैरपि	केवलैःallइन्द्रियैःwith sensesअपिalso	केवलैः150all(a)669इन्द्रियैः77sense organ64अपि1besides6
-T	योगिनः	योगिनःyogis	योगिनः20yogin48
-T	कर्म	कर्मaction	कर्म11action8
-T	कुर्वन्ति	कुर्वन्तिdo	कुर्वन्ति25make13
-T	सङ्गं	सङ्गम्attachment	सङ्गम्9attachment147
-T	त्यक्त्वाऽऽत्मशुद्धये	त्यक्त्वाhaving abandonedआत्म-शुद्धयेfor self-purification	त्यक्त्वा14abandon61आत्म0self7शुद्धये130purification3248
-V	bg	5.12		The harmonised man, having abandoned the fruit of action, attaineth to the eternal Peace; the non-harmonised, impelled by desire, attached to fruit, are bound.		युक्तःकर्मफलंत्यक्त्वाशान्तिमाप्नोतिनैष्ठिकीम्~।अयुक्तःकामकारेणफलेसक्तोनिबध्यते~॥ १२ ॥	10
-T	युक्तः	युक्तःharmonized	युक्तः15to practice Yoga37
-T	कर्मफलं	कर्म-फलम्action-fruit	कर्म0action8फलम्11fruit82
-T	त्यक्त्वा	त्यक्त्वाhaving abandoned	त्यक्त्वा14abandon61
-T	शान्तिमाप्नोति	शान्तिम्peaceआप्नोतिobtains	शान्तिम्36calmness194आप्नोति7reach134
-T	नैष्ठिकीम्	नैष्ठिकीम्perfect	नैष्ठिकीम्79perfect2820
-T	अयुक्तः	अयुक्तःnot harmonized	अ34not15युक्तः15to practice Yoga37
-T	कामकारेण	कामकारेणwith free will	कामकारेण44free will1310
-T	फले	फलेin fruit	फले27fruit82
-T	सक्तो	सक्तःclung	सक्तः15adhere122
-T	निबध्यते	निबध्यतेis bound	निबध्यते37bind281
-V	bg	5.13		Mentally renouncing all actions, the sovereign dweller in the body resteth serenely in the nine-gated city, neither acting nor causing to act.	The body, often called the city of the Eternal.	सर्वकर्माणिमनसासंन्यस्यास्तेसुखंवशी~।नवद्वारेपुरेदेहीनैवकुर्वन्नकारयन्~॥ १३ ॥	11
-T	सर्वकर्माणि	सर्व-कर्माणिall-actions	सर्व13all(a)19कर्माणि55action8
-T	मनसा	मनसाwith mind	मनसा52mind32
-T	संन्यस्यास्ते	संन्यस्यhaving renouncedआस्तेsits	संन्यस्य14renounce566आस्ते7stay125
-T	सुखं	सुखम्pleasantly	सुखम्3pleasantly182
-T	वशी	वशीpowerful	वशी6powerful3099
-T	नवद्वारे	नव-द्वारेin nine-gate	नव90nine2750द्वारे27door440
-T	पुरे	पुरेin town	पुरे27town2873
-T	देही	देहीembodied one	देही2man222
-T	नैव	नnotएवindeed	न1not0एव1indeed4
-T	कुर्वन्न	कुर्वन्doingनnot	कुर्वन्40act13न1not0
-T	कारयन्	कारयन्causing	कारयन्40cause896
-V	bg	5.14		The Lord of the world produceth not the idea of agency, nor actions, nor the union together of action and its fruit; nature, however, manifesteth.		नकर्तृत्वंनकर्माणिलोकस्यसृजतिप्रभुः~।नकर्मफलसंयोगंस्वभावस्तुप्रवर्तते~॥ १४ ॥	11
-T	न	नnot	न1not0
-T	कर्तृत्वं	कर्तृ-त्वम्doerness	कर्तृ0actor836त्वम्11state38
-T	न	नnot	न1not0
-T	कर्माणि	कर्माणिactions	कर्माणि55action8
-T	लोकस्य	लोकस्यof world	लोकस्य32world51
-T	सृजति	सृजतिcreates	सृजति7create577
-T	प्रभुः	प्रभुःlord	प्रभुः6mighty704
-T	न	नnot	न1not0
-T	कर्मफलसंयोगं	कर्म-फल-संयोगम्action-fruit-contact	कर्म0action8फल0fruit132संयोगम्9attachment472
-T	स्वभावस्तु	स्वभावःown natureतुbut	स्वभावः2nature180तु1but23
-T	प्रवर्तते	प्रवर्ततेengages	प्रवर्तते7issue379

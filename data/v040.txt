@@ -1,116 +1,0 @@
-V	bg	12.1	Arjuna said:	Those devotees who ever harmonised worship Thee, and those also who worship the Indestructible, the Unmanifested, whether of these is the more learned in yoga?		अर्जुनउवाच~।एवंसततयुक्तायेभक्तास्त्वांपर्युपासते~।येचाप्यक्षरमव्यक्तंतेषांकेयोगवित्तमाः~॥ १ ॥	12
-T	अर्जुन	अर्जुनःArjuna	अर्जुनः2Arjuna87
-T	उवाच	उवाचsaid	उवाच41say11
-T	एवं	एवम्thus	एवम्3so40
-T	सततयुक्ता	सतत-युक्ताःcontinual-harmonized	सतत8continual1089युक्ताः48unite37
-T	ये	येwho	ये31who5
-T	भक्तास्त्वां	भक्ताःdevoteesत्वाम्you	भक्ताः20Bhakta155त्वाम्38you9
-T	पर्युपासते	पर्युपासतेworship	पर्युपासते25worship543
-T	ये	येwho	ये31who5
-T	चाप्यक्षरमव्यक्तं	चandअपिalsoअक्षरम्imperishableअव्यक्तम्unmanifest	च4and1अपि1besides6अक्षरम्30imperishable306अव्यक्तम्11Prakriti506
-T	तेषां	तेषाम्their	तेषाम्80this3
-T	के	केwho	के31who27
-T	योगवित्तमाः	योग-वित्तमाःyoga-knowing most	योग0yoga70वित्तमाः28knowing most3142
-V	bg	12.2	The Blessed Lord said:	They who with mind fixed on Me ever harmonised worship Me, with faith supreme endowed, these, in My opinion, are best in yoga.	Manah.	श्रीभगवानुवाच~।मय्यावेश्यमनोयेमांनित्ययुक्ताउपासते~।श्रद्धयापरयोपेतास्तेमेयुक्ततमामताः~॥ २ ॥	12
-T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री0mister73भगवान्2Krishna67उवाच41say11
-T	मय्यावेश्य	मयिin meआवेश्यhaving fixed	मयि61I2आवेश्य14rest880
-T	मनो	मनःmind	मनः11mind32
-T	ये	येwho	ये31who5
-T	मां	माम्me	माम्38I2
-T	नित्ययुक्ता	नित्य-युक्ताःeternal-harmonized	नित्य8continuous162युक्ताः48concentrate37
-T	उपासते	उपासतेworship	उपासते25worship520
-T	श्रद्धया	श्रद्धयाwith faith	श्रद्धया54faith295
-T	परयोपेतास्ते	परयाsupremeउपेताःcome toतेthey	परया97highest30उपेताः48endow313ते31this3
-T	मे	मेmy	मे23I2
-T	युक्ततमा	युक्ततमाःpracticing highest Yoga	युक्ततमाः28practicing highest Yoga1486
-T	मताः	मताःthought	मताः48think of68
-V	bg	12.3		They who worship the Indestructible, the Ineffable, the unmanifested, Omnipresent, and Unthinkable, the Unchanging, Immutable, Eternal,		येत्वक्षरमनिर्देश्यमव्यक्तंपर्युपासते~।सर्वत्रगमचिन्त्यंचकूटस्थमचलंध्रुवम्~॥ ३ ॥	7
-T	ये	येwho	ये31who5
-T	त्वक्षरमनिर्देश्यमव्यक्तं	तुbutअक्षरम्imperishableअनिर्देश्यम्not to be pointed toअव्यक्तम्unmanifest	तु123अक्षरम्30306अ34not15निर्देश्यम्1512782अव्यक्तम्11506
-T	पर्युपासते	पर्युपासतेworships	पर्युपासते7worship543
-T	सर्वत्रगमचिन्त्यं	सर्वत्रगम्all-pervadingअचिन्त्यम्not to be thought of	सर्वत्रगम्301583अ34not15चिन्त्यम्151318
-T	च	चand	च4and1
-T	कूटस्थमचलं	कूटस्थम्unchangingअचलम्unmoving	कूटस्थम्30immovable666अचलम्30fast421
-T	ध्रुवम्	ध्रुवम्certain	ध्रुवम्30changeless536
-V	bg	12.4		Restraining and subduing the senses, regarding everything equally, in the welfare of all rejoicing, these also come unto Me.		संनियम्येन्द्रियग्रामंसर्वत्रसमबुद्धयः~।तेप्राप्नुवन्तिमामेवसर्वभूतहितेरताः~॥ ४ ॥	8
-T	संनियम्येन्द्रियग्रामं	संनियम्यhaving restrainedइन्द्रिय-ग्रामम्sense-multitude	संनियम्य14restrain3289इन्द्रिय0sense organ100ग्रामम्9group433
-T	सर्वत्र	सर्वत्रeverywhere	सर्वत्र3always105
-T	समबुद्धयः	सम-बुद्धयःequal-intellects	सम13imperturbable123बुद्धयः20mind42
-T	ते	तेthey	ते31this3
-T	प्राप्नुवन्ति	प्राप्नुवन्तिattain	प्राप्नुवन्ति25reach74
-T	मामेव	माम्meएवindeed	माम्38I2एव1indeed4
-T	सर्वभूतहिते	सर्व-भूत-हितेin all-being-welfare	सर्व13all(a)19भूत0being76हिते27benefit1604
-T	रताः	रताःdelighted	रताः48delight338
-V	bg	12.5		The difficulty of those whose minds are set on the Unmanifested is greater; for the path of the Unmanifested is hard for the embodied to reach.		क्लेशोऽधिकतरस्तेषामव्यक्तासक्तचेतसाम्~।अव्यक्ताहिगतिर्दुःखंदेहवद्भिरवाप्यते~॥ ५ ॥	5
-T	क्लेशोऽधिकतरस्तेषामव्यक्तासक्तचेतसाम्	क्लेशःtroubleअधिकतरःmoreतेषाम्theirअव्यक्त-आसक्त-चेतसाम्of unmanifest-adhered-minds	क्लेशः2trouble670अधिकतरः6more(a)2183तेषाम्80that3अव्यक्त0Prakriti1048आसक्त19adhere1283चेतसाम्47mind136
-T	अव्यक्ता	अव्यक्ताunmanifest	अव्यक्ता56indistinct507
-T	हि	हिfor	हि1because21
-T	गतिर्दुःखं	गतिःgoalदुःखम्hardly	गतिः12way117दुःखम्3hardly1201
-T	देहवद्भिरवाप्यते	देहवद्भिःbodiedअवाप्यतेis attained	देहवद्भिः92bodied1370अवाप्यते37reach169
-V	bg	12.6		Those verily who, renouncing all actions in Me and intent on Me, worship meditating on Me, with whole-hearted yoga,		येतुसर्वाणिकर्माणिमयिसंन्यस्यमत्पराः~।अनन्येनैवयोगेनमांध्यायन्तउपासते~॥ ६ ॥	12
-T	ये	येwho	ये31who5
-T	तु	तुbut	तु1but23
-T	सर्वाणि	सर्वाणिall	सर्वाणि95all(a)24
-T	कर्माणि	कर्माणिactions	कर्माणि55action8
-T	मयि	मयिin me	मयि61I2
-T	संन्यस्य	संन्यस्यhaving renounced	संन्यस्य14renounce566
-T	मत्पराः	मद्-पराःmy-supreme	मत्13I2पराः31devoted(p)30
-T	अनन्येनैव	अनन्येनnot otherएवindeed	अन्34not15अन्येन7850एव14
-T	योगेन	योगेनwith yoga	योगेन44yoga36
-T	मां	माम्me	माम्38I2
-T	ध्यायन्त	ध्यायन्तःcontemplating	ध्यायन्तः82contemplate1384
-T	उपासते	उपासतेworship	उपासते25worship520
-V	bg	12.7		These I speedily lift up from the ocean of death and existence, O Pârtha, their minds being fixed on Me.	Chetah.	तेषामहंसमुद्धर्तामृत्युसंसारसागरात्~।भवामिनचिरात्पार्थमय्यावेशितचेतसाम्~॥ ७ ॥	7
-T	तेषामहं	तेषाम्theirअहम्I	तेषाम्80this3अहम्21I2
-T	समुद्धर्ता	समुद्धर्ताredemptive	समुद्धर्ता6redemptive3348
-T	मृत्युसंसारसागरात्	मृत्यु-संसार-सागरात्from death-worldly existence-ocean	मृत्यु0death602संसार0Samsâra353सागरात्35ocean576
-T	भवामि	भवामिI am	भवामि39be20
-T	न	नnot	न1not0
-T	चिरात्पार्थ	नचिरात्soonपार्थO son of Pritha	नचिरात्3soon1169पार्थ16Arjuna52
-T	मय्यावेशितचेतसाम्	मयिin meआवेशित-चेतसाम्of fixed-minds	मयि61I2आवेशित19rest880चेतसाम्47mind136
-V	bg	12.8		Place thy mind in me, into Me let thy Reason enter; then without doubt thou shalt abide in Me hereafter.	Manah.Buddhi.	मय्येवमनआधत्स्वमयिबुद्धिंनिवेशय~।निवसिष्यसिमय्येवअतऊर्ध्वंनसंशयः~॥ ८ ॥	12
-T	मय्येव	मयिin meएवindeed	मयि61I2एव1indeed4
-T	मन	मनःmind	मनः11mind32
-T	आधत्स्व	आधत्स्वplace!	आधत्स्व26direct876
-T	मयि	मयिin me	मयि61I2
-T	बुद्धिं	बुद्धिम्intellect	बुद्धिम्36intelligence42
-T	निवेशय	निवेशयfix!	निवेशय26fix2806
-T	निवसिष्यसि	निवसिष्यसिyou will dwell	निवसिष्यसि64dwell2804
-T	मय्येव	मयिin meएवindeed	मयि61I2एव1indeed4
-T	अत	अतःhence	अतः3now268
-T	ऊर्ध्वं	ऊर्ध्वम्upward	ऊर्ध्वम्3subsequently810
-T	न	नnot	न1no0
-T	संशयः	संशयःdoubt	संशयः2doubt297
-V	bg	12.9		And if thou art not able firmly to fix thy mind on Me, then by the yoga of practice seek to reach Me, O Dhananjaya.	Chitta.	अथचित्तंसमाधातुंनशक्नोषिमयिस्थिरम्~।अभ्यासयोगेनततोमामिच्छाप्तुंधनञ्जय~॥ ९ ॥	11
-T	अथ	अथnow	अथ3now131
-T	चित्तं	चित्तम्mind	चित्तम्11attention60
-T	समाधातुं	समाधातुम्to fix	समाधातुम्57concentrate1034
-T	न	नnot	न1not0
-T	शक्नोषि	शक्नोषिyou are able	शक्नोषि51can561
-T	मयि	मयिin me	मयि61I2
-T	स्थिरम्	स्थिरम्steady	स्थिरम्30stable579
-T	अभ्यासयोगेन	अभ्यास-योगेनwith practice-yoga	अभ्यास0exercise357योगेन44yoga36
-T	ततो	ततःthen	ततः3then46
-T	मामिच्छाप्तुं	माम्meइच्छdesire!आप्तुम्to obtain	माम्38I2इच्छ26desire88आप्तुम्57reach134
-T	धनञ्जय	धनंजयO Dhananjaya	धनंजय16Arjuna304
-V	bg	12.10		If also thou art not equal to constant practice, be intent on My service; performing actions for My sake, thou shalt attain perfection.		अभ्यासेऽप्यसमर्थोऽसिमत्कर्मपरमोभव~।मदर्थमपिकर्माणिकुर्वन्सिद्धिमवाप्स्यसि~॥ १० ॥	6
-T	अभ्यासेऽप्यसमर्थोऽसि	अभ्यासेin practiceअपिalsoअसमर्थःunableअसिyou are	अभ्यासे22exercise364अपि1even6असमर्थः6unable2363असि51be12
-T	मत्कर्मपरमो	मद्-कर्म-परमःmy-action-supreme	मत्13I2कर्म0action8परमः6devoted(p)98
-T	भव	भवbe!	भव26be20
-T	मदर्थमपि	मद्-अर्थम्my-purposeअपिalso	मत्13I2अर्थम्9for44अपि1even6
-T	कर्माणि	कर्माणिactions	कर्माणि55action8
-T	कुर्वन्सिद्धिमवाप्स्यसि	कुर्वन्doingसिद्धिम्successअवाप्स्यसिyou will attain	कुर्वन्40make13सिद्धिम्36bliss108अवाप्स्यसि64get169
-V	bg	12.11		If even to do this thou hast not strength, then, taking refuge in union with Me, renounce all fruit of action with the self controlled.		अथैतदप्यशक्तोऽसिकर्तुंमद्योगमाश्रितः~।सर्वकर्मफलत्यागंततःकुरुयतात्मवान्~॥ ११ ॥	7
-T	अथैतदप्यशक्तोऽसि	अथnowएतत्thisअपिalsoअशक्तःunableअसिyou are	अथ3now131एतत्24this22अपि1even6अशक्तः6unable2340असि51be12
-T	कर्तुं	कर्तुम्to do	कर्तुम्57make13
-T	मद्योगमाश्रितः	मद्-योगम्my-yogaआश्रितःresorted to	मत्13I2योगम्9yoga36आश्रितः15adhere242
-T	सर्वकर्मफलत्यागं	सर्व-कर्म-फल-त्यागम्all-action-fruit-relinquishment	सर्व13all(a)19कर्म0action8फल0result132त्यागम्9abandonment119
-T	ततः	ततःthen	ततः3then46
-T	कुरु	कुरुdo!	कुरु26make13
-T	यतात्मवान्	यत-आत्मवान्controlled-self-possessed	यत19concentrate251आत्मवान्6composed874
-V	bg	12.12		Better indeed is wisdom than constant-practice; than wisdom, meditation is better; than meditation, renunciation of the fruit of action; on renunciation follows peace.		श्रेयोहिज्ञानमभ्यासाज्ज्ञानाद्ध्यानंविशिष्यते~।ध्यानात्कर्मफलत्यागस्त्यागाच्छान्तिरनन्तरम्~॥ १२ ॥	5
-T	श्रेयो	श्रेयःbetter	श्रेयः18better255
-T	हि	हिfor	हि1because21
-T	ज्ञानमभ्यासाज्ज्ञानाद्ध्यानं	ज्ञानम्knowledgeअभ्यासात्from practiceज्ञानात्from knowledgeध्यानम्meditation	ज्ञानम्5knowledge29अभ्यासात्35exercise364ज्ञानात्43knowledge29ध्यानम्5contemplation324
-T	विशिष्यते	विशिष्यतेis excelled	विशिष्यते37excel465
-T	ध्यानात्कर्मफलत्यागस्त्यागाच्छान्तिरनन्तरम्	ध्यानात्from meditationकर्म-फल-त्यागःaction-fruit-relinquishmentत्यागात्from relinquishmentशान्तिःpeaceअनन्तरम्right after	ध्यानात्43324कर्म08फल0132त्यागः2119त्यागात्35119शान्तिः12194अनन्तरम्31159

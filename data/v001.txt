@@ -1,120 +1,0 @@
-V	bg	1.1	Dhritarâshtra said:	On the holy plain, on the field of Kuru, gathered together, eager for battle, what did they, O Sanjaya, my people and the Pândavas?	The common ancestor of the contending parties, the Kurus and the Pândavas, in the impending battle.	धृतराष्ट्रउवाच~।धर्मक्षेत्रेकुरुक्षेत्रेसमवेतायुयुत्सवः~।मामकाःपाण्डवाश्चैवकिमकुर्वतसञ्जय~॥ १ ॥	10
-T	धृतराष्ट्र	धृतराष्ट्रःDhritarashtra	धृतराष्ट्रः2Dhritarâshtra1383
-T	उवाच	उवाचsaid	उवाच41say11
-T	धर्मक्षेत्रे	धर्म-क्षेत्रेin dharma-field	धर्म0Dharma164क्षेत्रे27field275
-T	कुरुक्षेत्रे	कुरुक्षेत्रेin Kurukshetra	कुरुक्षेत्रे27Kurukshetra2545
-T	समवेता	समवेताःassembled	समवेताः182meet1573
-T	युयुत्सवः	युयुत्सवःeager to fight	युयुत्सवः28pugnacious1488
-T	मामकाः	मामकाःmine	मामकाः28mine980
-T	पाण्डवाश्चैव	पाण्डवाःsons of Panduचandएवindeed	पाण्डवाः20Pândava544च4and1एव1indeed4
-T	किमकुर्वत	किम्whatअकुर्वतdid	किम्24what27अकुर्वत87do13
-T	सञ्जय	संजयO Sanjaya	संजय16Samjaya804
-V	bg	1.2	Sanjaya said:	Having seen arrayed the army of the Pândavas, the Prince Duryodhana approached his teacher, and spake these words:	Drona, the son of Bharadvâja.	सञ्जयउवाच~।दृष्ट्वातुपाण्डवानीकंव्यूढंदुर्योधनस्तदा~।आचार्यमुपसङ्गम्यराजावचनमब्रवीत्~॥ २ ॥	10
-T	सञ्जय	संजयःSanjaya	संजयः2Samjaya388
-T	उवाच	उवाचsaid	उवाच41say11
-T	दृष्ट्वा	दृष्ट्वाhaving seen	दृष्ट्वा14see18
-T	तु	तुbut	तु1then23
-T	पाण्डवानीकं	पाण्डव-अनीकम्son of Pandu-army	पाण्डव0Pândava393अनीकम्11army2219
-T	व्यूढं	व्यूढम्arranged	व्यूढम्81arrange1541
-T	दुर्योधनस्तदा	दुर्योधनःDuryodhanaतदाthen	दुर्योधनः2Duryodhana2707तदा3then85
-T	आचार्यमुपसङ्गम्य	आचार्यम्teacherउपसंगम्यhaving approached	आचार्यम्9guru873उपसंगम्य14approach2478
-T	राजा	राजाking	राजा2king725
-T	वचनमब्रवीत्	वचनम्wordअब्रवीत्told	वचनम्11statement993अब्रवीत्110say226
-V	bg	1.3		"Behold this mighty host of the sons of Pându, O teacher, arrayed by the son of Drupada, thy wise disciple.		पश्यैतांपाण्डुपुत्राणामाचार्यमहतींचमूम्~।व्यूढांद्रुपदपुत्रेणतवशिष्येणधीमता~॥ ३ ॥	9
-T	पश्यैतां	पश्यsee!एताम्this	पश्य26see139एताम्74this22
-T	पाण्डुपुत्राणामाचार्य	पाण्डु-पुत्राणाम्of Pându-sonsआचार्यO teacher	पाण्डु0Pându1914पुत्राणाम्47son329आचार्य16guru1061
-T	महतीं	महतीम्great	महतीम्79mighty31
-T	चमूम्	चमूम्army	चमूम्36army2615
-T	व्यूढां	व्यूढाम्arranged	व्यूढाम्207arrange1541
-T	द्रुपदपुत्रेण	द्रुपद-पुत्रेणwith Drupada-son	द्रुपद0Drupada1913पुत्रेण44son329
-T	तव	तवyour	तव23you9
-T	शिष्येण	शिष्येणwith Shishya	शिष्येण44Shishya1025
-T	धीमता	धीमताwise	धीमता105wise931
-V	bg	1.4		Heroes are these, mighty bowmen, to Bhîma and Arjuna equal in battle: Yuyudhâna, Virâta, and Drupada of the great car.	One able to fight alone ten thousand bowmen.	अत्रशूरामहेष्वासाभीमार्जुनसमायुधि~।युयुधानोविराटश्चद्रुपदश्चमहारथः~॥ ४ ॥	9
-T	अत्र	अत्रhere	अत्र3there198
-T	शूरा	शूराःheros	शूराः20hero1551
-T	महेष्वासा	महा-इष्वासाःgreat-archers	महा8mighty31इष्वासाः20archer1286
-T	भीमार्जुनसमा	भीम-अर्जुन-समाःBhima-Arjuna-equal	भीम0Bhîmasena1051अर्जुन0Arjuna93समाः31like113
-T	युधि	युधिin fight	युधि66battle3056
-T	युयुधानो	युयुधानःYuyudhâna	युयुधानः2Yuyudhâna3057
-T	विराटश्च	विराटःVirâtaचand	विराटः2Virâta1524च4and1
-T	द्रुपदश्च	द्रुपदःDrupadaचand	द्रुपदः2Drupada1374च4and1
-T	महारथः	महा-रथःgreat-chariot	महा8mighty31रथः2warrior555
-V	bg	1.5		Drishtaketu, Chekitâna and the valiant King of Kâshi, Purujit and Kuntibhoja, and Shaivya, bull among men;	The bull, as the emblem of manly strength and vigour, is often used as an epithet of honour.	धृष्टकेतुश्चेकितानःकाशिराजश्चवीर्यवान्~।पुरुजित्कुन्तिभोजश्चशैब्यश्चनरपुङ्गवः~॥ ५ ॥	6
-T	धृष्टकेतुश्चेकितानः	धृष्टकेतुःDhrishtaketuचेकितानःCekitâna	धृष्टकेतुः2Dhrishtaketu2740चेकितानः2Cekitâna2626
-T	काशिराजश्च	काशि-राजःBenares-kingचand	काशि0Benares1910राजः2king3070च4and1
-T	वीर्यवान्	वीर्यवान्heroic	वीर्यवान्6heroic1530
-T	पुरुजित्कुन्तिभोजश्च	पुरुजित्Purujitकुन्तिभोजःKuntibhojaचand	पुरुजित्2Purujit1912कुन्तिभोजः2Kuntibhoja2542च4and1
-T	शैब्यश्च	शैब्यःShaibyaचand	शैब्यः2Shaibya3252च4and1
-T	नरपुङ्गवः	नर-पुंगवःman-best	नर0man591पुंगवः2best2870
-V	bg	1.6		Yudhâmanyu the strong, and Uttamaujas the brave; Saubhadra and the Draupadeyas, all of great cars.	Abhimanyu, the son of Subhadrâ and Arjuna.The sons and grandsons of Drupada.	युधामन्युश्चविक्रान्तउत्तमौजाश्चवीर्यवान्~।सौभद्रोद्रौपदेयाश्चसर्वएवमहारथाः~॥ ६ ॥	9
-T	युधामन्युश्च	युधामन्युःYudhâmanyuचand	युधामन्युः2Yudhâmanyu3054च4and1
-T	विक्रान्त	विक्रान्तःacted heroicly	विक्रान्तः15act heroicly3125
-T	उत्तमौजाश्च	उत्तमौजाःUttamaujasचand	उत्तमौजाः2Uttamaujas2444च4and1
-T	वीर्यवान्	वीर्यवान्heroic	वीर्यवान्6heroic1530
-T	सौभद्रो	सौभद्रःAbhimanyu	सौभद्रः2Abhimanyu1594
-T	द्रौपदेयाश्च	द्रौपदेयाःDraupadeyasचand	द्रौपदेयाः20Draupadeya1375च4and1
-T	सर्व	सर्वेall	सर्वे31all(a)24
-T	एव	एवindeed	एव1indeed4
-T	महारथाः	महा-रथाःgreat-chariots	महा8mighty31रथाः20warrior555
-V	bg	1.7		Know further all those who are our chiefs, O best of the twice-born, the leaders of my army; these I name to thee for thy information:		अस्माकंतुविशिष्टायेतान्निबोधद्विजोत्तम~।नायकाममसैन्यस्यसंज्ञार्थंतान्ब्रवीमिते~॥ ७ ॥	12
-T	अस्माकं	अस्माकम्our	अस्माकम्125I2
-T	तु	तुbut	तु1now23
-T	विशिष्टा	विशिष्टाःexcelled	विशिष्टाः48excel465
-T	ये	येwho	ये31who5
-T	तान्निबोध	तान्themनिबोधknow!	तान्68he,she,it (pers. pron.)3निबोध26come to know935
-T	द्विजोत्तम	द्विजोत्तमO Brahmin	द्विजोत्तम16Brahmin1047
-T	नायका	नायकाःleaders	नायकाः20leader2754
-T	मम	ममmy	मम23mine2
-T	सैन्यस्य	सैन्यस्यof army	सैन्यस्य60army3397
-T	संज्ञार्थं	संज्ञा-अर्थम्name-purpose	संज्ञा0name1070अर्थम्9for44
-T	तान्ब्रवीमि	तान्themब्रवीमिI tell	तान्68he,she,it (pers. pron.)3ब्रवीमि39tell226
-T	ते	तेfor you	ते73you9
-V	bg	1.8		Thou, Lord, and Bhîshma, and Karna and Kripa, conquering in battle; Ashvatthâmâ, Vikarna, and Saumadatti also;	The son of Somadatta.	भवान्भीष्मश्चकर्णश्चकृपश्चसमितिञ्जयः~।अश्वत्थामाविकर्णश्चसौमदत्तिस्तथैवच~॥ ८ ॥	8
-T	भवान्भीष्मश्च	भवान्you, sirभीष्मःBhishmaचand	भवान्6honorable287भीष्मः2Bhîshma553च4and1
-T	कर्णश्च	कर्णःKarnaचand	कर्णः2Karna1305च4and1
-T	कृपश्च	कृपःKripaचand	कृपः2Kripa2555च4and1
-T	समितिञ्जयः	समितिंजयःvictorious	समितिंजयः6victorious3342
-T	अश्वत्थामा	अश्वत्थामाAshvatthâman	अश्वत्थामा2Ashvatthâman2350
-T	विकर्णश्च	विकर्णःVikarnaचand	विकर्णः2Vikarna3119च4and1
-T	सौमदत्तिस्तथैव	सौमदत्तिःpatr. from soma-dattaतथाlikewiseएवindeed	सौमदत्तिः23402तथा3and25एव1indeed4
-T	च	चand	च4and1
-V	bg	1.9		And many others, heroes, for my sake renouncing their lives, with divers weapons and missiles, and all well-skilled in war.		अन्येचबहवःशूरामदर्थेत्यक्तजीविताः~।नानाशस्त्रप्रहरणाःसर्वेयुद्धविशारदाः~॥ ९ ॥	9
-T	अन्ये	अन्येothers	अन्ये31other50
-T	च	चand	च4and1
-T	बहवः	बहवःmany	बहवः28many225
-T	शूरा	शूराःheros	शूराः20hero1551
-T	मदर्थे	मद्-अर्थेin my-purpose	मत्13I2अर्थे22for44
-T	त्यक्तजीविताः	त्यक्त-जीविताःabandoned-lifes	त्यक्त19abandon61जीविताः20life529
-T	नानाशस्त्रप्रहरणाः	नानाvariousशस्त्र-प्रहरणाःweapon-weapons	नाना3many349शस्त्र0knife788प्रहरणाः20weapon2944
-T	सर्वे	सर्वेall	सर्वे31all(a)24
-T	युद्धविशारदाः	युद्ध-विशारदाःbattle-conversant	युद्ध0fight1811विशारदाः28conversant(p)3180
-V	bg	1.10		Yet insufficient seems this army of ours, though marshalled by Bhîshma, while that army of theirs seems sufficient, though marshalled by Bhîma;	The commentators differ in their interpretation of this verse; Anandagiri takes it to mean just the reverse of Shridhara Svâmi, "aparyâptam" being taken by the one as "insufficient," by the other as "unlimited."	अपर्याप्तंतदस्माकंबलंभीष्माभिरक्षितम्~।पर्याप्तंत्विदमेतेषांबलंभीमाभिरक्षितम्~॥ १० ॥	8
-T	अपर्याप्तं	अपर्याप्तम्inadequate	अपर्याप्तम्18inadequate2262
-T	तदस्माकं	तत्thatअस्माकम्our	तत्17this3अस्माकम्125mine2
-T	बलं	बलम्strength	बलम्5army285
-T	भीष्माभिरक्षितम्	भीष्म-अभिरक्षितम्Bhishma-guarded	भीष्म0Bhîshma1050अभिरक्षितम्29guard861
-T	पर्याप्तं	पर्याप्तम्completed	पर्याप्तम्29complete2851
-T	त्विदमेतेषां	तुbutइदम्thisएतेषाम्of these	तु1but23इदम्17this28एतेषाम्80he,she,it (pers. pron.)22
-T	बलं	बलम्strength	बलम्5army285
-T	भीमाभिरक्षितम्	भीम-अभिरक्षितम्Bhima-guarded	भीम0Bhîmasena1051अभिरक्षितम्29guard861
-V	bg	1.11		Therefore in the rank and file let all, standing firmly in their respective divisions, guard Bhîshma, even all ye generals.		अयनेषुचसर्वेषुयथाभागमवस्थिताः~।भीष्ममेवाभिरक्षन्तुभवन्तःसर्वएवहि~॥~॥ ११ ॥	9
-T	अयनेषु	अयनेषुin positions	अयनेषु67position2308
-T	च	चand	च4and1
-T	सर्वेषु	सर्वेषुall	सर्वेषु145all(a)24
-T	यथाभागमवस्थिताः	यथाभागम्according to sharesअवस्थिताःsituated	यथाभागम्31694अवस्थिताः48stay153
-T	भीष्ममेवाभिरक्षन्तु	भीष्मम्Bhishmaएवindeedअभिरक्षन्तुlet them guard	भीष्मम्9Bhîshma553एव1thus4अभिरक्षन्तु222guard861
-T	भवन्तः	भवन्तःyou, sir	भवन्तः28honorable287
-T	सर्व	सर्वेall	सर्वे31all(a)24
-T	एव	एवindeed	एव1indeed4
-T	हि	हिfor	हि1therefore21
-V	bg	1.12		To enhearten him, the Ancient of the Kurus, the Grandsire, the glorious, blew his conch, sounding on high a lion's roar.	Bhishma.	तस्यसञ्जनयन्हर्षंकुरुवृद्धःपितामहः~।सिंहनादंविनद्योच्चैःशङ्खंदध्मौप्रतापवान्~॥ १२ ॥	9
-T	तस्य	तस्यhis	तस्य45he,she,it (pers. pron.)3
-T	सञ्जनयन्हर्षं	संजनयन्increasingहर्षम्joy	संजनयन्40increase3278हर्षम्9excitement584
-T	कुरुवृद्धः	कुरुवृद्धःBhîshma	कुरुवृद्धः2Bhîshma2546
-T	पितामहः	पितामहःgrandfather	पितामहः2Bhîshma696
-T	सिंहनादं	सिंहनादम्war cry	सिंहनादम्9war cry3382
-T	विनद्योच्चैः	विनद्यhaving shoutedउच्चैःloudly	विनद्य14shout3149उच्चैः3loudly2437
-T	शङ्खं	शङ्खम्conch	शङ्खम्9conch562
-T	दध्मौ	दध्मौblew	दध्मौ41blow929
-T	प्रतापवान्	प्रतापवान्heroic	प्रतापवान्6heroic2903
