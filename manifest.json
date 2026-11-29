@@ -1,7 +1,7 @@
 {
   "app_id": "bhagavadgita",
   "display_name": "Sanskrit Library",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "author": "dragarok",
   "description": "The Bhagavad Gita, the Yoga Sutras of Patanjali, the Ashtavakra Gita and the Isha, Katha, Mundaka, Mandukya and Shvetashvatara Upanishads offline: Sanskrit in Devanagari, padachheda with a meaning under every word, long press a word for its parts, grammar and meaning; Besant's translation and notes, Vivekananda's translation and commentary, Richards' translation, Hume's translation and notes",
   "entry": "index.lua",

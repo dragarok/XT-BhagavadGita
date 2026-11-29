@@ -1,0 +1,1451 @@
+bg-v35.txt	156
+87 1590 3026 4425 5943 7410 9350 10772 12174 13643 14923 16418 18047 19503 20735 22091
+V	bg	15.10		The deluded do not perceive (Him) when He departeth or stayeth or enjoyeth, swayed by the qualities; the wisdom-eyed perceive.	Gunas.	उत्क्रामन्तंस्थितंवापिभुञ्जानंवागुणान्वितम्~।विमूढानानुपश्यन्तिपश्यन्तिज्ञानचक्षुषः~॥ १० ॥	10
+T	उत्क्रामन्तं	उत्क्रामन्तम्leaving	उत्क्रामन्तम्112leave878
+T	स्थितं	स्थितम्stood	स्थितम्73stay45
+T	वापि	वाorअपिalso	वा4or61अपि1besides10
+T	भुञ्जानं	भुञ्जानम्enjoying	भुञ्जानम्112enjoy186
+T	वा	वाor	वा4or61
+T	गुणान्वितम्	गुण-अन्वितम्quality-endowed with	गुण0guna88अन्वितम्32endowed233
+T	विमूढा	विमूढाःbewildered	विमूढाः42confuse256
+T	नानुपश्यन्ति	नnotअनुपश्यन्तिsee	न1not3अनुपश्यन्ति18notice411
+T	पश्यन्ति	पश्यन्तिsee	पश्यन्ति18observe24
+T	ज्ञानचक्षुषः	ज्ञान-चक्षुषःknowledge-eyes	ज्ञान0knowledge51चक्षुषः14eye279
+V	bg	15.11		Yogîs also, struggling, perceive Him, established in the Self; but though struggling, the unintelligent perceive Him not, their selves untrained.		यतन्तोयोगिनश्चैनंपश्यन्त्यात्मन्यवस्थितम्~।यतन्तोऽप्यकृतात्मानोनैनंपश्यन्त्यचेतसः~॥ ११ ॥	6
+T	यतन्तो	यतन्तःstriving	यतन्तः70strive166
+T	योगिनश्चैनं	योगिनःyogisचandएनम्him	योगिनः14yogin46च4and0एनम्41this69
+T	पश्यन्त्यात्मन्यवस्थितम्	पश्यन्तिseeआत्मनिin selfअवस्थितम्situated	पश्यन्ति18see24आत्मनि30self9अवस्थितम्73stay118
+T	यतन्तोऽप्यकृतात्मानो	यतन्तःstrivingअपिalsoअकृतात्मानःunripe	यतन्तः70strive166अपि1even10अकृतात्मानः28unripe1441
+T	नैनं	नnotएनम्him	न1not3एनम्41this69
+T	पश्यन्त्यचेतसः	पश्यन्तिseeअचेतसःsenseless	पश्यन्ति18observe24अचेतसः28imprudent557
+V	bg	15.12		That splendour issuing from the sun that enlighteneth the whole world, that which is in the moon and in fire, that splendour know as from Me.		यदादित्यगतंतेजोजगद्भासयतेऽखिलम्~।यच्चन्द्रमसियच्चाग्नौतत्तेजोविद्धिमामकम्~॥ १२ ॥	8
+T	यदादित्यगतं	यत्whichआदित्य-गतम्Aditya-gone	यत्16which4आदित्य0sun537गतम्38situate38
+T	तेजो	तेजःsplendour	तेजः5light134
+T	जगद्भासयतेऽखिलम्	जगत्worldभासयतेlightsअखिलम्entire	जगत्9universe98भासयते6light1004अखिलम्29whole556
+T	यच्चन्द्रमसि	यत्whichचन्द्रमसिin moon	यत्16which4चन्द्रमसि30moon1769
+T	यच्चाग्नौ	यत्whichचandअग्नौin fire	यत्16which4च4and0अग्नौ30fire131
+T	तत्तेजो	तत्thatतेजःsplendour	तत्21that2तेजः9light134
+T	विद्धि	विद्धिknow!	विद्धि25know18
+T	मामकम्	मामकम्mine	मामकम्29mine666
+V	bg	15.13		Permeating the soil, I support beings by my vital energy, and having become the delicious Soma I nourish all plants.	"Having become the watery moon" is the accepted translation. Soma is a liquid, drawn from the Soma-plant. "Having become sap" is a probable translation.	गामाविश्यचभूतानिधारयाम्यहमोजसा~।पुष्णामिचौषधीःसर्वाःसोमोभूत्वारसात्मकः~॥ १३ ॥	10
+T	गामाविश्य	गाम्Earthआविश्यhaving entered	गाम्224Earth911आविश्य12enter337
+T	च	चand	च4and0
+T	भूतानि	भूतानिbeings	भूतानि47being29
+T	धारयाम्यहमोजसा	धारयामिI holdअहम्Iओजसाwith strength	धारयामि31support283अहम्20I1ओजसा48strength1682
+T	पुष्णामि	पुष्णामिI foster	पुष्णामि31foster1972
+T	चौषधीः	चandओषधीःplants	च4and0ओषधीः94plant1683
+T	सर्वाः	सर्वाःall	सर्वाः196all(a)14
+T	सोमो	सोमःSoma	सोमः2Soma2358
+T	भूत्वा	भूत्वाhaving been	भूत्वा12become22
+T	रसात्मकः	रस-आत्मकःtaste-of the nature of	रस0liquid808आत्मकः7consisting of420
+V	bg	15.14		I, having become the Fire of Life, take possession of the bodies of breathing things, and united with the life-breaths, I digest the four kinds of food.	Vaisvânara.Prâna and Apâna.	अहंवैश्वानरोभूत्वाप्राणिनांदेहमाश्रितः~।प्राणापानसमायुक्तःपचाम्यन्नंचतुर्विधम्~॥ १४ ॥	8
+T	अहं	अहम्I	अहम्20I1
+T	वैश्वानरो	वैश्वानरःfire	वैश्वानरः2fire2226
+T	भूत्वा	भूत्वाhaving been	भूत्वा12become22
+T	प्राणिनां	प्राणिनाम्of beings	प्राणिनाम्43being2032
+T	देहमाश्रितः	देहम्bodyआश्रितःresorted to	देहम्8body101आश्रितः17dwell178
+T	प्राणापानसमायुक्तः	प्राण-अपान-समायुक्तःbreath-out-breath-connected	प्राण0prâna (coll.)317अपान0apâna802समायुक्तः17connect2312
+T	पचाम्यन्नं	पचामिI cookअन्नम्food	पचामि31cook965अन्नम्9food565
+T	चतुर्विधम्	चतुर्विधम्fourfold	चतुर्विधम्29quadruple916
+V	bg	15.15		And I am seated in the hearts of all, and from Me memory and wisdom and their absence. And that which is to be known in all the Vedas am I; and I indeed the Veda-knower and the author of the Vedanta.		सर्वस्यचाहंहृदिसन्निविष्टोमत्तःस्मृतिर्ज्ञानमपोहनंच~।वेदैश्चसर्वैरहमेववेद्योवेदान्तकृद्वेदविदेवचाहम्~॥ १५ ॥	12
+T	सर्वस्य	सर्वस्यall	सर्वस्य50each(a)14
+T	चाहं	चandअहम्I	च4and0अहम्20I1
+T	हृदि	हृदिin heart	हृदि36heart379
+T	सन्निविष्टो	संनिविष्टःentered	संनिविष्टः17enter2282
+T	मत्तः	मत्तःfrom me	मत्तः113I1
+T	स्मृतिर्ज्ञानमपोहनं	स्मृतिःmemoryज्ञानम्knowledgeअपोहनम्judgment	स्मृतिः22memory717ज्ञानम्5knowledge32अपोहनम्5judgment1520
+T	च	चand	च4and0
+T	वेदैश्च	वेदैःwith Vedasचand	वेदैः72Veda189च4and0
+T	सर्वैरहमेव	सर्वैःallअहम्Iएवindeed	सर्वैः98all(a)14अहम्20I1एव1indeed5
+T	वेद्यो	वेद्यःto be known	वेद्यः85know18
+T	वेदान्तकृद्वेदविदेव	वेदान्त-कृत्Vedânta-makingवेद-वित्Veda-knowएवindeed	वेदान्त0Vedânta1226कृत्7making268वेद0Veda311वित्7conversant(p)112एव1indeed5
+T	चाहम्	चandअहम्I	च4and0अहम्20I1
+V	bg	15.16		There are two Energies in this world, the destructible and the indestructible; the destructible is all beings, the unchanging is called the indestructible.	Purusha.	द्वाविमौपुरुषौलोकेक्षरश्चाक्षरएवच~।क्षरःसर्वाणिभूतानिकूटस्थोऽक्षरउच्यते~॥ १६ ॥	11
+T	द्वाविमौ	द्वौtwoइमौthese	द्वौ182two939इमौ141this12
+T	पुरुषौ	पुरुषौpeople	पुरुषौ125Purusha66
+T	लोके	लोकेin world	लोके30world36
+T	क्षरश्चाक्षर	क्षरःperishableचandअक्षरःimperishable	क्षरः7perishable434च4and0अक्षरः7imperishable202
+T	एव	एवindeed	एव1indeed5
+T	च	चand	च4and0
+T	क्षरः	क्षरःperishable	क्षरः7perishable434
+T	सर्वाणि	सर्वाणिall	सर्वाणि120all(a)14
+T	भूतानि	भूतानिbeings	भूतानि55being29
+T	कूटस्थोऽक्षर	कूटस्थःunchangingअक्षरःimperishable	कूटस्थः7highest592अक्षरः7imperishable202
+T	उच्यते	उच्यतेis said	उच्यते33call8
+V	bg	15.17		The highest Energy is verily Another, declared as the Supreme Self, He who, pervading all, sustaineth the three worlds, the indestructible Lord.	Purusha.	उत्तमःपुरुषस्त्वन्यःपरमात्मेत्युदाहृतः~।योलोकत्रयमाविश्यबिभर्त्यव्ययईश्वरः~॥ १७ ॥	7
+T	उत्तमः	उत्तमःhighest	उत्तमः7highest206
+T	पुरुषस्त्वन्यः	पुरुषःpersonतुbutअन्यःother	पुरुषः2Purusha66तु1but19अन्यः11another(a)37
+T	परमात्मेत्युदाहृतः	परमात्माSupreme Selfइतिthusउदाहृतःdeclared	परमात्मा2supreme spirit448इति1so21उदाहृतः17call207
+T	यो	यःwho	यः11who4
+T	लोकत्रयमाविश्य	लोकत्रयम्three worldsआविश्यhaving entered	लोकत्रयम्9Triloka678आविश्य12enter337
+T	बिभर्त्यव्यय	बिभर्तिsupportsअव्ययःimperishable	बिभर्ति6support2064अव्ययः7imperishable68
+T	ईश्वरः	ईश्वरःLord	ईश्वरः2îshvara179
+V	bg	15.18		Since I excel the destructible, and am more excellent also than the indestructible, in the world and in the Veda I am proclaimed the Supreme Spirit.	Purushottama, the highest Purusha.	यस्मात्क्षरमतीतोऽहमक्षरादपिचोत्तमः~।अतोऽस्मिलोकेवेदेचप्रथितःपुरुषोत्तमः~॥ १८ ॥	8
+T	यस्मात्क्षरमतीतोऽहमक्षरादपि	यस्मात्becauseक्षरम्perishableअतीतःtranscendedअहम्Iअक्षरात्imperishableअपिalso	यस्मात्4because1184क्षरम्32perishable434अतीतः17transgress276अहम्20I1अक्षरात्145imperishable202अपि1besides10
+T	चोत्तमः	चandउत्तमःhighest	च4and0उत्तमः7better206
+T	अतोऽस्मि	अतःhenceअस्मिI am	अतः3therefore324अस्मि31be11
+T	लोके	लोकेin world	लोके30Earth36
+T	वेदे	वेदेin Veda	वेदे30Veda189
+T	च	चand	च4and0
+T	प्रथितः	प्रथितःknown	प्रथितः17be known2003
+T	पुरुषोत्तमः	पुरुषोत्तमःSupreme Person	पुरुषोत्तमः2supreme spirit975
+V	bg	15.19		He who undeluded knoweth Me thus as the Supreme Spirit, he, all-knowing, worshippeth Me with his whole being, O Bhârata.	Purushottama, the highest Purusha.	योमामेवमसंमूढोजानातिपुरुषोत्तमम्~।ससर्वविद्भजतिमांसर्वभावेनभारत~॥ १९ ॥	9
+T	यो	यःwho	यः11who4
+T	मामेवमसंमूढो	माम्meएवम्thusअसंमूढःundeluded	माम्27I1एवम्3so49असंमूढः7unbaffled572
+T	जानाति	जानातिknows	जानाति6know40
+T	पुरुषोत्तमम्	पुरुषोत्तमम्Supreme Person	पुरुषोत्तमम्8supreme spirit975
+T	स	सhe	स11that2
+T	सर्वविद्भजति	सर्व-वित्all-knowभजतिworships	सर्व15all(a)20वित्7conversant(p)112भजति6love139
+T	मां	माम्me	माम्27I1
+T	सर्वभावेन	सर्व-भावेनwith all-state	सर्व15complete20भावेन40feeling58
+T	भारत	भारतO Bharata	भारत10Bhârata65
+V	bg	15.20		Thus by Me this most secret teaching hath been told O sinless one. This known, he hath become illuminated and hath finished his work, O Bhârata.		इतिगुह्यतमंशास्त्रमिदमुक्तंमयाऽनघ~।एतद्‌बुध्वाबुद्धिमान्स्यात्कृतकृत्यश्चभारत~॥ २० ॥	8
+T	इति	इतिthus	इति1so21
+T	गुह्यतमं	गुह्यतमम्most secret	गुह्यतमम्19top-secret597
+T	शास्त्रमिदमुक्तं	शास्त्रम्scriptureइदम्thisउक्तम्said	शास्त्रम्5Shâstra1069इदम्16this31उक्तम्38declare8
+T	मयाऽनघ	मयाby meअनघO sinless one	मया64I1अनघ80blameless543
+T	एतद्‌बुध्वा	एतत्thisबुद्ध्वाhaving understood	एतत्21this17बुद्ध्वा12understand358
+T	बुद्धिमान्	बुद्धिमान्	
+T	स्यात्कृतकृत्यश्च	बुद्धिमान्wiseस्यात्should beकृतकृत्यःone who has done his dutyचand	बुद्धिमान्7655स्यात्5111कृतकृत्यः71714च40
+T	भारत	भारतO Bharata	भारत10Bhârata65
+V	bg	16.1	The Blessed Lord said:	Fearlessness, cleanness of life, steadfastness in the Yoga of wisdom, almsgiving, self-restraint and sacrifice and study of the Scriptures, austerity and straightforwardness,		श्रीभगवानुवाच~।अभयंसत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः~।दानंदमश्चयज्ञश्चस्वाध्यायस्तपआर्जवम्~॥ १ ॥	8
+T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री043भगवान्242उवाच398
+T	अभयं	अभयम्fearlessness	अभयम्5567
+T	सत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः	सत्त्व-संशुद्धिःgoodness-perfect purificationज्ञान-योग-व्यवस्थितिःknowledge-yoga-staying	सत्त्व0265संशुद्धिः221077ज्ञान051योग048व्यवस्थितिः221059
+T	दानं	दानम्giving	दानम्5119
+T	दमश्च	दमःself-controlचand	दमः2606च40
+T	यज्ञश्च	यज्ञःsacrificeचand	यज्ञः241च40
+T	स्वाध्यायस्तप	स्वाध्यायःscripture studyतपःausterity	स्वाध्यायः22384तपः554
+T	आर्जवम्	आर्जवम्uprightness	आर्जवम्5422
+V	bg	16.2		Harmlessness, truth, absence of wrath, renunciation, peacefulness, absence of crookedness, compassion to living beings, uncovetousness, mildness, modesty, absence of fickleness,		अहिंसासत्यमक्रोधस्त्यागःशान्तिरपैशुनम्~।दयाभूतेष्वलोलुप्त्वंमार्दवंह्रीरचापलम्~॥ २ ॥	7
+T	अहिंसा	अहिंसाnon-violence	अहिंसा22398
+T	सत्यमक्रोधस्त्यागः	सत्यम्truthअक्रोधःsuppression of angerत्यागःrelinquishment	सत्यम्5485अक्रोधः21443त्यागः2148
+T	शान्तिरपैशुनम्	शान्तिःpeaceअपैशुनम्not tale-bearing	शान्तिः22154अ37not13पैशुनम्51983
+T	दया	दयाsympathy	दया221381
+T	भूतेष्वलोलुप्त्वं	भूतेषुin beingsअलोलुप्त्वम्freedom from any desire	भूतेषु5929अलोलुप्त्वम्51557
+T	मार्दवं	मार्दवम्softness	मार्दवम्52097
+T	ह्रीरचापलम्	ह्रीःshameअचापलम्constancy	ह्रीः222402अचापलम्51448
+V	bg	16.3		Vigour, forgiveness, fortitude, purity, absence of envy and pride - these are his who is born with the divine properties, O Bhârata.		तेजःक्षमाधृतिःशौचमद्रोहोनातिमानिता~।भवन्तिसम्पदंदैवीमभिजातस्यभारत~॥ ३ ॥	9
+T	तेजः	तेजःsplendour	तेजः5134
+T	क्षमा	क्षमाforgiveness	क्षमा22539
+T	धृतिः	धृतिःfirmness	धृतिः22152
+T	शौचमद्रोहो	शौचम्purityअद्रोहःfreedom from malice	शौचम्5367अद्रोहः21465
+T	नातिमानिता	नnotअतिमानि-ताvery haughty-ifc. abstracta	न13अतिमानि131458ता22770
+T	भवन्ति	भवन्तिare	भवन्ति1822
+T	सम्पदं	संपदम्endowment	संपदम्34488
+T	दैवीमभिजातस्य	दैवीम्divineअभिजातस्यborn	दैवीम्63212अभिजातस्य97277
+T	भारत	भारतO Bharata	भारत1065
+V	bg	16.4		Hypocrisy, arrogance and conceit, wrath and also harshness and unwisdom are his who is born, O Pârtha, with demoniacal properties.	Asuric; the Asuras were the enemies of the Suras or Gods.	दम्भोदर्पोऽभिमानश्चक्रोधःपारुष्यमेवच~।अज्ञानंचाभिजातस्यपार्थसम्पदमासुरीम्~॥ ४ ॥	9
+T	दम्भो	दम्भःhypocrisy	दम्भः2607
+T	दर्पोऽभिमानश्च	दर्पःprideअतिमानःgreat haughtinessचand	दर्पः2608अतिमानः21457च40
+T	क्रोधः	क्रोधःanger	क्रोधः2163
+T	पारुष्यमेव	पारुष्यम्roughnessएवindeed	पारुष्यम्51963एव15
+T	च	चand	च40
+T	अज्ञानं	अज्ञानम्ignorance	अज्ञानम्5323
+T	चाभिजातस्य	चandअभिजातस्यborn	च40अभिजातस्य97277
+T	पार्थ	पार्थO son of Pritha	पार्थ1034
+T	सम्पदमासुरीम्	संपदम्endowmentआसुरीम्demonic	संपदम्34488आसुरीम्63204
+V	bg	16.5		The divine properties are deemed to be for liberation, the demoniacal for bondage. Grieve not, thou art born with divine properties, O Pândava.		दैवीसम्पद्विमोक्षायनिबन्धायासुरीमता~।माशुचःसम्पदंदैवीमभिजातोऽसिपाण्डव~॥ ५ ॥	9
+T	दैवी	दैवीdivine	दैवी58212
+T	सम्पद्विमोक्षाय	संपत्endowmentविमोक्षायfor being loosened	संपत्22488विमोक्षाय822196
+T	निबन्धायासुरी	निबन्धायfor binding onआसुरीdemonic	निबन्धाय821891आसुरी58204
+T	मता	मताthought	मता8844
+T	मा	माnot	मा1173
+T	शुचः	शुचःgrieve	शुचः142223
+T	सम्पदं	संपदम्endowment	संपदम्34488
+T	दैवीमभिजातोऽसि	दैवीम्divineअभिजातःbornअसिyou are	दैवीम्63212अभिजातः17277असि4911
+T	पाण्डव	पाण्डवO son of Pandu	पाण्डव10263
+bg-v36.txt	163
+98 1451 2768 4057 5413 6980 8238 9529 10770 12010 13423 14645 16034 17370 18645 19991 21344 22686
+V	bg	16.6		Twofold is the animal creation in this world, the divine and the demoniacal: the divine hath been described at length: hear from Me, O Pârtha, the demoniacal.		द्वौभूतसर्गौलोकेऽस्मिन्दैवआसुरएवच~।दैवोविस्तरशःप्रोक्तआसुरंपार्थमेशृणु~॥ ६ ॥	13
+T	द्वौ	द्वौtwo	द्वौ182939
+T	भूतसर्गौ	भूत-सर्गौbeing-creations	भूत076सर्गौ125373
+T	लोकेऽस्मिन्दैव	लोकेin worldअस्मिन्in thisदैवःdivine	लोके3036अस्मिन्11912दैवः7212
+T	आसुर	आसुरःdemonic	आसुरः7204
+T	एव	एवindeed	एव15
+T	च	चand	च40
+T	दैवो	दैवःdivine	दैवः7212
+T	विस्तरशः	विस्तरशःextensively	विस्तरशः3755
+T	प्रोक्त	प्रोक्तःdeclared	प्रोक्तः1783
+T	आसुरं	आसुरम्demonic	आसुरम्32204
+T	पार्थ	पार्थO son of Pritha	पार्थ1034
+T	मे	मेmy	मे241
+T	शृणु	शृणुhear!	शृणु2547
+V	bg	16.7		Demoniacal men know neither right energy nor right abstinence; nor purity, nor even propriety, nor truth is in them.		प्रवृत्तिंचनिवृत्तिंचजनानविदुरासुराः~।नशौचंनापिचाचारोनसत्यंतेषुविद्यते~॥ ७ ॥	15
+T	प्रवृत्तिं	प्रवृत्तिम्activity	प्रवृत्तिम्34247
+T	च	चand	च40
+T	निवृत्तिं	निवृत्तिम्returning	निवृत्तिम्34962
+T	च	चand	च40
+T	जना	जनाःpeople	जनाः14108
+T	न	नnot	न13
+T	विदुरासुराः	विदुःknewआसुराःdemonic	विदुः7418आसुराः28204
+T	न	नnot	न13
+T	शौचं	शौचम्purity	शौचम्5367
+T	नापि	नnotअपिalso	न13अपि110
+T	चाचारो	चandआचारःconduct	च40आचारः2859
+T	न	नnot	न13
+T	सत्यं	सत्यम्truth	सत्यम्5485
+T	तेषु	तेषुin them	तेषु992
+T	विद्यते	विद्यतेis known	विद्यते33104
+V	bg	16.8		"The universe is without truth, without basis," they say, "without a God; brought about by mutual union, and caused by lust and nothing else."	Isvara; the ruler of a universe.	असत्यमप्रतिष्ठंतेजगदाहुरनीश्वरम्~।अपरस्परसंभूतंकिमन्यत्कामहैतुकम्~॥ ८ ॥	5
+T	असत्यमप्रतिष्ठं	असत्यम्untrueअप्रतिष्ठम्having no solid ground	असत्यम्291583अप्रतिष्ठम्29837
+T	ते	तेthey	ते262
+T	जगदाहुरनीश्वरम्	जगत्worldआहुःsaidअनीश्वरम्without a superior	जगत्998आहुः74177अनीश्वरम्291489
+T	अपरस्परसंभूतं	अपरस्पर-सम्भूतम्not mutual-come into being	अ37not13परस्पर151291सम्भूतम्83372
+T	किमन्यत्कामहैतुकम्	किम्whatअन्यत्otherकाम-हैतुकम्desire-having a cause	किम्1639अन्यत्1637काम085हैतुकम्192401
+V	bg	16.9		Holding this view, these ruined selves of small understanding, of fierce deeds, come forth as enemies for the destruction of the world.	Buddhi.	एतवदृष्टिमवष्टभ्यनष्टात्मानोऽल्पबुद्धयः~।प्रभवन्त्युग्रकर्माणःक्षयायजगतोऽहिताः~॥ ९ ॥	6
+T	एतव	एताम्this	एताम्6817
+T	दृष्टिमवष्टभ्य	दृष्टिम्seeingअवष्टभ्यhaving leaned	दृष्टिम्341850अवष्टभ्य12849
+T	नष्टात्मानोऽल्पबुद्धयः	नष्ट-आत्मानःperished-selvesअल्पबुद्धयःweak-minded	नष्ट23244आत्मानः149अल्पबुद्धयः281558
+T	प्रभवन्त्युग्रकर्माणः	प्रभवन्तिcome forthउग्र-कर्माणःfierce-actions	प्रभवन्ति18643उग्र13792कर्माणः146
+T	क्षयाय	क्षयायfor destruction	क्षयाय82433
+T	जगतोऽहिताः	जगतःof worldअहिताःunfit	जगतः6698अहिताः28857
+V	bg	16.10		Surrendering themselves to insatiable desires, possessed with vanity, conceit and arrogance, holding evil ideas through delusion, they engage in action with impure resolves.		काममाश्रित्यदुष्पूरंदम्भमानमदान्विताः~।मोहाद्‌गृहीत्वाऽसद्ग्राहान्प्रवर्तन्तेऽशुचिव्रताः~॥ १० ॥	4
+T	काममाश्रित्य	कामम्desireआश्रित्यhaving resorted to	कामम्878आश्रित्य12178
+T	दुष्पूरं	दुष्पूरम्difficult to be filled	दुष्पूरम्32934
+T	दम्भमानमदान्विताः	दम्भ-मान-मद-अन्विताःhypocrisy-honour-arrogance-endowed with	दम्भ0518मान0arrogance271मद0765अन्विताः28233
+T	मोहाद्‌गृहीत्वाऽसद्ग्राहान्प्रवर्तन्तेऽशुचिव्रताः	मोहात्from delusionगृहीत्वाhaving graspedअसत्-ग्राहान्unreal-notionsप्रवर्तन्तेengageअशुचि-व्रताःimpure-vows	मोहात्46141गृहीत्वा12239असत्13273ग्राहान्35notion912प्रवर्तन्ते18289अशुचि131257व्रताः14258
+V	bg	16.11		Giving themselves over to unmeasured thought whose end is death, regarding the gratification of desires as the highest, feeling sure that this is all,		चिन्तामपरिमेयांचप्रलयान्तामुपाश्रिताः~।कामोपभोगपरमाएतावदितिनिश्चिताः~॥ ११ ॥	6
+T	चिन्तामपरिमेयां	चिन्ताम्thoughtअपरिमेयाम्immeasurable	चिन्ताम्341777अपरिमेयाम्631512
+T	च	चand	च40
+T	प्रलयान्तामुपाश्रिताः	प्रलय-अन्ताम्dissolution-endउपाश्रिताःresorted to	प्रलय01216अन्ताम्34116उपाश्रिताः42425
+T	कामोपभोगपरमा	काम-उपभोग-परमाःdesire-enjoyment-supreme	काम085उपभोग01228परमाः2871
+T	एतावदिति	एतावत्so greatइतिthus	एतावत्291366इति121
+T	निश्चिताः	निश्चिताःascertained	निश्चिताः42625
+V	bg	16.12		Held in bondage by a hundred ties of expectation, given over to lust and anger, they strive to obtain by unlawful means hoards of wealth for sensual enjoyments.		आशापाशशतैर्बद्धाःकामक्रोधपरायणाः~।ईहन्तेकामभोगार्थमन्यायेनार्थसञ्चयान्~॥ १२ ॥	4
+T	आशापाशशतैर्बद्धाः	आशा-पाश-शतैःwish-snare-hundredबद्धाःbound	आशा01429पाश01153शतैः1842240बद्धाः42653
+T	कामक्रोधपरायणाः	काम-क्रोध-परायणाःdesire-anger-devoted tos	काम085क्रोध0509परायणाः14286
+T	ईहन्ते	ईहन्तेendeavour to obtain	ईहन्ते18877
+T	कामभोगार्थमन्यायेनार्थसञ्चयान्	काम-भोग-अर्थम्desire-enjoyment-purposeअन्यायेनwith unjustअर्थ-संचयान्purpose-collections	काम085भोग0521अर्थम्850अन्यायेन401507अर्थ0307संचयान्352272
+V	bg	16.13		"This to-day by me hath been won, that purpose I shall gain; this wealth is mine already, and also this shall be mine in future.		इदमद्यमयालब्धमिमंप्राप्स्येमनोरथम्~।इदमस्तीदमपिमेभविष्यतिपुनर्धनम्~॥ १३ ॥	9
+T	इदमद्य	इदम्thisअद्यtoday	इदम्1631अद्य3550
+T	मया	मयाby me	मया641
+T	लब्धमिमं	लब्धम्obtainedइदम्this	लब्धम्3895इदम्2131
+T	प्राप्स्ये	प्राप्स्येI will attain	प्राप्स्ये7980
+T	मनोरथम्	मनोरथम्wish	मनोरथम्82079
+T	इदमस्तीदमपि	इदम्thisअस्तिisइदम्thisअपिalso	इदम्1631अस्ति611इदम्1631अपि110
+T	मे	मेmy	मे241
+T	भविष्यति	भविष्यतिwill be	भविष्यति10322
+T	पुनर्धनम्	पुनःagainधनम्wealth	पुनः387धनम्5940
+V	bg	16.14		"I have slain this enemy, and others also I shall slay. I am the Lord, I am the enjoyer, I am perfect, powerful, happy;		असौमयाहतःशत्रुर्हनिष्येचापरानपि~।ईश्वरोऽहमहंभोगीसिद्धोऽहंबलवान्सुखी~॥ १४ ॥	9
+T	असौ	असौthat	असौ11325
+T	मया	मयाby me	मया641
+T	हतः	हतःslain	हतः1755
+T	शत्रुर्हनिष्ये	शत्रुःenemyहनिष्येI will slay	शत्रुः2475हनिष्ये7955
+T	चापरानपि	चandअपरान्otherअपिalso	च40अपरान्57117अपि110
+T	ईश्वरोऽहमहं	ईश्वरःLordअहम्Iअहम्I	ईश्वरः2179अहम्201अहम्201
+T	भोगी	भोगीenjoying	भोगी72069
+T	सिद्धोऽहं	सिद्धःaccomplishedअहम्I	सिद्धः171097अहम्201
+T	बलवान्सुखी	बलवान्strongसुखीhappy	बलवान्7998सुखी7490
+V	bg	16.15		"I am wealthy, well-born; what other is there that is like unto me? I will sacrifice, I will give alms, I will rejoice." Thus deluded by unwisdom,		आढ्योऽभिजनवानस्मिकोऽन्योऽस्तिसदृशोमया~।यक्ष्येदास्यामिमोदिष्यइत्यज्ञानविमोहिताः~॥ १५ ॥	8
+T	आढ्योऽभिजनवानस्मि	आढ्यःopulentअभिजनवान्of noble descentअस्मिI am	आढ्यः71598अभिजनवान्71528अस्मि3111
+T	कोऽन्योऽस्ति	कःwhoअन्यःotherअस्तिis	कः1139अन्यः1137अस्ति611
+T	सदृशो	सदृशःlike	सदृशः7486
+T	मया	मयाby me	मया641
+T	यक्ष्ये	यक्ष्येI will sacrifice	यक्ष्ये79111
+T	दास्यामि	दास्यामिI will give	दास्यामि79150
+T	मोदिष्य	मोदिष्येI will be merry	मोदिष्ये792101
+T	इत्यज्ञानविमोहिताः	इतिthusअज्ञान-विमोहिताःignorance-confounded	इति121अज्ञान0312विमोहिताः421045
+V	bg	16.16		Bewildered by numerous thoughts, enmeshed in the web of delusion, addicted to the gratification of desire, they fall downwards into a foul hell.		अनेकचित्तविभ्रान्तामोहजालसमावृताः~।प्रसक्ताःकामभोगेषुपतन्तिनरकेऽशुचौ~॥ १६ ॥	6
+T	अनेकचित्तविभ्रान्ता	अनेक-चित्त-विभ्रान्ताःmany-mind-wandered	अनेक15200चित्त0308विभ्रान्ताः422193
+T	मोहजालसमावृताः	मोह-जाल-समावृताःdelusion-net-covered all over	मोह0532जाल01142समावृताः421086
+T	प्रसक्ताः	प्रसक्ताःhanged on	प्रसक्ताः42991
+T	कामभोगेषु	काम-भोगेषुin desire-enjoyments	काम085भोगेषु59251
+T	पतन्ति	पतन्तिfall	पतन्ति18966
+T	नरकेऽशुचौ	नरकेin hellअशुचौimpure	नरके30443अशुचौ129852
+V	bg	16.17		Self-glorifying, stubborn, filled with the pride and intoxication of wealth, they perform lip-sacrifices for ostentation, contrary to scriptural ordinance.		आत्मसंभाविताःस्तब्धाधनमानमदान्विताः~।यजन्तेनामयज्ञैस्तेदम्भेनाविधिपूर्वकम्~॥ १७ ॥	6
+T	आत्मसंभाविताः	आत्म-संभाविताःself-caused to be born	आत्म09संभाविताः421089
+T	स्तब्धा	स्तब्धाःfixed firmly	स्तब्धाः421103
+T	धनमानमदान्विताः	धन-मान-मद-अन्विताःwealth-honour-arrogance-endowed with	धन01399मान0271मद0765अन्विताः28233
+T	यजन्ते	यजन्तेsacrifice	यजन्ते18111
+T	नामयज्ञैस्ते	नाम-यज्ञैःwith characteristic mark-sacrificesतेthey	नाम01884यज्ञैः7241ते262
+T	दम्भेनाविधिपूर्वकम्	दम्भेनwith hypocrisyअविधि-पूर्वकम्not ordinance-preceded by	दम्भेन40607अ37not13विधि0500पूर्वकम्29633
+V	bg	16.18		Given over to egoism, power, insolence, lust and wrath, these malicious ones hate Me in the bodies of others and in their own.		अहङ्कारंबलंदर्पंकामंक्रोधंचसंश्रिताः~।मामात्मपरदेहेषुप्रद्विषन्तोऽभ्यसूयकाः~॥ १८ ॥	9
+T	अहङ्कारं	अहंकारम्egoism	अहंकारम्8234
+T	बलं	बलम्strength	बलम्9248
+T	दर्पं	दर्पम्pride	दर्पम्8608
+T	कामं	कामम्desire	कामम्878
+T	क्रोधं	क्रोधम्anger	क्रोधम्8163
+T	च	चand	च40
+T	संश्रिताः	संश्रिताःjoined together with	संश्रिताः422291
+T	मामात्मपरदेहेषु	माम्meआत्म-पर-देहेषुin self-supreme-bodies	माम्271आत्म09पर15394देहेषु59101
+T	प्रद्विषन्तोऽभ्यसूयकाः	प्रद्विषन्तःfeeling dislikeअभ्यसूयकाःindignant	प्रद्विषन्तः702009अभ्यसूयकाः281541
+V	bg	16.19		These haters, evil, pitiless, vilest among men in the world, I ever throw down into demoniacal wombs.		तानहंद्विषतःक्रूरान्संसारेषुनराधमान्~।क्षिपाम्यजस्रमशुभानासुरीष्वेवयोनिषु~॥ १९ ॥	6
+T	तानहं	तान्themअहम्I	तान्572अहम्201
+T	द्विषतः	द्विषतःhating	द्विषतः193213
+T	क्रूरान्संसारेषु	क्रूरान्woundedसंसारेषुin worldly existences	क्रूरान्751728संसारेषु592293
+T	नराधमान्	नर-अधमान्man-lowest	नर0384अधमान्75558
+T	क्षिपाम्यजस्रमशुभानासुरीष्वेव	क्षिपामिI castअजस्रम्perpetuallyअशुभान्evilआसुरीषुdemonicएवindeed	क्षिपामि311738अजस्रम्31326अशुभान्75415आसुरीषु214204एव15
+T	योनिषु	योनिषुin wombs	योनिषु123188
+V	bg	16.20		Cast into demoniacal wombs, deluded birth after birth, attaining not to Me, O Kaunteya, they sink into the lowest depths.		आसुरींयोनिमापन्नामूढाजन्मनिजन्मनि~।मामप्राप्यैवकौन्तेयततोयान्त्यधमांगतिम्~॥ २० ॥	10
+T	आसुरीं	आसुरीम्female demon	आसुरीम्341625
+T	योनिमापन्ना	योनिम्wombआपन्नाःcome	योनिम्34188आपन्नाः42862
+T	मूढा	मूढाःdeluded	मूढाः42165
+T	जन्मनि	जन्मनिin birth	जन्मनि3699
+T	जन्मनि	जन्मनिin birth	जन्मनि3699
+T	मामप्राप्यैव	माम्meअप्राप्यnot having attainedएवindeed	माम्271अ37not13प्राप्य1280एव15
+T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेय1056
+T	ततो	ततःthen	ततः353
+T	यान्त्यधमां	यान्तिgoअधमाम्lowest	यान्ति1859अधमाम्63558
+T	गतिम्	गतिम्goal	गतिम्3486
+V	bg	16.21		Triple is the gate of this hell, destructive of the self - lust, wrath, and greed; therefore let man renounce these three.		त्रिविधंनरकस्येदंद्वारंनाशनमात्मनः~।कामःक्रोधस्तथालोभस्तस्मादेतत्त्रयंत्यजेत्~॥ २१ ॥	8
+T	त्रिविधं	त्रिविधम्threefold	त्रिविधम्19149
+T	नरकस्येदं	नरकस्यof hellइदम्this	नरकस्य44443इदम्1631
+T	द्वारं	द्वारम्gate	द्वारम्5282
+T	नाशनमात्मनः	नाशनम्destroyingआत्मनःof self	नाशनम्19951आत्मनः449
+T	कामः	कामःdesire	कामः278
+T	क्रोधस्तथा	क्रोधःangerतथाlikewise	क्रोधः2163तथा326
+T	लोभस्तस्मादेतत्त्रयं	लोभःgreedतस्मात्from thatएतत्thisत्रयम्triad	लोभः2464तस्मात्1992एतत्2117त्रयम्91810
+T	त्यजेत्	त्यजेत्should abandon	त्यजेत्5157
+V	bg	16.22		A man liberated from these three gates of darkness, O son of Kunti, accomplisheth his own welfare, and thus reacheth the highest goal.		एतैर्विमुक्तःकौन्तेयतमोद्वारैस्त्रिभिर्नरः~।आचरत्यात्मनःश्रेयस्ततोयातिपरांगतिम्~॥ २२ ॥	8
+T	एतैर्विमुक्तः	एतैःby theseविमुक्तःliberated	एतैः17017विमुक्तः17255
+T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेय1056
+T	तमोद्वारैस्त्रिभिर्नरः	तमः-द्वारैःwith darkness-gatesत्रिभिःthreeनरःman	तमः0100द्वारैः69282त्रिभिः184241नरः2183
+T	आचरत्यात्मनः	आचरतिperformsआत्मनःof self	आचरति6419आत्मनः449
+T	श्रेयस्ततो	श्रेयःbetterततःthen	श्रेयः9479ततः353
+T	याति	यातिgoes	याति659
+T	परां	पराम्supreme	पराम्6823
+T	गतिम्	गतिम्goal	गतिम्3486
+V	bg	16.23		He who, having cast aside the ordinances of the Scriptures, followeth the promptings of desire, attaineth not to perfection, nor happiness, nor the highest goal.		यःशास्त्रविधिमुत्सृज्यवर्ततेकामकारतः~।नससिद्धिमवाप्नोतिनसुखंनपरांगतिम्~॥ २३ ॥	12
+T	यः	यःwho	यः114
+T	शास्त्रविधिमुत्सृज्य	शास्त्र-विधिम्scripture-ordinanceउत्सृज्यhaving given up	शास्त्र0385विधिम्81038उत्सृज्य12582
+T	वर्तते	वर्ततेabides	वर्तते6142
+T	कामकारतः	कामकारतःfrom act of following one's	कामकारतः46893
+T	न	नnot	न13
+T	स	सhe	स112
+T	सिद्धिमवाप्नोति	सिद्धिम्successअवाप्नोतिattains	सिद्धिम्34124अवाप्नोति6132
+T	न	नnot	न13
+T	सुखं	सुखम्happiness	सुखम्964
+T	न	नnot	न13
+T	परां	पराम्supreme	पराम्6823
+T	गतिम्	गतिम्goal	गतिम्3486
+bg-v37.txt	161
+87 1713 3589 5113 6494 8178 9519 10893 12159 13662 14969 16204 17538 18875 20237 21568
+V	bg	16.24		Therefore let the Scriptures be thy authority, in determining what ought to be done, or what ought not to be done. Knowing what hath beendeclared by the ordinances of the Scriptures, thou oughtest to work in this world.		तस्माच्छास्त्रंप्रमाणंतेकार्याकार्यव्यवस्थितौ~।ज्ञात्वाशास्त्रविधानोक्तंकर्मकर्तुमिहार्हसि~॥ २४ ॥	8
+T	तस्माच्छास्त्रं	तस्मात्thereforeशास्त्रम्scripture	तस्मात्362शास्त्रम्51069
+T	प्रमाणं	प्रमाणम्measure	प्रमाणम्5985
+T	ते	तेyour	ते247
+T	कार्याकार्यव्यवस्थितौ	कार्य-अकार्य-व्यवस्थितौin duty-wrong action-staying	कार्य0555अकार्य01212व्यवस्थितौ961059
+T	ज्ञात्वा	ज्ञात्वाhaving known	ज्ञात्वा1240
+T	शास्त्रविधानोक्तं	शास्त्र-विधान-उक्तम्scripture-order-said	शास्त्र0385विधान0788उक्तम्838
+T	कर्म	कर्मaction	कर्म96
+T	कर्तुमिहार्हसि	कर्तुम्to doइहhereअर्हसिyou ought	कर्तुम्5215इह367अर्हसि49146
+V	bg	17.1	Arjuna said:	Those that sacrifice full of faith, but casting aside the ordinances of the Scriptures, what is verily their condition, O Krishna? Is it one of Purity, Passion, or Darkness?	Shraddhâ.The three qualities, Sattva, Rajah, Tamah, are here used in their moral correspondences, and are therefore translated as Purity, Passion, and Darkness	अर्जुनउवाच~।येशास्त्रविधिमुत्सृज्ययजन्तेश्रद्धयाऽन्विताः~।तेषांनिष्ठातुकाकृष्णसत्त्वमाहोरजस्तमः~॥ १ ॥	13
+T	अर्जुन	अर्जुनःArjuna	अर्जुनः2Arjuna52
+T	उवाच	उवाचsaid	उवाच39say8
+T	ये	येwho	ये264
+T	शास्त्रविधिमुत्सृज्य	शास्त्र-विधिम्scripture-ordinanceउत्सृज्यhaving given up	शास्त्र0385विधिम्81038उत्सृज्य12582
+T	यजन्ते	यजन्तेsacrifice	यजन्ते18111
+T	श्रद्धयाऽन्विताः	श्रद्धयाwith faithअन्विताःendowed with	श्रद्धया54190अन्विताः28233
+T	तेषां	तेषाम्their	तेषाम्782
+T	निष्ठा	निष्ठाpath	निष्ठा22545
+T	तु	तुbut	तु119
+T	का	काwho	का6539
+T	कृष्ण	कृष्णO Krishna	कृष्ण10Krishna158
+T	सत्त्वमाहो	सत्त्वम्goodnessआहोuve!	सत्त्वम्5113आहो1001420
+T	रजस्तमः	रजःpassionतमःdarkness	रजः5122तमः5100
+V	bg	17.2	The Blessed Lord said:	Threefold is by nature the inborn faith of theembodied - pure, passionate, and dark. Hear thou of these.		श्रीभगवानुवाच~।त्रिविधाभवतिश्रद्धादेहिनांसास्वभावजा~।सात्त्विकीराजसीचैवतामसीचेतितांशृणु~॥ २ ॥	14
+T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री043भगवान्242उवाच398
+T	त्रिविधा	त्रिविधाthreefold	त्रिविधा58149
+T	भवति	भवतिis	भवति622
+T	श्रद्धा	श्रद्धाfaith	श्रद्धा22393
+T	देहिनां	देहिनाम्of embodied ones	देहिनाम्43151
+T	सा	साshe	सा652
+T	स्वभावजा	स्वभाव-जाown nature-born	स्वभाव0199जा5891
+T	सात्त्विकी	सात्त्विकीpure	सात्त्विकी58114
+T	राजसी	राजसीpassionate	राजसी58103
+T	चैव	चandएवindeed	च40एव15
+T	तामसी	तामसीdull	तामसी58109
+T	चेति	चandइतिthus	च40इति121
+T	तां	ताम्her	ताम्682
+T	शृणु	शृणुhear!	शृणु2547
+V	bg	17.3		The faith of each is shaped to his own nature, O Bhârata. The man consists of his faith; that which his faith is, he is even that.	That is, the man's faith shows what is the man's character.	सत्त्वानुरूपासर्वस्यश्रद्धाभवतिभारत~।श्रद्धामयोऽयंपुरुषोयोयच्छ्रद्धःसएवसः~॥ ३ ॥	12
+T	सत्त्वानुरूपा	सत्त्व-अनुरूपाgoodness-following the form	सत्त्व0265अनुरूपा581499
+T	सर्वस्य	सर्वस्यall	सर्वस्य5014
+T	श्रद्धा	श्रद्धाfaith	श्रद्धा22393
+T	भवति	भवतिis	भवति622
+T	भारत	भारतO Bharata	भारत1065
+T	श्रद्धामयोऽयं	श्रद्धा-मयःfaith-made ofअयम्this	श्रद्धा0393मयः7218अयम्1112
+T	पुरुषो	पुरुषःperson	पुरुषः266
+T	यो	यःwho	यः114
+T	यच्छ्रद्धः	यद्-श्रद्धःwhich-faith	यत्154श्रद्धः2190
+T	स	सःhe	सः112
+T	एव	एवindeed	एव15
+T	सः	सःhe	सः112
+V	bg	17.4		Pure men worship the Gods; the passionate the gnomes and giants; the others, the dark folk, worship ghosts and troops of nature-spirits.	Yakshas, gnomes, are the servants of the Lord of Wealth, i. e., are connected with metals; Râkshasas, giants, or Titans, are the gigantic inhabitants of Atlantis versed in magic and sorcery.Pretas, ghosts, are departed men; while Bhûtas, nature-spirits, are of a somewhat goblin-like type.	यजन्तेसात्त्विकादेवान्यक्षरक्षांसिराजसाः~।प्रेतान्भूतगणांश्चान्येयजन्तेतामसाजनाः~॥ ४ ॥	8
+T	यजन्ते	यजन्तेsacrifice	यजन्ते18111
+T	सात्त्विका	सात्त्विकाःpure	सात्त्विकाः28114
+T	देवान्यक्षरक्षांसि	देवान्godsयक्ष-रक्षांसिYaksha-demons	देवान्35110यक्ष0536रक्षांसि47675
+T	राजसाः	राजसाःpassionate	राजसाः28103
+T	प्रेतान्भूतगणांश्चान्ये	प्रेतान्spirits of a dead personभूत-गणान्being-hostsचandअन्येothers	प्रेतान्352039भूत076गणान्35594च40अन्ये2637
+T	यजन्ते	यजन्तेsacrifice	यजन्ते18111
+T	तामसा	तामसाःdull	तामसाः28109
+T	जनाः	जनाःpeople	जनाः14108
+V	bg	17.5		The men who perform severe austerities, unenjoined by the Scriptures, wedded to vanity and egoism, impelled by the force of their desires and passions,		अशास्त्रविहितंघोरंतप्यन्तेयेतपोजनाः~।दम्भाहङ्कारसंयुक्ताःकामरागबलान्विताः~॥ ५ ॥	8
+T	अशास्त्रविहितं	अशास्त्र-विहितम्not scripture-ordained	अ37not13शास्त्र0385विहितम्83300
+T	घोरं	घोरम्terrible	घोरम्29598
+T	तप्यन्ते	तप्यन्तेare heated	तप्यन्ते128349
+T	ये	येwho	ये264
+T	तपो	तपःausterity	तपः954
+T	जनाः	जनाःpeople	जनाः14108
+T	दम्भाहङ्कारसंयुक्ताः	दम्भ-अहंकार-संयुक्ताःhypocrisy-egoism-joined	दम्भ0518अहंकार0745संयुक्ताः422287
+T	कामरागबलान्विताः	काम-राग-बल-अन्विताःdesire-passion-strength-endowed with	काम085राग0176बल0791अन्विताः28233
+V	bg	17.6		Unintelligent, tormenting the aggregated elements forming the body, and Me also, seated in the inner body, know these demoniacal in their resolves.		कर्शयन्तःशरीरस्थंभूतग्राममचेतसः~।मांचैवान्तःशरीरस्थंतान्विद्ध्यासुरनिश्चयान्~॥ ६ ॥	6
+T	कर्शयन्तः	कर्शयन्तःemaciating	कर्शयन्तः701694
+T	शरीरस्थं	शरीर-स्थम्body-abiding	शरीर0316स्थम्3277
+T	भूतग्राममचेतसः	भूत-ग्रामम्being-multitudeअचेतसःsenseless	भूत076ग्रामम्8344अचेतसः28557
+T	मां	माम्me	माम्271
+T	चैवान्तःशरीरस्थं	चandएवindeedअन्तःwithinशरीर-स्थम्body-abiding	च40एव15अन्तः3326शरीर0316स्थम्3277
+T	तान्विद्ध्यासुरनिश्चयान्	तान्themविद्धिknow!आसुर-निश्चयान्demonic-certainties	तान्572विद्धि2518आसुर131374निश्चयान्35352
+V	bg	17.7		The food also which is dear to each is threefold, as also sacrifice, austerity and almsgiving. Hear thou the distinction of these.		आहारस्त्वपिसर्वस्यत्रिविधोभवतिप्रियः~।यज्ञस्तपस्तथादानंतेषांभेदमिमंशृणु~॥ ७ ॥	10
+T	आहारस्त्वपि	आहारःfoodतुbutअपिalso	आहारः2423तु119अपि110
+T	सर्वस्य	सर्वस्यall	सर्वस्य5014
+T	त्रिविधो	त्रिविधःthreefold	त्रिविधः7149
+T	भवति	भवतिis	भवति622
+T	प्रियः	प्रियःdear	प्रियः793
+T	यज्ञस्तपस्तथा	यज्ञःsacrificeतपःausterityतथाlikewise	यज्ञः241तपः554तथा326
+T	दानं	दानम्giving	दानम्5119
+T	तेषां	तेषाम्their	तेषाम्782
+T	भेदमिमं	भेदम्distinctionइमम्this	भेदम्8457इमम्4112
+T	शृणु	शृणुhear!	शृणु2547
+V	bg	17.8		The foods that augment vitality, energy, vigour, health, joy and cheerfulness, delicious, bland, substantial and agreeable, are dear to the pure.		आयुःसत्त्वबलारोग्यसुखप्रीतिविवर्धनाः~।रस्याःस्निग्धाःस्थिराहृद्याआहाराःसात्त्विकप्रियाः~॥ ८ ॥	7
+T	आयुःसत्त्वबलारोग्यसुखप्रीतिविवर्धनाः	आयुः-सत्त्व-बल-आरोग्य-सुख-प्रीति-विवर्धनाःlife-goodness-strength-freedom from disease-happiness-love-augmenting	आयुः01611सत्त्व0265बल0791आरोग्य01244सुख0170प्रीति0735विवर्धनाः282201
+T	रस्याः	रस्याःjuicy	रस्याः282130
+T	स्निग्धाः	स्निग्धाःsticky	स्निग्धाः282369
+T	स्थिरा	स्थिराःsteady	स्थिराः28377
+T	हृद्या	हृद्याःbeing in the heart	हृद्याः282399
+T	आहाराः	आहाराःfoods	आहाराः14423
+T	सात्त्विकप्रियाः	सात्त्विक-प्रियाःpure-dear	सात्त्विक131373प्रियाः2893
+V	bg	17.9		The passionate desire foods that are bitter, sour, saline, over-hot, pungent, dry and burning and which produce pain, grief and sickness.		कट्‌वम्ललवणात्युष्णतीक्ष्णरूक्षविदाहिनः~।आहाराराजसस्येष्टादुःखशोकामयप्रदाः~॥ ९ ॥	4
+T	कट्‌वम्ललवणात्युष्णतीक्ष्णरूक्षविदाहिनः	कटु-अम्ल-लवण-अतिpungent-sour-saline-veryउष्ण-तीक्ष्ण-रूक्ष-विदाहिनःheat-sharp-rough-burning	कटु131334अम्ल131368लवण131346अति117319उष्ण131256तीक्ष्ण131356रूक्ष131344विदाहिनः282179
+T	आहारा	आहाराःfoods	आहाराः14423
+T	राजसस्येष्टा	राजसस्यpassionateइष्टाःdesired	राजसस्य81103इष्टाः4282
+T	दुःखशोकामयप्रदाः	दुःख-शोक-आमय-प्रदाःpain-grief-sickness-giving	दुःख0128शोक0524आमय01358प्रदाः28640
+V	bg	17.10		That which is stale and flat, putrid and corrupt, leavings also and unclean, is the food dear to the dark.		यातयामंगतरसंपूतिपर्युषितंचयत्~।उच्छिष्टमपिचामेध्यंभोजनंतामसप्रियम्~॥ १० ॥	10
+T	यातयामं	यातयामम्used	यातयामम्192117
+T	गतरसं	गत-रसम्gone-taste	गत2338रसम्5677
+T	पूति	पूतिputrid	पूति191335
+T	पर्युषितं	पर्युषितम्stale	पर्युषितम्19stale1955
+T	च	चand	च40
+T	यत्	यत्which	यत्164
+T	उच्छिष्टमपि	उच्छिष्टम्left as a remainderअपिalso	उच्छिष्टम्381637अपि110
+T	चामेध्यं	चandअमेध्यम्not able	च40अमेध्यम्191546
+T	भोजनं	भोजनम्act of enjoying	भोजनम्51008
+T	तामसप्रियम्	तामस-प्रियम्dull-dear	तामस131213प्रियम्1993
+V	bg	17.11		The sacrifice which is offered by men without desire for fruit, as enjoined by the ordinances, under the firm belief that sacrifice is a duty, that is pure.		अफलाकाङ्क्षिभिर्यज्ञोविधिदृष्टोयइज्यते~।यष्टव्यमेवेतिमनःसमाधायससात्त्विकः~॥ ११ ॥	8
+T	अफलाकाङ्क्षिभिर्यज्ञो	अफल-आकाङ्क्षिभिःnot fruit-desiringयज्ञःsacrifice	अ37not13फल0107आकाङ्क्षिभिः90574यज्ञः241
+T	विधिदृष्टोय	विधि-दृष्टःordinance-seenयःwho	विधि0500दृष्टः1724यः114
+T	इज्यते	इज्यतेis sacrificed	इज्यते33111
+T	यष्टव्यमेवेति	यष्टव्यम्to be sacrificedएवindeedइतिthus	यष्टव्यम्61111एव15इति121
+T	मनः	मनःmind	मनः930
+T	समाधाय	समाधायhaving fixed	समाधाय12710
+T	स	सhe	स112
+T	सात्त्विकः	सात्त्विकःpure	सात्त्विकः7114
+V	bg	17.12		The sacrifice offered with a view verily to fruit, and also indeed for self-glorification, O best of the Bhâratas; know thou that to be of passion.		अभिसन्धायतुफलंदम्भार्थमपिचैवयत्~।इज्यतेभरतश्रेष्ठतंयज्ञंविद्धिराजसम्~॥ १२ ॥	12
+T	अभिसन्धाय	अभिसंधायhaving snaped at for devouring	अभिसंधाय12841
+T	तु	तुbut	तु119
+T	फलं	फलम्fruit	फलम्973
+T	दम्भार्थमपि	दम्भ-अर्थम्hypocrisy-purposeअपिalso	दम्भ0518अर्थम्850अपि110
+T	चैव	चandएवindeed	च40एव15
+T	यत्	यत्which	यत्164
+T	इज्यते	इज्यतेis sacrificed	इज्यते33111
+T	भरतश्रेष्ठ	भरत-श्रेष्ठO best of the Bharatas	भरत0172श्रेष्ठ801288
+T	तं	तम्him	तम्412
+T	यज्ञं	यज्ञम्sacrifice	यज्ञम्841
+T	विद्धि	विद्धिknow!	विद्धि2518
+T	राजसम्	राजसम्passionate	राजसम्32103
+V	bg	17.13		The sacrifice contrary to the ordinances, without distributing food, devoid of words of power and without gifts, empty of faith, is said to be of darkness.	Mantras.To the officiating priests.	विधिहीनमसृष्टान्नंमन्त्रहीनमदक्षिणम्~।श्रद्धाविरहितंयज्ञंतामसंपरिचक्षते~॥ १३ ॥	6
+T	विधिहीनमसृष्टान्नं	विधि-हीनम्ordinance-cast offअसृष्ट-अन्नम्not created-food	विधि0500हीनम्73493अ37not13सृष्ट23375अन्नम्8565
+T	मन्त्रहीनमदक्षिणम्	मन्त्र-हीनम्speech-cast offअदक्षिणम्not dexterous	मन्त्र01372हीनम्73493अदक्षिणम्321464
+T	श्रद्धाविरहितं	श्रद्धा-विरहितम्faith-abandoned	श्रद्धा0393विरहितम्322198
+T	यज्ञं	यज्ञम्sacrifice	यज्ञम्841
+T	तामसं	तामसम्dull	तामसम्32109
+T	परिचक्षते	परिचक्षतेoverlook	परिचक्षते18970
+V	bg	17.14		Worship given to the Gods, to the twice-born, to the teachers and to the wise, purity, straightforwardness, continence and harmlessness, are called the austerity of the body.	Gurus.	देवद्विजगुरुप्राज्ञपूजनंशौचमार्जवम्~।ब्रह्मचर्यमहिंसाचशारीरंतपउच्यते~॥ १४ ॥	7
+T	देवद्विजगुरुप्राज्ञपूजनं	देव-द्विज-गुरु-प्राज्ञ-पूजनम्god-man of any one of the-elder-intellectual-reverencing	देव0156द्विज01137गुरु01177प्राज्ञ131268पूजनम्51976
+T	शौचमार्जवम्	शौचम्purityआर्जवम्uprightness	शौचम्5367आर्जवम्5422
+T	ब्रह्मचर्यमहिंसा	ब्रह्मचर्यम्study of the Vedaअहिंसाnon-violence	ब्रह्मचर्यम्51000अहिंसा22398
+T	च	चand	च40
+T	शारीरं	शारीरम्bodily	शारीरम्191068
+T	तप	तपःausterity	तपः554
+T	उच्यते	उच्यतेis said	उच्यते338
+V	bg	17.15		Speech causing no annoyance, truthful, pleasant and beneficial, the practice of the study of the Scriptures, are called the austerity of speech.		अनुद्वेगकरंवाक्यंसत्यंप्रियहितंचयत्~।स्वाध्यायाभ्यसनंचैववाङ्मयंतपउच्यते~॥ १५ ॥	11
+T	अनुद्वेगकरं	अनुद्वेग-करम्not trembling-making	अन्37not13उद्वेग01413करम्19428
+T	वाक्यं	वाक्यम्word	वाक्यम्5468
+T	सत्यं	सत्यम्truth	सत्यम्192302
+T	प्रियहितं	प्रिय-हितम्dear-welfare	प्रिय13388हितम्191110
+T	च	चand	च40
+T	यत्	यत्which	यत्164
+T	स्वाध्यायाभ्यसनं	स्वाध्याय-अभ्यसनम्scripture study-practice	स्वाध्याय0793अभ्यसनम्51540
+T	चैव	चandएवindeed	च40एव15
+T	वाङ्मयं	वाच्-मयम्speech-made of	वाच्0401मयम्19218
+T	तप	तपःausterity	तपः554
+T	उच्यते	उच्यतेis said	उच्यते338
+bg-v38.txt	173
+92 1357 2720 4064 5367 6762 8149 9351 10792 12183 13599 14948 16245 17631 19162 20935 22408
+V	bg	17.16		Mental happiness, equilibrium, silence, self-control, purity of nature - these are called the austerity of the mind.	Manah.	मनःप्रसादःसौम्यत्वंमौनमात्मविनिग्रहः~।भावसंशुद्धिरित्येतत्तपोमानसमुच्यते~॥ १६ ॥	5
+T	मनःप्रसादः	मनः-प्रसादःmind-serenity	मनः030प्रसादः2215
+T	सौम्यत्वं	सौम्य-त्वम्gentleness	सौम्य13794त्वम्570
+T	मौनमात्मविनिग्रहः	मौनम्officeआत्म-विनिग्रहःself-separation	मौनम्51017आत्म09विनिग्रहः21039
+T	भावसंशुद्धिरित्येतत्तपो	भाव-संशुद्धिःstate-perfect purificationइतिthusएतत्thisतपःausterity	भाव0309संशुद्धिः221077इति121एतत्1617तपः554
+T	मानसमुच्यते	मानसम्mindउच्यतेis said	मानसम्191012उच्यते338
+V	bg	17.17		This threefold austerity, performed by men with the utmost faith, without desire for fruit, harmonised, is said to be pure.		श्रद्धयापरयातप्तंतपस्तत्त्रिविधंनरैः~।अफलाकाङ्क्षिभिर्युक्तैःसात्त्विकंपरिचक्षते~॥ १७ ॥	8
+T	श्रद्धया	श्रद्धयाwith faith	श्रद्धया54190
+T	परया	परयाsupreme	परया8923
+T	तप्तं	तप्तम्heated	तप्तम्83349
+T	तपस्तत्त्रिविधं	तपःausterityतत्thatत्रिविधम्threefold	तपः954तत्212त्रिविधम्29149
+T	नरैः	नरैःwith men	नरैः72183
+T	अफलाकाङ्क्षिभिर्युक्तैः	अफल-आकाङ्क्षिभिःnot fruit-desiringयुक्तैःharmonized	अ37not13फल0107आकाङ्क्षिभिः90574युक्तैः23927
+T	सात्त्विकं	सात्त्विकम्pure	सात्त्विकम्29114
+T	परिचक्षते	परिचक्षतेoverlook	परिचक्षते18970
+V	bg	17.18		The austerity which is practised with the object of gaining respect, honour and worship, and for ostentation, is said to be of passion, unstable and fleeting.		सत्कारमानपूजार्थंतपोदम्भेनचैवयत्~।क्रियतेतदिहप्रोक्तंराजसंचलमध्रुवम्~॥ १८ ॥	10
+T	सत्कारमानपूजार्थं	सत्कार-मान-पूजा-अर्थम्kind treatment-honour-honour-purpose	सत्कार01270मान0271पूजा0768अर्थम्850
+T	तपो	तपःausterity	तपः554
+T	दम्भेन	दम्भेनwith hypocrisy	दम्भेन40607
+T	चैव	चandएवindeed	च40एव15
+T	यत्	यत्which	यत्164
+T	क्रियते	क्रियतेis done	क्रियते3315
+T	तदिह	तत्thatइहhere	तत्162इह367
+T	प्रोक्तं	प्रोक्तम्declared	प्रोक्तम्3883
+T	राजसं	राजसम्passionate	राजसम्19103
+T	चलमध्रुवम्	चलम्movingअध्रुवम्not firm	चलम्19918अध्रुवम्191472
+V	bg	17.19		That austerity done under a deluded understanding, with self-torture, or with the object of destroying another, that is declared of darkness.		मूढग्राहेणात्मनोयत्पीडयाक्रियतेतपः~।परस्योत्सादनार्थंवातत्तामसमुदाहृतम्~॥ १९ ॥	7
+T	मूढग्राहेणात्मनो	मूढ-ग्राहेणwith deluded-rapacious animal livingआत्मनःof self	मूढ23165ग्राहेण40912आत्मनः449
+T	यत्पीडया	यत्whichपीडयाwith pain	यत्164पीडया541965
+T	क्रियते	क्रियतेis done	क्रियते3315
+T	तपः	तपःausterity	तपः554
+T	परस्योत्सादनार्थं	परस्यsupremeउत्सादन-अर्थम्putting away-purpose	परस्य5023उत्सादन01336अर्थम्850
+T	वा	वाor	वा461
+T	तत्तामसमुदाहृतम्	तत्thatतामसम्dullउदाहृतम्declared	तत्162तामसम्19109उदाहृतम्38207
+V	bg	17.20		That alms given to one who does nothing in return, believing that a gift ought to be made in a fit place and time to a worthy person, that alms is accounted pure.		दातव्यमितियद्दानंदीयतेऽनुपकारिणे~।देशेकालेचपात्रेचतद्दानंसात्त्विकंस्मृतम्~॥ २० ॥	11
+T	दातव्यमिति	दातव्यम्to be givenइतिthus	दातव्यम्61150इति121
+T	यद्दानं	यत्whichदानम्giving	यत्164दानम्5119
+T	दीयतेऽनुपकारिणे	दीयतेis givenअनुपकारिणेnot assisting	दीयते33150अनुपकारिणे1141493
+T	देशे	देशेin place	देशे30613
+T	काले	कालेin time	काले3089
+T	च	चand	च40
+T	पात्रे	पात्रेin drinking-vessel	पात्रे361960
+T	च	चand	च40
+T	तद्दानं	तत्thatदानम्giving	तत्162दानम्5119
+T	सात्त्विकं	सात्त्विकम्pure	सात्त्विकम्19114
+T	स्मृतम्	स्मृतम्remembered	स्मृतम्38193
+V	bg	17.21		That given with a view to receiving in return, or looking for fruit again, or grudgingly, that alms is accounted of passion.		यत्तुप्रत्युपकारार्थंफलमुद्दिश्यवापुनः~।दीयतेचपरिक्लिष्टंतद्दानंराजसंस्मृतम्~॥ २१ ॥	11
+T	यत्तु	यत्whichतुbut	यत्164तु119
+T	प्रत्युपकारार्थं	प्रत्युपकार-अर्थम्returning a service-purpose	प्रत्युपकार01342अर्थम्850
+T	फलमुद्दिश्य	फलम्fruitउद्दिश्यhaving intended	फलम्973उद्दिश्य12intend1651
+T	वा	वाor	वा461
+T	पुनः	पुनःagain	पुनः387
+T	दीयते	दीयतेis given	दीयते33150
+T	च	चand	च40
+T	परिक्लिष्टं	परिक्लिष्टम्pained	परिक्लिष्टम्381938
+T	तद्दानं	तत्thatदानम्giving	तत्162दानम्5119
+T	राजसं	राजसम्passionate	राजसम्19103
+T	स्मृतम्	स्मृतम्remembered	स्मृतम्38193
+V	bg	17.22		That alms given at unfit place and time, and to unworthy persons, disrespectfully and contemptuously, that is declared of darkness.		अदेशकालेयद्दानमपात्रेभ्यश्चदीयते~।असत्कृतमवज्ञातंतत्तामसमुदाहृतम्~॥ २२ ॥	5
+T	अदेशकाले	अदेश-कालेin not place-time	अ37not13देश0790काले3089
+T	यद्दानमपात्रेभ्यश्च	यत्whichदानम्givingअपात्रेभ्यःfor worthlessesचand	यत्164दानम्5119अपात्रेभ्यः2271515च40
+T	दीयते	दीयतेis given	दीयते33150
+T	असत्कृतमवज्ञातं	असत्कृतम्treated badlyअवज्ञातम्disesteemed	असत्कृतम्38856अवज्ञातम्38848
+T	तत्तामसमुदाहृतम्	तत्thatतामसम्dullउदाहृतम्declared	तत्162तामसम्19109उदाहृतम्38207
+V	bg	17.23		"Aum Tat Sat," this has been considered to be the threefold designation of the Eternal. Bythat were ordained of old Brâhmanas, Vedas and sacrifices.		ओंतत्सदितिनिर्देशोब्रह्मणस्त्रिविधःस्मृतः~।ब्राह्मणास्तेनवेदाश्चयज्ञाश्चविहिताःपुरा~॥ २३ ॥	10
+T	ओं	ॐOm	ॐ100503
+T	तत्सदिति	तत्thatसत्beingइतिthus	तत्162सत्15211इति121
+T	निर्देशो	निर्देशःpointing out	निर्देशः21903
+T	ब्रह्मणस्त्रिविधः	ब्रह्मणःof Brahmanत्रिविधःthreefold	ब्रह्मणः6628त्रिविधः7149
+T	स्मृतः	स्मृतःremembered	स्मृतः17193
+T	ब्राह्मणास्तेन	ब्राह्मणाःbrahminतेनby him	ब्राह्मणाः282051तेन842
+T	वेदाश्च	वेदाःVedasचand	वेदाः14189च40
+T	यज्ञाश्च	यज्ञाःsacrificesचand	यज्ञाः1441च40
+T	विहिताः	विहिताःordained	विहिताः42300
+T	पुरा	पुराof old	पुरा3513
+V	bg	17.24		Therefore with the pronunciation of "Aum" the acts of sacrifice, gift and austerity as laid down in the ordinances are always commenced by the knowers of the Eternal.		तस्मादोमित्युदाहृत्ययज्ञदानतपःक्रियाः~।प्रवर्तन्तेविधानोक्ताःसततंब्रह्मवादिनाम्~॥ २४ ॥	6
+T	तस्मादोमित्युदाहृत्य	तस्मात्thereforeॐOmइतिthusउदाहृत्यhaving declared	तस्मात्362ॐ100503इति121उदाहृत्य12207
+T	यज्ञदानतपःक्रियाः	यज्ञ-दान-तपः-क्रियाःsacrifice-giving-austerity-activities	यज्ञ0130दान0404तपः054क्रियाः76238
+T	प्रवर्तन्ते	प्रवर्तन्तेengage	प्रवर्तन्ते18289
+T	विधानोक्ताः	विधान-उक्ताःorder-said	विधान0788उक्ताः1648
+T	सततं	सततम्always	सततम्396
+T	ब्रह्मवादिनाम्	ब्रह्म-वादिनाम्Brahman-saying	ब्रह्म028वादिनाम्711032
+V	bg	17.25		With the pronunciation of "Tat" and without aiming at fruit are performed the various acts of sacrifice, austerity and gift, by those desiring liberation.		तदित्यनभिसन्धायफलंयज्ञतपःक्रियाः~।दानक्रियाश्चविविधाःक्रियन्तेमोक्षकाङ्क्षिभिः~॥ २५ ॥	7
+T	तदित्यनभिसन्धाय	तत्thatइतिthusअनभिसंधायnot having snaped at for devouring	तत्162इति121अन्37not13अभिसंधाय12841
+T	फलं	फलम्fruit	फलम्973
+T	यज्ञतपःक्रियाः	यज्ञ-तपः-क्रियाःsacrifice-austerity-activities	यज्ञ0130तपः054क्रियाः76238
+T	दानक्रियाश्च	दान-क्रियाःgiving-activitiesचand	दान0404क्रियाः76238च40
+T	विविधाः	विविधाःvarious	विविधाः121688
+T	क्रियन्ते	क्रियन्तेare done	क्रियन्ते12815
+T	मोक्षकाङ्क्षिभिः	मोक्ष-काङ्क्षिभिःliberation-desiring	मोक्ष0752काङ्क्षिभिः90891
+V	bg	17.26		"Sat" is used in the sense of reality andgoodness; likewise, O Pârtha, the word "Sat" is used in the sense of a good work.		सद्भावेसाधुभावेचसदित्येतत्प्रयुज्यते~।प्रशस्तेकर्मणितथासच्छब्दःपार्थयुज्यते~॥ २६ ॥	10
+T	सद्भावे	सद्भावेin real being	सद्भावे302304
+T	साधुभावे	साधु-भावेin righteous-state	साधु131380भावे3058
+T	च	चand	च40
+T	सदित्येतत्प्रयुज्यते	सत्realइतिthusएतत्thisप्रयुज्यतेis yoked	सत्19395इति121एतत्1617प्रयुज्यते33989
+T	प्रशस्ते	प्रशस्तेproclaimed	प्रशस्ते1392022
+T	कर्मणि	कर्मणिin action	कर्मणि366
+T	तथा	तथाlikewise	तथा326
+T	सच्छब्दः	सत्-शब्दःreal-sound	सत्13395शब्दः2698
+T	पार्थ	पार्थO son of Pritha	पार्थ1034
+T	युज्यते	युज्यतेis harmonized	युज्यते3327
+V	bg	17.27		Steadfastness in sacrifice, austerity and gift is also called "Sat", and action for the sake of the Supreme is also named "Sat."	Tat.	यज्ञेतपसिदानेचस्थितिःसदितिचोच्यते~।कर्मचैवतदर्थीयंसदित्येवाभिधीयते~॥ २७ ॥	11
+T	यज्ञे	यज्ञेin sacrifice	यज्ञे3041
+T	तपसि	तपसिin austerity	तपसि3654
+T	दाने	दानेin giving	दाने36119
+T	च	चand	च40
+T	स्थितिः	स्थितिःsteadiness	स्थितिः22715
+T	सदिति	सत्realइतिthus	सत्19395इति121
+T	चोच्यते	चandउच्यतेis said	च40उच्यते338
+T	कर्म	कर्मaction	कर्म56
+T	चैव	चandएवindeed	च40एव15
+T	तदर्थीयं	तद्-अर्थीयम्that-related	तत्152अर्थीयम्19related1553
+T	सदित्येवाभिधीयते	सत्realइतिthusएवindeedअभिधीयतेis called	सत्19395इति121एव15अभिधीयते33328
+V	bg	17.28		Whatsoever is wrought without faith, oblation, gift, austerity, or other deed, "Asat" it is called, O Pârtha; it is nought, here or hereafter.		अश्रद्धयाहुतंदत्तंतपस्तप्तंकृतंचयत्~।असदित्युच्यतेपार्थनचतत्प्रेत्यनोइह~॥ २८ ॥	14
+T	अश्रद्धया	अश्रद्धयाwith want of trust	अश्रद्धया541577
+T	हुतं	हुतम्offered	हुतम्38227
+T	दत्तं	दत्तम्given	दत्तम्38150
+T	तपस्तप्तं	तपःausterityतप्तम्heated	तपः554तप्तम्38349
+T	कृतं	कृतम्done	कृतम्3815
+T	च	चand	च40
+T	यत्	यत्which	यत्164
+T	असदित्युच्यते	असत्unrealइतिthusउच्यतेis said	असत्19273इति121उच्यते338
+T	पार्थ	पार्थO son of Pritha	पार्थ1034
+T	न	नnot	न13
+T	च	चand	च40
+T	तत्प्रेत्य	तत्thatप्रेत्यhaving come forth	तत्162प्रेत्य12995
+T	नो	नो= na + u	नो1722
+T	इह	इहhere	इह367
+V	bg	18.1	Arjuna said:	I desire, O mighty-armed, to know severally the essence of renunciation, O Hrishîkesha, and of relinquishment, O Keshinishûdana.	Sannyâsa.Tyâga.Slayer of Keshi, a demon.	अर्जुनउवाच~।संन्यासस्यमहाबाहोतत्त्वमिच्छामिवेदितुम्~।त्यागस्यचहृषीकेशपृथक्केशिनिषूदन~॥ १ ॥	10
+T	अर्जुन	अर्जुनःArjuna	अर्जुनः252
+T	उवाच	उवाचsaid	उवाच398
+T	संन्यासस्य	संन्यासस्यof renunciation	संन्यासस्य44samnyâsa191
+T	महाबाहो	महा-बाहोO mighty-armed	महा1333बाहो1094
+T	तत्त्वमिच्छामि	तत्त्वम्truthइच्छामिI desire	तत्त्वम्9truth182इच्छामि31desire82
+T	वेदितुम्	वेदितुम्to know	वेदितुम्52know18
+T	त्यागस्य	त्यागस्यof relinquishment	त्यागस्य44abandonment148
+T	च	चand	च4and0
+T	हृषीकेश	हृषीकेशO Hrishikesha	हृषीकेश10Vishnu780
+T	पृथक्केशिनिषूदन	पृथक्separatelyकेशिनिषूदनO Vishnu	पृथक्3each232केशिनिषूदन10Vishnu1118
+V	bg	18.2	The Blessed Lord said:	Sages have known as renunciation the renouncing of works with desire; the relinquishing of the fruit of all actions is called relinquishment by the wise.		श्रीभगवानुवाच~।काम्यानांकर्मणांन्यासंसंन्यासंकवयोविदुः~।सर्वकर्मफलत्यागंप्राहुस्त्यागंविचक्षणाः~॥ २ ॥	10
+T	श्रीभगवानुवाच	श्री-भगवान्Blessed Lordउवाचsaid	श्री0mister43भगवान्2Krishna42उवाच39say8
+T	काम्यानां	काम्यानाम्desirable	काम्यानाम्177desirable1700
+T	कर्मणां	कर्मणाम्of actions	कर्मणाम्56action6
+T	न्यासं	न्यासम्abandonment	न्यासम्8abandonment1928
+T	संन्यासं	संन्यासम्renunciation	संन्यासम्8samnyâsa191
+T	कवयो	कवयःseers	कवयः14wise man342
+T	विदुः	विदुःknew	विदुः74know18
+T	सर्वकर्मफलत्यागं	सर्व-कर्म-फल-त्यागम्all-action-fruit-relinquishment	सर्व15all(a)20कर्म0action6फल0result107त्यागम्8abandonment148
+T	प्राहुस्त्यागं	प्राहुःcalledत्यागम्relinquishment	प्राहुः74call291त्यागम्8abandonment148
+T	विचक्षणाः	विचक्षणाःwise	विचक्षणाः28wise2173
+V	bg	18.3		"Action should be relinquished as an evil," declare some thoughtful men; "acts of sacrifice, gift and austerity should not be relinquished," say others.	Some read: "Because it is evil."	त्याज्यंदोषवदित्येकेकर्मप्राहुर्मनीषिणः~।यज्ञदानतपःकर्मनत्याज्यमितिचापरे~॥ ३ ॥	9
+T	त्याज्यं	त्याज्यम्to be abandoned	त्याज्यम्61abandon57
+T	दोषवदित्येके	दोषवत्evilइतिthusएकेsome	दोषवत्19evil1252इति1thus21एके162some(a)97
+T	कर्म	कर्मaction	कर्म9action6
+T	प्राहुर्मनीषिणः	प्राहुःcalledमनीषिणःwise	प्राहुः74call291मनीषिणः28sage661
+T	यज्ञदानतपः	यज्ञ-दान-तपः-कर्मsacrifice-giving-austerity-action	यज्ञ0yajna130दान0giving404तपः0penance54कर्म5action6
+T	कर्म	कर्मaction	कर्म56
+T	न	नnot	न1not3
+T	त्याज्यमिति	त्याज्यम्to be abandonedइतिthus	त्याज्यम्61avoid57इति1so21
+T	चापरे	चandअपरेother	च4and0अपरे26other117
+V	bg	18.4		Hear my conclusions as to that relinquishment, O best of the Bhâratas; since relinquishment, O tiger of men, has been explained as threefold.		निश्चयंशृणुमेतत्रत्यागेभरतसत्तम~।त्यागोहिपुरुषव्याघ्रत्रिविधःसम्प्रकीर्तितः~॥ ४ ॥	11
+T	निश्चयं	निश्चयम्certainty	निश्चयम्8decision352
+T	शृणु	शृणुhear!	शृणु25listen47
+T	मे	मेmy	मे24I1
+T	तत्र	तत्रthere	तत्र3115
+T	त्यागे	त्यागेin relinquishment	त्यागे30abandonment148
+T	भरतसत्तम	भरत-सत्तमO best of the Bharatas	भरत0Bharata172सत्तम80best1421
+T	त्यागो	त्यागःrelinquishment	त्यागः2abandonment148
+T	हि	हिfor	हि116
+T	पुरुषव्याघ्र	पुरुष-व्याघ्रO tiger among men	पुरुष0727व्याघ्र101157
+T	त्रिविधः	त्रिविधःthreefold	त्रिविधः7149
+T	सम्प्रकीर्तितः	संप्रकीर्तितःcalled	संप्रकीर्तितः172285
+bg-v39.txt	194
+92 1439 2820 4041 5472 6937 8307 9727 11174 12491 13799 15075 16421 17767 19115 20481 21813
+V	bg	18.5		Acts of sacrifice, gift and austerity should not be relinquished, but should be performed; sacrifice, gift and also austerity are the purifiers of the intelligent.		यज्ञदानतपःकर्मनत्याज्यंकार्यमेवतत्~।यज्ञोदानंतपश्चैवपावनानिमनीषिणाम्~॥ ५ ॥	11
+T	यज्ञदानतपः	यज्ञ-दान-तपः-कर्मsacrifice-giving-austerity-action	यज्ञ0130दान0404तपः054कर्म56
+T	कर्म	कर्मaction	कर्म56
+T	न	नnot	न13
+T	त्याज्यं	त्याज्यम्to be abandoned	त्याज्यम्6157
+T	कार्यमेव	कार्यम्to be doneएवindeed	कार्यम्6115एव15
+T	तत्	तत्that	तत्162
+T	यज्ञो	यज्ञःsacrifice	यज्ञः241
+T	दानं	दानम्giving	दानम्5119
+T	तपश्चैव	तपःausterityचandएवindeed	तपः554च40एव15
+T	पावनानि	पावनानिpurifying	पावनानि1091964
+T	मनीषिणाम्	मनीषिणाम्wise	मनीषिणाम्71661
+V	bg	18.6		But even these actions should be done leaving aside attachment and fruit, O Pârtha; that is my certain and best belief.		एतान्यपितुकर्माणिसङ्गंत्यक्त्वाफलानिच~।कर्तव्यानीतिमेपार्थनिश्चितंमतमुत्तमम्~॥ ६ ॥	12
+T	एतान्यपि	एतानिtheseअपिalso	एतानि12017अपि110
+T	तु	तुbut	तु119
+T	कर्माणि	कर्माणिactions	कर्माणि556
+T	सङ्गं	सङ्गम्attachment	सङ्गम्8attachment105
+T	त्यक्त्वा	त्यक्त्वाhaving abandoned	त्यक्त्वा1257
+T	फलानि	फलानिfruits	फलानि4773
+T	च	चand	च40
+T	कर्तव्यानीति	कर्तव्यानिto be doneइतिthus	कर्तव्यानि22315इति121
+T	मे	मेmy	मे241
+T	पार्थ	पार्थO son of Pritha	पार्थ1034
+T	निश्चितं	निश्चितम्ascertained	निश्चितम्38625
+T	मतमुत्तमम्	मतम्opinionउत्तमम्highest	मतम्5660उत्तमम्19206
+V	bg	18.7		Verily renunciation of actions that are prescribed is not proper; the relinquishment thereof from delusion is said to be of darkness.		नियतस्यतुसंन्यासःकर्मणोनोपपद्यते~।मोहात्तस्यपरित्यागस्तामसःपरिकीर्तितः~॥ ७ ॥	8
+T	नियतस्य	नियतस्यcontrolled	नियतस्य97136
+T	तु	तुbut	तु119
+T	संन्यासः	संन्यासःrenunciation	संन्यासः2191
+T	कर्मणो	कर्मणःof action	कर्मणः666
+T	नोपपद्यते	नnotउपपद्यतेis fitting	न13उपपद्यते6339
+T	मोहात्तस्य	मोहात्from delusionतस्यhis	मोहात्46141तस्य502
+T	परित्यागस्तामसः	परित्यागःact of leavingतामसःdull	परित्यागः21942तामसः7109
+T	परिकीर्तितः	परिकीर्तितःproclaimed on all sides	परिकीर्तितः17968
+V	bg	18.8		He who relinquisheth an action from fear of physical suffering, saying "Painful," thus performing a passionate relinquishment, obtaineth not the fruit of relinquishment.		दुःखमित्येवयत्कर्मकायक्लेशभयात्त्यजेत्~।सकृत्वाराजसंत्यागंनैवत्यागफलंलभेत्~॥ ८ ॥	10
+T	दुःखमित्येव	दुःखम्painइतिthusएवindeed	दुःखम्5120इति121एव15
+T	यत्कर्म	यत्whichकर्मaction	यत्214कर्म96
+T	कायक्लेशभयात्त्यजेत्	काय-क्लेश-भयात्from body-pain-fearत्यजेत्should abandon	काय0547क्लेश01324भयात्53292त्यजेत्5157
+T	स	सhe	स112
+T	कृत्वा	कृत्वाhaving done	कृत्वा1215
+T	राजसं	राजसम्passionate	राजसम्32103
+T	त्यागं	त्यागम्relinquishment	त्यागम्8148
+T	नैव	नnotएवindeed	न13एव15
+T	त्यागफलं	त्याग-फलम्relinquishment-fruit	त्याग01271फलम्973
+T	लभेत्	लभेत्should obtain	लभेत्5195
+V	bg	18.9		He who performeth a prescribed action, saying, "it ought to be done," O Arjuna, relinquishing attachment and also fruit, that relinquishment is regarded as pure.		कार्यमित्येवयत्कर्मनियतंक्रियतेऽर्जुन~।सङ्गंत्यक्त्वाफलंचैवसत्यागःसात्त्विकोमतः~॥ ९ ॥	12
+T	कार्यमित्येव	कार्यम्to be doneइतिthusएवindeed	कार्यम्6115इति121एव15
+T	यत्कर्म	यत्whichकर्मaction	यत्164कर्म56
+T	नियतं	नियतम्certainly	नियतम्3744
+T	क्रियतेऽर्जुन	क्रियतेis doneअर्जुनO Arjuna	क्रियते3315अर्जुन1060
+T	सङ्गं	सङ्गम्attachment	सङ्गम्8105
+T	त्यक्त्वा	त्यक्त्वाhaving abandoned	त्यक्त्वा1257
+T	फलं	फलम्fruit	फलम्973
+T	चैव	चandएवindeed	च40एव15
+T	स	सhe	स112
+T	त्यागः	त्यागःrelinquishment	त्यागः2148
+T	सात्त्विको	सात्त्विकःpure	सात्त्विकः7114
+T	मतः	मतःthought	मतः1744
+V	bg	18.10		The relinquisher pervaded by purity, intelligent and with doubts cut away, hateth not unpleasurable action nor is attached to pleasurable.		नद्वेष्ट्यकुशलंकर्मकुशलेनानुषज्जते~।त्यागीसत्त्वसमाविष्टोमेधावीछिन्नसंशयः~॥ १० ॥	9
+T	न	नnot	न13
+T	द्वेष्ट्यकुशलं	द्वेष्टिhatesअकुशलम्inauspicious	द्वेष्टि6dislike213अकुशलम्29inauspicious1439
+T	कर्म	कर्मaction	कर्म9action6
+T	कुशले	कुशलेgood	कुशले132good1711
+T	नानुषज्जते	नnotअनुषज्जतेadheres	न1not3अनुषज्जते6adhere833
+T	त्यागी	त्यागीrelinquisher	त्यागी7renouncing604
+T	सत्त्वसमाविष्टो	सत्त्व-समाविष्टःgoodness-endowed	सत्त्व0wisdom265समाविष्टः17endow2314
+T	मेधावी	मेधावीintelligent	मेधावी7intelligent2107
+T	छिन्नसंशयः	छिन्न-संशयःcut-doubt	छिन्न23destroy211संशयः2doubt224
+V	bg	18.11		Nor indeed can embodied beings completely relinquish action; verily he who relinquisheth the fruit of action, he is said to be a relinquisher.		नहिदेहभृताशक्यंत्यक्तुंकर्माण्यशेषतः~।यस्तुकर्मफलत्यागीसत्यागीत्यभिधीयते~॥ ११ ॥	10
+T	न	नnot	न1not3
+T	हि	हिfor	हि1for16
+T	देहभृता	देहभृताwith embodied one	देहभृता40creature935
+T	शक्यं	शक्यम्possible	शक्यम्19possible474
+T	त्यक्तुं	त्यक्तुम्to abandon	त्यक्तुम्52avoid57
+T	कर्माण्यशेषतः	कर्माणिactionsअशेषतःfully	कर्माणि47action6अशेषतः3wholly416
+T	यस्तु	यःwhoतुbut	यः114तु1now19
+T	कर्मफलत्यागी	कर्म-फल-त्यागीaction-fruit-relinquisher	कर्म0action6फल0result107त्यागी7renouncing604
+T	स	सhe	स11this2
+T	त्यागीत्यभिधीयते	त्यागीrelinquisherइतिthusअभिधीयतेis called	त्यागी7renouncing604इति1thus21अभिधीयते33call328
+V	bg	18.12		Good, evil and mixed - threefold is the fruit of action hereafter for the non-relinquisher; but there is none ever for the renouncer.		अनिष्टमिष्टंमिश्रंचत्रिविधंकर्मणःफलम्~।भवत्यत्यागिनांप्रेत्यनतुसंन्यासिनांक्वचित्~॥ १२ ॥	12
+T	अनिष्टमिष्टं	अनिष्टम्unwishedइष्टम्desired	अनिष्टम्191487इष्टम्3882
+T	मिश्रं	मिश्रम्mixed	मिश्रम्192100
+T	च	चand	च40
+T	त्रिविधं	त्रिविधम्threefold	त्रिविधम्19149
+T	कर्मणः	कर्मणःof action	कर्मणः666
+T	फलम्	फलम्fruit	फलम्573
+T	भवत्यत्यागिनां	भवतिisअत्यागिनाम्not renouncing	भवति622अत्यागिनाम्711463
+T	प्रेत्य	प्रेत्यhaving come forth	प्रेत्य12995
+T	न	नnot	न13
+T	तु	तुbut	तु119
+T	संन्यासिनां	संन्यासिनाम्renouncer	संन्यासिनाम्71482
+T	क्वचित्	क्वचित्anywhere	क्वचित्31733
+V	bg	18.13		These five causes, O mighty-armed, learn of Me as declared in the Sânkhya system for the accomplishment of all actions:		पञ्चैतानिमहाबाहोकारणानिनिबोधमे~।साङ्ख्येकृतान्तेप्रोक्तानिसिद्धयेसर्वकर्मणाम्~॥ १३ ॥	10
+T	पञ्चैतानि	पञ्चfiveएतानिthese	पञ्च233626एतानि8617
+T	महाबाहो	महा-बाहोO mighty-armed	महा1333बाहो1094
+T	कारणानि	कारणानिcauses	कारणानि47343
+T	निबोध	निबोधknow!	निबोध25623
+T	मे	मेmy	मे241
+T	साङ्ख्ये	सांख्येin Sankhya	सांख्ये36374
+T	कृतान्ते	कृतान्तेin destiny	कृतान्ते301716
+T	प्रोक्तानि	प्रोक्तानिdeclared	प्रोक्तानि13883
+T	सिद्धये	सिद्धयेfor success	सिद्धये147124
+T	सर्वकर्मणाम्	सर्व-कर्मणाम्of all-actions	सर्व1520कर्मणाम्566
+V	bg	18.14		The body, the actor, the various organs, the diverse kinds of energies, and the presiding deities also, the fifth.		अधिष्ठानंतथाकर्ताकरणंचपृथग्विधम्~।विविधाश्चपृथक्चेष्टादैवंचैवात्रपञ्चमम्~॥ १४ ॥	11
+T	अधिष्ठानं	अधिष्ठानम्standing by	अधिष्ठानम्5825
+T	तथा	तथाlikewise	तथा326
+T	कर्ता	कर्ताdoer	कर्ता2180
+T	करणं	करणम्act of making	करणम्5887
+T	च	चand	च40
+T	पृथग्विधम्	पृथग्विधम्diverse	पृथग्विधम्19634
+T	विविधाश्च	विविधाःvariousचand	विविधाः121688च40
+T	पृथक्चेष्टा	पृथक्separatelyचेष्टाःmoving any limbs	पृथक्3232चेष्टाः76921
+T	दैवं	दैवम्divine	दैवम्51856
+T	चैवात्र	चandएवindeedअत्रhere	च40एव15अत्र3198
+T	पञ्चमम्	पञ्चमम्fifth	पञ्चमम्191931
+V	bg	18.15		Whatever action a man performeth by his body, speech and mind, whether right or the reverse, these five are the cause thereof.	Manah.	शरीरवाङ्‌मनोभिर्यत्कर्मप्रारभतेनरः~।न्याय्यंवाविपरीतंवापञ्चैतेतस्यहेतवः~॥ १५ ॥	10
+T	शरीरवाङ्‌मनोभिर्यत्कर्म	शरीर-वाच्-मनोभिःwith body-speech-mindsयत्whichकर्मaction	शरीर0316वाच्0401मनोभिः6930यत्214कर्म96
+T	प्रारभते	प्रारभतेseizes	प्रारभते62035
+T	नरः	नरःman	नरः2183
+T	न्याय्यं	न्याय्यम्regular	न्याय्यम्291927
+T	वा	वाor	वा461
+T	विपरीतं	विपरीतम्contrary	विपरीतम्29685
+T	वा	वाor	वा461
+T	पञ्चैते	पञ्चाfiveएतेthese	पञ्चा163626एते2617
+T	तस्य	तस्यof that	तस्य952
+T	हेतवः	हेतवःcauses	हेतवः14261
+V	bg	18.16		That being so, he verily who - owing to untrained Reason - looketh on his Self, which is isolated, as the actor, he of perverted intelligence, seeth not.	Buddhi.	तत्रैवंसतिकर्तारमात्मानंकेवलंतुयः~।पश्यत्यकृतबुद्धित्वान्नसपश्यतिदुर्मतिः~॥ १६ ॥	10
+T	तत्रैवं	तत्रthereएवम्thus	तत्र3115एवम्349
+T	सति	सतिbeing	सति19511
+T	कर्तारमात्मानं	कर्तारम्doerआत्मानम्self	कर्तारम्8180आत्मानम्89
+T	केवलं	केवलम्only	केवलम्31321
+T	तु	तुbut	तु119
+T	यः	यःwho	यः114
+T	पश्यत्यकृतबुद्धित्वान्न	पश्यतिseesअकृतबुद्धि-त्वात्from having an unformed mindnessनnot	पश्यति624अकृतबुद्धि131250त्वात्5370न13
+T	स	सhe	स112
+T	पश्यति	पश्यतिsees	पश्यति624
+T	दुर्मतिः	दुर्मतिःweak-minded	दुर्मतिः71837
+V	bg	18.17		He who is free from the egoistic notion, whose Reason is not affected, though he slay these peoples, he slayeth not, nor is bound.	Buddhi.	यस्यनाहंकृतोभावोबुद्धिर्यस्यनलिप्यते~।हत्वाऽपिसइमाँल्लोकान्नहन्तिननिबध्यते~॥ १७ ॥	12
+T	यस्य	यस्यwhose	यस्य504
+T	नाहंकृतो	नnotअहंकृतःconscious of one's	न13अहंकृतः71592
+T	भावो	भावःstate	भावः258
+T	बुद्धिर्यस्य	बुद्धिःintellectयस्यwhose	बुद्धिः2235यस्य504
+T	न	नnot	न13
+T	लिप्यते	लिप्यतेis stained	लिप्यते33364
+T	हत्वाऽपि	हत्वाhaving slainअपिalso	हत्वा1255अपि110
+T	स	सःhe	सः112
+T	इमाँल्लोकान्न	इमान्theseलोकान्worldsनnot	इमान्5712लोकान्3536न13
+T	हन्ति	हन्तिslays	हन्ति655
+T	न	नnot	न13
+T	निबध्यते	निबध्यतेis bound	निबध्यते33184
+V	bg	18.18		Knowledge, the knowable and the knower, the threefold impulse to action; the organ, the action, the actor, the threefold constituents of action.		ज्ञानंज्ञेयंपरिज्ञातात्रिविधाकर्मचोदना~।करणंकर्मकर्तेतित्रिविधःकर्मसङ्ग्रहः~॥ १८ ॥	10
+T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्532
+T	ज्ञेयं	ज्ञेयम्to be known	ज्ञेयम्6140
+T	परिज्ञाता	परिज्ञाताone who knows	परिज्ञाता71940
+T	त्रिविधा	त्रिविधाthreefold	त्रिविधा58149
+T	कर्मचोदना	कर्म-चोदनाaction-impelling	कर्म06चोदना221781
+T	करणं	करणम्act of making	करणम्5887
+T	कर्म	कर्मaction	कर्म56
+T	कर्तेति	कर्ताdoerइतिthus	कर्ता2180इति121
+T	त्रिविधः	त्रिविधःthreefold	त्रिविधः7149
+T	कर्मसङ्ग्रहः	कर्म-संग्रहःaction-welfare	कर्म06संग्रहः2480
+V	bg	18.19		Knowledge, action and actor in the category of qualities are also said to be severally threefold, from the difference of qualities; hear thou duly these also.	Gunas.Gunas.	ज्ञानंकर्मचकर्ताचत्रिधैवगुणभेदतः~।प्रोच्यतेगुणसङ्ख्यानेयथावच्छृणुतान्यपि~॥ १९ ॥	11
+T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्532
+T	कर्म	कर्मaction	कर्म56
+T	च	चand	च40
+T	कर्ता	कर्ताdoer	कर्ता2180
+T	च	चand	च40
+T	त्रिधैव	त्रिधाin 3 waysएवindeed	त्रिधा31258एव15
+T	गुणभेदतः	गुण-भेदतःfrom quality-distinction	गुण088भेदतः46457
+T	प्रोच्यते	प्रोच्यतेis declared	प्रोच्यते3383
+T	गुणसङ्ख्याने	गुण-संख्यानेin quality-becoming seen	गुण088संख्याने362269
+T	यथावच्छृणु	यथावत्dulyशृणुhear!	यथावत्31221शृणु2547
+T	तान्यपि	तानिthoseअपिalso	तानि862अपि110
+V	bg	18.20		That by which one indestructible Being is seen in all beings, inseparate in the separated, know thou that knowledge as pure.		सर्वभूतेषुयेनैकंभावमव्ययमीक्षते~।अविभक्तंविभक्तेषुतज्ज्ञानंविद्धिसात्त्विकम्~॥ २० ॥	8
+T	सर्वभूतेषु	सर्व-भूतेषुin all-beings	सर्व1520भूतेषु6229
+T	येनैकं	येनby whichएकम्one	येन1024एकम्16197
+T	भावमव्ययमीक्षते	भावम्stateअव्ययम्imperishableईक्षतेsees	भावम्858अव्ययम्3268ईक्षते6874
+T	अविभक्तं	अविभक्तम्undivided	अविभक्तम्32850
+T	विभक्तेषु	विभक्तेषुdivided	विभक्तेषु2401043
+T	तज्ज्ञानं	तत्thatज्ञानम्knowledge	तत्212ज्ञानम्932
+T	विद्धि	विद्धिknow!	विद्धि2518
+T	सात्त्विकम्	सात्त्विकम्pure	सात्त्विकम्29114
+V	bg	18.21		But that knowledge which regardeth theseveral manifold existences in all beings as separate, that knowledge know thou as of passion;		पृथक्त्वेनतुयज्ज्ञानंनानाभावान्पृथग्विधान्~।वेत्तिसर्वेषुभूतेषुतज्ज्ञानंविद्धिराजसम्~॥ २१ ॥	10
+T	पृथक्त्वेन	पृथक्त्वेनwith separateness	पृथक्त्वेन48977
+T	तु	तुbut	तु119
+T	यज्ज्ञानं	यत्whichज्ञानम्knowledge	यत्214ज्ञानम्932
+T	नानाभावान्पृथग्विधान्	नानाvariousभावान्statesपृथग्विधान्diverse	नाना3519भावान्3558पृथग्विधान्75634
+T	वेत्ति	वेत्तिknows	वेत्ति618
+T	सर्वेषु	सर्वेषुall	सर्वेषु12614
+T	भूतेषु	भूतेषुin beings	भूतेषु6229
+T	तज्ज्ञानं	तत्thatज्ञानम्knowledge	तत्212ज्ञानम्932
+T	विद्धि	विद्धिknow!	विद्धि2518
+T	राजसम्	राजसम्passionate	राजसम्29103
+bg-v40.txt	174
+92 1508 2801 4068 5377 6829 8241 9557 10882 12472 13861 15265 16710 18172 19455 20787 22204
+V	bg	18.22		While that which clingeth to each one thing as if it were the whole, without reason, without grasping the reality, narrow, that is declared to be dark.		यत्तुकृत्स्नवदेकस्मिन्कार्येसक्तमहैतुकम्~।अतत्त्वार्थवदल्पंचतत्तामसमुदाहृतम्~॥ २२ ॥	7
+T	यत्तु	यत्whichतुbut	यत्164तु119
+T	कृत्स्नवदेकस्मिन्	कृत्स्न-वत्whole-likeएकस्मिन्oneकार्येin duty	कृत्स्न13505वत्3194एकस्मिन्23697कार्ये36590
+T	कार्ये	कार्ये	
+T	सक्तमहैतुकम्	सक्तम्clungअहैतुकम्groundless	सक्तम्38123अहैतुकम्191594
+T	अतत्त्वार्थवदल्पं	अतत्त्व-अर्थवत्not truth-wealthyअल्पम्small	अ37not13तत्त्व0272अर्थवत्191424अल्पम्19847
+T	च	चand	च40
+T	तत्तामसमुदाहृतम्	तत्thatतामसम्dullउदाहृतम्declared	तत्162तामसम्19109उदाहृतम्38207
+V	bg	18.23		An action which is ordained, done by one undesirous of fruit, devoid of attachment, without love or hate, that is called pure.		नियतंसङ्गरहितमरागद्वेषतःकृतम्~।अफलप्रेप्सुनाकर्मयत्तत्सात्त्विकमुच्यते~॥ २३ ॥	6
+T	नियतं	नियतम्controlled	नियतम्38136
+T	सङ्गरहितमरागद्वेषतः	सङ्ग-रहितम्attachment-leftअराग-द्वेषतःfrom not passion-hatred	सङ्ग0314रहितम्192133अ37not13राग0176द्वेषतः46439
+T	कृतम्	कृतम्done	कृतम्3815
+T	अफलप्रेप्सुना	अफल-प्रेप्सुनाnot fruit-desirous	अ37not13फल0consequence107प्रेप्सुना105desirous996
+T	कर्म	कर्मaction	कर्म56
+T	यत्तत्सात्त्विकमुच्यते	यत्whichतत्thatसात्त्विकम्pureउच्यतेis said	यत्164तत्162सात्त्विकम्19114उच्यते338
+V	bg	18.24		But that action that is done by one longing fordesires, or again with egoism, or with much effort, that is declared to be passionate.		यत्तुकामेप्सुनाकर्मसाहङ्कारेणवापुनः~।क्रियतेबहुलायासंतद्राजसमुदाहृतम्~॥ २४ ॥	9
+T	यत्तु	यत्whichतुbut	यत्164तु119
+T	कामेप्सुना	काम-ईप्सुनाdesire-striving to obtain	काम085ईप्सुना1051634
+T	कर्म	कर्मaction	कर्म56
+T	साहङ्कारेण	सwithअहंकारेणwith egoism	स3155अहंकारेण40234
+T	वा	वाor	वा461
+T	पुनः	पुनःagain	पुनः387
+T	क्रियते	क्रियतेis done	क्रियते3315
+T	बहुलायासं	बहुल-आयासम्thick-effort	बहुल131409आयासम्51610
+T	तद्राजसमुदाहृतम्	तत्thatराजसम्passionateउदाहृतम्declared	तत्162राजसम्19103उदाहृतम्38207
+V	bg	18.25		The action undertaken from delusion, without regard to capacity and consequences - loss and injury to others - that is declared to be dark.		अनुबन्धंक्षयंहिंसामनपेक्ष्यचपौरुषम्~।मोहादारभ्यतेकर्मयत्तत्तामसमुच्यते~॥ २५ ॥	8
+T	अनुबन्धं	अनुबन्धम्binding	अनुबन्धम्8832
+T	क्षयं	क्षयम्destruction	क्षयम्8433
+T	हिंसामनपेक्ष्य	हिंसाम्injuryअनपेक्ष्यnot having looked away	हिंसाम्342394अन्37not13अपेक्ष्य121519
+T	च	चand	च40
+T	पौरुषम्	पौरुषम्manhood	पौरुषम्9979
+T	मोहादारभ्यते	मोहात्from delusionआरभ्यतेis laid	मोहात्46141आरभ्यते33864
+T	कर्म	कर्मaction	कर्म56
+T	यत्तत्तामसमुच्यते	यत्whichतत्thatतामसम्dullउच्यतेis said	यत्164तत्162तामसम्19109उच्यते338
+V	bg	18.26		Liberated from attachment, not egoistic, endued with firmness and confidence, unchanged by success or failure, that actor is called pure.		मुक्तसङ्गोऽनहंवादीधृत्युत्साहसमन्वितः~।सिद्ध्यसिद्ध्योर्निर्विकारःकर्त्तासात्त्विकउच्यते~॥ २६ ॥	6
+T	मुक्तसङ्गोऽनहंवादी	मुक्त-सङ्गःfreed-attachmentअनहंवादीnot selfish	मुक्त23121सङ्गः2105अन्37not13अहंवादी7selfish1593
+T	धृत्युत्साहसमन्वितः	धृति-उत्साह-समन्वितःfirmness-power-connected	धृति0767उत्साह01331समन्वितः71083
+T	सिद्ध्यसिद्ध्योर्निर्विकारः	सिद्धि-असिद्ध्योःin success-failuresनिर्विकारःunchanged	सिद्धि0733असिद्ध्योः159573निर्विकारः71909
+T	कर्त्ता	कर्ताdoer	कर्ता2180
+T	सात्त्विक	सात्त्विकःpure	सात्त्विकः7114
+T	उच्यते	उच्यतेis said	उच्यते338
+V	bg	18.27		Impassioned, desiring to obtain the fruit of actions, greedy, harmful, impure, moved by joy and sorrow, such an actor is pronounced passionate.		रागीकर्मफलप्रेप्सुर्लुब्धोहिंसात्मकोऽशुचिः~।हर्षशोकान्वितःकर्ताराजसःपरिकीर्तितः~॥ २७ ॥	7
+T	रागी	रागीcoloured	रागी72136
+T	कर्मफलप्रेप्सुर्लुब्धो	कर्म-फल-प्रेप्सुःaction-fruit-wishing to attainलुब्धःperplexed	कर्म06फल0107प्रेप्सुः7996लुब्धः172148
+T	हिंसात्मकोऽशुचिः	हिंसा-आत्मकःinjury-of the nature ofअशुचिःimpure	हिंसा01266आत्मकः7420अशुचिः7852
+T	हर्षशोकान्वितः	हर्ष-शोक-अन्वितःjoy-grief-endowed with	हर्ष0743शोक0524अन्वितः7233
+T	कर्ता	कर्ताdoer	कर्ता2180
+T	राजसः	राजसःpassionate	राजसः7râjasa103
+T	परिकीर्तितः	परिकीर्तितःproclaimed on all sides	परिकीर्तितः17968
+V	bg	18.28		Discordant, vulgar, stubborn, cheating, malicious, indolent, despairful, procrastinating, that actor is called dark.		अयुक्तःप्राकृतःस्तब्धःशठोनैष्कृतिकोऽलसः~।विषादीदीर्घसूत्रीचकर्तातामसउच्यते~॥ २८ ॥	11
+T	अयुक्तः	अयुक्तःunharmonized	अयुक्तः7569
+T	प्राकृतः	प्राकृतःhumble	प्राकृतः7humble2030
+T	स्तब्धः	स्तब्धःfixed firmly	स्तब्धः171103
+T	शठो	शठःdeceitful	शठः7deceitful2239
+T	नैष्कृतिकोऽलसः	नैकृतिकःdeceitfulअलसःidle	नैकृतिकः7deceitful1923अलसः7idle1555
+T	विषादी	विषादीunhappy	विषादी7unhappy2209
+T	दीर्घसूत्री	दीर्घसूत्रीdilatory	दीर्घसूत्री7dilatory1826
+T	च	चand	च40
+T	कर्ता	कर्ताdoer	कर्ता2180
+T	तामस	तामसःdull	तामसः7tâmasa109
+T	उच्यते	उच्यतेis said	उच्यते338
+V	bg	18.29		The division of Reason and of firmness also, threefold according to the qualities, hear thou related, unreservedly and severally, O Dhananjaya.	Buddhi.Gunas.	बुद्धेर्भेदंधृतेश्चैवगुणतस्त्रिविधंशृणु~।प्रोच्यमानमशेषेणपृथक्त्वेनधनञ्जय~॥ २९ ॥	7
+T	बुद्धेर्भेदं	बुद्धेःof intellectभेदम्distinction	बुद्धेः11035भेदम्8457
+T	धृतेश्चैव	धृतेःof firmnessचandएवindeed	धृतेः110152च40एव15
+T	गुणतस्त्रिविधं	गुणतःfrom qualityत्रिविधम्threefold	गुणतः4679त्रिविधम्32149
+T	शृणु	शृणुhear!	शृणु2547
+T	प्रोच्यमानमशेषेण	प्रोच्यमानम्being declaredअशेषेणcompletely	प्रोच्यमानम्11283अशेषेण3wholly553
+T	पृथक्त्वेन	पृथक्त्वेनwith separateness	पृथक्त्वेन48977
+T	धनञ्जय	धनंजयO Dhananjaya	धनंजय10197
+V	bg	18.30		That which knoweth energy and abstinence, what ought to be done and what ought not to be done, fear and fearlessness, bondage and liberation, that Reason is pure, O Pârtha.	Buddhi.	प्रवृत्तिंचनिवृत्तिंचकार्याकार्येभयाभये~।बन्धंमोक्षंचयावेत्तिबुद्धिःसापार्थसात्त्विकी~॥ ३० ॥	15
+T	प्रवृत्तिं	प्रवृत्तिम्activity	प्रवृत्तिम्34247
+T	च	चand	च40
+T	निवृत्तिं	निवृत्तिम्returning	निवृत्तिम्34962
+T	च	चand	च40
+T	कार्याकार्ये	कार्य-अकार्येduty-wrong actions	कार्य0555अकार्ये150818
+T	भयाभये	भय-अभयेfear-fearlessness	भय0266अभये150567
+T	बन्धं	बन्धम्bondage	बन्धम्8652
+T	मोक्षं	मोक्षम्liberation	मोक्षम्8670
+T	च	चand	च40
+T	या	याwho	या654
+T	वेत्ति	वेत्तिknows	वेत्ति618
+T	बुद्धिः	बुद्धिःintellect	बुद्धिः2235
+T	सा	साshe	सा652
+T	पार्थ	पार्थO son of Pritha	पार्थ1034
+T	सात्त्विकी	सात्त्विकीpure	सात्त्विकी58sâttvika114
+V	bg	18.31		That by which one understandeth away Right and Wrong and also what ought to be done and what ought not to be done, that Reason, O Pârtha, is passionate.	Dharma and Adharma, Right and Wrong in the widest sense, law and lawlessness.Buddhi.	ययाधर्ममधर्मंचकार्यंचाकार्यमेवच~।अयथावत्प्रजानातिबुद्धिःसापार्थराजसी~॥ ३१ ॥	11
+T	यया	ययाby whom	यया894
+T	धर्ममधर्मं	धर्मम्dharmaअधर्मम्adharma	धर्मम्892अधर्मम्8408
+T	च	चand	च40
+T	कार्यं	कार्यम्duty	कार्यम्9590
+T	चाकार्यमेव	चandअकार्यम्wrong actionएवindeed	च40अकार्यम्9818एव15
+T	च	चand	च40
+T	अयथावत्प्रजानाति	अयथावत्incorrectlyप्रजानातिwisdoms	अयथावत्31264प्रजानाति6982
+T	बुद्धिः	बुद्धिःintellect	बुद्धिः2235
+T	सा	साshe	सा652
+T	पार्थ	पार्थO son of Pritha	पार्थ1034
+T	राजसी	राजसीpassionate	राजसी58103
+V	bg	18.32		That which, enwrapped in darkness, thinketh wrong to be right and seeth all things subverted, that Reason, O Pârtha, is of darkness.	Adharma.Dharma.Buddhi.	अधर्मंधर्ममितियामन्यतेतमसावृता~।सर्वार्थान्विपरीतांश्चबुद्धिःसापार्थतामसी~॥ ३२ ॥	12
+T	अधर्मं	अधर्मम्adharma	अधर्मम्8408
+T	धर्ममिति	धर्मम्dharmaइतिthus	धर्मम्892इति121
+T	या	याwho	या654
+T	मन्यते	मन्यतेthinks	मन्यते644
+T	तमसा	तमसाwith darknessआवृताcovered	तमसा48100आवृता88160
+T	वृता	वृता	
+T	सर्वार्थान्	सर्वार्थान्	
+T	विपरीतांश्च	सर्व-अर्थान्all-purposesविपरीतान्contraryचand	सर्व1520अर्थान्3550विपरीतान्75685च40
+T	बुद्धिः	बुद्धिःintellect	बुद्धिः2235
+T	सा	साshe	सा652
+T	पार्थ	पार्थO son of Pritha	पार्थ1034
+T	तामसी	तामसीdull	तामसी58109
+V	bg	18.33		The unwavering firmness by which, through Yoga, one restraineth the activity of the mind, of the life breaths and of the sense-organs, that firmness, O Pârtha, is pure.	Manah.	धृत्याययाधारयतेमनःप्राणेन्द्रियक्रियाः~।योगेनाव्यभिचारिण्याधृतिःसापार्थसात्त्विकी~॥ ३३ ॥	9
+T	धृत्या	धृत्याwith firmness	धृत्या54152
+T	यया	ययाby whom	यया894
+T	धारयते	धारयतेholds	धारयते6283
+T	मनःप्राणेन्द्रियक्रियाः	मनः-प्राण-इन्द्रिय-क्रियाःmind-breath-sense-activities	मनः030प्राण0317इन्द्रिय081क्रियाः94238
+T	योगेनाव्यभिचारिण्या	योगेनwith yogaअव्यभिचारिण्याnot going astray	योगेन4025अ37not13व्यभिचारिण्या1741055
+T	धृतिः	धृतिःfirmness	धृतिः22152
+T	सा	साshe	सा652
+T	पार्थ	पार्थO son of Pritha	पार्थ1034
+T	सात्त्विकी	सात्त्विकीpure	सात्त्विकी58114
+V	bg	18.34		But the firmness, O Arjuna, by which, from attachment desirous of fruit, one holdeth fast duty, desire and wealth, that firmness, O Pârtha, is passionate.	Dharma.	ययातुधर्मकामार्थान्धृत्याधारयतेऽर्जुन~।प्रसङ्गेनफलाकाङ्क्षीधृतिःसापार्थराजसी~॥ ३४ ॥	11
+T	यया	ययाby whom	यया894
+T	तु	तुbut	तु119
+T	धर्मकामार्थान्	धर्म-काम-अर्थान्dharma-desire-purposesधृत्याwith firmness	धर्म0230काम085अर्थान्3550धृत्या54152
+T	धृत्या	धृत्याwith firmness	धृत्या54152
+T	धारयतेऽर्जुन	धारयतेholdsअर्जुनO Arjuna	धारयते6283अर्जुन1060
+T	प्रसङ्गेन	प्रसङ्गेनwith adherence	प्रसङ्गेन402023
+T	फलाकाङ्क्षी	फल-आकाङ्क्षीfruit-desiring	फल0107आकाङ्क्षी7574
+T	धृतिः	धृतिःfirmness	धृतिः21871
+T	सा	साshe	सा652
+T	पार्थ	पार्थO son of Pritha	पार्थ1034
+T	राजसी	राजसीpassionate	राजसी58103
+V	bg	18.35		That by which one from stupidity doth not abandon sleep, fear, grief, despair, and also vanity, that firmness, O Pârtha, is dark.		ययास्वप्नंभयंशोकंविषादंमदमेवच~।नविमुञ्चतिदुर्मेधाधृतिःसापार्थतामसी~॥ ३५ ॥	14
+T	यया	ययाby whom	यया894
+T	स्वप्नं	स्वप्नम्dream	स्वप्नम्82379
+T	भयं	भयम्fear	भयम्9292
+T	शोकं	शोकम्grief	शोकम्81072
+T	विषादं	विषादम्drooping state	विषादम्82208
+T	मदमेव	मदम्arroganceएवindeed	मदम्82077एव15
+T	च	चand	च40
+T	न	नnot	न13
+T	विमुञ्चति	विमुञ्चतिliberates	विमुञ्चति6255
+T	दुर्मेधा	दुर्मेधाःdull-witted	दुर्मेधाः71838
+T	धृतिः	धृतिःfirmness	धृतिः22152
+T	सा	साshe	सा652
+T	पार्थ	पार्थO son of Pritha	पार्थ1034
+T	तामसी	तामसीdull	तामसी58109
+V	bg	18.36		And now the threefold kinds of pleasure hearthou from Me, O bull of the Bhâratas. That in which one by practice rejoiceth, and which putteth an end to pain;		सुखंत्विदानींत्रिविधंशृणुमेभरतर्षभ~।अभ्यासाद्रमतेयत्रदुःखान्तंचनिगच्छति~॥ ३६ ॥	11
+T	सुखं	सुखम्happiness	सुखम्964
+T	त्विदानीं	तुbutइदानीम्now	तु119इदानीम्3786
+T	त्रिविधं	त्रिविधम्threefold	त्रिविधम्29149
+T	शृणु	शृणुhear!	शृणु2547
+T	मे	मेmy	मे241
+T	भरतर्षभ	भरत-ऋषभO best of the Bharatas	भरत0172ऋषभ10195
+T	अभ्यासाद्रमते	अभ्यासात्from practiceरमतेdelights	अभ्यासात्46329रमते6296
+T	यत्र	यत्रwhere	यत्र4231
+T	दुःखान्तं	दुःख-अन्तम्pain-end	दुःख0128अन्तम्8116
+T	च	चand	च40
+T	निगच्छति	निगच्छतिsettles down upon	निगच्छति6954
+V	bg	18.37		Which at first is as venom but in the end is as nectar; that pleasure is said to be pure, born of the blissful knowledge of the Self.		यत्तदग्रेविषमिवपरिणामेऽमृतोपमम्~।तत्सुखंसात्त्विकंप्रोक्तमात्मबुद्धिप्रसादजम्~॥ ३७ ॥	6
+T	यत्तदग्रे	यत्whichतत्thatअग्रेin tip	यत्164तत्162अग्रे36406
+T	विषमिव	विषम्poisonइवlike	विषम्5poison1049इव1like84
+T	परिणामेऽमृतोपमम्	परिणामेin digestionअमृत-उपमम्immortal-like	परिणामे30digestion971अमृत0amrita390उपमम्19like881
+T	तत्सुखं	तत्thatसुखम्happiness	तत्162सुखम्564
+T	सात्त्विकं	सात्त्विकम्pure	सात्त्विकम्19114
+T	प्रोक्तमात्मबुद्धिप्रसादजम्	प्रोक्तम्declaredआत्म-बुद्धि-प्रसाद-जम्self-intellect-serenity-born	प्रोक्तम्3883आत्म09बुद्धि0145प्रसाद01204जम्1991
+V	bg	18.38		That which from the union of the senses with their objects at first is as nectar, but in the end is like venom, that pleasure is accounted passionate.		विषयेन्द्रियसंयोगाद्यत्तदग्रेऽमृतोपमम्~।परिणामेविषमिवतत्सुखंराजसंस्मृतम्~॥ ३८ ॥	6
+T	विषयेन्द्रियसंयोगाद्यत्तदग्रेऽमृतोपमम्	विषय-इन्द्रिय-संयोगात्from sense-object-sense-contactयत्whichतत्thatअग्रेin tipअमृत-उपमम्immortal-equal	विषय0800इन्द्रिय081संयोगात्46483यत्164तत्162अग्रे36406अमृत0390उपमम्19881
+T	परिणामे	परिणामेin change	परिणामे30971
+T	विषमिव	विषम्poisonइवlike	विषम्51049इव184
+T	तत्सुखं	तत्thatसुखम्happiness	तत्162सुखम्564
+T	राजसं	राजसम्passionate	राजसम्19103
+T	स्मृतम्	स्मृतम्remembered	स्मृतम्38193
+bg-v41.txt	167
+87 1430 2992 4423 5837 7309 8734 10071 11438 13367 14685 16095 17487 19096 20495 21883
+V	bg	18.39		That pleasure which both at first and afterwards is delusive of the self, arising from sleep, indolence and heedlessness, that is declared dark.		यदग्रेचानुबन्धेचसुखंमोहनमात्मनः~।निद्रालस्यप्रमादोत्थंतत्तामसमुदाहृतम्~॥ ३९ ॥	7
+T	यदग्रे	यत्whichअग्रेin tip	यत्164अग्रे36406
+T	चानुबन्धे	चandअनुबन्धेin consequence	च40अनुबन्धे30consequence832
+T	च	चand	च40
+T	सुखं	सुखम्happiness	सुखम्564
+T	मोहनमात्मनः	मोहनम्confusingआत्मनःof self	मोहनम्19confusing1016आत्मनः449
+T	निद्रालस्यप्रमादोत्थं	निद्रा-आलस्य-प्रमाद-उत्थम्sleep-sloth-heedlessness-standing up	निद्रा01363आलस्य0769प्रमाद0529उत्थम्191644
+T	तत्तामसमुदाहृतम्	तत्thatतामसम्dullउदाहृतम्declared	तत्162तामसम्19109उदाहृतम्38207
+V	bg	18.40		There is not an entity, either on the earth or again in heaven among the Shining Ones, that is liberated from these three qualities, born of Matter.	Gunas.Prakriti.	नतदस्तिपृथिव्यांवादिविदेवेषुवापुनः~।सत्त्वंप्रकृतिजैर्मुक्तंयदेभिःस्यात्त्रिभिर्गुणैः~॥ ४० ॥	12
+T	न	नnot	न13
+T	तदस्ति	तत्thatअस्तिis	तत्162अस्ति611
+T	पृथिव्यां	पृथिव्याम्in earth	पृथिव्याम्96635
+T	वा	वाor	वा461
+T	दिवि	दिविin heaven	दिवि30611
+T	देवेषु	देवेषुin gods	देवेषु59110
+T	वा	वाor	वा461
+T	पुनः	पुनःagain	पुनः387
+T	सत्त्वं	सत्त्वम्goodness	सत्त्वम्5113
+T	प्रकृतिजैर्मुक्तं	प्रकृति-जैःnature-bornमुक्तम्freed	प्रकृति0201जैः9091मुक्तम्38121
+T	यदेभिः	यत्whichएभिःby these	यत्164एभिः9812
+T	स्यात्त्रिभिर्गुणैः	स्यात्should beत्रिभिःthreeगुणैःwith qualities	स्यात्5111त्रिभिः181241गुणैः72property79
+V	bg	18.41		Of Brâhmanas, Kshattriyas, Vaishyas and Shûdras, O Parantapa, the duties have been distributed, according to the qualities born of their own natures.	Karma; it is action arising from the nature fashioned by past thoughts and desires.Gunas.	ब्राह्मणक्षत्रियविशांशूद्राणांचपरन्तप~।कर्माणिप्रविभक्तानिस्वभावप्रभवैर्गुणैः~॥ ४१ ॥	7
+T	ब्राह्मणक्षत्रियविशां	ब्राह्मण-क्षत्रिय-विशाम्of brahmin-warrior-enters	ब्राह्मण01320क्षत्रिय01139विशाम्1152205
+T	शूद्राणां	शूद्राणाम्of labourers	शूद्राणाम्43703
+T	च	चand	च40
+T	परन्तप	परंतपO scorcher of foes	परंतप80157
+T	कर्माणि	कर्माणिactions	कर्माणि556
+T	प्रविभक्तानि	प्रविभक्तानिseparated	प्रविभक्तानि140990
+T	स्वभावप्रभवैर्गुणैः	स्वभाव-प्रभवैःwith own nature-originsगुणैःwith qualities	स्वभाव0199प्रभवैः72288गुणैः7279
+V	bg	18.42		Serenity, self-restraint, austerity, purity, forgiveness and also uprightness, wisdom, knowledge, belief in God, are the Brâhmana duty, born of his own nature.	Karma.	शमोदमस्तपःशौचंक्षान्तिरार्जवमेवच~।ज्ञानंविज्ञानमास्तिक्यंब्रह्मकर्मस्वभावजम्~॥ ४२ ॥	9
+T	शमो	शमःcalm	शमः2476
+T	दमस्तपः	दमःself-controlतपःausterity	दमः2606तपः554
+T	शौचं	शौचम्purity	शौचम्5367
+T	क्षान्तिरार्जवमेव	क्षान्तिःpatienceआर्जवम्uprightnessएवindeed	क्षान्तिः22903आर्जवम्5422एव15
+T	च	चand	च40
+T	ज्ञानं	ज्ञानम्knowledge	ज्ञानम्532
+T	विज्ञानमास्तिक्यं	विज्ञानम्realizationआस्तिक्यम्belief in God	विज्ञानम्51037आस्तिक्यम्51626
+T	ब्रह्मकर्म	ब्रह्म-कर्मBrahman-action	ब्रह्म028कर्म56
+T	स्वभावजम्	स्वभाव-जम्own nature-born	स्वभाव0199जम्1991
+V	bg	18.43		Prowess, splendour, firmness, dexterity, and also not flying from battle, generosity, the nature of a ruler, are the Kshattriya duty, born of his own nature.	Karma.	शौर्यंतेजोधृतिर्दाक्ष्यंयुद्धेचाप्यपलायनम्~।दानमीश्वरभावश्चक्षात्रंकर्मस्वभावजम्~॥ ४३ ॥	9
+T	शौर्यं	शौर्यम्heroism	शौर्यम्52258
+T	तेजो	तेजःsplendour	तेजः5134
+T	धृतिर्दाक्ष्यं	धृतिःfirmnessदाक्ष्यम्cleverness	धृतिः22152दाक्ष्यम्51821
+T	युद्धे	युद्धेin battle	युद्धे36252
+T	चाप्यपलायनम्	चandअपिalsoअपलायनम्courage	च40अपि110अपलायनम्5courage1514
+T	दानमीश्वरभावश्च	दानम्givingईश्वर-भावःLord-stateचand	दानम्5119ईश्वर0725भावः258च40
+T	क्षात्रं	क्षत्र-कर्मdominion-action	क्षत्र01220कर्म56
+T	कर्म	कर्मaction	कर्म56
+T	स्वभावजम्	स्वभाव-जम्own nature-born	स्वभाव0199जम्1991
+V	bg	18.44		Ploughing, protection of kine, and trade are the Vaishya duty, born of his own nature. Action of the nature of service is the Shûdra duty, born of his own nature.	Karma.Karma.	कृषिगौरक्ष्यवाणिज्यंवैश्यकर्मस्वभावजम्~।परिचर्यात्मकंकर्मशूद्रस्यापिस्वभावजम्~॥ ४४ ॥	7
+T	कृषिगौरक्ष्यवाणिज्यं	कृषि-गोरक्ष्य-वाणिज्यम्ploughing-ûkshyâtta-business	कृषि01329गोरक्ष्य01435वाणिज्यम्52161
+T	वैश्यकर्म	वैश्य-कर्मmerchant-action	वैश्य01146कर्म56
+T	स्वभावजम्	स्वभाव-जम्own nature-born	स्वभाव0199जम्1991
+T	परिचर्यात्मकं	परिचर्या-आत्मकम्circumanibulation-of the nature of	परिचर्या01202आत्मकम्19420
+T	कर्म	कर्मaction	कर्म56
+T	शूद्रस्यापि	शूद्रस्यof labourerअपिalso	शूद्रस्य44703अपि110
+T	स्वभावजम्	स्वभाव-जम्own nature-born	स्वभाव0199जम्1991
+V	bg	18.45		Man reacheth perfection by each being intent on his own duty. Listen thou how perfection is won by him who is intent on his own duty.	Karma.Karma.	स्वेस्वेकर्मण्यभिरतःसंसिद्धिंलभतेनरः~।स्वकर्मनिरतःसिद्धिंयथाविन्दतितच्छृणु~॥ ४५ ॥	11
+T	स्वे	स्वेown	स्वे132226
+T	स्वे	स्वेown	स्वे132226
+T	कर्मण्यभिरतः	कर्मणिin actionअभिरतःdwelt	कर्मणि366अभिरतः171535
+T	संसिद्धिं	संसिद्धिम्perfection	संसिद्धिम्34369
+T	लभते	लभतेobtains	लभते695
+T	नरः	नरःman	नरः2183
+T	स्वकर्मनिरतः	स्व-कर्म-निरतःown-action-rested	स्व13174कर्म06निरतः171897
+T	सिद्धिं	सिद्धिम्success	सिद्धिम्34124
+T	यथा	यथाas	यथा175
+T	विन्दति	विन्दतिknows	विन्दति6104
+T	तच्छृणु	तत्thatशृणुhear!	तत्212शृणु2547
+V	bg	18.46		He from whom is the emanation of beings, by Whom all This is pervaded, by worshipping Him in his own duty a man winneth perfection.	Karma.	यतःप्रवृत्तिर्भूतानांयेनसर्वमिदंततम्~।स्वकर्मणातमभ्यर्च्यसिद्धिंविन्दतिमानवः~॥ ४६ ॥	10
+T	यतः	यतःwhence	यतः4362
+T	प्रवृत्तिर्भूतानां	प्रवृत्तिःactivityभूतानाम्of beings	प्रवृत्तिः22247भूतानाम्5629
+T	येन	येनby whom	येन844
+T	सर्वमिदं	सर्वम्allइदम्this	सर्वम्1614इदम्1631
+T	ततम्	ततम्pervaded	ततम्38348
+T	स्वकर्मणा	स्व-कर्मणाwith own-action	स्व13174कर्मणा486
+T	तमभ्यर्च्य	तम्himअभ्यर्च्यhaving praised	तम्412अभ्यर्च्य121539
+T	सिद्धिं	सिद्धिम्success	सिद्धिम्34124
+T	विन्दति	विन्दतिknows	विन्दति6104
+T	मानवः	मानवःman	मानवः2664
+V	bg	18.47		Better is one's own duty though destitute of merits than the well-executed duty of another. He who doeth the duty laid down by his own nature incurreth not sin.	Dharma. There is a subtle difference in these words, here used almost interchangeably. Karma arises from the past; Dharma also so arises, but implies also the law by which the next step in evolution is made.Dharma. There is a subtle difference in these words, here used almost interchangeably. Karma arises from the past; Dharma also so arises, but implies also the law by which the next step in evolution is made.Karma.	श्रेयान्स्वधर्मोविगुणःपरधर्मात्स्वनुष्ठितात्~।स्वभावनियतंकर्मकुर्वन्नाप्नोतिकिल्बिषम्~॥ ४७ ॥	8
+T	श्रेयान्	श्रेयान्	
+T	स्वधर्मो	श्रेयान्betterस्वधर्मःown dharma	श्रेयान्7168स्वधर्मः2378
+T	विगुणः	विगुणःwithout a string	विगुणः71034
+T	परधर्मात्स्वनुष्ठितात्	पर-धर्मात्from supreme-dharmaसुwellअनुष्ठितात्followed	पर15394धर्मात्4692सु3143अनुष्ठितात्187412
+T	स्वभावनियतं	स्वभाव-नियतम्own nature-controlled	स्वभाव0199नियतम्83136
+T	कर्म	कर्मaction	कर्म96
+T	कुर्वन्नाप्नोति	कुर्वन्doingनnotआप्नोतिobtains	कुर्वन्4515न13आप्नोति6159
+T	किल्बिषम्	किल्बिषम्guilt	किल्बिषम्9430
+V	bg	18.48		Congenital duty, O son of Kunti, though defective, ought not to be abandoned. All undertakings indeed are clouded by defects as fire by smoke.	Karma.	सहजंकर्मकौन्तेयसदोषमपिनत्यजेत्~।सर्वारम्भाहिदोषेणधूमेनाग्निरिवावृताः~॥ ४८ ॥	10
+T	सहजं	सहजम्natural	सहजम्29natural2333
+T	कर्म	कर्मaction	कर्म96
+T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेय1056
+T	सदोषमपि	सwithदोषम्faultअपिalso	स3155दोषम्9281अपि110
+T	न	नnot	न13
+T	त्यजेत्	त्यजेत्should abandon	त्यजेत्5157
+T	सर्वारम्भा	सर्व-आरम्भाःall-undertakings	सर्व1520आरम्भाः14865
+T	हि	हिfor	हि116
+T	दोषेण	दोषेणwith fault	दोषेण40281
+T	धूमेनाग्निरिवावृताः	धूमेनwith smokeअग्निःfireइवlikeआवृताःcovered	धूमेन40619अग्निः2131इव184आवृताः42160
+V	bg	18.49		He whose Reason is everywhere unattached, the self-subdued, dead to desires, he goeth by renunciation to the supreme perfection of freedom from obligation.	Buddhi.Karma.	असक्तबुद्धिःसर्वत्रजितात्माविगतस्पृहः~।नैष्कर्म्यसिद्धिंपरमांसंन्यासेनाधिगच्छति~॥ ४९ ॥	7
+T	असक्तबुद्धिः	असक्त-बुद्धिःnot clung-intellect	अ37not13सक्त23123बुद्धिः235
+T	सर्वत्र	सर्वत्रeverywhere	सर्वत्र3196
+T	जितात्मा	जित-आत्माconquered-self	जित23147आत्मा29
+T	विगतस्पृहः	विगत-स्पृहःgone away-longing	विगत23253स्पृहः21106
+T	नैष्कर्म्यसिद्धिं	नैष्कर्म्य-सिद्धिम्inactivity-success	नैष्कर्म्य01261सिद्धिम्34124
+T	परमां	परमाम्supreme	परमाम्6371
+T	संन्यासेनाधिगच्छति	संन्यासेनwith renunciationअधिगच्छतिattains	संन्यासेन40191अधिगच्छति6203
+V	bg	18.50		How he who hath attained perfection obtaineth the Eternal, that highest state of wisdom, learn thou from Me only succinctly, O Kaunteya.		सिद्धिंप्राप्तोयथाब्रह्मतथाऽऽप्नोतिनिबोधमे~।समासेनैवकौन्तेयनिष्ठाज्ञानस्ययापरा~॥ ५० ॥	13
+T	सिद्धिं	सिद्धिम्success	सिद्धिम्34124
+T	प्राप्तो	प्राप्तःattained	प्राप्तः1780
+T	यथा	यथाas	यथा175
+T	ब्रह्म	ब्रह्मBrahman	ब्रह्म928
+T	तथाऽऽप्नोति	तथाlikewiseआप्नोतिobtains	तथा326आप्नोति6159
+T	निबोध	निबोधknow!	निबोध25623
+T	मे	मेmy	मे241
+T	समासेनैव	समासेनbrieflyएवindeed	समासेन3concisely515एव15
+T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेय1056
+T	निष्ठा	निष्ठाpath	निष्ठा22545
+T	ज्ञानस्य	ज्ञानस्यof knowledge	ज्ञानस्य6632
+T	या	याwho	या654
+T	परा	पराsupreme	परा6523
+V	bg	18.51		United to this Reason, purified, controlling the self by firmness, having abandoned sound and the other objects of the senses, having laid aside passion and malice,	Buddhi.	बुद्ध्याविशुद्धयायुक्तोधृत्याऽऽत्मानंनियस्यच~।शब्दादीन्विषयांस्त्यक्त्वारागद्वेषौव्युदस्यच~॥ ५१ ॥	10
+T	बुद्ध्या	बुद्ध्याwith intellect	बुद्ध्या5435
+T	विशुद्धया	विशुद्धयाbecome perfectly pure	विशुद्धया1861048
+T	युक्तो	युक्तःharmonized	युक्तः1727
+T	धृत्याऽऽत्मानं	धृत्यhaving heldआत्मानम्self	धृत्य121870आत्मानम्89
+T	नियस्य	नियम्यhaving controlled	नियम्य12136
+T	च	चand	च40
+T	शब्दादीन्विषयांस्त्यक्त्वा	शब्द-आदीन्sound-beginningsविषयान्sense-objectsत्यक्त्वाhaving abandoned	शब्द0783आदीन्35133विषयान्35257त्यक्त्वा1257
+T	रागद्वेषौ	राग-द्वेषौpassion-hatreds	राग0176द्वेषौ111439
+T	व्युदस्य	व्युदस्यhaving thrown about	व्युदस्य122236
+T	च	चand	च40
+V	bg	18.52		Dwelling in solitude, abstemious, speech, body and mind subdued, constantly fixed in meditation and yoga, taking refuge in dispassion,	Manah.Some read "dhyânayoga", Yoga of "meditation."	विविक्तसेवीलघ्वाशीयतवाक्कायमानसः~।ध्यानयोगपरोनित्यंवैराग्यंसमुपाश्रितः~॥ ५२ ॥	7
+T	विविक्तसेवी	विविक्त-सेवीseparation-going	विविक्त01352सेवी71101
+T	लघ्वाशी	लघु-आशीlight-ifc. eating	लघु131274आशी7867
+T	यतवाक्कायमानसः	यत-वाच्-काय-मानसःcontrolled-speech-body-mind	यत23concentrate167वाच्0speech401काय0body547मानसः2mind459
+T	ध्यानयोगपरो	ध्यान-योग-परःmeditation-yoga-supreme	ध्यान0contemplation1282योग0yoga48परः11devoted(p)23
+T	नित्यं	नित्यम्always	नित्यम्3always96
+T	वैराग्यं	वैराग्यम्dispassion	वैराग्यम्9emotionlessness696
+T	समुपाश्रितः	समुपाश्रितःleaned against	समुपाश्रितः172324
+V	bg	18.53		Having cast aside egoism, violence, arrogance, desire, wrath, covetousness, selfless and peaceful - he is fit to become the Eternal.		अहङ्कारंबलंदर्पंकामंक्रोधंपरिग्रहम्~।विमुच्यनिर्ममःशान्तोब्रह्मभूयायकल्पते~॥ ५३ ॥	11
+T	अहङ्कारं	अहंकारम्egoism	अहंकारम्8self-consciousness234
+T	बलं	बलम्strength	बलम्9violence248
+T	दर्पं	दर्पम्pride	दर्पम्8arrogance608
+T	कामं	कामम्desire	कामम्8sexual desire78
+T	क्रोधं	क्रोधम्anger	क्रोधम्8anger163
+T	परिग्रहम्	परिग्रहम्possession	परिग्रहम्8possession969
+T	विमुच्य	विमुच्यhaving liberated	विमुच्य12255
+T	निर्ममः	निर्ममःunpossessive	निर्ममः7444
+T	शान्तो	शान्तःcalm	शान्तः17699
+T	ब्रह्मभूयाय	ब्रह्म-भूयायfor Brahman-more	ब्रह्म028भूयाय116659
+T	कल्पते	कल्पतेis fitting	कल्पते6suit593
+V	bg	18.54		Becoming the Eternal, serene in the Self, he neither grieveth nor desireth; the same to all beings, he obtaineth supreme devotion unto Me.		ब्रह्मभूतःप्रसन्नात्मानशोचतिनकाङ्क्षति~।समःसर्वेषुभूतेषुमद्भक्तिंलभतेपराम्~॥ ५४ ॥	12
+T	ब्रह्मभूतः	ब्रह्म-भूतःBrahman-been	ब्रह्म028भूतः1722
+T	प्रसन्नात्मा	प्रसन्न-आत्माgracious-self	प्रसन्न23290आत्मा29
+T	न	नnot	न13
+T	शोचति	शोचतिgrieves	शोचति6223
+T	न	नnot	न13
+T	काङ्क्षति	काङ्क्षतिdesires	काङ्क्षति6237
+T	समः	समःequal	समः11106
+T	सर्वेषु	सर्वेषुall	सर्वेषु12614
+T	भूतेषु	भूतेषुin beings	भूतेषु6229
+T	मद्भक्तिं	मद्-भक्तिम्my-devotion	मत्151भक्तिम्34153
+T	लभते	लभतेobtains	लभते695
+T	पराम्	पराम्supreme	पराम्6823
+bg-v42.txt	182
+92 1514 2816 4088 5535 6911 8298 9656 11014 12315 13601 15007 16325 17618 19031 20356 21701
+V	bg	18.55		By devotion he knoweth Me in essence, who and what I am; having thus known Me in essence he forthwith entereth into the Supreme.	That.	भक्त्यामामभिजानातियावान्यश्चास्मितत्त्वतः~।ततोमांतत्त्वतोज्ञात्वाविशतेतदनन्तरम्~॥ ५५ ॥	10
+T	भक्त्या	भक्त्याwith devotion	भक्त्या54153
+T	मामभिजानाति	माम्meअभिजानातिknows	माम्271अभिजानाति6327
+T	यावान्यश्चास्मि	यावान्as long asयःwhoचandअस्मिI am	यावान्71019यः114च40अस्मि3111
+T	तत्त्वतः	तत्त्वतःfrom truth	तत्त्वतः53182
+T	ततो	ततःthen	ततः353
+T	मां	माम्me	माम्271
+T	तत्त्वतो	तत्त्वतःfrom truth	तत्त्वतः53182
+T	ज्ञात्वा	ज्ञात्वाhaving known	ज्ञात्वा1240
+T	विशते	विशतेenters	विशते6221
+T	तदनन्तरम्	तत्thatअनन्तरम्subsequently	तत्21this2अनन्तरम्3subsequently796
+V	bg	18.56		Though ever performing all actions, taking refuge in Me, by My grace he obtaineth the eternal indestructible abode.		सर्वकर्माण्यपिसदाकुर्वाणोमद्व्यपाश्रयः~।मत्प्रसादादवाप्नोतिशाश्वतंपदमव्ययम्~॥ ५६ ॥	7
+T	सर्वकर्माण्यपि	सर्व-कर्माणिall-actionsअपिalso	सर्व1520कर्माणि476अपि110
+T	सदा	सदाalways	सदा3264
+T	कुर्वाणो	कुर्वाणःdoing	कुर्वाणः4515
+T	मद्व्यपाश्रयः	मद्-व्यपाश्रयःmy-going away	मत्151व्यपाश्रयः21054
+T	मत्प्रसादादवाप्नोति	मद्-प्रसादात्from my-serenityअवाप्नोतिattains	मत्151प्रसादात्46215अवाप्नोति6132
+T	शाश्वतं	शाश्वतम्everlasting	शाश्वतम्29222
+T	पदमव्ययम्	पदम्abodeअव्ययम्imperishable	पदम्9285अव्ययम्2968
+V	bg	18.57		Renouncing mentally all works in Me, intent on Me, resorting to the yoga of discrimination, have thy thought ever on Me.	Buddhi-yoga.	चेतसासर्वकर्माणिमयिसंन्यस्यमत्परः~।बुद्धियोगमुपाश्रित्यमच्चित्तःसततंभव~॥ ५७ ॥	9
+T	चेतसा	चेतसाwith mind	चेतसा4890
+T	सर्वकर्माणि	सर्व-कर्माणिall-actions	सर्व1520कर्माणि476
+T	मयि	मयिin me	मयि771
+T	संन्यस्य	संन्यस्यhaving renounced	संन्यस्य12368
+T	मत्परः	मद्-परःmy-supreme	मत्151परः1123
+T	बुद्धियोगमुपाश्रित्य	बुद्धि-योगम्intellect-yogaउपाश्रित्यhaving resorted to	बुद्धि0145योगम्825उपाश्रित्य12425
+T	मच्चित्तः	मद्-चित्तःmy-mind	मत्151चित्तः2thinking210
+T	सततं	सततम्always	सततम्396
+T	भव	भवbe!	भव2522
+V	bg	18.58		Thinking on Me, thou shalt overcome all obstacles by My grace: but if from egoism thou wilt not listen, thou shalt be destroyed utterly.		मच्चित्तःसर्वदुर्गाणिमत्प्रसादात्तरिष्यसि~।अथचेत्त्वमहङ्कारान्नश्रोष्यसिविनङ्क्ष्यसि~॥ ५८ ॥	7
+T	मच्चित्तः	मद्-चित्तःmy-mind	मत्151चित्तः2210
+T	सर्वदुर्गाणि	सर्व-दुर्गाणिall-difficults	सर्व1520दुर्गाणि471831
+T	मत्प्रसादात्तरिष्यसि	मद्-प्रसादात्from my-serenityतरिष्यसिyou will overcome	मत्151प्रसादात्46215तरिष्यसि60overcome930
+T	अथ	अथnow	अथ3125
+T	चेत्त्वमहङ्कारान्न	चेत्ifत्वम्youअहंकारात्from egoismनnot	चेत्4280त्वम्207अहंकारात्46234न13
+T	श्रोष्यसि	श्रोष्यसिyou will hear	श्रोष्यसि6047
+T	विनङ्क्ष्यसि	विनङ्क्ष्यसिyou will be destroyed	विनङ्क्ष्यसि60470
+V	bg	18.59		Entrenched in egoism, thou thinkest, "I willnot fight;" to no purpose thy determination; nature will constrain thee.		यदहङ्कारमाश्रित्यनयोत्स्यइतिमन्यसे~।मिथ्यैषव्यवसायस्तेप्रकृतिस्त्वांनियोक्ष्यति~॥ ५९ ॥	9
+T	यदहङ्कारमाश्रित्य	यत्striveअहंकारम्egoismआश्रित्यhaving resorted to	यत्4386अहंकारम्8234आश्रित्य12178
+T	न	नnot	न13
+T	योत्स्य	योत्स्येI will fight	योत्स्ये79220
+T	इति	इतिthus	इति121
+T	मन्यसे	मन्यसेyou think	मन्यसे4944
+T	मिथ्यैष	मिथ्याinvertedlyएषthis	मिथ्या3774एष1117
+T	व्यवसायस्ते	व्यवसायःresolveतेyour	व्यवसायः21057ते247
+T	प्रकृतिस्त्वां	प्रकृतिःnatureत्वाम्you	प्रकृतिः2272त्वाम्277
+T	नियोक्ष्यति	नियोक्ष्यतिwill bind on	नियोक्ष्यति1031895
+V	bg	18.60		O son of Kuntî, bound by thine own duty born of thine own nature, that which from delusion thou desirest not to do, even that helplessly thou shalt perform.	Karma.	स्वभावजेनकौन्तेयनिबद्धःस्वेनकर्मणा~।कर्तुंनेच्छसियन्मोहात्करिष्यस्यवशोऽपितत्~॥ ६० ॥	9
+T	स्वभावजेन	स्वभाव-जेनown nature-born	स्वभाव0199जेन9291
+T	कौन्तेय	कौन्तेयO son of Kunti	कौन्तेय1056
+T	निबद्धः	निबद्धःbound	निबद्धः17184
+T	स्वेन	स्वेनown	स्वेन92226
+T	कर्मणा	कर्मणाwith action	कर्मणा486
+T	कर्तुं	कर्तुम्to do	कर्तुम्5215
+T	नेच्छसि	नnotइच्छसिyou desire	न13इच्छसि4982
+T	यन्मोहात्करिष्यस्यवशोऽपि	यत्whichमोहात्from delusionकरिष्यसिyou will doअवशःhelplessअपिalso	यत्214मोहात्46141करिष्यसि6015अवशः7331अपि110
+T	तत्	तत्that	तत्212
+V	bg	18.61		The Lord dwelleth in the hearts of all beings, O Arjuna, by His illusive Power causing all beings to revolve, as though mounted on a potter's wheel.	Mâyâ.	ईश्वरःसर्वभूतानांहृद्देशेऽर्जुनतिष्ठति~।भ्रामयन्सर्वभूतानियन्त्रारूढानिमायया~॥ ६१ ॥	7
+T	ईश्वरः	ईश्वरःLord	ईश्वरः2179
+T	सर्वभूतानां	सर्व-भूतानाम्of all-beings	सर्व1520भूतानाम्5629
+T	हृद्देशेऽर्जुन	हृद्-देशेin heart-placeअर्जुनO Arjuna	हृत्0379देशे30613अर्जुन1060
+T	तिष्ठति	तिष्ठतिstands	तिष्ठति645
+T	भ्रामयन्सर्वभूतानि	भ्रामयन्confusingसर्व-भूतानिall-beings	भ्रामयन्452074सर्व1520भूतानि4729
+T	यन्त्रारूढानि	यन्त्र-आरूढानिany instrument for holding-ascended	यन्त्र01174आरूढानि138579
+T	मायया	माययाwith illusion	मायया54460
+V	bg	18.62		Flee unto Him for shelter with all thy being, O Bhârata; by His grace thou shalt obtain supreme peace, the everlasting dwelling-place.		तमेवशरणंगच्छसर्वभावेनभारत~।तत्प्रसादात्परांशान्तिंस्थानंप्राप्स्यसिशाश्वतम्~॥ ६२ ॥	10
+T	तमेव	तम्himएवindeed	तम्412एव15
+T	शरणं	शरणम्refuge	शरणम्9477
+T	गच्छ	गच्छgo!	गच्छ2538
+T	सर्वभावेन	सर्व-भावेनwith all-state	सर्व1520भावेन4058
+T	भारत	भारतO Bharata	भारत1065
+T	तत्प्रसादात्परां	तद्-प्रसादात्from that-serenityपराम्supreme	तत्152प्रसादात्46215पराम्6823
+T	शान्तिं	शान्तिम्peace	शान्तिम्34154
+T	स्थानं	स्थानम्place	स्थानम्9376
+T	प्राप्स्यसि	प्राप्स्यसिyou will attain	प्राप्स्यसि6080
+T	शाश्वतम्	शाश्वतम्everlasting	शाश्वतम्29222
+V	bg	18.63		Thus hath wisdom, more secret than secrecy itself, been declared unto thee by Me; having reflected on it fully, then act thou as thou listest.		इतितेज्ञानमाख्यातंगुह्याद्‌गुह्यतरंमया~।विमृश्यैतदशेषेणयथेच्छसितथाकुरु~॥ ६३ ॥	9
+T	इति	इतिthus	इति121
+T	ते	तेfor you	ते677
+T	ज्ञानमाख्यातं	ज्ञानम्knowledgeआख्यातम्beheld	ज्ञानम्532आख्यातम्38858
+T	गुह्याद्‌गुह्यतरं	गुह्यात्secretगुह्यतरम्more secret	गुह्यात्130910गुह्यतरम्191753
+T	मया	मयाby me	मया641
+T	विमृश्यैतदशेषेण	विमृश्यhaving touchedएतत्thisअशेषेणcompletely	विमृश्य122195एतत्2117अशेषेण3553
+T	यथेच्छसि	यथाasइच्छसिyou desire	यथा175इच्छसि4982
+T	तथा	तथाlikewise	तथा326
+T	कुरु	कुरुdo!	कुरु2515
+V	bg	18.64		Listen thou again to My supreme word, most secret of all; beloved art thou of Me, and steadfast of heart, therefore will I speak for thy benefit.		सर्वगुह्यतमंभूयःशृणुमेपरमंवचः~।इष्टोऽसिमेदृढमितिततोवक्ष्यामितेहितम्~॥ ६४ ॥	13
+T	सर्वगुह्यतमं	सर्व-गुह्यतमम्all-most secret	सर्व1520गुह्यतमम्29597
+T	भूयः	भूयःagain	भूयः3140
+T	शृणु	शृणुhear!	शृणु2547
+T	मे	मेmy	मे241
+T	परमं	परमम्supreme	परमम्2971
+T	वचः	वचःword	वचः9466
+T	इष्टोऽसि	इष्टःdesiredअसिyou are	इष्टः1782असि4911
+T	मे	मेmy	मे241
+T	दृढमिति	दृढम्intensivelyइतिthus	दृढम्3773इति121
+T	ततो	ततःthen	ततः353
+T	वक्ष्यामि	वक्ष्यामिI will say	वक्ष्यामि798
+T	ते	तेfor you	ते677
+T	हितम्	हितम्welfare	हितम्291110
+V	bg	18.65		Merge thy mind in Me, be my devotee, sacrifice to Me, prostrate thyself before Me, thou shalt come even to Me. I pledge thee My troth; thou art dear to Me.	Manah.	मन्मनाभवमद्भक्तोमद्याजीमांनमस्कुरु~।मामेवैष्यसिसत्यंतेप्रतिजानेप्रियोऽसिमे~॥ ६५ ॥	12
+T	मन्मना	मद्-मनाःmy-mind	मत्151मनाः230
+T	भव	भवbe!	भव2522
+T	मद्भक्तो	मद्-भक्तःmy-devotee	मत्151भक्तः2102
+T	मद्याजी	मद्-याजीmy-worshipper	मत्151याजी7674
+T	मां	माम्me	माम्271
+T	नमस्कुरु	नमस्कुरुbow to!	नमस्कुरु25621
+T	मामेवैष्यसि	माम्meएवindeedएष्यसिyou will go	माम्271एव15एष्यसि60205
+T	सत्यं	सत्यम्truth	सत्यम्9485
+T	ते	तेfor you	ते677
+T	प्रतिजाने	प्रतिजानेI promise	प्रतिजाने31promise983
+T	प्रियोऽसि	प्रियःdearअसिyou are	प्रियः793असि4911
+T	मे	मेmy	मे241
+V	bg	18.66		Abandoning all duties come unto Me alone for shelter; sorrow not, I will liberate thee from all sins.	Dharmas.	सर्वधर्मान्परित्यज्यमामेकंशरणंव्रज~।अहंत्वांसर्वपापेभ्योमोक्षयिष्यामिमाशुचः~॥ ६६ ॥	10
+T	सर्वधर्मान्परित्यज्य	सर्व-धर्मान्all-dharmasपरित्यज्यhaving abandoned	सर्व1520धर्मान्3592परित्यज्य121941
+T	मामेकं	माम्meएकम्one	माम्271एकम्16197
+T	शरणं	शरणम्refuge	शरणम्9477
+T	व्रज	व्रजgo!	व्रज251063
+T	अहं	अहम्I	अहम्201
+T	त्वां	त्वाyou	त्वा277
+T	सर्वपापेभ्यो	सर्व-पापेभ्यःfrom all-sins	सर्व1520पापेभ्यः180138
+T	मोक्षयिष्यामि	मोक्षयिष्यामिI will liberate	मोक्षयिष्यामि792110
+T	मा	माnot	मा1not173
+T	शुचः	शुचःgrieve	शुचः142grieve223
+V	bg	18.67		Never is this to be spoken by thee to anyone who is without asceticism, nor without devotion, nor to one who desireth not to listen, nor yet to him who speaketh evil of Me.		इदंतेनातपस्कायनाभक्तायकदाचन~।नचाशुश्रूषवेवाच्यंनचमांयोऽभ्यसूयति~॥ ६७ ॥	12
+T	इदं	इदम्this	इदम्1631
+T	ते	तेfor you	ते677
+T	नातपस्काय	नnotअतपस्कायone who neglects tapas	न13अतपस्काय1141455
+T	नाभक्ताय	नnotअभक्तायnot received as a share	न13अभक्ताय1141526
+T	कदाचन	कदाचनever	कदाचन3754
+T	न	नnot	न13
+T	चाशुश्रूषवे	चandअशुश्रूषवेdisobedient	च40अशुश्रूषवे114disobedient1575
+T	वाच्यं	वाच्यम्to be said	वाच्यम्618
+T	न	नnot	न13
+T	च	चand	च40
+T	मां	माम्me	माम्271
+T	योऽभ्यसूयति	यःwhoअभ्यसूयतिshows indignation	यः114अभ्यसूयति6842
+V	bg	18.68		He who shall declare this supreme secret among My devotees, having shown the highest devotion for Me, without doubt he shall come to Me.	Some read "asamsayah," which would mean "being freed from doubts."	यइदंपरमंगुह्यंमद्भक्तेष्वभिधास्यति~।भक्तिंमयिपरांकृत्वामामेवैष्यत्यसंशयम्~॥ ६८ ॥	10
+T	य	यःwho	यः114
+T	इदं	इदम्this	इदम्2131
+T	परमं	परमम्supreme	परमम्2971
+T	गुह्यं	गुह्यम्secret	गुह्यम्9436
+T	मद्भक्तेष्वभिधास्यति	मद्-भक्तेषुin my-devoteesअभिधास्यतिwill call	मत्151भक्तेषु59102अभिधास्यति103328
+T	भक्तिं	भक्तिम्devotion	भक्तिम्34153
+T	मयि	मयिin me	मयि771
+T	परां	पराम्supreme	पराम्6823
+T	कृत्वा	कृत्वाhaving done	कृत्वा1215
+T	मामेवैष्यत्यसंशयम्	माम्meएवindeedएष्यतिwill goअसंशयःcertain	माम्271एव15एष्यति103205असंशयः7855
+V	bg	18.69		Nor is there any among men who performeth dearer service to Me than he, nor any other shall be more beloved by Me on earth than he.		नचतस्मान्मनुष्येषुकश्चिन्मेप्रियकृत्तमः~।भवितानचमेतस्मादन्यःप्रियतरोभुवि~॥ ६९ ॥	12
+T	न	नnot	न13
+T	च	चand	च40
+T	तस्मान्मनुष्येषु	तस्मात्thereforeमनुष्येषुin humans	तस्मात्362मनुष्येषु59294
+T	कश्चिन्मे	कश्चित्someoneमेmy	कश्चित्11175मे241
+T	प्रियकृत्तमः	प्रिय-कृत्तमःdear-doing most of	प्रिय13388कृत्तमः7899
+T	भविता	भविताwill be	भविता10322
+T	न	नnot	न13
+T	च	चand	च40
+T	मे	मेmy	मे241
+T	तस्मादन्यः	तस्मात्thereforeअन्यःother	तस्मात्362अन्यः1137
+T	प्रियतरो	प्रियतरःdearer	प्रियतरः7dearer2037
+T	भुवि	भुविin be	भुवि96Earth2061
+V	bg	18.70		And he who shall study this sacred dialogue of ours, by him I shall be worshipped with the sacrifice of wisdom. Such is My mind.		अध्येष्यतेचयइमंधर्म्यंसंवादमावयोः~।ज्ञानयज्ञेनतेनाहमिष्टःस्यामितिमेमतिः~॥ ७० ॥	11
+T	अध्येष्यते	अध्येष्यतेwill read	अध्येष्यते103read1469
+T	च	चand	च40
+T	य	यःwho	यः114
+T	इमं	इमम्this	इमम्4112
+T	धर्म्यं	धर्म्यम्righteous	धर्म्यम्32440
+T	संवादमावयोः	संवादम्dialogueआवयोःour	संवादम्8dialogue708आवयोः2591
+T	ज्ञानयज्ञेन	ज्ञान-यज्ञेनwith knowledge-sacrifice	ज्ञान051यज्ञेन4041
+T	तेनाहमिष्टः	तेनby himअहम्Iइष्टःsacrificed	तेन842अहम्201इष्टः17111
+T	स्यामिति	स्याम्I should beइतिthus	स्याम्10711इति121
+T	मे	मेmy	मे241
+T	मतिः	मतिःmind	मतिः22458
+V	bg	18.71		The man also who, full of faith, merely heareth it unreviling, even he, freed from evil, obtaineth the radiant worlds of the righteous.		श्रद्धावाननसूयश्चशृणुयादपियोनरः~।सोऽपिमुक्तःशुभांल्लोकान्प्राप्नुयात्पुण्यकर्मणाम्~॥ ७१ ॥	7
+T	श्रद्धावाननसूयश्च	श्रद्धावान्full of faithअनसूयःnot grumbling atचand	श्रद्धावान्7478अन्37not13असूयः71589च40
+T	शृणुयादपि	शृणुयात्should hearअपिalso	शृणुयात्51listen47अपि110
+T	यो	यःwho	यः114
+T	नरः	नरःman	नरः2183
+T	सोऽपि	सःheअपिalso	सः112अपि110
+T	मुक्तः	मुक्तःfreed	मुक्तः17121
+T	शुभांल्लोकान्प्राप्नुयात्पुण्यकर्मणाम्	शुभान्auspiciousलोकान्worldsप्राप्नुयात्should attainपुण्य-कर्मणाम्of holy-actions	शुभान्752254लोकान्3536प्राप्नुयात्5180पुण्य13387कर्मणाम्436
+bg-v43.txt	72
+33 1385 2999 4401 5880 7270 8718
+V	bg	18.72		Hath this been heard, O son of Prithâ, with one-pointed mind? Has thy delusion, caused by unwisdom, been destroyed, O Dhananjaya?		कच्चिदेतच्छ्रुतंपार्थत्वयैकाग्रेणचेतसा~।कच्चिदज्ञानसम्मोहःप्रणष्टस्तेधनञ्जय~॥ ७२ ॥	7
+T	कच्चिदेतच्छ्रुतं	कच्चित्is it thatएतत्thisश्रुतम्heard	कच्चित्3495एतत्1617श्रुतम्3847
+T	पार्थ	पार्थO son of Pritha	पार्थ1034
+T	त्वयैकाग्रेण	त्वयाby youएकाग्रेणconcentrated	त्वया647एकाग्रेण92concentrated885
+T	चेतसा	चेतसाwith mind	चेतसा48mind90
+T	कच्चिदज्ञानसम्मोहः	कच्चित्is it thatअज्ञान-संमोहःignorance-bewilderment	कच्चित्3495अज्ञान0312संमोहः2489
+T	प्रणष्टस्ते	प्रनष्टःperishedतेyour	प्रनष्टः17287ते247
+T	धनञ्जय	धनंजयO Dhananjaya	धनंजय10Arjuna197
+V	bg	18.73	Arjuna said:	Destroyed is my delusion. I have gained knowledge through Thy grace, O Immutable one. I am firm, my doubts have fled away. I will do according to Thy word.	Literally "memory".	अर्जुनउवाच~।नष्टोमोहःस्मूतिर्लब्धात्वत्प्रसादान्मयाऽच्युत~।स्थितोऽस्मिगतसन्देहःकरिष्येवचनंतव~॥ ७३ ॥	11
+T	अर्जुन	अर्जुनःArjuna	अर्जुनः252
+T	उवाच	उवाचsaid	उवाच398
+T	नष्टो	नष्टःperished	नष्टः17244
+T	मोहः	मोहःdelusion	मोहः2141
+T	स्मूतिर्लब्धा	स्मृतिःmemoryलब्धाobtained	स्मृतिः22717लब्धा8895
+T	त्वत्प्रसादान्मयाऽच्युत	त्वद्-प्रसादात्from your-serenityमयाby meअच्युतO Achyuta	त्वत्157प्रसादात्46215मया641अच्युत10535
+T	स्थितोऽस्मि	स्थितःstoodअस्मिI am	स्थितः1745अस्मि3111
+T	गतसन्देहः	गत-संदेहःgone-conglomeration	गत2338संदेहः22279
+T	करिष्ये	करिष्येI will do	करिष्ये7915
+T	वचनं	वचनम्word	वचनम्9679
+T	तव	तवyour	तव247
+V	bg	18.74	Sanjaya said:	I heard this marvellous dialogue of Vâsudeva, and of the great-souled Partha, causing my hair to stand on end.		सञ्जयउवाच~।इत्यहंवासुदेवस्यपार्थस्यचमहात्मनः~।संवादमिममश्रौषमद्भुतंरोमहर्षणम्~॥ ७४ ॥	9
+T	सञ्जय	संजयःSanjaya	संजयः2259
+T	उवाच	उवाचsaid	उवाच398
+T	इत्यहं	इतिthusअहम्I	इति121अहम्201
+T	वासुदेवस्य	वासुदेवस्यof Vasudeva	वासुदेवस्य44469
+T	पार्थस्य	पार्थस्यof son of Pritha	पार्थस्य44450
+T	च	चand	च40
+T	महात्मनः	महात्मनःgreat-souled	महात्मनः81295
+T	संवादमिममश्रौषमद्भुतं	संवादम्dialogueइमम्thisअश्रौषम्I heardअद्भुतम्wondrous	संवादम्8dialogue708इमम्4112अश्रौषम्17247अद्भुतम्32407
+T	रोमहर्षणम्	रोम-हर्षणम्hair on the body of men-causing the hair of the	रोम01028हर्षणम्322390
+V	bg	18.75		By the favour of Vyâsa I listened to this secret and supreme yoga from the Lord of Yoga, Krishna Himself, speaking before mine eyes.		व्यासप्रसादाच्छ्रुतवानेतद्गुह्यमहंपरम्~।योगंयोगेश्वरात्कृष्णात्साक्षात्कथयतःस्वयम्~॥ ७५ ॥	6
+T	व्यासप्रसादाच्छ्रुतवानेतद्	व्यास-प्रसादात्from Vyasa-serenityश्रुतवान्heardएतत्thisगुह्यम्secretअहम्I	व्यास01353प्रसादात्46215श्रुतवान्1747एतत्2117गुह्यम्29910अहम्201
+T	गुह्यमहं	गुह्यमहं	
+T	परम्	परम्supreme	परम्2123
+T	योगं	योगम्yoga	योगम्825
+T	योगेश्वरात्कृष्णात्साक्षात्कथयतः	योगेश्वरात्from Krishnaकृष्णात्from Krishnaसाक्षात्personallyकथयतःtelling	योगेश्वरात्46Krishna1023कृष्णात्46Krishna432साक्षात्3personally1430कथयतः243tell341
+T	स्वयम्	स्वयम्oneself	स्वयम्3personally399
+V	bg	18.76		O King, remembering, remembering this marvellous and holy dialogue between Keshava and Arjuna, I rejoice again and again.		राजन्संस्मृत्यसंस्मृत्यसंवादमिममद्भुतम्~।केशवार्जुनयोःपुण्यंहृष्यामिचमुहुर्मुहुः~॥ ७६ ॥	8
+T	राजन्संस्मृत्य	राजन्O kingसंस्मृत्यhaving remembered	राजन्10383संस्मृत्य12484
+T	संस्मृत्य	संस्मृत्यhaving remembered	संस्मृत्य12484
+T	संवादमिममद्भुतम्	संवादम्dialogueइमम्thisअद्भुतम्wondrous	संवादम्8708इमम्4112अद्भुतम्32407
+T	केशवार्जुनयोः	केशव-अर्जुनयोःof Keshava-Arjunas	केशव0270अर्जुनयोः14952
+T	पुण्यं	पुण्यम्holy	पुण्यम्32452
+T	हृष्यामि	हृष्यामिI rejoice	हृष्यामि31381
+T	च	चand	च40
+T	मुहुर्मुहुः	मुहुःsuddenlyमुहुःsuddenly	मुहुः31014मुहुः31014
+V	bg	18.77		Remembering, remembering, also that most marvellous form of Hari, great is my wonder, O King. I rejoice, again and again.		तच्चसंस्मृत्यसंस्मृत्यरूपमत्यद्भुतंहरेः~।विस्मयोमेमहान्राजन्हृष्यामिचपुनःपुनः~॥ ७७ ॥	13
+T	तच्च	तत्thatचand	तत्212च40
+T	संस्मृत्य	संस्मृत्यhaving remembered	संस्मृत्य12remember484
+T	संस्मृत्य	संस्मृत्यhaving remembered	संस्मृत्य12484
+T	रूपमत्यद्भुतं	रूपम्formअतिveryअद्भुतम्wondrous	रूपम्974अति117319अद्भुतम्29407
+T	हरेः	हरेःof yellow	हरेः441107
+T	विस्मयो	विस्मयःwonder	विस्मयः22214
+T	मे	मेmy	मे241
+T	महान्	महान्great	महान्733
+T	राजन्	महान्greatराजन्O king	महान्733राजन्10383
+T	हृष्यामि	हृष्यामिI rejoice	हृष्यामि31381
+T	च	चand	च40
+T	पुनः	पुनःagain	पुनः387
+T	पुनः	पुनःagain	पुनः387
+V	bg	18.78		Wherever is Krishna, Yoga's Lord, whereveris Pârtha, the archer, assured are there prosperity, victory and happiness. So I think.	Shri Shankaracharya's reading would run, translated: "There is prosperity, victory, happiness, and firm morality."	यत्रयोगेश्वरःकृष्णोयत्रपार्थोधनुर्धरः~।तत्रश्रीर्विजयोभूतिर्ध्रुवानीतिर्मतिर्मम~॥ ७८ ॥	10
+T	यत्र	यत्रwhere	यत्र4231
+T	योगेश्वरः	योगेश्वरःKrishna	योगेश्वरः2Krishna1023
+T	कृष्णो	कृष्णःKrishna	कृष्णः2Krishna432
+T	यत्र	यत्रwhere	यत्र4231
+T	पार्थो	पार्थःson of Pritha	पार्थः2Arjuna450
+T	धनुर्धरः	धनुः-धरःbow-carrying	धनुः0bow941धरः7carrying942
+T	तत्र	तत्रthere	तत्र3there115
+T	श्रीर्विजयो	श्रीःblessedविजयःvictory	श्रीः22Lakshmi1073विजयः2victory1035
+T	भूतिर्ध्रुवा	भूतिःwell-beingध्रुवाcertain	भूतिः22well-being2063ध्रुवा58certain442
+T	नीतिर्मतिर्मम	नीतिःgood behaviorमतिःmindममmy	नीतिः22good behavior964मतिः22opinion458मम24I1

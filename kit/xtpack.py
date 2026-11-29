@@ -183,6 +183,9 @@ def collect_data_files(app_dir):
         else:
             keep, stride = lines, 0
         blob = ('\n'.join(keep) + '\n').encode('utf-8', 'surrogateescape')
+        if len(blob) > xtapp.LICORICE_FILE_MAX:   # the reader's open_text fails on it ("out_of_memory")
+            raise SystemExit(f'data/{fn} is {len(blob)} bytes; the reader cannot open a data file over '
+                             f'{xtapp.LICORICE_FILE_MAX} bytes: split it')
         files.append((name, blob))
         index.append(f'{name}\t{len(keep)}\t{stride}\t{os.path.splitext(fn)[0]}')
         print(f'  data/{name}: {len(keep)} ' + (f'records, stride {stride}' if stride else 'lines, kept as-is') + f', {len(blob)} bytes')

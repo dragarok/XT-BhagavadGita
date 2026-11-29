@@ -90,7 +90,11 @@ page per word with its grammar, then the translation. More books are added one a
 The package is read slowly deep into a file: the reader decrypts a package file from the top, so
 0.2's 900 KB file took 15 s to reach its end. Files in the app's storage folder
 (`XTApps/bhagavadgita/files/` on the card) are read whole and fast. So since 0.6.0:
-- the package holds the list of books, the About text and one bundle per book (`pack-<id>.txt`);
+- the package holds the list of books, the About text and one bundle per book (`pack-<id>.txt`).
+  The reader cannot open a package file over 1 MB (it fails with "out_of_memory"), so a bundle over
+  512 KB comes in parts (the Gita's: `pack-bg-1.txt` to `pack-bg-3.txt`), each starting at one of
+  the book's files, read in turn. `kit/xtpack.py` refuses a data file over 1 MB, and the tests'
+  package stub refuses to open one, as the reader does;
 - a book's bundle is unpacked into storage the first time the book is opened, a part at each tick
   (48 KB or 450 ms, whichever comes first), so the reader stays responsive and Cancel works;
 - after that, the book is read only from storage, and only the book that is open: a verse reads one
@@ -248,10 +252,11 @@ checks that:
 See the docstring of `tools/write_data.py`. In short:
 - `data/books.txt` has a line per book: titles, the words for its parts (Chapter, Pada, Valli,
   Part; verse, sutra, section), how many chapters and verses, chapter labels (Mundaka:
-  1.1,1.2,2.1,...), its bundle, the bundle's stamp and size.
+  1.1,1.2,2.1,...), its bundle's parts (comma-separated), the bundle's stamp and size.
 - `data/about.txt` is the About text, read when About opens.
 - `data/pack-<id>.txt` is a book's bundle: each of its files as a line `\x01name\tlines`, then its
-  lines. Unpacked into storage, a book is:
+  lines. A bundle over 512 KB is cut into `pack-<id>-1.txt`, `pack-<id>-2.txt`, ..., between two of
+  its files. Unpacked into storage, a book is:
   - `<id>-head.txt`: its chapters (number, verses, title, Devanagari name), and the first verse of
     each verse file and the first entry of each lexicon file;
   - `<id>-vNN.txt`: verses, about 24 KB a file, byte offsets on the first line. A verse is one `V`

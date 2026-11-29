@@ -14,7 +14,7 @@ The host is stood in for by stubs that behave like the device's:
 - every ctx call must be a method call, every frame starts with gg:clear, text goes at whole
   pixels; the draw commands of a screen are counted (the host draws about 1024).
 """
-import json, os, sys
+import hashlib, json, os, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, 'kit'))
@@ -45,6 +45,7 @@ function ctx.package.open_text(self, name, opts)
   assert(self == ctx.package, 'open_text must be a method call')
   local blob = py_blob(name)
   if not blob then return nil, 'not_found' end
+  if #blob > 0x100000 then return nil, 'out_of_memory' end   -- the reader opens no file over 1 MB (kit/xtapp.py)
   local pos, r = 0, {}
   function r.seek(me, off)
     assert(me == r, 'seek must be a method call')
@@ -276,17 +277,38 @@ def bundle_files(blob):
     return out
 
 
+def book_parts(bid):
+    """the package files of book bid's bundle, in order"""
+    f = [l.split('\t') for l in BLOBS['books.txt'].split('\n') if l.startswith('B\t%s\t' % bid)][0]
+    return f[14].split(',')
+
+
+def book_bundle(bid):
+    """book bid's whole bundle: its parts joined"""
+    return ''.join(BLOBS[n] for n in book_parts(bid))
+
+
 def check_data():
-    """the package: books.txt, about.txt and a bundle per book; a book's files are small"""
+    """the package: books.txt, about.txt and a bundle per book (in parts the reader can open, each
+    beginning at one of the book's files); a book's files are small"""
     names = sorted(BLOBS)
     packs = [n for n in names if n.startswith('pack-')]
     assert set(names) == {'banks.tsv', 'books.txt', 'about.txt'} | set(packs), names
+    assert all(len(BLOBS[n]) <= 512 * 1024 for n in names), [(n, len(BLOBS[n])) for n in names if len(BLOBS[n]) > 512 * 1024]
     books = [l.split('\t') for l in BLOBS['books.txt'].split('\n') if l.startswith('B\t')]
-    assert [f[14] for f in books] == ['pack-%s.txt' % f[1] for f in books] and sorted(f[14] for f in books) == packs
+    for f in books:
+        parts = f[14].split(',')
+        assert parts == (['pack-%s.txt' % f[1]] if len(parts) == 1 else
+                         ['pack-%s-%d.txt' % (f[1], k + 1) for k in range(len(parts))]), (f[1], parts)
+    assert sorted(n for f in books for n in f[14].split(',')) == packs
+    assert len(book_parts('bg')) > 1, 'the Gita is over 1 MB: in parts, which the tests then read through'
     vmax, nfiles = 0, 0
     for f in books:
-        files = bundle_files(BLOBS[f[14]])
-        assert int(f[16]) == len(BLOBS[f[14]]), f[1]
+        parts = [bundle_files(BLOBS[n]) for n in f[14].split(',')]   # each part holds whole files
+        files = bundle_files(book_bundle(f[1]))
+        assert sum(len(p) for p in parts) == len(files), f[1]
+        assert int(f[16]) == len(book_bundle(f[1])), f[1]
+        assert f[15] == hashlib.sha1(book_bundle(f[1]).encode('latin-1')).hexdigest()[:12], f[1]
         assert all(len(t) <= 40_000 for t in files.values()), f[1]
         verse = [len(t) for n, t in files.items() if '-v' in n]
         vmax, nfiles = max(vmax, max(verse)), nfiles + len(files)
@@ -335,7 +357,7 @@ def main():
     ticks, tick_bytes = install(g)
     assert ticks > 5 and tick_bytes <= 48_000 + 33_000, (ticks, tick_bytes)
     assert str(g.store['bg-ok.txt']) == [l.split('\t')[15] for l in BLOBS['books.txt'].split('\n') if l.startswith('B\tbg\t')][0]
-    files = bundle_files(BLOBS['pack-bg.txt'])
+    files = bundle_files(book_bundle('bg'))
     assert all(str(g.store[n]) == t for n, t in files.items()), 'the storage files are the bundle files'
     t = draw(g)
     assert screen(g) == 'home', screen(g)
@@ -720,7 +742,7 @@ def main():
     g.tap(100, LIB_Y + 2 * LIB_H + 20)
     install(g)
     assert screen(g) == 'home' and 'av-v99.txt' not in list(g.store.keys())
-    assert all(k in list(g.store.keys()) for k in bundle_files(BLOBS['pack-av.txt']))
+    assert all(k in list(g.store.keys()) for k in bundle_files(book_bundle('av')))
     g.L.execute('SEEK_BROKEN = false')
     # a full card: the book is not prepared, the screen says why, and Back leaves it
     for k in [k for k in list(g.store.keys()) if str(k).startswith('ys-')]:

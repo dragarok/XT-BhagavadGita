@@ -16,17 +16,22 @@ then on reads the book from there. Storage files are read whole and fast (the Di
 200 KB shards instantly), unlike package files, which the reader decrypts from the top (0.2's
 900 KB file took 15 s to reach its end). So a book is cut into files of about 24 KB, each read in
 one go, and the package keeps a handful of files however many books it holds (xtpack takes 128).
+The reader refuses to open a package file over 1 MB ("out_of_memory", see kit/xtapp.py), so a
+bundle over PART_MAX is cut into parts, between two of its files.
 
 data/books.txt      the library, a line per book:
                     B<TAB>id<TAB>title<TAB>Devanagari title<TAB>short title<TAB>tag<TAB>chapter word
                       <TAB>verse word<TAB>verses word<TAB>subtitle<TAB>notes kind (notes | commentary)
-                      <TAB>chapters<TAB>verses<TAB>chapter labels<TAB>bundle<TAB>stamp<TAB>bundle bytes
+                      <TAB>chapters<TAB>verses<TAB>chapter labels<TAB>bundle parts<TAB>stamp<TAB>bundle bytes
                     chapter labels: empty (chapters 1, 2, ...), "-" (one chapter: a verse is cited by
                     its number alone), or a label per chapter, comma-separated (Mundaka: 1.1,1.2,2.1,...)
 data/about.txt      A<TAB>id<TAB>paragraph: the About text (id * for all books); read when About opens
 data/pack-<id>.txt  the book's bundle: each of its files as a line "\x01name\tlines" and then its lines.
-                    The stamp in books.txt (a hash of the bundle) is written to <id>-ok.txt when the
-                    bundle is unpacked; when it differs (a new version of the book), it is unpacked again.
+                    A bundle over PART_MAX is cut into parts, pack-<id>-1.txt, pack-<id>-2.txt, ...,
+                    each starting at one of its files; books.txt lists the parts, comma-separated, and
+                    the app reads them in turn. The stamp in books.txt (a hash of the bundle) is
+                    written to <id>-ok.txt when the bundle is unpacked; when it differs (a new version
+                    of the book), it is unpacked again.
 
 A book's files (in its bundle, then in storage):
 <id>-head.txt       C<TAB>n<TAB>verses<TAB>title<TAB>Devanagari name     (a chapter)
@@ -61,6 +66,7 @@ from gloss import pada_gloss  # noqa: E402
 VERSE_FILE = 24_000         # a verse file holds verses up to this many bytes (the app reads it whole)
 LEX_FILE = 16_000           # and a lexicon file entries up to this many
 FILE_MAX = 40_000           # the largest file storage:write was checked with on the reader
+PART_MAX = 512 * 1024       # a bundle part at most: the reader cannot open a package file over 1 MB
 SMALL = {'of', 'the', 'and', 'by', 'from', 'between', 'a', 'to', 'in'}
 MEAN_MAX = 160               # dictionary meanings on the word page are cut here
 
@@ -314,33 +320,54 @@ def book_files(book):
         assert len(blob) <= FILE_MAX, (name, len(blob))
         assert re.fullmatch(r'[a-z0-9]+-[a-z0-9]+\.txt', name), name
         assert b'\r' not in blob and not blob.startswith(b'\x01') and b'\n\x01' not in blob, name
-    bundle = b''.join(b'\x01%s\t%d\n' % (name.encode('ascii'), blob.count(b'\n')) + blob for name, blob in files.items())
+    records = [b'\x01%s\t%d\n' % (name.encode('ascii'), blob.count(b'\n')) + blob for name, blob in files.items()]
+    bundle = b''.join(records)
     stamp = hashlib.sha1(bundle).hexdigest()[:12]
+    parts = cut_parts(records)
+    pnames = ['pack-%s.txt' % bid] if len(parts) == 1 else ['pack-%s-%d.txt' % (bid, k + 1) for k in range(len(parts))]
     total = len(blobs)
     fields = ['B', bid, book['title'], book['deva'], book['short'], book['tag'], book['chapter'], book['verse'],
               book['verses'], book['sub'], book['notes'], str(len(src['chapters'])), str(total),
-              chapter_labels(book, src), 'pack-%s.txt' % bid, stamp, str(len(bundle))]
+              chapter_labels(book, src), ','.join(pnames), stamp, str(len(bundle))]
     about = ['\t'.join(['A', bid, clean(p)]) for p in book['about']]
     info = dict(verses=total, vfiles=len(vgroups), vmax=max(len(files['%s-v%02d.txt' % (bid, k)]) for k in range(len(vgroups))),
                 xfiles=len(xgroups), grams=len(grams), lex=len(lexicon), bundle=len(bundle),
-                longest=max(len(l) for b in blobs for l in b.split(b'\n')), files=len(files))
-    return files, bundle, fields, about, info
+                longest=max(len(l) for b in blobs for l in b.split(b'\n')), files=len(files),
+                parts=len(parts), pmax=max(len(p) for p in parts))
+    return files, dict(zip(pnames, parts)), fields, about, info
+
+
+def cut_parts(records):
+    """the bundle's file records as parts of at most PART_MAX bytes, each cut between two files"""
+    parts, cur = [], b''
+    for r in records:
+        assert len(r) <= PART_MAX, len(r)
+        if cur and len(cur) + len(r) > PART_MAX:
+            parts.append(cur)
+            cur = b''
+        cur += r
+    parts.append(cur)
+    return parts
 
 
 def main():
     os.makedirs(DATA, exist_ok=True)
     for f in os.listdir(DATA):           # this script's files, and those of earlier versions
-        if re.match(r'^(v\d\d\d|x\d\d|gita\d\d|pool\d\d|poolidx|index|chapters|books|gram|about|pack-[a-z0-9]+)\.txt$', f):
+        if re.match(r'^(v\d\d\d|x\d\d|gita\d\d|pool\d\d|poolidx|index|chapters|books|gram|about|pack-[a-z0-9]+(-\d+)?)\.txt$', f):
             os.remove(os.path.join(DATA, f))
     books_txt, about_txt, report = [], ['\t'.join(['A', '*', clean(p)]) for p in ABOUT], []
     for book in BOOKS:
-        files, bundle, fields, about, info = book_files(book)
-        open(os.path.join(DATA, fields[14]), 'wb').write(bundle)
+        files, parts, fields, about, info = book_files(book)
+        for name, part in parts.items():
+            assert len(part) <= PART_MAX, (name, len(part))
+            open(os.path.join(DATA, name), 'wb').write(part)
         books_txt.append('\t'.join(fields))
         about_txt += about
         report.append(f"  {book['id']}: {info['verses']} verses in {info['vfiles']} files of at most {info['vmax']} B, "
                       f"lexicon {info['lex']} entries in {info['xfiles']} files, {info['grams']} grammar labels; "
-                      f"bundle {info['bundle'] / 1e3:.0f} KB ({info['files']} files); longest line {info['longest']} B")
+                      f"bundle {info['bundle'] / 1e3:.0f} KB ({info['files']} files"
+                      + (f"; {info['parts']} parts of at most {info['pmax'] / 1e3:.0f} KB" if info['parts'] > 1 else '')
+                      + f"); longest line {info['longest']} B")
     with open(os.path.join(DATA, 'books.txt'), 'w', encoding='utf-8', newline='\n') as fh:
         fh.write('\n'.join(books_txt) + '\n')
     with open(os.path.join(DATA, 'about.txt'), 'w', encoding='utf-8', newline='\n') as fh:

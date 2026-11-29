@@ -1,4 +1,4 @@
-B	bg	The Bhagavad Gita	श्रीमद्भगवद्गीता	Bhagavad Gita	Gita	Chapter	verse	verses	Besant translation, padachheda	notes	18	701		pack-bg.txt	6f0cda2f3ad9	1215033
+B	bg	The Bhagavad Gita	श्रीमद्भगवद्गीता	Bhagavad Gita	Gita	Chapter	verse	verses	Besant translation, padachheda	notes	18	701		pack-bg-1.txt,pack-bg-2.txt,pack-bg-3.txt	6f0cda2f3ad9	1215033
 B	ys	The Yoga Sutras of Patanjali	पातञ्जलयोगसूत्राणि	Yoga Sutra	Sutras	Pada	sutra	sutras	Vivekananda translation, padachheda	commentary	4	195		pack-ys.txt	53fda0fd376a	335226
 B	av	The Ashtavakra Gita	अष्टावक्रगीता	Ashtavakra Gita	Ashtavakra	Chapter	verse	verses	Richards translation, padachheda	notes	20	298		pack-av.txt	efd91147b256	513398
 B	isha	The Isha Upanishad	ईशोपनिषत्	Isha Upanishad	Isha	Chapter	verse	verses	Hume translation, padachheda	notes	1	18	-	pack-isha.txt	728008c8b27c	44967

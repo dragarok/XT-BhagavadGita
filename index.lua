@@ -184,9 +184,11 @@ end)()
 --
 -- Data (tools/write_data.py says more). Every book is its own set of files, and only the open book
 -- is read. The package (data/, ctx.package:open_text) has books.txt (a B line per book), about.txt
--- and a bundle per book (pack-<id>.txt). The first time a book is opened, its bundle is unpacked
--- into the app's storage folder on the SD card (ctx.storage, XTApps/<app id>/files/), a part at a
--- tick behind a progress screen, and the book's stamp goes into <id>-ok.txt; after that the book
+-- and a bundle per book (pack-<id>.txt; the reader cannot open a package file over 1 MB, so a big
+-- bundle comes in parts, pack-<id>-1.txt, pack-<id>-2.txt, ..., read in turn). The first time a
+-- book is opened, its bundle is unpacked into the app's storage folder on the SD card (ctx.storage,
+-- XTApps/<app id>/files/), a slice at a tick behind a progress screen, and the book's stamp goes
+-- into <id>-ok.txt; after that the book
 -- is read from storage, where a file is read whole and fast (package files are decrypted from the
 -- top: a deep read in a big one took 15 s). A book's files:
 --   <id>-head.txt  its chapters (C lines), the first verse of each verse file (F), the first
@@ -382,7 +384,7 @@ local function load_books()
       local bk = { id = f[2], title = f[3] or '', deva = f[4] or '', short = f[5] or '', tag = f[6] or '',
                    chapter = f[7] or 'Chapter', verse = f[8] or 'verse', verses = f[9] or 'verses', sub = f[10] or '',
                    notes = f[11] or 'notes', nchap = tonumber(f[12]) or 0, total = tonumber(f[13]) or 0,
-                   single = f[14] == '-', label = {}, pack = f[15] or '', stamp = f[16] or '',
+                   single = f[14] == '-', label = {}, parts = split(f[15] or '', ','), stamp = f[16] or '',
                    bytes = tonumber(f[17]) or 0, chapters = {}, start = {}, vfirst = {}, xfirst = {},
                    about = {}, ready = false }
       if f[14] and f[14] ~= '' and f[14] ~= '-' then bk.label = split(f[14], ',') end
@@ -654,8 +656,9 @@ end
 ------------------------------------------------------------------ a book into storage
 
 -- the first time a book is opened (or when the app brings a new version of it), its bundle is
--- unpacked into storage: a part at each tick (INST_BYTES or INST_MS, whichever comes first), so no
--- callback runs long, with a progress screen; any tap moves it on too, should ticks not come
+-- unpacked into storage: a slice at each tick (INST_BYTES or INST_MS, whichever comes first), so no
+-- callback runs long, with a progress screen; any tap moves it on too, should ticks not come. A
+-- bundle in parts is read part after part (a file of the book never spans two parts).
 local INST = nil
 local INST_BYTES, INST_MS = 48000, 450
 
@@ -702,7 +705,16 @@ local function install_step()
     while got < INST_BYTES do
       if t0 and (kit.now_ms() or t0) - t0 > INST_MS then break end
       local l = I.r:read_line()
-      if l == nil then I.eof = true; break end
+      if l == nil then
+        close(I.r)
+        I.r, I.part = nil, I.part + 1
+        local name = D.books[I.b].parts[I.part]
+        if not name then I.eof = true; break end
+        I.r = open_text(name)
+        if not I.r then error('the reader could not open ' .. name) end
+        l = I.r:read_line()
+        if l == nil then error(name .. ' is empty') end
+      end
       got = got + #l + 1
       if I.left == 0 then
         local name, n = l:match('^\1([%w%-%.]+)\t(%d+)$')
@@ -727,9 +739,10 @@ end
 
 local function start_install(b, after)
   local bk = D.books[b]
-  local r = open_text(bk.pack)
-  if not r then S.err = 'this package has no ' .. bk.pack; return end
-  INST = { b = b, after = after, r = r, pos = 0, left = 0, nfiles = 0, names = {}, t0 = kit.now_ms() or 0,
+  local first = bk.parts[1] or ''
+  local r = open_text(first)
+  if not r then S.err = 'the reader could not open ' .. (first ~= '' and first or 'the book'); return end
+  INST = { b = b, after = after, r = r, part = 1, pos = 0, left = 0, nfiles = 0, names = {}, t0 = kit.now_ms() or 0,
            back = S.screen }
   S.screen = 'install'
   pcall(function() ctx:set_tick(40) end)
